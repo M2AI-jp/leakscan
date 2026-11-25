@@ -1,5 +1,1115 @@
 [
   {
+    "id": "auto-20261124-28af11",
+    "company": "国立研究開発法人宇宙航空研究開発機構",
+    "service": "国立研究開発法人宇宙航空研究開発機構",
+    "sector": "交通",
+    "match": {
+      "domains": [
+        "jaxa.jp"
+      ],
+      "names": [
+        "国立研究開発法人宇宙航空研究開発機構"
+      ]
+    },
+    "disclosed": "2026-11-24",
+    "records": "2,000件",
+    "records_num": 2000,
+    "categories": [
+      "login_credential"
+    ],
+    "status": "confirmed",
+    "scope": "国立研究開発法人宇宙航空研究開発機構が公表したマルウェア感染による事案。漏洩した情報はログイン認証情報。公表件数は2,000件。発覚は2026年11月18日。詳細は出典の公式発表を参照。",
+    "cause": "malware",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "国立研究開発法人宇宙航空研究開発機構 公式発表",
+        "url": "https://www.jaxa.jp/press/2026/11/20261124-2_j.html"
+      },
+      {
+        "title": "国立研究開発法人宇宙航空研究開発機構の事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261124-28af11/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261124-54c18e",
+    "company": "ペットメディカルサポート株式会社",
+    "service": "ペットメディカルサポート株式会社",
+    "sector": "医療・ヘルスケア",
+    "match": {
+      "domains": [
+        "pshoken.co.jp"
+      ],
+      "names": [
+        "ペットメディカルサポート株式会社",
+        "ペットメディカルサポート"
+      ]
+    },
+    "disclosed": "2026-11-24",
+    "records": "最大210,000件（可能性）",
+    "records_num": 210000,
+    "categories": [
+      "address",
+      "dob",
+      "email",
+      "name",
+      "phone"
+    ],
+    "status": "possible",
+    "scope": "ペットメディカルサポート株式会社が公表した委託先・サプライヤの侵害による事案。漏洩した可能性がある情報は住所、生年月日、メールアドレス、氏名、電話番号。公表件数は最大210,000件（可能性）。発覚は2026年11月12日。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "ペットメディカルサポート株式会社 公式発表",
+        "url": "https://pshoken.co.jp/imp/261124.html"
+      },
+      {
+        "title": "ペットメディカルサポートの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261124-54c18e/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261124-7cd559",
+    "company": "三木市",
+    "service": "三木市",
+    "sector": "公共",
+    "match": {
+      "domains": [
+        "city.miki.lg.jp"
+      ],
+      "names": [
+        "三木市"
+      ]
+    },
+    "disclosed": "2026-11-24",
+    "records": "243件",
+    "records_num": 243,
+    "categories": [
+      "email"
+    ],
+    "status": "confirmed",
+    "scope": "三木市が公表した委託先・サプライヤの侵害による事案。漏洩した情報はメールアドレス。公表件数は243件。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "三木市 公式発表",
+        "url": "https://www.city.miki.lg.jp/soshiki/21/99879.html"
+      },
+      {
+        "title": "三木市の事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261124-7cd559/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261124-96044d",
+    "company": "株式会社 PLANT",
+    "service": "株式会社 PLANT",
+    "sector": "未分類",
+    "match": {
+      "domains": [],
+      "names": [
+        "株式会社 PLANT",
+        "PLANT"
+      ]
+    },
+    "disclosed": "2026-11-24",
+    "records": "42,107件",
+    "records_num": 42107,
+    "categories": [
+      "email"
+    ],
+    "status": "confirmed",
+    "scope": "株式会社 PLANTが公表した委託先・サプライヤの侵害による事案。漏洩した情報はメールアドレス。公表件数は42,107件。発覚は2026年11月20日。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "PLANTの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261124-96044d/"
+      }
+    ],
+    "official": false
+  },
+  {
+    "id": "auto-20261124-d5e9b8",
+    "company": "株式会社TENTIAL",
+    "service": "株式会社TENTIAL",
+    "sector": "未分類",
+    "match": {
+      "domains": [
+        "tential.jp"
+      ],
+      "names": [
+        "株式会社TENTIAL",
+        "TENTIAL"
+      ]
+    },
+    "disclosed": "2026-11-24",
+    "records": "124,348件",
+    "records_num": 124348,
+    "categories": [
+      "dob",
+      "email",
+      "phone"
+    ],
+    "status": "confirmed",
+    "scope": "株式会社TENTIALが公表した委託先・サプライヤの侵害による事案。漏洩した情報は生年月日、メールアドレス、電話番号。公表件数は124,348件。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "株式会社TENTIAL 公式発表",
+        "url": "https://corp.tential.jp/news/20261124001/"
+      },
+      {
+        "title": "TENTIALの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261124-d5e9b8/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261124-e2285a",
+    "company": "株式会社石橋楽器店",
+    "service": "株式会社石橋楽器店",
+    "sector": "未分類",
+    "match": {
+      "domains": [
+        "ishibashi.co.jp"
+      ],
+      "names": [
+        "株式会社石橋楽器店",
+        "石橋楽器店"
+      ]
+    },
+    "disclosed": "2026-11-24",
+    "records": "39件",
+    "records_num": 39,
+    "categories": [
+      "name"
+    ],
+    "status": "confirmed",
+    "scope": "株式会社石橋楽器店が公表した委託先・サプライヤの侵害による事案。漏洩した情報は氏名。公表件数は39件。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "株式会社石橋楽器店 公式発表",
+        "url": "https://www.ishibashi.co.jp/ec/sp/20261124/"
+      },
+      {
+        "title": "石橋楽器店の事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261124-e2285a/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261121-0aba3f",
+    "company": "株式会社メルカリ",
+    "service": "株式会社メルカリ",
+    "sector": "未分類",
+    "match": {
+      "domains": [
+        "mercari.com"
+      ],
+      "names": [
+        "株式会社メルカリ",
+        "メルカリ"
+      ]
+    },
+    "disclosed": "2026-11-21",
+    "records": "最大3,796件（可能性）",
+    "records_num": 3796,
+    "categories": [
+      "address",
+      "dob",
+      "email",
+      "name",
+      "phone"
+    ],
+    "status": "possible",
+    "scope": "株式会社メルカリが公表した委託先・サプライヤの侵害による事案。漏洩した可能性がある情報は住所、生年月日、メールアドレス、氏名、電話番号。公表件数は最大3,796件（可能性）。発覚は2026年11月10日。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "株式会社メルカリ 公式発表",
+        "url": "https://about.mercari.com/press/news/articles/20261120_incidentreport/"
+      },
+      {
+        "title": "メルカリの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261121-0aba3f/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261121-25a13c",
+    "company": "タワーレコード株式会社",
+    "service": "タワーレコード株式会社",
+    "sector": "未分類",
+    "match": {
+      "domains": [
+        "tower.jp"
+      ],
+      "names": [
+        "タワーレコード株式会社",
+        "タワーレコード"
+      ]
+    },
+    "disclosed": "2026-11-21",
+    "records": "11,000,000件",
+    "records_num": 11000000,
+    "categories": [
+      "address",
+      "dob",
+      "email",
+      "name",
+      "login_credential",
+      "phone"
+    ],
+    "status": "confirmed",
+    "scope": "タワーレコード株式会社が公表した不正アクセスによる事案。漏洩した情報は住所、生年月日、メールアドレス、氏名、ログイン認証情報、電話番号。公表件数は11,000,000件。発覚は2026年11月19日。詳細は出典の公式発表を参照。",
+    "cause": "unauthorized_access",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "タワーレコード株式会社 公式発表",
+        "url": "https://tower.jp/"
+      },
+      {
+        "title": "タワーレコードの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261121-25a13c/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261121-6b747b",
+    "company": "むさしの村",
+    "service": "むさしの村",
+    "sector": "公共",
+    "match": {
+      "domains": [
+        "musashinomura.co.jp"
+      ],
+      "names": [
+        "むさしの村"
+      ]
+    },
+    "disclosed": "2026-11-21",
+    "records": "最大64,702件（可能性）",
+    "records_num": 64702,
+    "categories": [
+      "email",
+      "name",
+      "phone"
+    ],
+    "status": "possible",
+    "scope": "むさしの村が公表した委託先・サプライヤの侵害による事案。漏洩した可能性がある情報はメールアドレス、氏名、電話番号。公表件数は最大64,702件（可能性）。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "むさしの村 公式発表",
+        "url": "https://www.musashinomura.co.jp/news/20261121/"
+      },
+      {
+        "title": "むさしの村の事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261121-6b747b/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261121-6cbf85",
+    "company": "株式会社ベストコ",
+    "service": "株式会社ベストコ",
+    "sector": "未分類",
+    "match": {
+      "domains": [
+        "bestco.jp"
+      ],
+      "names": [
+        "株式会社ベストコ",
+        "ベストコ"
+      ]
+    },
+    "disclosed": "2026-11-21",
+    "records": "最大146,133件（可能性）",
+    "records_num": 146133,
+    "categories": [
+      "address",
+      "bank",
+      "email",
+      "name",
+      "login_credential",
+      "phone"
+    ],
+    "status": "possible",
+    "scope": "株式会社ベストコが公表した不正アクセスによる事案。漏洩した可能性がある情報は住所、銀行口座情報、メールアドレス、氏名、ログイン認証情報、電話番号。公表件数は最大146,133件（可能性）。発覚は2026年11月20日。詳細は出典の公式発表を参照。",
+    "cause": "unauthorized_access",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "株式会社ベストコ 公式発表",
+        "url": "https://bestco.jp/news/74/"
+      },
+      {
+        "title": "ベストコの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261121-6cbf85/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261121-907860",
+    "company": "株式会社リサーチパネル",
+    "service": "株式会社リサーチパネル",
+    "sector": "リサーチ",
+    "match": {
+      "domains": [
+        "research-panel.jp"
+      ],
+      "names": [
+        "株式会社リサーチパネル",
+        "リサーチパネル"
+      ]
+    },
+    "disclosed": "2026-11-21",
+    "records": "公表なし",
+    "records_num": null,
+    "categories": [
+      "email",
+      "name",
+      "login_credential"
+    ],
+    "status": "investigating",
+    "scope": "株式会社リサーチパネルが公表した脆弱性の悪用による事案。漏洩した可能性がある情報はメールアドレス、氏名、ログイン認証情報。発覚は2026年11月20日。詳細は出典の公式発表を参照。",
+    "cause": "vulnerability",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "株式会社リサーチパネル 公式発表",
+        "url": "https://research-panel.jp/faq/?mode=article_simple&amp;genre_id=0&amp;article_id=1743"
+      },
+      {
+        "title": "リサーチパネルの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261121-907860/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261120-0d0b7a",
+    "company": "奈良県",
+    "service": "奈良県",
+    "sector": "公共",
+    "match": {
+      "domains": [
+        "pref.nara.lg.jp"
+      ],
+      "names": [
+        "奈良県"
+      ]
+    },
+    "disclosed": "2026-11-20",
+    "records": "40件",
+    "records_num": 40,
+    "categories": [
+      "email"
+    ],
+    "status": "confirmed",
+    "scope": "奈良県が公表した委託先・サプライヤの侵害による事案。漏洩した情報はメールアドレス。公表件数は40件。発覚は2026年11月18日。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "奈良県 公式発表",
+        "url": "https://www.pref.nara.lg.jp/n026/p155038.html"
+      },
+      {
+        "title": "奈良県の事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261120-0d0b7a/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261120-1d993c",
+    "company": "株式会社ZOZO",
+    "service": "株式会社ZOZO",
+    "sector": "未分類",
+    "match": {
+      "domains": [
+        "zozo.com"
+      ],
+      "names": [
+        "株式会社ZOZO",
+        "ZOZO"
+      ]
+    },
+    "disclosed": "2026-11-20",
+    "records": "29,134,000件",
+    "records_num": 29134000,
+    "categories": [
+      "email",
+      "name",
+      "phone"
+    ],
+    "status": "confirmed",
+    "scope": "株式会社ZOZOが公表した委託先・サプライヤの侵害による事案。漏洩した情報はメールアドレス、氏名、電話番号。公表件数は29,134,000件。発覚は2026年11月13日。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "株式会社ZOZO 公式発表",
+        "url": "https://corp.zozo.com/information/20261120-482917/"
+      },
+      {
+        "title": "ZOZOの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261120-1d993c/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261120-2b37fc",
+    "company": "キヤノンマーケティングジャパン株式会社",
+    "service": "キヤノンマーケティングジャパン株式会社",
+    "sector": "リサーチ",
+    "match": {
+      "domains": [
+        "jp.canon"
+      ],
+      "names": [
+        "キヤノンマーケティングジャパン株式会社",
+        "キヤノンマーケティングジャパン"
+      ]
+    },
+    "disclosed": "2026-11-20",
+    "records": "最大3,660,000件（可能性）",
+    "records_num": 3660000,
+    "categories": [
+      "dob"
+    ],
+    "status": "possible",
+    "scope": "キヤノンマーケティングジャパン株式会社が公表した委託先・サプライヤの侵害による事案。漏洩した可能性がある情報は生年月日。公表件数は最大3,660,000件（可能性）。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "キヤノンマーケティングジャパン株式会社 公式発表",
+        "url": "https://corporate.jp.canon/info/2026/20261120"
+      },
+      {
+        "title": "キヤノンマーケティングジャパンの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261120-2b37fc/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261120-344313",
+    "company": "東京建物株式会社",
+    "service": "東京建物株式会社",
+    "sector": "未分類",
+    "match": {
+      "domains": [
+        "tatemono.com"
+      ],
+      "names": [
+        "東京建物株式会社",
+        "東京建物"
+      ]
+    },
+    "disclosed": "2026-11-20",
+    "records": "最大4,235件（可能性）",
+    "records_num": 4235,
+    "categories": [
+      "email",
+      "name"
+    ],
+    "status": "possible",
+    "scope": "東京建物株式会社が公表した委託先・サプライヤの侵害による事案。漏洩した可能性がある情報はメールアドレス、氏名。公表件数は最大4,235件（可能性）。発覚は2026年11月13日。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "東京建物株式会社 公式発表",
+        "url": "https://tatemono.com/news/images/fc4526c302ceff0b7afeddbe3040588a.pdf"
+      },
+      {
+        "title": "東京建物の事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261120-344313/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261120-4b59ac",
+    "company": "一般社団法人長崎国際観光コンベンション協会",
+    "service": "一般社団法人長崎国際観光コンベンション協会",
+    "sector": "旅行",
+    "match": {
+      "domains": [
+        "at-nagasaki.jp"
+      ],
+      "names": [
+        "一般社団法人長崎国際観光コンベンション協会",
+        "長崎国際観光コンベンション協会"
+      ]
+    },
+    "disclosed": "2026-11-20",
+    "records": "48件",
+    "records_num": 48,
+    "categories": [
+      "dob",
+      "email",
+      "name"
+    ],
+    "status": "confirmed",
+    "scope": "一般社団法人長崎国際観光コンベンション協会が公表した委託先・サプライヤの侵害による事案。漏洩した情報は生年月日、メールアドレス、氏名。公表件数は48件。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "一般社団法人長崎国際観光コンベンション協会 公式発表",
+        "url": "https://www.at-nagasaki.jp/news/1467"
+      },
+      {
+        "title": "長崎国際観光コンベンション協会の事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261120-4b59ac/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261120-5d4fbe",
+    "company": "株式会社マンダム",
+    "service": "株式会社マンダム",
+    "sector": "未分類",
+    "match": {
+      "domains": [
+        "mandom.co.jp"
+      ],
+      "names": [
+        "株式会社マンダム",
+        "マンダム"
+      ]
+    },
+    "disclosed": "2026-11-20",
+    "records": "最大36,671件（可能性）",
+    "records_num": 36671,
+    "categories": [
+      "address",
+      "dob",
+      "email",
+      "name",
+      "phone"
+    ],
+    "status": "possible",
+    "scope": "株式会社マンダムが公表した委託先・サプライヤの侵害による事案。漏洩した可能性がある情報は住所、生年月日、メールアドレス、氏名、電話番号。公表件数は最大36,671件（可能性）。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "株式会社マンダム 公式発表",
+        "url": "https://www.mandom.co.jp/release/2026112001.html"
+      },
+      {
+        "title": "マンダムの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261120-5d4fbe/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261120-78caf7",
+    "company": "株式会社栃木銀行",
+    "service": "株式会社栃木銀行",
+    "sector": "金融・保険",
+    "match": {
+      "domains": [
+        "tochigibank.co.jp"
+      ],
+      "names": [
+        "株式会社栃木銀行",
+        "栃木銀行"
+      ]
+    },
+    "disclosed": "2026-11-20",
+    "records": "最大530件（可能性）",
+    "records_num": 530,
+    "categories": [
+      "email"
+    ],
+    "status": "possible",
+    "scope": "株式会社栃木銀行が公表した委託先・サプライヤの侵害による事案。漏洩した可能性がある情報はメールアドレス。公表件数は最大530件（可能性）。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "株式会社栃木銀行 公式発表",
+        "url": "https://www.tochigibank.co.jp/showimage/pdf?fileNo=3672"
+      },
+      {
+        "title": "栃木銀行の事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261120-78caf7/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261120-83ac3f",
+    "company": "株式会社グランビスタホテル&リゾート",
+    "service": "株式会社グランビスタホテル&リゾート",
+    "sector": "旅行",
+    "match": {
+      "domains": [
+        "granvista.co.jp"
+      ],
+      "names": [
+        "株式会社グランビスタホテル&リゾート",
+        "グランビスタホテル&リゾート"
+      ]
+    },
+    "disclosed": "2026-11-20",
+    "records": "最大815件（可能性）",
+    "records_num": 815,
+    "categories": [
+      "address",
+      "email",
+      "name",
+      "phone"
+    ],
+    "status": "possible",
+    "scope": "株式会社グランビスタホテル&リゾートが公表した委託先・サプライヤの侵害による事案。漏洩した可能性がある情報は住所、メールアドレス、氏名、電話番号。公表件数は最大815件（可能性）。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "株式会社グランビスタホテル&リゾート 公式発表",
+        "url": "https://www.granvista.co.jp/news/detail/1434"
+      },
+      {
+        "title": "グランビスタホテル&リゾートの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261120-83ac3f/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261120-8ee994",
+    "company": "ピクシブ株式会社",
+    "service": "ピクシブ株式会社",
+    "sector": "未分類",
+    "match": {
+      "domains": [
+        "pixiv.co.jp"
+      ],
+      "names": [
+        "ピクシブ株式会社",
+        "ピクシブ"
+      ]
+    },
+    "disclosed": "2026-11-20",
+    "records": "30件",
+    "records_num": 30,
+    "categories": [
+      "address",
+      "name",
+      "phone"
+    ],
+    "status": "confirmed",
+    "scope": "ピクシブ株式会社が公表した委託先・サプライヤの侵害による事案。漏洩した情報は住所、氏名、電話番号。公表件数は30件。発覚は2026年11月16日。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "ピクシブ株式会社 公式発表",
+        "url": "https://www.pixiv.co.jp/2026/11/20/163000"
+      },
+      {
+        "title": "ピクシブの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261120-8ee994/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261120-8ef115",
+    "company": "長島・大野・常松法律事務所",
+    "service": "長島・大野・常松法律事務所",
+    "sector": "未分類",
+    "match": {
+      "domains": [
+        "nagashima.com"
+      ],
+      "names": [
+        "長島・大野・常松法律事務所"
+      ]
+    },
+    "disclosed": "2026-11-20",
+    "records": "公表なし",
+    "records_num": null,
+    "categories": [
+      "address",
+      "dob",
+      "email",
+      "name",
+      "login_credential",
+      "phone"
+    ],
+    "status": "investigating",
+    "scope": "長島・大野・常松法律事務所が公表した脆弱性の悪用による事案。漏洩した可能性がある情報は住所、生年月日、メールアドレス、氏名、ログイン認証情報、電話番号。発覚は2026年11月10日。詳細は出典の公式発表を参照。",
+    "cause": "vulnerability",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "長島・大野・常松法律事務所 公式発表",
+        "url": "https://www.nagashima.com/topics/topic20261120/"
+      },
+      {
+        "title": "長島・大野・常松法律事務所の事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261120-8ef115/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261120-91f180",
+    "company": "株式会社WOW WORLD",
+    "service": "株式会社WOW WORLD",
+    "sector": "未分類",
+    "match": {
+      "domains": [
+        "wow-world.co.jp"
+      ],
+      "names": [
+        "株式会社WOW WORLD",
+        "WOW WORLD"
+      ]
+    },
+    "disclosed": "2026-11-20",
+    "records": "49,000件",
+    "records_num": 49000,
+    "categories": [
+      "email"
+    ],
+    "status": "confirmed",
+    "scope": "株式会社WOW WORLDが公表した不正アクセスによる事案。漏洩した情報はメールアドレス。公表件数は49,000件。詳細は出典の公式発表を参照。",
+    "cause": "unauthorized_access",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "株式会社WOW WORLD 公式発表",
+        "url": "https://www.wow-world.co.jp/release/001621.html"
+      },
+      {
+        "title": "WOW WORLDの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261120-91f180/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261120-9222fb",
+    "company": "メルシャン株式会社",
+    "service": "メルシャン株式会社",
+    "sector": "未分類",
+    "match": {
+      "domains": [],
+      "names": [
+        "メルシャン株式会社",
+        "メルシャン"
+      ]
+    },
+    "disclosed": "2026-11-20",
+    "records": "8,781件",
+    "records_num": 8781,
+    "categories": [
+      "email"
+    ],
+    "status": "confirmed",
+    "scope": "メルシャン株式会社が公表した委託先・サプライヤの侵害による事案。漏洩した情報はメールアドレス。公表件数は8,781件。発覚は2026年11月19日。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "メルシャンの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261120-9222fb/"
+      }
+    ],
+    "official": false
+  },
+  {
+    "id": "auto-20261120-a53c37",
+    "company": "メルセデス・ベンツ日本合同会社",
+    "service": "メルセデス・ベンツ日本合同会社",
+    "sector": "未分類",
+    "match": {
+      "domains": [
+        "mercedes-benz.co.jp"
+      ],
+      "names": [
+        "メルセデス・ベンツ日本合同会社",
+        "メルセデス・ベンツ日本"
+      ]
+    },
+    "disclosed": "2026-11-20",
+    "records": "18,000件",
+    "records_num": 18000,
+    "categories": [
+      "address",
+      "name"
+    ],
+    "status": "confirmed",
+    "scope": "メルセデス・ベンツ日本合同会社が公表した委託先・サプライヤの侵害による事案。漏洩した情報は住所、氏名。公表件数は18,000件。発覚は2026年10月30日。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "メルセデス・ベンツ日本合同会社 公式発表",
+        "url": "https://www.mercedes-benz.co.jp/passengercars/brand/notification/261120-information.html"
+      },
+      {
+        "title": "メルセデス・ベンツ日本の事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261120-a53c37/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261120-c53f40",
+    "company": "株式会社THINKR",
+    "service": "株式会社THINKR",
+    "sector": "未分類",
+    "match": {
+      "domains": [
+        "thinkr.jp"
+      ],
+      "names": [
+        "株式会社THINKR",
+        "THINKR"
+      ]
+    },
+    "disclosed": "2026-11-20",
+    "records": "公表なし",
+    "records_num": null,
+    "categories": [
+      "address",
+      "email",
+      "name",
+      "phone"
+    ],
+    "status": "investigating",
+    "scope": "株式会社THINKRが公表した委託先・サプライヤの侵害による事案。漏洩した可能性がある情報は住所、メールアドレス、氏名、電話番号。発覚は2026年11月11日。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "株式会社THINKR 公式発表",
+        "url": "https://thinkr.jp/update/1203/"
+      },
+      {
+        "title": "THINKRの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261120-c53f40/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261120-d3d4ff",
+    "company": "株式会社マネーフォワード",
+    "service": "株式会社マネーフォワード",
+    "sector": "決済",
+    "match": {
+      "domains": [
+        "moneyforward.com"
+      ],
+      "names": [
+        "株式会社マネーフォワード",
+        "マネーフォワード"
+      ]
+    },
+    "disclosed": "2026-11-20",
+    "records": "82,441件",
+    "records_num": 82441,
+    "categories": [
+      "email"
+    ],
+    "status": "confirmed",
+    "scope": "株式会社マネーフォワードが公表した委託先・サプライヤの侵害による事案。漏洩した情報はメールアドレス。公表件数は82,441件。発覚は2026年11月13日。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "株式会社マネーフォワード 公式発表",
+        "url": "https://corp.moneyforward.com/news/info/20261120-mf-press-1/"
+      },
+      {
+        "title": "マネーフォワードの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261120-d3d4ff/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261120-e6d0c5",
+    "company": "Peach Aviation 株式会社",
+    "service": "Peach Aviation 株式会社",
+    "sector": "未分類",
+    "match": {
+      "domains": [
+        "flypeach.com"
+      ],
+      "names": [
+        "Peach Aviation 株式会社",
+        "Peach Aviation"
+      ]
+    },
+    "disclosed": "2026-11-20",
+    "records": "8,997,106件",
+    "records_num": 8997106,
+    "categories": [
+      "address",
+      "dob",
+      "email",
+      "name",
+      "phone"
+    ],
+    "status": "confirmed",
+    "scope": "Peach Aviation 株式会社が公表した委託先・サプライヤの侵害による事案。漏洩した情報は住所、生年月日、メールアドレス、氏名、電話番号。公表件数は8,997,106件。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "Peach Aviation 株式会社 公式発表",
+        "url": "https://www.flypeach.com/application/files/3617/9515/4415/20261120_INFO_JP.pdf"
+      },
+      {
+        "title": "Peach Aviationの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261120-e6d0c5/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261120-e855ae",
+    "company": "株式会社バンダイナムコ島根スサノオマジック",
+    "service": "株式会社バンダイナムコ島根スサノオマジック",
+    "sector": "未分類",
+    "match": {
+      "domains": [
+        "susanoo-m.com"
+      ],
+      "names": [
+        "株式会社バンダイナムコ島根スサノオマジック",
+        "バンダイナムコ島根スサノオマジック"
+      ]
+    },
+    "disclosed": "2026-11-20",
+    "records": "664件",
+    "records_num": 664,
+    "categories": [
+      "address",
+      "dob",
+      "name"
+    ],
+    "status": "confirmed",
+    "scope": "株式会社バンダイナムコ島根スサノオマジックが公表した委託先・サプライヤの侵害による事案。漏洩した情報は住所、生年月日、氏名。公表件数は664件。発覚は2026年11月15日。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "株式会社バンダイナムコ島根スサノオマジック 公式発表",
+        "url": "https://www.susanoo-m.com/news/detail/id=21277"
+      },
+      {
+        "title": "バンダイナムコ島根スサノオマジックの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261120-e855ae/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261120-f7fd59",
+    "company": "星槎道都大学",
+    "service": "星槎道都大学",
+    "sector": "教育",
+    "match": {
+      "domains": [
+        "seisadohto.ac.jp"
+      ],
+      "names": [
+        "星槎道都大学"
+      ]
+    },
+    "disclosed": "2026-11-20",
+    "records": "最大135件（可能性）",
+    "records_num": 135,
+    "categories": [
+      "email",
+      "name",
+      "phone"
+    ],
+    "status": "possible",
+    "scope": "星槎道都大学が公表した認証情報の悪用・不正ログインによる事案。漏洩した可能性がある情報はメールアドレス、氏名、電話番号。公表件数は最大135件（可能性）。発覚は2026年9月22日。詳細は出典の公式発表を参照。",
+    "cause": "credential",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "星槎道都大学 公式発表",
+        "url": "https://www.seisadohto.ac.jp/information?detail_no=9541"
+      },
+      {
+        "title": "星槎道都大学の事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261120-f7fd59/"
+      }
+    ],
+    "official": true
+  },
+  {
     "id": "auto-20261119-03a400",
     "company": "シャープ",
     "service": "シャープ",
@@ -31,6 +1141,156 @@
       {
         "title": "シャープの事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20261119-03a400/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261119-1b5555",
+    "company": "FFGインダストリーズ株式会社",
+    "service": "FFGインダストリーズ株式会社",
+    "sector": "未分類",
+    "match": {
+      "domains": [],
+      "names": [
+        "FFGインダストリーズ株式会社",
+        "FFGインダストリーズ"
+      ]
+    },
+    "disclosed": "2026-11-19",
+    "records": "公表なし",
+    "records_num": null,
+    "categories": [
+      "email",
+      "name",
+      "login_credential",
+      "phone"
+    ],
+    "status": "investigating",
+    "scope": "FFGインダストリーズ株式会社が公表した不正アクセスによる事案。漏洩した可能性がある情報はメールアドレス、氏名、ログイン認証情報、電話番号。詳細は出典の公式発表を参照。",
+    "cause": "unauthorized_access",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "FFGインダストリーズの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261119-1b5555/"
+      }
+    ],
+    "official": false
+  },
+  {
+    "id": "auto-20261119-1d6e6d",
+    "company": "株式会社USEN-ALMEX",
+    "service": "株式会社USEN-ALMEX",
+    "sector": "未分類",
+    "match": {
+      "domains": [
+        "usen-almex.jp"
+      ],
+      "names": [
+        "株式会社USEN-ALMEX",
+        "USEN-ALMEX"
+      ]
+    },
+    "disclosed": "2026-11-19",
+    "records": "最大283件（可能性）",
+    "records_num": 283,
+    "categories": [
+      "address",
+      "email",
+      "name",
+      "phone"
+    ],
+    "status": "possible",
+    "scope": "株式会社USEN-ALMEXが公表した不正アクセスによる事案。漏洩した可能性がある情報は住所、メールアドレス、氏名、電話番号。公表件数は最大283件（可能性）。発覚は2026年11月15日。詳細は出典の公式発表を参照。",
+    "cause": "unauthorized_access",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "株式会社USEN-ALMEX 公式発表",
+        "url": "https://www.usen-almex.jp/news/release/20261119.html"
+      },
+      {
+        "title": "USEN-ALMEXの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261119-1d6e6d/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261119-217a46",
+    "company": "株式会社ビタブリッドジャパン",
+    "service": "株式会社ビタブリッドジャパン",
+    "sector": "未分類",
+    "match": {
+      "domains": [
+        "vitabrid.co.jp"
+      ],
+      "names": [
+        "株式会社ビタブリッドジャパン",
+        "ビタブリッドジャパン"
+      ]
+    },
+    "disclosed": "2026-11-19",
+    "records": "11,590件",
+    "records_num": 11590,
+    "categories": [
+      "dob",
+      "email",
+      "name"
+    ],
+    "status": "confirmed",
+    "scope": "株式会社ビタブリッドジャパンが公表した委託先・サプライヤの侵害による事案。漏洩した情報は生年月日、メールアドレス、氏名。公表件数は11,590件。発覚は2026年11月15日。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "株式会社ビタブリッドジャパン 公式発表",
+        "url": "https://vitabrid.co.jp/contents/customer202611/"
+      },
+      {
+        "title": "ビタブリッドジャパンの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261119-217a46/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261119-4cd0e2",
+    "company": "GO株式会社",
+    "service": "GO株式会社",
+    "sector": "未分類",
+    "match": {
+      "domains": [
+        "goinc.jp"
+      ],
+      "names": [
+        "GO株式会社"
+      ]
+    },
+    "disclosed": "2026-11-19",
+    "records": "最大20,207件（可能性）",
+    "records_num": 20207,
+    "categories": [
+      "email",
+      "name"
+    ],
+    "status": "possible",
+    "scope": "GO株式会社が公表した委託先・サプライヤの侵害による事案。漏洩した可能性がある情報はメールアドレス、氏名。公表件数は最大20,207件（可能性）。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "GO株式会社 公式発表",
+        "url": "https://goinc.jp/news/info/2026/11/19/1ged4wbk8ug0heonnp2cm0/"
+      },
+      {
+        "title": "GOの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261119-4cd0e2/"
       }
     ],
     "official": true
@@ -225,6 +1485,74 @@
     "official": true
   },
   {
+    "id": "auto-20261119-d3d4ff",
+    "company": "株式会社マネーフォワード",
+    "service": "株式会社マネーフォワード",
+    "sector": "決済",
+    "match": {
+      "domains": [
+        "moneyforward.com"
+      ],
+      "names": [
+        "株式会社マネーフォワード",
+        "マネーフォワード"
+      ]
+    },
+    "disclosed": "2026-11-19",
+    "records": "最大4,797件（可能性）",
+    "records_num": 4797,
+    "categories": [
+      "email",
+      "name"
+    ],
+    "status": "possible",
+    "scope": "株式会社マネーフォワードが公表した委託先・サプライヤの侵害による事案。漏洩した可能性がある情報はメールアドレス、氏名。公表件数は最大4,797件（可能性）。発覚は2026年11月10日。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "株式会社マネーフォワード 公式発表",
+        "url": "https://corp.moneyforward.com/news/info/20261119-mf-press-2/"
+      },
+      {
+        "title": "マネーフォワードの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261119-d3d4ff/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261119-dbd563",
+    "company": "成田空港温泉空の湯",
+    "service": "成田空港温泉空の湯",
+    "sector": "未分類",
+    "match": {
+      "domains": [],
+      "names": [
+        "成田空港温泉空の湯"
+      ]
+    },
+    "disclosed": "2026-11-19",
+    "records": "公表なし",
+    "records_num": null,
+    "categories": [
+      "email"
+    ],
+    "status": "investigating",
+    "scope": "成田空港温泉空の湯が公表した委託先・サプライヤの侵害による事案。漏洩した可能性がある情報はメールアドレス。発覚は2026年11月10日。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "成田空港温泉空の湯の事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261119-dbd563/"
+      }
+    ],
+    "official": false
+  },
+  {
     "id": "auto-20261119-e1cc00",
     "company": "SBCメディカルグループ株式会社",
     "service": "SBCメディカルグループ株式会社",
@@ -301,6 +1629,80 @@
       }
     ],
     "official": false
+  },
+  {
+    "id": "auto-20261119-f87319",
+    "company": "SOMPOひまわり生命保険株式会社",
+    "service": "SOMPOひまわり生命保険株式会社",
+    "sector": "金融・保険",
+    "match": {
+      "domains": [
+        "himawari-life.co.jp"
+      ],
+      "names": [
+        "SOMPOひまわり生命保険株式会社",
+        "SOMPOひまわり生命保険"
+      ]
+    },
+    "disclosed": "2026-11-19",
+    "records": "320,000件",
+    "records_num": 320000,
+    "categories": [
+      "dob"
+    ],
+    "status": "confirmed",
+    "scope": "SOMPOひまわり生命保険株式会社が公表した委託先・サプライヤの侵害による事案。漏洩した情報は生年月日。公表件数は320,000件。発覚は2026年11月13日。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "SOMPOひまわり生命保険株式会社 公式発表",
+        "url": "https://www.himawari-life.co.jp/-/media/himawari/files/company/news/2026/a-02-2026-11-19.pdf?la=ja-JP"
+      },
+      {
+        "title": "SOMPOひまわり生命保険の事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261119-f87319/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261119-fcd244",
+    "company": "ハウス食品グループ本社株式会社",
+    "service": "ハウス食品グループ本社株式会社",
+    "sector": "不動産",
+    "match": {
+      "domains": [
+        "housefoods-group.com"
+      ],
+      "names": [
+        "ハウス食品グループ本社株式会社",
+        "ハウス食品グループ本社"
+      ]
+    },
+    "disclosed": "2026-11-19",
+    "records": "44,800件",
+    "records_num": 44800,
+    "categories": [
+      "email"
+    ],
+    "status": "confirmed",
+    "scope": "ハウス食品グループ本社株式会社が公表した委託先・サプライヤの侵害による事案。漏洩した情報はメールアドレス。公表件数は44,800件。発覚は2026年11月15日。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "ハウス食品グループ本社株式会社 公式発表",
+        "url": "https://housefoods-group.com/important/pdf/important_notice20261119.pdf"
+      },
+      {
+        "title": "ハウス食品グループ本社の事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261119-fcd244/"
+      }
+    ],
+    "official": true
   },
   {
     "id": "auto-20261119-fe4325",
@@ -457,6 +1859,46 @@
     "official": true
   },
   {
+    "id": "auto-20261118-2b16e9",
+    "company": "BONAVENTURA",
+    "service": "BONAVENTURA",
+    "sector": "未分類",
+    "match": {
+      "domains": [
+        "bonaventura.shop"
+      ],
+      "names": [
+        "BONAVENTURA"
+      ]
+    },
+    "disclosed": "2026-11-18",
+    "records": "最大576,742件（可能性）",
+    "records_num": 576742,
+    "categories": [
+      "address",
+      "dob",
+      "email",
+      "name",
+      "phone"
+    ],
+    "status": "possible",
+    "scope": "BONAVENTURAが公表した委託先・サプライヤの侵害による事案。漏洩した可能性がある情報は住所、生年月日、メールアドレス、氏名、電話番号。公表件数は最大576,742件（可能性）。発覚は2026年11月15日。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "BONAVENTURA 公式発表",
+        "url": "https://jp.bonaventura.shop/blogs/news/security-notice-1"
+      },
+      {
+        "title": "BONAVENTURAの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261118-2b16e9/"
+      }
+    ],
+    "official": true
+  },
+  {
     "id": "auto-20261118-341d9f",
     "company": "LEGOLAND Japan合同会社",
     "service": "LEGOLAND Japan合同会社",
@@ -515,11 +1957,14 @@
     "records": "最大8,000件（可能性）",
     "records_num": 8000,
     "categories": [
+      "address",
       "card",
-      "name"
+      "email",
+      "name",
+      "phone"
     ],
     "status": "possible",
-    "scope": "株式会社六花亭が公表した脆弱性の悪用による事案。漏洩した可能性がある情報はクレジットカード情報、氏名。公表件数は最大8,000件（可能性）。発覚は2026年11月18日。詳細は出典の公式発表を参照。",
+    "scope": "株式会社六花亭が公表した脆弱性の悪用による事案。漏洩した可能性がある情報は住所、クレジットカード情報、メールアドレス、氏名、電話番号。公表件数は最大8,000件（可能性）。発覚は2026年11月18日。詳細は出典の公式発表を参照。",
     "cause": "vulnerability",
     "ai_link": "unconfirmed",
     "auto": true,
@@ -572,6 +2017,68 @@
       }
     ],
     "official": true
+  },
+  {
+    "id": "auto-20261118-88be1e",
+    "company": "日本リカー株式会社",
+    "service": "日本リカー株式会社",
+    "sector": "未分類",
+    "match": {
+      "domains": [],
+      "names": [
+        "日本リカー株式会社",
+        "日本リカー"
+      ]
+    },
+    "disclosed": "2026-11-18",
+    "records": "2,245件",
+    "records_num": 2245,
+    "categories": [
+      "email"
+    ],
+    "status": "confirmed",
+    "scope": "日本リカー株式会社が公表した委託先・サプライヤの侵害による事案。漏洩した情報はメールアドレス。公表件数は2,245件。発覚は2026年11月16日。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "日本リカーの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261118-88be1e/"
+      }
+    ],
+    "official": false
+  },
+  {
+    "id": "auto-20261118-9eb2b9",
+    "company": "株式会社ワコール",
+    "service": "株式会社ワコール",
+    "sector": "未分類",
+    "match": {
+      "domains": [],
+      "names": [
+        "株式会社ワコール",
+        "ワコール"
+      ]
+    },
+    "disclosed": "2026-11-18",
+    "records": "公表なし",
+    "records_num": null,
+    "categories": [
+      "dob"
+    ],
+    "status": "investigating",
+    "scope": "株式会社ワコールが公表した委託先・サプライヤの侵害による事案。漏洩した可能性がある情報は生年月日。発覚は2026年11月13日。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "ワコールの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261118-9eb2b9/"
+      }
+    ],
+    "official": false
   },
   {
     "id": "auto-20261118-9f41a0",
@@ -798,6 +2305,36 @@
       }
     ],
     "official": true
+  },
+  {
+    "id": "auto-20261118-bf17e4",
+    "company": "SBI新生銀行",
+    "service": "SBI新生銀行",
+    "sector": "金融・保険",
+    "match": {
+      "domains": [],
+      "names": [
+        "SBI新生銀行"
+      ]
+    },
+    "disclosed": "2026-11-18",
+    "records": "公表なし",
+    "records_num": null,
+    "categories": [
+      "email"
+    ],
+    "status": "investigating",
+    "scope": "SBI新生銀行が公表した委託先・サプライヤの侵害による事案。漏洩した可能性がある情報はメールアドレス。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "SBI新生銀行の事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261118-bf17e4/"
+      }
+    ],
+    "official": false
   },
   {
     "id": "auto-20261118-cc6ebd",
@@ -1028,7 +2565,7 @@
     "id": "auto-20261117-0ff593",
     "company": "株式会社しまむら",
     "service": "株式会社しまむら",
-    "sector": "未分類",
+    "sector": "団体",
     "match": {
       "domains": [
         "shimamura.gr.jp"
@@ -1177,6 +2714,39 @@
     "official": true
   },
   {
+    "id": "auto-20261117-284cc6",
+    "company": "タカラベルモント株式会社",
+    "service": "タカラベルモント株式会社",
+    "sector": "未分類",
+    "match": {
+      "domains": [],
+      "names": [
+        "タカラベルモント株式会社",
+        "タカラベルモント"
+      ]
+    },
+    "disclosed": "2026-11-17",
+    "records": "16,408件",
+    "records_num": 16408,
+    "categories": [
+      "dob",
+      "email",
+      "name"
+    ],
+    "status": "confirmed",
+    "scope": "タカラベルモント株式会社が公表した委託先・サプライヤの侵害による事案。漏洩した情報は生年月日、メールアドレス、氏名。公表件数は16,408件。発覚は2026年11月13日。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "タカラベルモントの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261117-284cc6/"
+      }
+    ],
+    "official": false
+  },
+  {
     "id": "auto-20261117-30d5f2",
     "company": "株式会社ゴールドウイン",
     "service": "株式会社ゴールドウイン",
@@ -1217,6 +2787,38 @@
     "official": true
   },
   {
+    "id": "auto-20261117-486ea4",
+    "company": "WORLD",
+    "service": "WORLD",
+    "sector": "未分類",
+    "match": {
+      "domains": [],
+      "names": [
+        "WORLD"
+      ]
+    },
+    "disclosed": "2026-11-17",
+    "records": "最大373,700件（可能性）",
+    "records_num": 373700,
+    "categories": [
+      "dob",
+      "email",
+      "phone"
+    ],
+    "status": "possible",
+    "scope": "WORLDが公表した委託先・サプライヤの侵害による事案。漏洩した可能性がある情報は生年月日、メールアドレス、電話番号。公表件数は最大373,700件（可能性）。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "WORLDの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261117-486ea4/"
+      }
+    ],
+    "official": false
+  },
+  {
     "id": "auto-20261117-4a9854",
     "company": "株式会社ストライプインターナショナル",
     "service": "株式会社ストライプインターナショナル",
@@ -1231,15 +2833,15 @@
       ]
     },
     "disclosed": "2026-11-17",
-    "records": "最大181,333件（可能性）",
-    "records_num": 181333,
+    "records": "最大180,747件（可能性）",
+    "records_num": 180747,
     "categories": [
       "dob",
       "email",
       "name"
     ],
     "status": "possible",
-    "scope": "株式会社ストライプインターナショナルが公表した委託先・サプライヤの侵害による事案。漏洩した可能性がある情報は生年月日、メールアドレス、氏名。公表件数は最大181,333件（可能性）。詳細は出典の公式発表を参照。",
+    "scope": "株式会社ストライプインターナショナルが公表した委託先・サプライヤの侵害による事案。漏洩した可能性がある情報は生年月日、メールアドレス、氏名。公表件数は最大180,747件（可能性）。詳細は出典の公式発表を参照。",
     "cause": "vendor",
     "ai_link": "unconfirmed",
     "auto": true,
@@ -1333,6 +2935,38 @@
     "official": true
   },
   {
+    "id": "auto-20261117-55d6ef",
+    "company": "株式会社Progate",
+    "service": "株式会社Progate",
+    "sector": "未分類",
+    "match": {
+      "domains": [],
+      "names": [
+        "株式会社Progate",
+        "Progate"
+      ]
+    },
+    "disclosed": "2026-11-17",
+    "records": "公表なし",
+    "records_num": null,
+    "categories": [
+      "email",
+      "name"
+    ],
+    "status": "investigating",
+    "scope": "株式会社Progateが公表した委託先・サプライヤの侵害による事案。漏洩した可能性がある情報はメールアドレス、氏名。発覚は2026年11月11日。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "Progateの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261117-55d6ef/"
+      }
+    ],
+    "official": false
+  },
+  {
     "id": "auto-20261117-5d87ea",
     "company": "キリンホールディングス株式会社",
     "service": "キリンホールディングス株式会社",
@@ -1407,6 +3041,40 @@
     "official": true
   },
   {
+    "id": "auto-20261117-67f449",
+    "company": "阪和鳳自動車学校",
+    "service": "阪和鳳自動車学校",
+    "sector": "製造",
+    "match": {
+      "domains": [],
+      "names": [
+        "阪和鳳自動車学校"
+      ]
+    },
+    "disclosed": "2026-11-17",
+    "records": "5,226件",
+    "records_num": 5226,
+    "categories": [
+      "address",
+      "dob",
+      "email",
+      "name",
+      "phone"
+    ],
+    "status": "confirmed",
+    "scope": "阪和鳳自動車学校が公表した不正アクセスによる事案。漏洩した情報は住所、生年月日、メールアドレス、氏名、電話番号。公表件数は5,226件。発覚は2026年11月10日。詳細は出典の公式発表を参照。",
+    "cause": "unauthorized_access",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "阪和鳳自動車学校の事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261117-67f449/"
+      }
+    ],
+    "official": false
+  },
+  {
     "id": "auto-20261117-6d9974",
     "company": "株式会社ゴルフダイジェスト・オンライン",
     "service": "株式会社ゴルフダイジェスト・オンライン",
@@ -1458,15 +3126,15 @@
       ]
     },
     "disclosed": "2026-11-17",
-    "records": "公表なし",
-    "records_num": null,
+    "records": "300,525件",
+    "records_num": 300525,
     "categories": [
       "email",
       "name",
       "phone"
     ],
-    "status": "investigating",
-    "scope": "株式会社カウネットが公表した委託先・サプライヤの侵害による事案。漏洩した可能性がある情報はメールアドレス、氏名、電話番号。発覚は2026年11月15日。詳細は出典の公式発表を参照。",
+    "status": "confirmed",
+    "scope": "株式会社カウネットが公表した委託先・サプライヤの侵害による事案。漏洩した情報はメールアドレス、氏名、電話番号。公表件数は300,525件。発覚は2026年11月15日。詳細は出典の公式発表を参照。",
     "cause": "vendor",
     "ai_link": "unconfirmed",
     "auto": true,
@@ -1978,6 +3646,39 @@
     "official": false
   },
   {
+    "id": "auto-20261117-d5e9b8",
+    "company": "株式会社TENTIAL",
+    "service": "株式会社TENTIAL",
+    "sector": "未分類",
+    "match": {
+      "domains": [],
+      "names": [
+        "株式会社TENTIAL",
+        "TENTIAL"
+      ]
+    },
+    "disclosed": "2026-11-17",
+    "records": "公表なし",
+    "records_num": null,
+    "categories": [
+      "email",
+      "name",
+      "phone"
+    ],
+    "status": "investigating",
+    "scope": "株式会社TENTIALが公表した委託先・サプライヤの侵害による事案。漏洩した可能性がある情報はメールアドレス、氏名、電話番号。発覚は2026年11月11日。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "TENTIALの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261117-d5e9b8/"
+      }
+    ],
+    "official": false
+  },
+  {
     "id": "auto-20261117-e66859",
     "company": "グンゼスポーツ株式会社",
     "service": "グンゼスポーツ株式会社",
@@ -2008,6 +3709,37 @@
       {
         "title": "グンゼスポーツの事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20261117-e66859/"
+      }
+    ],
+    "official": false
+  },
+  {
+    "id": "auto-20261117-ee5e59",
+    "company": "札幌駅総合開発株式会社",
+    "service": "札幌駅総合開発株式会社",
+    "sector": "未分類",
+    "match": {
+      "domains": [],
+      "names": [
+        "札幌駅総合開発株式会社",
+        "札幌駅総合開発"
+      ]
+    },
+    "disclosed": "2026-11-17",
+    "records": "公表なし",
+    "records_num": null,
+    "categories": [
+      "email"
+    ],
+    "status": "investigating",
+    "scope": "札幌駅総合開発株式会社が公表した委託先・サプライヤの侵害による事案。漏洩した可能性がある情報はメールアドレス。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "札幌駅総合開発の事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261117-ee5e59/"
       }
     ],
     "official": false
@@ -2124,14 +3856,16 @@
       ]
     },
     "disclosed": "2026-11-16",
-    "records": "最大4,597件（可能性）",
-    "records_num": 4597,
+    "records": "4,222件",
+    "records_num": 4222,
     "categories": [
+      "address",
       "email",
-      "name"
+      "name",
+      "phone"
     ],
-    "status": "possible",
-    "scope": "理化学研究所が公表したマルウェア感染による事案。漏洩した可能性がある情報はメールアドレス、氏名。公表件数は最大4,597件（可能性）。発覚は2026年11月13日。詳細は出典の公式発表を参照。",
+    "status": "confirmed",
+    "scope": "理化学研究所が公表したマルウェア感染による事案。漏洩した情報は住所、メールアドレス、氏名、電話番号。公表件数は4,222件。発覚は2026年11月13日。詳細は出典の公式発表を参照。",
     "cause": "malware",
     "ai_link": "unconfirmed",
     "auto": true,
@@ -2188,6 +3922,73 @@
     "official": true
   },
   {
+    "id": "auto-20261116-297117",
+    "company": "フェイラージャパン株式会社",
+    "service": "フェイラージャパン株式会社",
+    "sector": "未分類",
+    "match": {
+      "domains": [],
+      "names": [
+        "フェイラージャパン株式会社",
+        "フェイラージャパン"
+      ]
+    },
+    "disclosed": "2026-11-16",
+    "records": "最大764,429件（可能性）",
+    "records_num": 764429,
+    "categories": [
+      "address",
+      "name",
+      "phone"
+    ],
+    "status": "possible",
+    "scope": "フェイラージャパン株式会社が公表した委託先・サプライヤの侵害による事案。漏洩した可能性がある情報は住所、氏名、電話番号。公表件数は最大764,429件（可能性）。発覚は2026年11月11日。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "フェイラージャパンの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261116-297117/"
+      }
+    ],
+    "official": false
+  },
+  {
+    "id": "auto-20261116-4bc6be",
+    "company": "株式会社アールケイエンタープライズ",
+    "service": "株式会社アールケイエンタープライズ",
+    "sector": "未分類",
+    "match": {
+      "domains": [],
+      "names": [
+        "株式会社アールケイエンタープライズ",
+        "アールケイエンタープライズ"
+      ]
+    },
+    "disclosed": "2026-11-16",
+    "records": "259件",
+    "records_num": 259,
+    "categories": [
+      "address",
+      "email",
+      "name",
+      "phone"
+    ],
+    "status": "confirmed",
+    "scope": "株式会社アールケイエンタープライズが公表した委託先・サプライヤの侵害による事案。漏洩した情報は住所、メールアドレス、氏名、電話番号。公表件数は259件。発覚は2026年11月12日。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "アールケイエンタープライズの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261116-4bc6be/"
+      }
+    ],
+    "official": false
+  },
+  {
     "id": "auto-20261116-4dd0e0",
     "company": "株式会社オプテージ",
     "service": "株式会社オプテージ",
@@ -2223,6 +4024,37 @@
       }
     ],
     "official": true
+  },
+  {
+    "id": "auto-20261116-63aedd",
+    "company": "株式会社セキグチ",
+    "service": "株式会社セキグチ",
+    "sector": "未分類",
+    "match": {
+      "domains": [],
+      "names": [
+        "株式会社セキグチ",
+        "セキグチ"
+      ]
+    },
+    "disclosed": "2026-11-16",
+    "records": "最大22,629件（可能性）",
+    "records_num": 22629,
+    "categories": [
+      "email"
+    ],
+    "status": "possible",
+    "scope": "株式会社セキグチが公表した委託先・サプライヤの侵害による事案。漏洩した可能性がある情報はメールアドレス。公表件数は最大22,629件（可能性）。発覚は2026年11月12日。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "セキグチの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261116-63aedd/"
+      }
+    ],
+    "official": false
   },
   {
     "id": "auto-20261116-692455",
@@ -2304,6 +4136,38 @@
     "official": true
   },
   {
+    "id": "auto-20261116-7af436",
+    "company": "株式会社ロココ",
+    "service": "株式会社ロココ",
+    "sector": "未分類",
+    "match": {
+      "domains": [],
+      "names": [
+        "株式会社ロココ",
+        "ロココ"
+      ]
+    },
+    "disclosed": "2026-11-16",
+    "records": "105,731件",
+    "records_num": 105731,
+    "categories": [
+      "email",
+      "name"
+    ],
+    "status": "confirmed",
+    "scope": "株式会社ロココが公表した委託先・サプライヤの侵害による事案。漏洩した情報はメールアドレス、氏名。公表件数は105,731件。発覚は2026年11月9日。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "ロココの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261116-7af436/"
+      }
+    ],
+    "official": false
+  },
+  {
     "id": "auto-20261116-8fd03d",
     "company": "株式会社ヌーラボ",
     "service": "株式会社ヌーラボ",
@@ -2333,6 +4197,108 @@
       {
         "title": "ヌーラボの事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20261116-8fd03d/"
+      }
+    ],
+    "official": false
+  },
+  {
+    "id": "auto-20261116-92f67e",
+    "company": "ベルフェイス株式会社",
+    "service": "ベルフェイス株式会社",
+    "sector": "未分類",
+    "match": {
+      "domains": [],
+      "names": [
+        "ベルフェイス株式会社",
+        "ベルフェイス"
+      ]
+    },
+    "disclosed": "2026-11-16",
+    "records": "公表なし",
+    "records_num": null,
+    "categories": [
+      "email",
+      "name"
+    ],
+    "status": "investigating",
+    "scope": "ベルフェイス株式会社が公表した委託先・サプライヤの侵害による事案。漏洩した可能性がある情報はメールアドレス、氏名。発覚は2026年11月13日。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "ベルフェイスの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261116-92f67e/"
+      }
+    ],
+    "official": false
+  },
+  {
+    "id": "auto-20261116-a4502e",
+    "company": "株式会社インターワークス",
+    "service": "株式会社インターワークス",
+    "sector": "未分類",
+    "match": {
+      "domains": [],
+      "names": [
+        "株式会社インターワークス",
+        "インターワークス"
+      ]
+    },
+    "disclosed": "2026-11-16",
+    "records": "公表なし",
+    "records_num": null,
+    "categories": [
+      "address",
+      "dob",
+      "email",
+      "name",
+      "phone"
+    ],
+    "status": "investigating",
+    "scope": "株式会社インターワークスが公表した委託先・サプライヤの侵害による事案。漏洩した可能性がある情報は住所、生年月日、メールアドレス、氏名、電話番号。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "インターワークスの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261116-a4502e/"
+      }
+    ],
+    "official": false
+  },
+  {
+    "id": "auto-20261116-aefcf4",
+    "company": "株式会社阪急阪神ホテルズ",
+    "service": "株式会社阪急阪神ホテルズ",
+    "sector": "旅行",
+    "match": {
+      "domains": [],
+      "names": [
+        "株式会社阪急阪神ホテルズ",
+        "阪急阪神ホテルズ"
+      ]
+    },
+    "disclosed": "2026-11-16",
+    "records": "331,586件",
+    "records_num": 331586,
+    "categories": [
+      "address",
+      "dob",
+      "email",
+      "name",
+      "phone"
+    ],
+    "status": "confirmed",
+    "scope": "株式会社阪急阪神ホテルズが公表した委託先・サプライヤの侵害による事案。漏洩した情報は住所、生年月日、メールアドレス、氏名、電話番号。公表件数は331,586件。発覚は2026年11月15日。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "阪急阪神ホテルズの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261116-aefcf4/"
       }
     ],
     "official": false
@@ -2438,6 +4404,43 @@
       {
         "title": "LayerXの事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20261116-ce8dec/"
+      }
+    ],
+    "official": false
+  },
+  {
+    "id": "auto-20261116-d784f4",
+    "company": "株式会社ハンコヤドットコム",
+    "service": "株式会社ハンコヤドットコム",
+    "sector": "未分類",
+    "match": {
+      "domains": [],
+      "names": [
+        "株式会社ハンコヤドットコム",
+        "ハンコヤドットコム"
+      ]
+    },
+    "disclosed": "2026-11-16",
+    "records": "最大8,220件（可能性）",
+    "records_num": 8220,
+    "categories": [
+      "address",
+      "dob",
+      "card",
+      "email",
+      "name",
+      "login_credential",
+      "phone"
+    ],
+    "status": "possible",
+    "scope": "株式会社ハンコヤドットコムが公表した脆弱性の悪用による事案。漏洩した可能性がある情報は住所、生年月日、クレジットカード情報、メールアドレス、氏名、ログイン認証情報、電話番号。公表件数は最大8,220件（可能性）。発覚は2026年11月12日。詳細は出典の公式発表を参照。",
+    "cause": "vulnerability",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "ハンコヤドットコムの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261116-d784f4/"
       }
     ],
     "official": false
@@ -2671,6 +4674,43 @@
       }
     ],
     "official": true
+  },
+  {
+    "id": "auto-20261114-80a1a8",
+    "company": "株式会社ポケットチェンジ",
+    "service": "株式会社ポケットチェンジ",
+    "sector": "未分類",
+    "match": {
+      "domains": [],
+      "names": [
+        "株式会社ポケットチェンジ",
+        "ポケットチェンジ"
+      ]
+    },
+    "disclosed": "2026-11-14",
+    "records": "最大149,876件（可能性）",
+    "records_num": 149876,
+    "categories": [
+      "address",
+      "bank",
+      "dob",
+      "card",
+      "email",
+      "name",
+      "phone"
+    ],
+    "status": "possible",
+    "scope": "株式会社ポケットチェンジが公表した認証情報の悪用・不正ログインによる事案。漏洩した可能性がある情報は住所、銀行口座情報、生年月日、クレジットカード情報、メールアドレス、氏名、電話番号。公表件数は最大149,876件（可能性）。発覚は2026年10月27日。詳細は出典の公式発表を参照。",
+    "cause": "credential",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "ポケットチェンジの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261114-80a1a8/"
+      }
+    ],
+    "official": false
   },
   {
     "id": "auto-20261114-920a25",
@@ -3103,6 +5143,74 @@
     "official": true
   },
   {
+    "id": "auto-20261113-344313",
+    "company": "東京建物株式会社",
+    "service": "東京建物株式会社",
+    "sector": "未分類",
+    "match": {
+      "domains": [],
+      "names": [
+        "東京建物株式会社",
+        "東京建物"
+      ]
+    },
+    "disclosed": "2026-11-13",
+    "records": "最大490件（可能性）",
+    "records_num": 490,
+    "categories": [
+      "email",
+      "name",
+      "phone"
+    ],
+    "status": "possible",
+    "scope": "東京建物株式会社が公表した委託先・サプライヤの侵害による事案。漏洩した可能性がある情報はメールアドレス、氏名、電話番号。公表件数は最大490件（可能性）。発覚は2026年11月11日。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "東京建物の事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261113-344313/"
+      }
+    ],
+    "official": false
+  },
+  {
+    "id": "auto-20261113-352706",
+    "company": "リンベル株式会社",
+    "service": "リンベル株式会社",
+    "sector": "未分類",
+    "match": {
+      "domains": [],
+      "names": [
+        "リンベル株式会社",
+        "リンベル"
+      ]
+    },
+    "disclosed": "2026-11-13",
+    "records": "最大2,490,000件（可能性）",
+    "records_num": 2490000,
+    "categories": [
+      "address",
+      "dob",
+      "email",
+      "name",
+      "phone"
+    ],
+    "status": "possible",
+    "scope": "リンベル株式会社が公表した不正アクセスによる事案。漏洩した可能性がある情報は住所、生年月日、メールアドレス、氏名、電話番号。公表件数は最大2,490,000件（可能性）。発覚は2026年11月12日。詳細は出典の公式発表を参照。",
+    "cause": "unauthorized_access",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "リンベルの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261113-352706/"
+      }
+    ],
+    "official": false
+  },
+  {
     "id": "auto-20261113-3a6b1c",
     "company": "株式会社 ALGO ARTIS",
     "service": "株式会社 ALGO ARTIS",
@@ -3152,14 +5260,15 @@
       ]
     },
     "disclosed": "2026-11-13",
-    "records": "79,249件",
-    "records_num": 79249,
+    "records": "125,065件",
+    "records_num": 125065,
     "categories": [
-      "email"
+      "email",
+      "name"
     ],
     "status": "confirmed",
-    "scope": "株式会社プレイドが公表した脆弱性の悪用による事案。漏洩した情報はメールアドレス。公表件数は79,249件。発覚は2026年11月13日。詳細は出典の公式発表を参照。",
-    "cause": "vulnerability",
+    "scope": "株式会社プレイドが公表した認証情報の悪用・不正ログインによる事案。漏洩した情報はメールアドレス、氏名。公表件数は125,065件。発覚は2026年11月13日。詳細は出典の公式発表を参照。",
+    "cause": "credential",
     "ai_link": "unconfirmed",
     "auto": true,
     "sources": [
@@ -3220,7 +5329,7 @@
       ]
     },
     "disclosed": "2026-11-13",
-    "records": "最大1,947件（可能性）",
+    "records": "1,947件",
     "records_num": 1947,
     "categories": [
       "address",
@@ -3229,8 +5338,8 @@
       "name",
       "phone"
     ],
-    "status": "possible",
-    "scope": "八王子市が公表した委託先・サプライヤの侵害による事案。漏洩した可能性がある情報は住所、生年月日、メールアドレス、氏名、電話番号。公表件数は最大1,947件（可能性）。発覚は2026年11月13日。詳細は出典の公式発表を参照。",
+    "status": "confirmed",
+    "scope": "八王子市が公表した委託先・サプライヤの侵害による事案。漏洩した情報は住所、生年月日、メールアドレス、氏名、電話番号。公表件数は1,947件。発覚は2026年11月13日。詳細は出典の公式発表を参照。",
     "cause": "vendor",
     "ai_link": "unconfirmed",
     "auto": true,
@@ -3559,14 +5668,14 @@
       ]
     },
     "disclosed": "2026-11-13",
-    "records": "公表なし",
-    "records_num": null,
+    "records": "最大27件（可能性）",
+    "records_num": 27,
     "categories": [
       "email",
       "name"
     ],
-    "status": "investigating",
-    "scope": "株式会社イオレが公表した委託先・サプライヤの侵害による事案。漏洩した可能性がある情報はメールアドレス、氏名。発覚は2026年11月11日。詳細は出典の公式発表を参照。",
+    "status": "possible",
+    "scope": "株式会社イオレが公表した委託先・サプライヤの侵害による事案。漏洩した可能性がある情報はメールアドレス、氏名。公表件数は最大27件（可能性）。発覚は2026年11月11日。詳細は出典の公式発表を参照。",
     "cause": "vendor",
     "ai_link": "unconfirmed",
     "auto": true,
@@ -3574,6 +5683,40 @@
       {
         "title": "イオレの事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20261113-7d0a88/"
+      }
+    ],
+    "official": false
+  },
+  {
+    "id": "auto-20261113-83a359",
+    "company": "Maison KOSÉ",
+    "service": "Maison KOSÉ",
+    "sector": "未分類",
+    "match": {
+      "domains": [],
+      "names": [
+        "Maison KOSÉ"
+      ]
+    },
+    "disclosed": "2026-11-13",
+    "records": "28,098件",
+    "records_num": 28098,
+    "categories": [
+      "address",
+      "dob",
+      "email",
+      "name",
+      "phone"
+    ],
+    "status": "confirmed",
+    "scope": "Maison KOSÉが公表した脆弱性の悪用による事案。漏洩した情報は住所、生年月日、メールアドレス、氏名、電話番号。公表件数は28,098件。発覚は2026年11月10日。詳細は出典の公式発表を参照。",
+    "cause": "vulnerability",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "Maison KOSÉの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261113-83a359/"
       }
     ],
     "official": false
@@ -3989,6 +6132,39 @@
       {
         "title": "ヤマダデンキの事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20261113-b5b284/"
+      }
+    ],
+    "official": false
+  },
+  {
+    "id": "auto-20261113-dab178",
+    "company": "株式会社パソナ",
+    "service": "株式会社パソナ",
+    "sector": "未分類",
+    "match": {
+      "domains": [],
+      "names": [
+        "株式会社パソナ",
+        "パソナ"
+      ]
+    },
+    "disclosed": "2026-11-13",
+    "records": "1,040,000件",
+    "records_num": 1040000,
+    "categories": [
+      "dob",
+      "name",
+      "phone"
+    ],
+    "status": "confirmed",
+    "scope": "株式会社パソナが公表した委託先・サプライヤの侵害による事案。漏洩した情報は生年月日、氏名、電話番号。公表件数は1,040,000件。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "パソナの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261113-dab178/"
       }
     ],
     "official": false
@@ -11168,14 +13344,14 @@
       ]
     },
     "disclosed": "2026-11-02",
-    "records": "公表なし",
-    "records_num": null,
+    "records": "38,594件",
+    "records_num": 38594,
     "categories": [
       "email",
       "name"
     ],
-    "status": "investigating",
-    "scope": "姫路市が公表した委託先・サプライヤの侵害による事案。漏洩した可能性がある情報はメールアドレス、氏名。発覚は2026年10月28日。詳細は出典の公式発表を参照。",
+    "status": "confirmed",
+    "scope": "姫路市が公表した委託先・サプライヤの侵害による事案。漏洩した情報はメールアドレス、氏名。公表件数は38,594件。発覚は2026年10月28日。詳細は出典の公式発表を参照。",
     "cause": "vendor",
     "ai_link": "unconfirmed",
     "auto": true,
@@ -25150,15 +27326,15 @@
       ]
     },
     "disclosed": "2026-09-28",
-    "records": "最大4,450,000件（可能性）",
-    "records_num": 4450000,
+    "records": "最大1,000,000件（可能性）",
+    "records_num": 1000000,
     "categories": [
       "email",
       "name",
       "phone"
     ],
     "status": "possible",
-    "scope": "手間いらず株式会社が公表した不正アクセスによる事案。漏洩した可能性がある情報はメールアドレス、氏名、電話番号。公表件数は最大4,450,000件（可能性）。発覚は2026年9月21日。詳細は出典の公式発表を参照。",
+    "scope": "手間いらず株式会社が公表した不正アクセスによる事案。漏洩した可能性がある情報はメールアドレス、氏名、電話番号。公表件数は最大1,000,000件（可能性）。発覚は2026年9月21日。詳細は出典の公式発表を参照。",
     "cause": "unauthorized_access",
     "ai_link": "unconfirmed",
     "auto": true,
