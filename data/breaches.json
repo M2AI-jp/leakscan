@@ -6325,7 +6325,9 @@
     "service": "株式会社TSIホールディングス",
     "sector": "未分類",
     "match": {
-      "domains": [],
+      "domains": [
+        "tsi-holdings.com"
+      ],
       "names": [
         "株式会社TSIホールディングス",
         "TSIホールディングス"
@@ -6347,11 +6349,15 @@
     "auto": true,
     "sources": [
       {
+        "title": "株式会社TSIホールディングス 公式発表",
+        "url": "https://www.tsi-holdings.com/topics/topics_detail004923.html"
+      },
+      {
         "title": "TSIホールディングスの事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20261127-13bb73/"
       }
     ],
-    "official": false
+    "official": true
   },
   {
     "id": "auto-20261116-0602a8",
@@ -6438,7 +6444,9 @@
     "service": "フェイラージャパン株式会社",
     "sector": "未分類",
     "match": {
-      "domains": [],
+      "domains": [
+        "feiler-jp.com"
+      ],
       "names": [
         "フェイラージャパン株式会社",
         "フェイラージャパン"
@@ -6459,11 +6467,15 @@
     "auto": true,
     "sources": [
       {
+        "title": "フェイラージャパン株式会社 公式発表",
+        "url": "https://www.feiler-jp.com/information/detail/277"
+      },
+      {
         "title": "フェイラージャパンの事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20261116-297117/"
       }
     ],
-    "official": false
+    "official": true
   },
   {
     "id": "auto-20261116-2e28e4",
@@ -6471,7 +6483,9 @@
     "service": "株式会社MTG",
     "sector": "未分類",
     "match": {
-      "domains": [],
+      "domains": [
+        "mtg.gr.jp"
+      ],
       "names": [
         "株式会社MTG"
       ]
@@ -6491,11 +6505,15 @@
     "auto": true,
     "sources": [
       {
+        "title": "株式会社MTG 公式発表",
+        "url": "https://www.mtg.gr.jp/news/detail/2026/11/article_2683.html"
+      },
+      {
         "title": "MTGの事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20261116-2e28e4/"
       }
     ],
-    "official": false
+    "official": true
   },
   {
     "id": "auto-20261116-4bc6be",
@@ -6574,7 +6592,9 @@
     "service": "株式会社セキグチ",
     "sector": "未分類",
     "match": {
-      "domains": [],
+      "domains": [
+        "sekiguchi.shop"
+      ],
       "names": [
         "株式会社セキグチ",
         "セキグチ"
@@ -6593,11 +6613,15 @@
     "auto": true,
     "sources": [
       {
+        "title": "株式会社セキグチ 公式発表",
+        "url": "https://www.sekiguchi.shop/new/2026-11-16-144541.html"
+      },
+      {
         "title": "セキグチの事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20261116-63aedd/"
       }
     ],
-    "official": false
+    "official": true
   },
   {
     "id": "auto-20261116-692455",
@@ -6684,7 +6708,9 @@
     "service": "株式会社ロココ",
     "sector": "未分類",
     "match": {
-      "domains": [],
+      "domains": [
+        "rococo.co.jp"
+      ],
       "names": [
         "株式会社ロココ",
         "ロココ"
@@ -6704,11 +6730,15 @@
     "auto": true,
     "sources": [
       {
+        "title": "株式会社ロココ 公式発表",
+        "url": "https://www.rococo.co.jp/news/20261113/"
+      },
+      {
         "title": "ロココの事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20261116-7af436/"
       }
     ],
-    "official": false
+    "official": true
   },
   {
     "id": "auto-20261116-8fd03d",
@@ -6750,7 +6780,9 @@
     "service": "ベルフェイス株式会社",
     "sector": "未分類",
     "match": {
-      "domains": [],
+      "domains": [
+        "bellface.co.jp"
+      ],
       "names": [
         "ベルフェイス株式会社",
         "ベルフェイス"
@@ -6770,11 +6802,15 @@
     "auto": true,
     "sources": [
       {
+        "title": "ベルフェイス株式会社 公式発表",
+        "url": "https://bellface.co.jp/news/8195/"
+      },
+      {
         "title": "ベルフェイスの事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20261116-92f67e/"
       }
     ],
-    "official": false
+    "official": true
   },
   {
     "id": "auto-20261116-a4502e",
@@ -6782,7 +6818,9 @@
     "service": "株式会社インターワークス",
     "sector": "未分類",
     "match": {
-      "domains": [],
+      "domains": [
+        "ciw.jp"
+      ],
       "names": [
         "株式会社インターワークス",
         "インターワークス"
@@ -6805,11 +6843,15 @@
     "auto": true,
     "sources": [
       {
+        "title": "株式会社インターワークス 公式発表",
+        "url": "https://ciw.jp/news/2819/"
+      },
+      {
         "title": "インターワークスの事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20261116-a4502e/"
       }
     ],
-    "official": false
+    "official": true
   },
   {
     "id": "auto-20261116-aefcf4",
@@ -6817,7 +6859,9 @@
     "service": "株式会社阪急阪神ホテルズ",
     "sector": "旅行",
     "match": {
-      "domains": [],
+      "domains": [
+        "hankyu-hotel.com"
+      ],
       "names": [
         "株式会社阪急阪神ホテルズ",
         "阪急阪神ホテルズ"
@@ -6840,11 +6884,15 @@
     "auto": true,
     "sources": [
       {
+        "title": "株式会社阪急阪神ホテルズ 公式発表",
+        "url": "https://www.hankyu-hotel.com/topics/2026/GPDetailPage"
+      },
+      {
         "title": "阪急阪神ホテルズの事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20261116-aefcf4/"
       }
     ],
-    "official": false
+    "official": true
   },
   {
     "id": "auto-20261116-be337e",
@@ -6924,7 +6972,9 @@
     "service": "株式会社LayerX",
     "sector": "未分類",
     "match": {
-      "domains": [],
+      "domains": [
+        "layerx.co.jp"
+      ],
       "names": [
         "株式会社LayerX",
         "LayerX"
@@ -6945,11 +6995,15 @@
     "auto": true,
     "sources": [
       {
+        "title": "株式会社LayerX 公式発表",
+        "url": "https://layerx.co.jp/news/202611161636/"
+      },
+      {
         "title": "LayerXの事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20261116-ce8dec/"
       }
     ],
-    "official": false
+    "official": true
   },
   {
     "id": "auto-20261116-d784f4",
@@ -6957,7 +7011,9 @@
     "service": "株式会社ハンコヤドットコム",
     "sector": "未分類",
     "match": {
-      "domains": [],
+      "domains": [
+        "hankoya.org"
+      ],
       "names": [
         "株式会社ハンコヤドットコム",
         "ハンコヤドットコム"
@@ -6982,11 +7038,15 @@
     "auto": true,
     "sources": [
       {
+        "title": "株式会社ハンコヤドットコム 公式発表",
+        "url": "https://www.hankoya.org/contents/press/20261116.html"
+      },
+      {
         "title": "ハンコヤドットコムの事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20261116-d784f4/"
       }
     ],
-    "official": false
+    "official": true
   },
   {
     "id": "auto-20261116-da0fe7",
@@ -6994,7 +7054,9 @@
     "service": "大和リビング株式会社",
     "sector": "未分類",
     "match": {
-      "domains": [],
+      "domains": [
+        "daiwaliving.co.jp"
+      ],
       "names": [
         "大和リビング株式会社",
         "大和リビング"
@@ -7016,11 +7078,15 @@
     "auto": true,
     "sources": [
       {
+        "title": "大和リビング株式会社 公式発表",
+        "url": "https://www.daiwaliving.co.jp/cms/wp-content/uploads/2026/11/20261116.pdf"
+      },
+      {
         "title": "大和リビングの事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20261116-da0fe7/"
       }
     ],
-    "official": false
+    "official": true
   },
   {
     "id": "auto-20261115-043bf6",
@@ -7224,7 +7290,9 @@
     "service": "株式会社ポケットチェンジ",
     "sector": "未分類",
     "match": {
-      "domains": [],
+      "domains": [
+        "pokepay.jp"
+      ],
       "names": [
         "株式会社ポケットチェンジ",
         "ポケットチェンジ"
@@ -7249,11 +7317,15 @@
     "auto": true,
     "sources": [
       {
+        "title": "株式会社ポケットチェンジ 公式発表",
+        "url": "https://pokepay.jp/ja/entries/142"
+      },
+      {
         "title": "ポケットチェンジの事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20261114-80a1a8/"
       }
     ],
-    "official": false
+    "official": true
   },
   {
     "id": "auto-20261114-920a25",
@@ -7571,7 +7643,9 @@
     "service": "八重洲地下街株式会社",
     "sector": "未分類",
     "match": {
-      "domains": [],
+      "domains": [
+        "yaechika.com"
+      ],
       "names": [
         "八重洲地下街株式会社",
         "八重洲地下街"
@@ -7591,11 +7665,15 @@
     "auto": true,
     "sources": [
       {
+        "title": "八重洲地下街株式会社 公式発表",
+        "url": "https://www.yaechika.com/information/391465/"
+      },
+      {
         "title": "八重洲地下街の事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20261113-219274/"
       }
     ],
-    "official": false
+    "official": true
   },
   {
     "id": "auto-20261113-298c1b",
@@ -7646,7 +7724,9 @@
     "service": "株式会社MTG",
     "sector": "未分類",
     "match": {
-      "domains": [],
+      "domains": [
+        "mtg.gr.jp"
+      ],
       "names": [
         "株式会社MTG"
       ]
@@ -7668,11 +7748,15 @@
     "auto": true,
     "sources": [
       {
+        "title": "株式会社MTG 公式発表",
+        "url": "https://www.mtg.gr.jp/news/detail/2026/11/article_2682.html"
+      },
+      {
         "title": "MTGの事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20261113-2e28e4/"
       }
     ],
-    "official": false
+    "official": true
   },
   {
     "id": "auto-20261113-32131d",
@@ -7757,7 +7841,9 @@
     "service": "東京建物株式会社",
     "sector": "未分類",
     "match": {
-      "domains": [],
+      "domains": [
+        "tatemono.com"
+      ],
       "names": [
         "東京建物株式会社",
         "東京建物"
@@ -7778,11 +7864,15 @@
     "auto": true,
     "sources": [
       {
+        "title": "東京建物株式会社 公式発表",
+        "url": "https://tatemono.com/news/images/01a41350900ea0f5dbe89e50d8ff699e.pdf"
+      },
+      {
         "title": "東京建物の事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20261113-344313/"
       }
     ],
-    "official": false
+    "official": true
   },
   {
     "id": "auto-20261113-352706",
@@ -7790,7 +7880,9 @@
     "service": "リンベル株式会社",
     "sector": "未分類",
     "match": {
-      "domains": [],
+      "domains": [
+        "ringbell.co.jp"
+      ],
       "names": [
         "リンベル株式会社",
         "リンベル"
@@ -7813,11 +7905,15 @@
     "auto": true,
     "sources": [
       {
+        "title": "リンベル株式会社 公式発表",
+        "url": "https://www.ringbell.co.jp/"
+      },
+      {
         "title": "リンベルの事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20261113-352706/"
       }
     ],
-    "official": false
+    "official": true
   },
   {
     "id": "auto-20261113-3a6b1c",
