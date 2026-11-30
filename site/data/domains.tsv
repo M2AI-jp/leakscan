@@ -1,6 +1,7 @@
 domain	id	service	company	disclosed
 0101.co.jp	marui-2026-11	デジタル債	丸井グループ	2026-11-02
 01bank.co.jp	auto-20260821-cc9b28	01銀行株式会社	01銀行株式会社	2026-08-21
+114bank.co.jp	auto-20261112-0513b9	株式会社百十四銀行	株式会社百十四銀行	2026-11-12
 18shinwabank.co.jp	auto-20261105-cafc09	株式会社十八親和銀行	株式会社十八親和銀行	2026-11-05
 2rinkan.jp	auto-20260423-3d2a92	株式会社2りんかんイエローハット	株式会社2りんかんイエローハット	2026-04-23
 2rinkan.jp	auto-20261106-3d2a92	株式会社2りんかんイエローハット	株式会社2りんかんイエローハット	2026-11-06
@@ -32,6 +33,7 @@ anatc.com	auto-20261030-53a013	全日空商事株式会社	全日空商事株式
 animate-onlineshop.jp	animate-2026-10	アニメイト（Cuenote FC経由）	アニメイト	2026-10-28
 animate.co.jp	animate-2026-10	アニメイト（Cuenote FC経由）	アニメイト	2026-10-28
 antlers.co.jp	auto-20261118-ef038a	株式会社鹿島アントラーズ・エフ・シー	株式会社鹿島アントラーズ・エフ・シー	2026-11-18
+aohata.co.jp	auto-20261112-0dd818	キユーピー株式会社、アヲハタ株式会社、デリア食品株式会社、株式会社サラダクラブ、株式会社トウ・キユーピー	キユーピー株式会社、アヲハタ株式会社、デリア食品株式会社、株式会社サラダクラブ、株式会社トウ・キユーピー	2026-11-12
 appleworld.co.jp	auto-20261113-1189ba	株式会社アップルワールド	株式会社アップルワールド	2026-11-13
 applynow.co.jp	auto-20260909-b5a4c1	株式会社ApplyNow	株式会社ApplyNow	2026-09-09
 arara.com	arara-message-2026-10	アララ メッセージ（メール配信基盤）	アララ	2026-10-31
@@ -176,6 +178,7 @@ commmune.com	commune-2026-10	commune / commune for work（企業コミュニテ�
 communeinc.com	commune-2026-10	commune / commune for work（企業コミュニティ）	コミューン	2026-10-21
 consortium-osaka.gr.jp	auto-20261028-904f11	特定非営利活動法人大学コンソーシアム大阪	特定非営利活動法人大学コンソーシアム大阪	2026-10-28
 corona.co.jp	auto-20260828-e88f7b	株式会社コロナ	株式会社コロナ	2026-08-28
+corona.co.jp	auto-20261113-e88f7b	株式会社コロナ	株式会社コロナ	2026-11-13
 cosme.net	istyle-cosme-2026-11	@cosme（アットコスメ）	アイスタイル	2026-11-02
 creema.jp	auto-20261023-54b3f4	Creema	Creema	2026-10-23
 crypton.co.jp	kripton-sonicwire-2026-10	SONICWIRE / D2R	クリプトン・フューチャー・メディア	2026-10-19
@@ -266,6 +269,8 @@ generics.co.jp	auto-20261028-f551ae	ジェネリック製薬株式会社	ジェ�
 getchu.com	auto-20261104-e60526	株式会社ゲインズ	株式会社ゲインズ	2026-11-04
 gettiis.jp	auto-20261019-269903	株式会社リンクステーション	株式会社リンクステーション	2026-10-19
 gfse.jp	auto-20261113-298c1b	株式会社GFS Education	株式会社GFS Education	2026-11-13
+gfse.jp	auto-20261113-af8096	株式会社GFS Education	株式会社GFS Education	2026-11-13
+giants.jp	auto-20261113-8c4f6b	読売巨人軍	読売巨人軍	2026-11-13
 giken.com	auto-20261109-9c1cc0	株式会社技研製作所	株式会社技研製作所	2026-11-09
 gmo-pg.com	gmo-onamae-desktopcloud-2026-10	お名前.com デスクトップクラウド	GMOインターネットグループ	2026-10-21
 gmo-ps.com	auto-20261105-3935d1	GMOペイメントサービス株式会社	GMOペイメントサービス株式会社	2026-11-05
@@ -282,6 +287,7 @@ golfdigest.co.jp	auto-20261117-6d9974	株式会社ゴルフダイジェスト・
 goods-co.net	auto-20261029-67b606	株式会社グッズ	株式会社グッズ	2026-10-29
 goodsmile.com	goodsmile-2026-10	グッドスマイルオンラインショップ	グッドスマイルカンパニー	2026-10-01
 goodsmileshop.com	goodsmile-2026-10	グッドスマイルオンラインショップ	グッドスマイルカンパニー	2026-10-01
+goq.co.jp	auto-20261112-05522e	GoQSystem	GoQSystem	2026-11-12
 gotbb.jp	auto-20260126-d70a07	株式会社ジーオーティー	株式会社ジーオーティー	2026-01-26
 granvista.co.jp	auto-20261120-83ac3f	株式会社グランビスタホテル&リゾート	株式会社グランビスタホテル&リゾート	2026-11-20
 gunosy.co.jp	auto-20261026-e417de	株式会社Gunosy	株式会社Gunosy	2026-10-26
@@ -292,6 +298,7 @@ hange.jp	hange-2026-11	ハンゲ（hange）	エンセイピア	2026-11-03
 hankoya.org	auto-20261116-d784f4	株式会社ハンコヤドットコム	株式会社ハンコヤドットコム	2026-11-16
 hankyu-hanshin-dept.co.jp	hankyu-hanshin-dept-2026-10	H2O ID / 阪急百貨店・阪神百貨店 会員	阪急阪神百貨店	2026-10-19
 hankyu-hotel.com	auto-20261116-aefcf4	株式会社阪急阪神ホテルズ	株式会社阪急阪神ホテルズ	2026-11-16
+hanshintigers.jp	auto-20261113-88c02d	株式会社阪神タイガース	株式会社阪神タイガース	2026-11-13
 hanwaotori.co.jp	auto-20261117-67f449	阪和鳳自動車学校	阪和鳳自動車学校	2026-11-17
 happy-bears.com	auto-20261117-8a7bde	株式会社ベアーズ	株式会社ベアーズ	2026-11-17
 hatoya.co.jp	auto-20261105-692064	株式会社はとや	株式会社はとや	2026-11-05
@@ -384,6 +391,7 @@ kddi-fs.com	auto-20261118-af9d6a	auフィナンシャルサービス株式会社
 kddi.com	auto-20261030-991ba3	KDDI株式会社	KDDI株式会社	2026-10-30
 kddi.com	kddi-isp-mail-2026-07	ISPメールシステム（au one net 等）	KDDI	2026-07-06
 keihan.co.jp	auto-20261114-4198fb	京阪ホールディングス株式会社	京阪ホールディングス株式会社	2026-11-14
+keisei.co.jp	auto-20261113-95a02a	京成電鉄株式会社	京成電鉄株式会社	2026-11-13
 keiyogas.co.jp	auto-20261117-fe2a9c	京葉ガス株式会社	京葉ガス株式会社	2026-11-17
 kikuya-cl.co.jp	auto-20261023-2ef3c2	株式会社喜久屋	株式会社喜久屋	2026-10-23
 kinkos.co.jp	auto-20261102-bd46c8	キンコーズ・ジャパン株式会社	キンコーズ・ジャパン株式会社	2026-11-02
@@ -397,6 +405,7 @@ kokuyo.com	auto-20261117-7b8935	株式会社カウネット	株式会社カウ�
 komatsu.jp	auto-20260616-460ac0	株式会社小松製作所	株式会社小松製作所	2026-06-16
 komehyohds.com	auto-20261023-b260b7	株式会社コメ兵ホールディングス	株式会社コメ兵ホールディングス	2026-10-23
 komoju.com	komoju-2026-10	KOMOJU	DEGICA	2026-10-22
+kose.co.jp	auto-20261113-83a359	Maison KOSÉ	Maison KOSÉ	2026-11-13
 koseholdings.co.jp	auto-20261119-b02b89	株式会社コーセー	株式会社コーセー	2026-11-19
 kracie.co.jp	kracie-2026-11	Kampoful Life	クラシエ薬品	2026-11-04
 ktaiwork.jp	arcadia-raiden-2026-10	SpeeCAN RAIDEN（自治体の防災・防犯メール配信）	アルカディア	2026-10-13
@@ -511,6 +520,7 @@ nikkanren.org	auto-20261127-acb461	一般社団法人日本マンション管理
 nikkei.co.jp	nikkei-devcloud-2026-10	日経ID 関連（開発用クラウド）	日本経済新聞社	2026-10-16
 nikkei.com	nikkei-devcloud-2026-10	日経ID 関連（開発用クラウド）	日本経済新聞社	2026-10-16
 nikkeibp.co.jp	nikkei-devcloud-2026-10	日経ID 関連（開発用クラウド）	日本経済新聞社	2026-10-16
+nikken.jp	auto-20261113-a00c1b	日建グループ	日建グループ	2026-11-13
 nissan-fs.co.jp	auto-20261105-248dbd	株式会社日産フィナンシャルサービス	株式会社日産フィナンシャルサービス	2026-11-05
 nissan-zaidan.or.jp	auto-20260713-8b7857	公益財団法人日産財団	公益財団法人日産財団	2026-07-13
 nisshinfire.co.jp	auto-20261127-ec537a	日新火災海上保険株式会社	日新火災海上保険株式会社	2026-11-27
@@ -560,6 +570,7 @@ paiza.co.jp	auto-20261113-5d219c	paiza株式会社	paiza株式会社	2026-11-13
 pal-system.co.jp	auto-20261126-f9ae6b	パルシステム	パルシステム	2026-11-26
 palan.co.jp	auto-20261026-a23c5f	株式会社palan	株式会社palan	2026-10-26
 park24.co.jp	timescar-2026-09	タイムズカー / タイムズカーシェア	タイムズモビリティ	2026-09-28
+pasonacareer.jp	auto-20261113-dab178	株式会社パソナ	株式会社パソナ	2026-11-13
 passes.jp	auto-20261104-290d01	インヴェンティット株式会社	インヴェンティット株式会社	2026-11-04
 paycloud.jp	paycloud-valuecard-2026-10	Value Card / ハウス電子マネー	バリューデザイン（Paycloud）	2026-10-22
 pepabo.com	auto-20261127-4a7eab	GMOペパボ株式会社	GMOペパボ株式会社	2026-11-27
@@ -823,10 +834,12 @@ xserver.ne.jp	auto-20261023-2d0388	エックスサーバー	エックスサー�
 y-yokohama.com	auto-20261103-5326aa	横浜ゴム株式会社	横浜ゴム株式会社	2026-11-03
 yaechika.com	auto-20261113-219274	八重洲地下街株式会社	八重洲地下街株式会社	2026-11-13
 yakult.co.jp	yakult-2026-10	ヤクルト 問い合わせ窓口	ヤクルト本社	2026-10-30
+yamada-holdings.jp	auto-20261113-b5b284	株式会社ヤマダデンキ	株式会社ヤマダデンキ	2026-11-13
 yamagatabank.co.jp	auto-20261124-27cf13	株式会社山形銀行	株式会社山形銀行	2026-11-24
 yamagatabank.co.jp	auto-20261127-27cf13	株式会社山形銀行	株式会社山形銀行	2026-11-27
 yamap.co.jp	auto-20261126-bef1da	株式会社ヤマップ	株式会社ヤマップ	2026-11-26
 yamato-hd.co.jp	yamato-atobarai-2026-10	クロネコあと払い	ヤマト運輸	2026-10-16
+yamazen.co.jp	auto-20261113-ad7ac4	株式会社山善	株式会社山善	2026-11-13
 yasukuni.or.jp	auto-20261111-0ea9ca	靖國神社	靖國神社	2026-11-11
 ykkapglobal.com	auto-20261127-b5cd4d	YKK AP株式会社	YKK AP株式会社	2026-11-27
 ymir.co.jp	ymirlink-cuenote-2026-10	Cuenote FC（メール配信基盤）	ユミルリンク	2026-10-19

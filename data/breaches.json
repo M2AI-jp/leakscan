@@ -6481,7 +6481,7 @@
     "id": "auto-20261116-2e28e4",
     "company": "株式会社MTG",
     "service": "株式会社MTG",
-    "sector": "未分類",
+    "sector": "団体",
     "match": {
       "domains": [
         "mtg.gr.jp"
@@ -7722,7 +7722,7 @@
     "id": "auto-20261113-2e28e4",
     "company": "株式会社MTG",
     "service": "株式会社MTG",
-    "sector": "未分類",
+    "sector": "団体",
     "match": {
       "domains": [
         "mtg.gr.jp"
@@ -8432,7 +8432,9 @@
     "service": "Maison KOSÉ",
     "sector": "未分類",
     "match": {
-      "domains": [],
+      "domains": [
+        "kose.co.jp"
+      ],
       "names": [
         "Maison KOSÉ"
       ]
@@ -8454,11 +8456,15 @@
     "auto": true,
     "sources": [
       {
+        "title": "Maison KOSÉ 公式発表",
+        "url": "https://maison.kose.co.jp/freepage/maison-kose/newsrelease/20261113.pdf"
+      },
+      {
         "title": "Maison KOSÉの事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20261113-83a359/"
       }
     ],
-    "official": false
+    "official": true
   },
   {
     "id": "auto-20261113-83e05f",
@@ -8581,7 +8587,9 @@
     "service": "株式会社阪神タイガース",
     "sector": "未分類",
     "match": {
-      "domains": [],
+      "domains": [
+        "hanshintigers.jp"
+      ],
       "names": [
         "株式会社阪神タイガース",
         "阪神タイガース"
@@ -8604,11 +8612,15 @@
     "auto": true,
     "sources": [
       {
+        "title": "株式会社阪神タイガース 公式発表",
+        "url": "https://hanshintigers.jp/news/topics/info_11402.html"
+      },
+      {
         "title": "阪神タイガースの事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20261113-88c02d/"
       }
     ],
-    "official": false
+    "official": true
   },
   {
     "id": "auto-20261113-8c4f6b",
@@ -8616,7 +8628,9 @@
     "service": "読売巨人軍",
     "sector": "未分類",
     "match": {
-      "domains": [],
+      "domains": [
+        "giants.jp"
+      ],
       "names": [
         "読売巨人軍"
       ]
@@ -8639,11 +8653,15 @@
     "auto": true,
     "sources": [
       {
+        "title": "読売巨人軍 公式発表",
+        "url": "https://www.giants.jp/news/31752/"
+      },
+      {
         "title": "読売巨人軍の事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20261113-8c4f6b/"
       }
     ],
-    "official": false
+    "official": true
   },
   {
     "id": "auto-20261113-95a02a",
@@ -8651,7 +8669,9 @@
     "service": "京成電鉄株式会社",
     "sector": "交通",
     "match": {
-      "domains": [],
+      "domains": [
+        "keisei.co.jp"
+      ],
       "names": [
         "京成電鉄株式会社",
         "京成電鉄"
@@ -8674,11 +8694,15 @@
     "auto": true,
     "sources": [
       {
+        "title": "京成電鉄株式会社 公式発表",
+        "url": "https://www.keisei.co.jp/cms/files/keisei/MASTER/0110/OVIfkjTf.pdf"
+      },
+      {
         "title": "京成電鉄の事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20261113-95a02a/"
       }
     ],
-    "official": false
+    "official": true
   },
   {
     "id": "auto-20261113-9dcb3c",
@@ -8717,7 +8741,9 @@
     "service": "日建グループ",
     "sector": "未分類",
     "match": {
-      "domains": [],
+      "domains": [
+        "nikken.jp"
+      ],
       "names": [
         "日建グループ"
       ]
@@ -8735,11 +8761,15 @@
     "auto": true,
     "sources": [
       {
+        "title": "日建グループ 公式発表",
+        "url": "https://www.nikken.jp/ja/news/news/20261113j.html"
+      },
+      {
         "title": "日建グループの事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20261113-a00c1b/"
       }
     ],
-    "official": false
+    "official": true
   },
   {
     "id": "auto-20261113-ad7ac4",
@@ -8747,7 +8777,9 @@
     "service": "株式会社山善",
     "sector": "未分類",
     "match": {
-      "domains": [],
+      "domains": [
+        "yamazen.co.jp"
+      ],
       "names": [
         "株式会社山善",
         "山善"
@@ -8769,11 +8801,15 @@
     "auto": true,
     "sources": [
       {
+        "title": "株式会社山善 公式発表",
+        "url": "https://www.yamazen.co.jp/news/entry-2948.html"
+      },
+      {
         "title": "山善の事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20261113-ad7ac4/"
       }
     ],
-    "official": false
+    "official": true
   },
   {
     "id": "auto-20261113-af8096",
@@ -8781,7 +8817,9 @@
     "service": "株式会社GFS Education",
     "sector": "未分類",
     "match": {
-      "domains": [],
+      "domains": [
+        "gfse.jp"
+      ],
       "names": [
         "株式会社GFS Education",
         "GFS Education"
@@ -8801,11 +8839,15 @@
     "auto": true,
     "sources": [
       {
+        "title": "株式会社GFS Education 公式発表",
+        "url": "https://gfse.jp/incident-20261113-1/"
+      },
+      {
         "title": "GFS Educationの事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20261113-af8096/"
       }
     ],
-    "official": false
+    "official": true
   },
   {
     "id": "auto-20261113-b147e5",
@@ -8848,7 +8890,9 @@
     "service": "株式会社ヤマダデンキ",
     "sector": "未分類",
     "match": {
-      "domains": [],
+      "domains": [
+        "yamada-holdings.jp"
+      ],
       "names": [
         "株式会社ヤマダデンキ",
         "ヤマダデンキ"
@@ -8869,11 +8913,15 @@
     "auto": true,
     "sources": [
       {
+        "title": "株式会社ヤマダデンキ 公式発表",
+        "url": "https://www.yamada-holdings.jp/ir/press/2026/261113_2.pdf"
+      },
+      {
         "title": "ヤマダデンキの事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20261113-b5b284/"
       }
     ],
-    "official": false
+    "official": true
   },
   {
     "id": "auto-20261113-dab178",
@@ -8881,7 +8929,9 @@
     "service": "株式会社パソナ",
     "sector": "未分類",
     "match": {
-      "domains": [],
+      "domains": [
+        "pasonacareer.jp"
+      ],
       "names": [
         "株式会社パソナ",
         "パソナ"
@@ -8902,11 +8952,15 @@
     "auto": true,
     "sources": [
       {
+        "title": "株式会社パソナ 公式発表",
+        "url": "https://www.pasonacareer.jp/info/20261113t/"
+      },
+      {
         "title": "パソナの事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20261113-dab178/"
       }
     ],
-    "official": false
+    "official": true
   },
   {
     "id": "auto-20261113-e88f7b",
@@ -8914,7 +8968,9 @@
     "service": "株式会社コロナ",
     "sector": "未分類",
     "match": {
-      "domains": [],
+      "domains": [
+        "corona.co.jp"
+      ],
       "names": [
         "株式会社コロナ",
         "コロナ"
@@ -8933,11 +8989,15 @@
     "auto": true,
     "sources": [
       {
+        "title": "株式会社コロナ 公式発表",
+        "url": "https://www.corona.co.jp/report/safety/post_153.html"
+      },
+      {
         "title": "コロナの事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20261113-e88f7b/"
       }
     ],
-    "official": false
+    "official": true
   },
   {
     "id": "auto-20261112-0513b9",
@@ -8945,7 +9005,9 @@
     "service": "株式会社百十四銀行",
     "sector": "金融・保険",
     "match": {
-      "domains": [],
+      "domains": [
+        "114bank.co.jp"
+      ],
       "names": [
         "株式会社百十四銀行",
         "百十四銀行"
@@ -8964,11 +9026,15 @@
     "auto": true,
     "sources": [
       {
+        "title": "株式会社百十四銀行 公式発表",
+        "url": "https://www.114bank.co.jp/important/pdf/imp20261112.pdf"
+      },
+      {
         "title": "百十四銀行の事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20261112-0513b9/"
       }
     ],
-    "official": false
+    "official": true
   },
   {
     "id": "auto-20261112-05522e",
@@ -8976,7 +9042,9 @@
     "service": "GoQSystem",
     "sector": "未分類",
     "match": {
-      "domains": [],
+      "domains": [
+        "goq.co.jp"
+      ],
       "names": [
         "GoQSystem"
       ]
@@ -8997,11 +9065,15 @@
     "auto": true,
     "sources": [
       {
+        "title": "GoQSystem 公式発表",
+        "url": "https://goq.co.jp/security-incident.html"
+      },
+      {
         "title": "GoQSystemの事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20261112-05522e/"
       }
     ],
-    "official": false
+    "official": true
   },
   {
     "id": "auto-20261112-0dd818",
@@ -9009,7 +9081,9 @@
     "service": "キユーピー株式会社、アヲハタ株式会社、デリア食品株式会社、株式会社サラダクラブ、株式会社トウ・キユーピー",
     "sector": "食品",
     "match": {
-      "domains": [],
+      "domains": [
+        "aohata.co.jp"
+      ],
       "names": [
         "キユーピー株式会社、アヲハタ株式会社、デリア食品株式会社、株式会社サラダクラブ、株式会社トウ・キユーピー"
       ]
@@ -9027,11 +9101,15 @@
     "auto": true,
     "sources": [
       {
+        "title": "キユーピー株式会社、アヲハタ株式会社、デリア食品株式会社、株式会社サラダクラブ、株式会社トウ・キユーピー 公式発表",
+        "url": "https://www.aohata.co.jp/notices/20261112.html"
+      },
+      {
         "title": "キユーピー株式会社、アヲハタ株式会社、デリア食品株式会社、株式会社サラダクラブ、株式会社トウ・キユーピーの事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20261112-0dd818/"
       }
     ],
-    "official": false
+    "official": true
   },
   {
     "id": "auto-20261112-1ed178",
