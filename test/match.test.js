@@ -75,9 +75,22 @@ const innocuous = [
   { email: 'billing@stripe.com', name: 'Stripe' },
   { email: 'news@nikkei-shimbun-fake.example', name: 'authentication service' }
 ];
+/* 上の差出人は実在の会社なので、その会社が本当に漏洩を公表して自動追記されると
+   「その会社自身の事案」に一致する。これは正しい一致で、誤検知ではない
+   （2026-11 に東京ガス・ライフネット生命の事案が入り、日次更新が毎回ここで落ちていた）。
+   その会社自身の事案（会社名が同じ）は除き、別の会社の事案に一致しないことだけを確かめる。
+   ドメインでは「自身」と見なさない（別の会社の事案に誤ったドメインが入ったのを見逃すため）。 */
+const ownEntry = (s, id) => {
+  const e = entries.find((x) => x.id === id);
+  const a = normCorp(s.name), b = normCorp(e.company);
+  return a.length >= 2 && b.length >= 2 && (a.includes(b) || b.includes(a));
+};
 for (const s of innocuous) {
   const h = hits(s);
-  ok('無関係な差出人が一致しない: ' + s.email, h.length === 0, h.join(','));
+  const own = h.filter((id) => ownEntry(s, id));
+  if (own.length) console.log('  （' + s.email + ' はその会社自身の事案に一致: ' + own.join(',') + '。誤検知には数えない）');
+  const other = h.filter((id) => !own.includes(id));
+  ok('無関係な差出人が一致しない: ' + s.email, other.length === 0, other.join(','));
 }
 
 section('5. 1差出人が別の企業の事案に一致しないか');
