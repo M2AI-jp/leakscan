@@ -5285,7 +5285,9 @@
     "service": "株式会社Progate",
     "sector": "未分類",
     "match": {
-      "domains": [],
+      "domains": [
+        "progate.com"
+      ],
       "names": [
         "株式会社Progate",
         "Progate"
@@ -5305,11 +5307,15 @@
     "auto": true,
     "sources": [
       {
+        "title": "株式会社Progate 公式発表",
+        "url": "https://progate.com/about/news/623"
+      },
+      {
         "title": "Progateの事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20261117-55d6ef/"
       }
     ],
-    "official": false
+    "official": true
   },
   {
     "id": "auto-20261117-5d87ea",
@@ -5391,7 +5397,9 @@
     "service": "阪和鳳自動車学校",
     "sector": "製造",
     "match": {
-      "domains": [],
+      "domains": [
+        "hanwaotori.co.jp"
+      ],
       "names": [
         "阪和鳳自動車学校"
       ]
@@ -5413,11 +5421,15 @@
     "auto": true,
     "sources": [
       {
+        "title": "阪和鳳自動車学校 公式発表",
+        "url": "https://www.hanwaotori.co.jp/kinkyurenraku/4018/"
+      },
+      {
         "title": "阪和鳳自動車学校の事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20261117-67f449/"
       }
     ],
-    "official": false
+    "official": true
   },
   {
     "id": "auto-20261117-6d9974",
@@ -5538,7 +5550,9 @@
     "service": "株式会社ジンズ",
     "sector": "未分類",
     "match": {
-      "domains": [],
+      "domains": [
+        "jins.com"
+      ],
       "names": [
         "株式会社ジンズ",
         "ジンズ"
@@ -5560,11 +5574,15 @@
     "auto": true,
     "sources": [
       {
+        "title": "株式会社ジンズ 公式発表",
+        "url": "https://www.jins.com/jp/topics_detail.html?info_id=1284"
+      },
+      {
         "title": "ジンズの事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20261117-81dba2/"
       }
     ],
-    "official": false
+    "official": true
   },
   {
     "id": "auto-20261117-8a7bde",
@@ -5572,7 +5590,9 @@
     "service": "株式会社ベアーズ",
     "sector": "未分類",
     "match": {
-      "domains": [],
+      "domains": [
+        "happy-bears.com"
+      ],
       "names": [
         "株式会社ベアーズ",
         "ベアーズ"
@@ -5592,11 +5612,15 @@
     "auto": true,
     "sources": [
       {
+        "title": "株式会社ベアーズ 公式発表",
+        "url": "https://www.happy-bears.com/news/detail35884/"
+      },
+      {
         "title": "ベアーズの事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20261117-8a7bde/"
       }
     ],
-    "official": false
+    "official": true
   },
   {
     "id": "auto-20261117-8bb7ef",
@@ -5604,7 +5628,9 @@
     "service": "株式会社IVRy",
     "sector": "未分類",
     "match": {
-      "domains": [],
+      "domains": [
+        "ivry.jp"
+      ],
       "names": [
         "株式会社IVRy",
         "IVRy"
@@ -5625,11 +5651,15 @@
     "auto": true,
     "sources": [
       {
+        "title": "株式会社IVRy 公式発表",
+        "url": "https://ivry.jp/corporate/news/ple8g1uck/"
+      },
+      {
         "title": "IVRyの事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20261117-8bb7ef/"
       }
     ],
-    "official": false
+    "official": true
   },
   {
     "id": "auto-20261117-919b93",
@@ -5637,7 +5667,9 @@
     "service": "株式会社モリサワ",
     "sector": "未分類",
     "match": {
-      "domains": [],
+      "domains": [
+        "morisawa.co.jp"
+      ],
       "names": [
         "株式会社モリサワ",
         "モリサワ"
@@ -5660,11 +5692,15 @@
     "auto": true,
     "sources": [
       {
+        "title": "株式会社モリサワ 公式発表",
+        "url": "https://www.morisawa.co.jp/about/news/19310"
+      },
+      {
         "title": "モリサワの事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20261117-919b93/"
       }
     ],
-    "official": false
+    "official": true
   },
   {
     "id": "auto-20261117-92ab36",
@@ -5672,7 +5708,9 @@
     "service": "Offers",
     "sector": "未分類",
     "match": {
-      "domains": [],
+      "domains": [
+        "offers.jp"
+      ],
       "names": [
         "Offers"
       ]
@@ -5692,11 +5730,15 @@
     "auto": true,
     "sources": [
       {
+        "title": "Offers 公式発表",
+        "url": "https://offers.jp/notice_karte_incident"
+      },
+      {
         "title": "Offersの事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20261117-92ab36/"
       }
     ],
-    "official": false
+    "official": true
   },
   {
     "id": "auto-20261117-a401e9",
@@ -5704,7 +5746,9 @@
     "service": "Francfranc",
     "sector": "未分類",
     "match": {
-      "domains": [],
+      "domains": [
+        "francfranc.co.jp"
+      ],
       "names": [
         "Francfranc"
       ]
@@ -5724,11 +5768,15 @@
     "auto": true,
     "sources": [
       {
+        "title": "Francfranc 公式発表",
+        "url": "https://www.francfranc.co.jp/news/2026/qa3pcqeqbdc7"
+      },
+      {
         "title": "Francfrancの事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20261117-a401e9/"
       }
     ],
-    "official": false
+    "official": true
   },
   {
     "id": "auto-20261117-a5811b",
@@ -5736,7 +5784,9 @@
     "service": "hololive production OFFICIAL SHOP",
     "sector": "未分類",
     "match": {
-      "domains": [],
+      "domains": [
+        "hololivepro.com"
+      ],
       "names": [
         "hololive production OFFICIAL SHOP"
       ]
@@ -5757,11 +5807,15 @@
     "auto": true,
     "sources": [
       {
+        "title": "hololive production OFFICIAL SHOP 公式発表",
+        "url": "https://shop.hololivepro.com/blogs/news/shipping_openlogi_databreach_20261117"
+      },
+      {
         "title": "hololive production OFFICIAL SHOPの事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20261117-a5811b/"
       }
     ],
-    "official": false
+    "official": true
   },
   {
     "id": "auto-20261117-a596ba",
@@ -5769,7 +5823,9 @@
     "service": "ユニファ株式会社",
     "sector": "未分類",
     "match": {
-      "domains": [],
+      "domains": [
+        "unifa-e.com"
+      ],
       "names": [
         "ユニファ株式会社",
         "ユニファ"
@@ -5790,11 +5846,15 @@
     "auto": true,
     "sources": [
       {
+        "title": "ユニファ株式会社 公式発表",
+        "url": "https://unifa-e.com/news/info/20261117-info_news1117"
+      },
+      {
         "title": "ユニファの事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20261117-a596ba/"
       }
     ],
-    "official": false
+    "official": true
   },
   {
     "id": "auto-20261117-a5d8c2",
@@ -5802,7 +5862,9 @@
     "service": "カイテク株式会社",
     "sector": "未分類",
     "match": {
-      "domains": [],
+      "domains": [
+        "caitech.co.jp"
+      ],
       "names": [
         "カイテク株式会社",
         "カイテク"
@@ -5824,11 +5886,15 @@
     "auto": true,
     "sources": [
       {
+        "title": "カイテク株式会社 公式発表",
+        "url": "https://corp.caitech.co.jp/news/notice261117/"
+      },
+      {
         "title": "カイテクの事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20261117-a5d8c2/"
       }
     ],
-    "official": false
+    "official": true
   },
   {
     "id": "auto-20261117-a9aebb",
@@ -5836,7 +5902,9 @@
     "service": "Daytona Park",
     "sector": "未分類",
     "match": {
-      "domains": [],
+      "domains": [
+        "daytona-park.com"
+      ],
       "names": [
         "Daytona Park"
       ]
@@ -5856,11 +5924,15 @@
     "auto": true,
     "sources": [
       {
+        "title": "Daytona Park 公式発表",
+        "url": "https://www.daytona-park.com/information/110"
+      },
+      {
         "title": "Daytona Parkの事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20261117-a9aebb/"
       }
     ],
-    "official": false
+    "official": true
   },
   {
     "id": "auto-20261117-b4c83c",
@@ -5868,7 +5940,9 @@
     "service": "公益社団法人北海道観光機構",
     "sector": "旅行",
     "match": {
-      "domains": [],
+      "domains": [
+        "visit-hokkaido.jp"
+      ],
       "names": [
         "公益社団法人北海道観光機構",
         "北海道観光機構"
@@ -5889,11 +5963,15 @@
     "auto": true,
     "sources": [
       {
+        "title": "公益社団法人北海道観光機構 公式発表",
+        "url": "https://www.visit-hokkaido.jp/asset/company/comsbi(261116_1900)"
+      },
+      {
         "title": "北海道観光機構の事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20261117-b4c83c/"
       }
     ],
-    "official": false
+    "official": true
   },
   {
     "id": "auto-20261117-bab9a7",
@@ -5901,7 +5979,9 @@
     "service": "株式会社ソーシャルインテリア",
     "sector": "未分類",
     "match": {
-      "domains": [],
+      "domains": [
+        "socialinterior.com"
+      ],
       "names": [
         "株式会社ソーシャルインテリア",
         "ソーシャルインテリア"
@@ -5921,11 +6001,15 @@
     "auto": true,
     "sources": [
       {
+        "title": "株式会社ソーシャルインテリア 公式発表",
+        "url": "https://socialinterior.com/corporate/news/290/"
+      },
+      {
         "title": "ソーシャルインテリアの事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20261117-bab9a7/"
       }
     ],
-    "official": false
+    "official": true
   },
   {
     "id": "auto-20261117-bfd064",
@@ -5933,7 +6017,9 @@
     "service": "株式会社ミスミグループ本社",
     "sector": "未分類",
     "match": {
-      "domains": [],
+      "domains": [
+        "misumi.co.jp"
+      ],
       "names": [
         "株式会社ミスミグループ本社",
         "ミスミグループ本社"
@@ -5952,11 +6038,15 @@
     "auto": true,
     "sources": [
       {
+        "title": "株式会社ミスミグループ本社 公式発表",
+        "url": "https://www.misumi.co.jp/news/news_261117"
+      },
+      {
         "title": "ミスミグループ本社の事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20261117-bfd064/"
       }
     ],
-    "official": false
+    "official": true
   },
   {
     "id": "auto-20261117-d153a4",
@@ -5964,7 +6054,9 @@
     "service": "RIZAP株式会社",
     "sector": "未分類",
     "match": {
-      "domains": [],
+      "domains": [
+        "rizapgroup.com"
+      ],
       "names": [
         "RIZAP株式会社",
         "RIZAP"
@@ -5984,11 +6076,15 @@
     "auto": true,
     "sources": [
       {
+        "title": "RIZAP株式会社 公式発表",
+        "url": "https://www.rizapgroup.com/news/detail?topics_id=1573"
+      },
+      {
         "title": "RIZAPの事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20261117-d153a4/"
       }
     ],
-    "official": false
+    "official": true
   },
   {
     "id": "auto-20261117-d5e9b8",
@@ -5996,7 +6092,9 @@
     "service": "株式会社TENTIAL",
     "sector": "未分類",
     "match": {
-      "domains": [],
+      "domains": [
+        "tential.jp"
+      ],
       "names": [
         "株式会社TENTIAL",
         "TENTIAL"
@@ -6017,11 +6115,15 @@
     "auto": true,
     "sources": [
       {
+        "title": "株式会社TENTIAL 公式発表",
+        "url": "https://corp.tential.jp/news/20261117002/"
+      },
+      {
         "title": "TENTIALの事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20261117-d5e9b8/"
       }
     ],
-    "official": false
+    "official": true
   },
   {
     "id": "auto-20261117-e66859",
@@ -6029,7 +6131,9 @@
     "service": "グンゼスポーツ株式会社",
     "sector": "サービス",
     "match": {
-      "domains": [],
+      "domains": [
+        "gunzesports.com"
+      ],
       "names": [
         "グンゼスポーツ株式会社",
         "グンゼスポーツ"
@@ -6052,11 +6156,15 @@
     "auto": true,
     "sources": [
       {
+        "title": "グンゼスポーツ株式会社 公式発表",
+        "url": "https://www.gunzesports.com/close_20261117.pdf"
+      },
+      {
         "title": "グンゼスポーツの事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20261117-e66859/"
       }
     ],
-    "official": false
+    "official": true
   },
   {
     "id": "auto-20261117-ee5e59",
@@ -6064,7 +6172,9 @@
     "service": "札幌駅総合開発株式会社",
     "sector": "未分類",
     "match": {
-      "domains": [],
+      "domains": [
+        "jr-tower.com"
+      ],
       "names": [
         "札幌駅総合開発株式会社",
         "札幌駅総合開発"
@@ -6083,11 +6193,15 @@
     "auto": true,
     "sources": [
       {
+        "title": "札幌駅総合開発株式会社 公式発表",
+        "url": "https://www.jr-tower.com/assets/pdf/pressrelease_20261117_01.pdf"
+      },
+      {
         "title": "札幌駅総合開発の事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20261117-ee5e59/"
       }
     ],
-    "official": false
+    "official": true
   },
   {
     "id": "auto-20261117-f73086",
@@ -6095,7 +6209,9 @@
     "service": "株式会社WOWOW",
     "sector": "未分類",
     "match": {
-      "domains": [],
+      "domains": [
+        "wowow.co.jp"
+      ],
       "names": [
         "株式会社WOWOW",
         "WOWOW"
@@ -6115,11 +6231,15 @@
     "auto": true,
     "sources": [
       {
+        "title": "株式会社WOWOW 公式発表",
+        "url": "https://corporate.wowow.co.jp/news/info/7251.html"
+      },
+      {
         "title": "WOWOWの事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20261117-f73086/"
       }
     ],
-    "official": false
+    "official": true
   },
   {
     "id": "auto-20261117-fa51a8",
@@ -6127,7 +6247,9 @@
     "service": "株式会社CAMPFIRE",
     "sector": "未分類",
     "match": {
-      "domains": [],
+      "domains": [
+        "campfire.co.jp"
+      ],
       "names": [
         "株式会社CAMPFIRE",
         "CAMPFIRE"
@@ -6146,11 +6268,15 @@
     "auto": true,
     "sources": [
       {
+        "title": "株式会社CAMPFIRE 公式発表",
+        "url": "https://campfire.co.jp/press/2026/11/17/campfire/"
+      },
+      {
         "title": "CAMPFIREの事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20261117-fa51a8/"
       }
     ],
-    "official": false
+    "official": true
   },
   {
     "id": "auto-20261117-fe2a9c",
@@ -6158,7 +6284,9 @@
     "service": "京葉ガス株式会社",
     "sector": "エネルギー",
     "match": {
-      "domains": [],
+      "domains": [
+        "keiyogas.co.jp"
+      ],
       "names": [
         "京葉ガス株式会社",
         "京葉ガス"
@@ -6181,11 +6309,15 @@
     "auto": true,
     "sources": [
       {
+        "title": "京葉ガス株式会社 公式発表",
+        "url": "https://www.keiyogas.co.jp/press/20261117-01.html"
+      },
+      {
         "title": "京葉ガスの事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20261117-fe2a9c/"
       }
     ],
-    "official": false
+    "official": true
   },
   {
     "id": "auto-20261127-13bb73",
