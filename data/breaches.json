@@ -9149,7 +9149,9 @@
     "service": "株式会社日宣",
     "sector": "未分類",
     "match": {
-      "domains": [],
+      "domains": [
+        "nissenad.co.jp"
+      ],
       "names": [
         "株式会社日宣",
         "日宣"
@@ -9172,11 +9174,15 @@
     "auto": true,
     "sources": [
       {
+        "title": "株式会社日宣 公式発表",
+        "url": "https://nissenad.co.jp/news/202611121045/"
+      },
+      {
         "title": "日宣の事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20261112-1f88bf/"
       }
     ],
-    "official": false
+    "official": true
   },
   {
     "id": "auto-20261112-29f013",
@@ -9184,7 +9190,9 @@
     "service": "サンフレッチェ広島",
     "sector": "未分類",
     "match": {
-      "domains": [],
+      "domains": [
+        "sanfrecce.co.jp"
+      ],
       "names": [
         "サンフレッチェ広島"
       ]
@@ -9202,11 +9210,15 @@
     "auto": true,
     "sources": [
       {
+        "title": "サンフレッチェ広島 公式発表",
+        "url": "https://www.sanfrecce.co.jp/news/other/13058"
+      },
+      {
         "title": "サンフレッチェ広島の事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20261112-29f013/"
       }
     ],
-    "official": false
+    "official": true
   },
   {
     "id": "auto-20261112-2c59a3",
@@ -9214,7 +9226,9 @@
     "service": "マクロミル",
     "sector": "未分類",
     "match": {
-      "domains": [],
+      "domains": [
+        "macromill.com"
+      ],
       "names": [
         "マクロミル"
       ]
@@ -9232,11 +9246,15 @@
     "auto": true,
     "sources": [
       {
+        "title": "マクロミル 公式発表",
+        "url": "https://www.macromill.com/press/info/20261112.html"
+      },
+      {
         "title": "マクロミルの事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20261112-2c59a3/"
       }
     ],
-    "official": false
+    "official": true
   },
   {
     "id": "auto-20261112-2f9013",
@@ -9244,7 +9262,9 @@
     "service": "那須塩原市",
     "sector": "公共",
     "match": {
-      "domains": [],
+      "domains": [
+        "city.nasushiobara.tochigi.jp"
+      ],
       "names": [
         "那須塩原市"
       ]
@@ -9262,11 +9282,15 @@
     "auto": true,
     "sources": [
       {
+        "title": "那須塩原市 公式発表",
+        "url": "https://www.city.nasushiobara.tochigi.jp/soshikikarasagasu/digitalsuishinka/huseiakusesu_zyouhourouei/24640.html"
+      },
+      {
         "title": "那須塩原市の事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20261112-2f9013/"
       }
     ],
-    "official": false
+    "official": true
   },
   {
     "id": "auto-20261112-31746e",
@@ -9274,7 +9298,9 @@
     "service": "甲賀市",
     "sector": "公共",
     "match": {
-      "domains": [],
+      "domains": [
+        "city.koka.lg.jp"
+      ],
       "names": [
         "甲賀市"
       ]
@@ -9292,11 +9318,15 @@
     "auto": true,
     "sources": [
       {
+        "title": "甲賀市 公式発表",
+        "url": "https://www.city.koka.lg.jp/item/45076.htm"
+      },
+      {
         "title": "甲賀市の事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20261112-31746e/"
       }
     ],
-    "official": false
+    "official": true
   },
   {
     "id": "auto-20261112-3ffef1",
@@ -9304,7 +9334,9 @@
     "service": "東京ガス株式会社",
     "sector": "エネルギー",
     "match": {
-      "domains": [],
+      "domains": [
+        "tokyo-gas.co.jp"
+      ],
       "names": [
         "東京ガス株式会社",
         "東京ガス"
@@ -9323,11 +9355,15 @@
     "auto": true,
     "sources": [
       {
+        "title": "東京ガス株式会社 公式発表",
+        "url": "https://www.tokyo-gas.co.jp/news/press/20261112-02.html"
+      },
+      {
         "title": "東京ガスの事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20261112-3ffef1/"
       }
     ],
-    "official": false
+    "official": true
   },
   {
     "id": "auto-20261112-5d1f85",
@@ -9335,7 +9371,9 @@
     "service": "株式会社不二家",
     "sector": "未分類",
     "match": {
-      "domains": [],
+      "domains": [
+        "fujiya-peko.co.jp"
+      ],
       "names": [
         "株式会社不二家",
         "不二家"
@@ -9354,11 +9392,15 @@
     "auto": true,
     "sources": [
       {
+        "title": "株式会社不二家 公式発表",
+        "url": "https://www.fujiya-peko.co.jp/assets/pdf/release20261112_1.pdf"
+      },
+      {
         "title": "不二家の事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20261112-5d1f85/"
       }
     ],
-    "official": false
+    "official": true
   },
   {
     "id": "auto-20261112-6737dd",
@@ -9366,7 +9408,9 @@
     "service": "Qoo10",
     "sector": "未分類",
     "match": {
-      "domains": [],
+      "domains": [
+        "qoo10.jp"
+      ],
       "names": [
         "Qoo10"
       ]
@@ -9388,11 +9432,15 @@
     "auto": true,
     "sources": [
       {
+        "title": "Qoo10 公式発表",
+        "url": "https://www.qoo10.jp/gmkt.inc/Main/PopupNotice.aspx?nid=6246"
+      },
+      {
         "title": "Qoo10の事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20261112-6737dd/"
       }
     ],
-    "official": false
+    "official": true
   },
   {
     "id": "auto-20261112-6f5f72",
@@ -9440,7 +9488,9 @@
     "service": "トライベック",
     "sector": "未分類",
     "match": {
-      "domains": [],
+      "domains": [
+        "tribeck.jp"
+      ],
       "names": [
         "トライベック"
       ]
@@ -9458,11 +9508,15 @@
     "auto": true,
     "sources": [
       {
+        "title": "トライベック 公式発表",
+        "url": "https://www.tribeck.jp/newsrelease/2026/20261112.html"
+      },
+      {
         "title": "トライベックの事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20261112-7d7261/"
       }
     ],
-    "official": false
+    "official": true
   },
   {
     "id": "auto-20261112-7da1f4",
@@ -9470,7 +9524,9 @@
     "service": "ユナイテッド・スーパーマーケット・ホールディングス株式会社",
     "sector": "小売",
     "match": {
-      "domains": [],
+      "domains": [
+        "usmh.co.jp"
+      ],
       "names": [
         "ユナイテッド・スーパーマーケット・ホールディングス株式会社",
         "ユナイテッド・スーパーマーケット・ホールディングス"
@@ -9490,11 +9546,15 @@
     "auto": true,
     "sources": [
       {
+        "title": "ユナイテッド・スーパーマーケット・ホールディングス株式会社 公式発表",
+        "url": "https://www.usmh.co.jp/wp-content/uploads/2026/11/us_20261112.pdf"
+      },
+      {
         "title": "ユナイテッド・スーパーマーケット・ホールディングスの事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20261112-7da1f4/"
       }
     ],
-    "official": false
+    "official": true
   },
   {
     "id": "auto-20261112-875d45",
@@ -9502,7 +9562,9 @@
     "service": "伊丹市",
     "sector": "公共",
     "match": {
-      "domains": [],
+      "domains": [
+        "city.itami.lg.jp"
+      ],
       "names": [
         "伊丹市"
       ]
@@ -9524,11 +9586,15 @@
     "auto": true,
     "sources": [
       {
+        "title": "伊丹市 公式発表",
+        "url": "https://www.city.itami.lg.jp/SOSIKI/KODOMO/HOIKUSEISAKU/50773.html"
+      },
+      {
         "title": "伊丹市の事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20261112-875d45/"
       }
     ],
-    "official": false
+    "official": true
   },
   {
     "id": "auto-20261112-8dbd43",
@@ -9536,7 +9602,9 @@
     "service": "東京ケーブルネットワーク",
     "sector": "未分類",
     "match": {
-      "domains": [],
+      "domains": [
+        "tcn-catv.co.jp"
+      ],
       "names": [
         "東京ケーブルネットワーク"
       ]
@@ -9556,11 +9624,15 @@
     "auto": true,
     "sources": [
       {
+        "title": "東京ケーブルネットワーク 公式発表",
+        "url": "https://www.tcn-catv.co.jp/news/detail/?itemid=1407&amp;dispmid=735"
+      },
+      {
         "title": "東京ケーブルネットワークの事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20261112-8dbd43/"
       }
     ],
-    "official": false
+    "official": true
   },
   {
     "id": "auto-20261112-92b4bf",
