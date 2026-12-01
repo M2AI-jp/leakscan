@@ -10112,7 +10112,9 @@
     "service": "株式会社ワンキャリア",
     "sector": "人材",
     "match": {
-      "domains": [],
+      "domains": [
+        "onecareer.co.jp"
+      ],
       "names": [
         "株式会社ワンキャリア",
         "ワンキャリア"
@@ -10131,11 +10133,15 @@
     "auto": true,
     "sources": [
       {
+        "title": "株式会社ワンキャリア 公式発表",
+        "url": "https://onecareer.co.jp/news/information/261112/"
+      },
+      {
         "title": "ワンキャリアの事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20261112-ac4d73/"
       }
     ],
-    "official": false
+    "official": true
   },
   {
     "id": "auto-20261112-ba3762",
@@ -10184,7 +10190,9 @@
     "service": "株式会社Yeny",
     "sector": "未分類",
     "match": {
-      "domains": [],
+      "domains": [
+        "yeny.jp"
+      ],
       "names": [
         "株式会社Yeny",
         "Yeny"
@@ -10203,11 +10211,15 @@
     "auto": true,
     "sources": [
       {
+        "title": "株式会社Yeny 公式発表",
+        "url": "https://yeny.jp/pressrelease/1547/"
+      },
+      {
         "title": "Yenyの事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20261112-bb8fe7/"
       }
     ],
-    "official": false
+    "official": true
   },
   {
     "id": "auto-20261112-cda449",
@@ -10215,7 +10227,9 @@
     "service": "九電産業株式会社",
     "sector": "未分類",
     "match": {
-      "domains": [],
+      "domains": [
+        "kyudensangyo.co.jp"
+      ],
       "names": [
         "九電産業株式会社",
         "九電産業"
@@ -10235,11 +10249,15 @@
     "auto": true,
     "sources": [
       {
+        "title": "九電産業株式会社 公式発表",
+        "url": "https://www.kyudensangyo.co.jp/new_pdf/1794458909.pdf"
+      },
+      {
         "title": "九電産業の事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20261112-cda449/"
       }
     ],
-    "official": false
+    "official": true
   },
   {
     "id": "auto-20261112-d21a7d",
@@ -10247,7 +10265,9 @@
     "service": "パーソルキャリア",
     "sector": "人材",
     "match": {
-      "domains": [],
+      "domains": [
+        "persol-career.co.jp"
+      ],
       "names": [
         "パーソルキャリア"
       ]
@@ -10267,11 +10287,15 @@
     "auto": true,
     "sources": [
       {
+        "title": "パーソルキャリア 公式発表",
+        "url": "https://www.persol-career.co.jp/info/20261112_2370/"
+      },
+      {
         "title": "パーソルキャリアの事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20261112-d21a7d/"
       }
     ],
-    "official": false
+    "official": true
   },
   {
     "id": "auto-20261112-e7211f",
@@ -10279,7 +10303,9 @@
     "service": "ウェザーニューズ",
     "sector": "未分類",
     "match": {
-      "domains": [],
+      "domains": [
+        "weathernews.com"
+      ],
       "names": [
         "ウェザーニューズ"
       ]
@@ -10300,11 +10326,15 @@
     "auto": true,
     "sources": [
       {
+        "title": "ウェザーニューズ 公式発表",
+        "url": "https://jp.weathernews.com/news/58120"
+      },
+      {
         "title": "ウェザーニューズの事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20261112-e7211f/"
       }
     ],
-    "official": false
+    "official": true
   },
   {
     "id": "auto-20261112-f4730a",
@@ -10312,7 +10342,9 @@
     "service": "太田市",
     "sector": "公共",
     "match": {
-      "domains": [],
+      "domains": [
+        "city.ota.gunma.jp"
+      ],
       "names": [
         "太田市"
       ]
@@ -10330,11 +10362,15 @@
     "auto": true,
     "sources": [
       {
+        "title": "太田市 公式発表",
+        "url": "https://www.city.ota.gunma.jp/page/1066356.html"
+      },
+      {
         "title": "太田市の事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20261112-f4730a/"
       }
     ],
-    "official": false
+    "official": true
   },
   {
     "id": "auto-20261112-fd8665",
@@ -10342,7 +10378,9 @@
     "service": "株式会社イー・エム・ズィー",
     "sector": "未分類",
     "match": {
-      "domains": [],
+      "domains": [
+        "mshonin.com"
+      ],
       "names": [
         "株式会社イー・エム・ズィー",
         "イー・エム・ズィー"
@@ -10363,11 +10401,15 @@
     "auto": true,
     "sources": [
       {
+        "title": "株式会社イー・エム・ズィー 公式発表",
+        "url": "https://mshonin.com/report_20261112/"
+      },
+      {
         "title": "イー・エム・ズィーの事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20261112-fd8665/"
       }
     ],
-    "official": false
+    "official": true
   },
   {
     "id": "auto-20261111-0ea9ca",
@@ -10560,7 +10602,9 @@
     "service": "株式会社清川屋",
     "sector": "未分類",
     "match": {
-      "domains": [],
+      "domains": [
+        "kiyokawaya.co.jp"
+      ],
       "names": [
         "株式会社清川屋",
         "清川屋"
@@ -10579,11 +10623,15 @@
     "auto": true,
     "sources": [
       {
+        "title": "株式会社清川屋 公式発表",
+        "url": "https://www.kiyokawaya.co.jp/information/6545/"
+      },
+      {
         "title": "清川屋の事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20261111-40e54d/"
       }
     ],
-    "official": false
+    "official": true
   },
   {
     "id": "auto-20261111-586733",
@@ -10591,7 +10639,9 @@
     "service": "河淳株式会社",
     "sector": "未分類",
     "match": {
-      "domains": [],
+      "domains": [
+        "kawajun.co.jp"
+      ],
       "names": [
         "河淳株式会社",
         "河淳"
@@ -10610,11 +10660,15 @@
     "auto": true,
     "sources": [
       {
+        "title": "河淳株式会社 公式発表",
+        "url": "https://www.kawajun.co.jp/news/keyuca/notification-of-unauthorized-access-20261111-2/"
+      },
+      {
         "title": "河淳の事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20261111-586733/"
       }
     ],
-    "official": false
+    "official": true
   },
   {
     "id": "auto-20261111-5a31d6",
@@ -10661,7 +10715,9 @@
     "service": "FANYチケット",
     "sector": "未分類",
     "match": {
-      "domains": [],
+      "domains": [
+        "fany.lol"
+      ],
       "names": [
         "FANYチケット"
       ]
@@ -10679,11 +10735,15 @@
     "auto": true,
     "sources": [
       {
+        "title": "FANYチケット 公式発表",
+        "url": "https://ticket.fany.lol/notice/3410"
+      },
+      {
         "title": "FANYチケットの事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20261111-6e007b/"
       }
     ],
-    "official": false
+    "official": true
   },
   {
     "id": "auto-20261111-772954",
