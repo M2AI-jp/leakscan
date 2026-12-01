@@ -1,5 +1,44 @@
 [
   {
+    "id": "auto-20261130-264cb7",
+    "company": "アルパインマーケティング株式会社",
+    "service": "アルパインマーケティング株式会社",
+    "sector": "リサーチ",
+    "match": {
+      "domains": [
+        "alpine.co.jp"
+      ],
+      "names": [
+        "アルパインマーケティング株式会社",
+        "アルパインマーケティング"
+      ]
+    },
+    "disclosed": "2026-11-30",
+    "records": "191件",
+    "records_num": 191,
+    "categories": [
+      "email",
+      "name",
+      "phone"
+    ],
+    "status": "confirmed",
+    "scope": "アルパインマーケティング株式会社が公表した不正アクセスによる事案。漏洩した情報はメールアドレス、氏名、電話番号。公表件数は191件。発覚は2026年8月17日。詳細は出典の公式発表を参照。",
+    "cause": "unauthorized_access",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "アルパインマーケティング株式会社 公式発表",
+        "url": "https://www.alpine.co.jp/sites/server/files/news_pdf/261130_%E5%80%8B%E4%BA%BA%E6%83%85%E5%A0%B1%E3%81%B8%E3%81%AE%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B.pdf"
+      },
+      {
+        "title": "アルパインマーケティングの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261130-264cb7/"
+      }
+    ],
+    "official": true
+  },
+  {
     "id": "auto-20261130-2e28e4",
     "company": "株式会社MTG",
     "service": "株式会社MTG",
@@ -33,6 +72,207 @@
       {
         "title": "MTGの事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20261130-2e28e4/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261130-5b751f",
+    "company": "株式会社ビビッドガーデン",
+    "service": "株式会社ビビッドガーデン",
+    "sector": "未分類",
+    "match": {
+      "domains": [
+        "vivid-garden.co.jp"
+      ],
+      "names": [
+        "株式会社ビビッドガーデン",
+        "ビビッドガーデン"
+      ]
+    },
+    "disclosed": "2026-11-30",
+    "records": "公表なし",
+    "records_num": null,
+    "categories": [
+      "address",
+      "bank",
+      "dob",
+      "card",
+      "email",
+      "name",
+      "login_credential",
+      "phone"
+    ],
+    "status": "investigating",
+    "scope": "株式会社ビビッドガーデンが公表した脆弱性の悪用による事案。漏洩した可能性がある情報は住所、銀行口座情報、生年月日、クレジットカード情報、メールアドレス、氏名、ログイン認証情報、電話番号。発覚は2026年11月27日。詳細は出典の公式発表を参照。",
+    "cause": "vulnerability",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "株式会社ビビッドガーデン 公式発表",
+        "url": "https://vivid-garden.co.jp/news/20261130-security-incident"
+      },
+      {
+        "title": "ビビッドガーデンの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261130-5b751f/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261130-5c86d0",
+    "company": "白石町",
+    "service": "白石町",
+    "sector": "公共",
+    "match": {
+      "domains": [
+        "town.shiroishi.lg.jp"
+      ],
+      "names": [
+        "白石町"
+      ]
+    },
+    "disclosed": "2026-11-30",
+    "records": "公表なし",
+    "records_num": null,
+    "categories": [
+      "dob",
+      "email",
+      "name",
+      "phone"
+    ],
+    "status": "investigating",
+    "scope": "白石町が公表した委託先・サプライヤの侵害による事案。漏洩した可能性がある情報は生年月日、メールアドレス、氏名、電話番号。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "白石町 公式発表",
+        "url": "https://www.town.shiroishi.lg.jp/jyuumin/seikatsu/jyouhou/_9023.html"
+      },
+      {
+        "title": "白石町の事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261130-5c86d0/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261130-e1c95a",
+    "company": "株式会社フジドリームエアラインズ",
+    "service": "株式会社フジドリームエアラインズ",
+    "sector": "交通",
+    "match": {
+      "domains": [
+        "fujidream.co.jp"
+      ],
+      "names": [
+        "株式会社フジドリームエアラインズ",
+        "フジドリームエアラインズ"
+      ]
+    },
+    "disclosed": "2026-11-30",
+    "records": "公表なし",
+    "records_num": null,
+    "categories": [
+      "email"
+    ],
+    "status": "investigating",
+    "scope": "株式会社フジドリームエアラインズが公表した委託先・サプライヤの侵害による事案。漏洩した可能性がある情報はメールアドレス。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "株式会社フジドリームエアラインズ 公式発表",
+        "url": "https://www.fujidream.co.jp/special_notice/20261130/"
+      },
+      {
+        "title": "フジドリームエアラインズの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261130-e1c95a/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261129-8dbee6",
+    "company": "株式会社NHK文化センター",
+    "service": "株式会社NHK文化センター",
+    "sector": "団体",
+    "match": {
+      "domains": [
+        "nhk-cul.co.jp"
+      ],
+      "names": [
+        "株式会社NHK文化センター",
+        "NHK文化センター"
+      ]
+    },
+    "disclosed": "2026-11-29",
+    "records": "最大1,210,000件（可能性）",
+    "records_num": 1210000,
+    "categories": [
+      "address",
+      "dob",
+      "email",
+      "name",
+      "phone"
+    ],
+    "status": "possible",
+    "scope": "株式会社NHK文化センターが公表した不正アクセスによる事案。漏洩した可能性がある情報は住所、生年月日、メールアドレス、氏名、電話番号。公表件数は最大1,210,000件（可能性）。発覚は2026年11月28日。詳細は出典の公式発表を参照。",
+    "cause": "unauthorized_access",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "株式会社NHK文化センター 公式発表",
+        "url": "https://www.nhk-cul.co.jp/"
+      },
+      {
+        "title": "NHK文化センターの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261129-8dbee6/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261129-8f5606",
+    "company": "株式会社アールビーズ",
+    "service": "株式会社アールビーズ",
+    "sector": "未分類",
+    "match": {
+      "domains": [
+        "runnet.jp"
+      ],
+      "names": [
+        "株式会社アールビーズ",
+        "アールビーズ"
+      ]
+    },
+    "disclosed": "2026-11-29",
+    "records": "最大14,097件（可能性）",
+    "records_num": 14097,
+    "categories": [
+      "dob",
+      "email",
+      "name",
+      "phone"
+    ],
+    "status": "possible",
+    "scope": "株式会社アールビーズが公表した不正アクセスによる事案。漏洩した可能性がある情報は生年月日、メールアドレス、氏名、電話番号。公表件数は最大14,097件（可能性）。詳細は出典の公式発表を参照。",
+    "cause": "unauthorized_access",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "株式会社アールビーズ 公式発表",
+        "url": "https://runnet.jp/project/notice/pdf/1129_21_rev1.pdf"
+      },
+      {
+        "title": "アールビーズの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261129-8f5606/"
       }
     ],
     "official": true
@@ -1109,6 +1349,43 @@
     "official": true
   },
   {
+    "id": "auto-20261126-a76498",
+    "company": "国立大学法人三重大学",
+    "service": "国立大学法人三重大学",
+    "sector": "教育",
+    "match": {
+      "domains": [
+        "mie-u.ac.jp"
+      ],
+      "names": [
+        "国立大学法人三重大学",
+        "三重大学"
+      ]
+    },
+    "disclosed": "2026-11-26",
+    "records": "14,074件",
+    "records_num": 14074,
+    "categories": [
+      "email"
+    ],
+    "status": "confirmed",
+    "scope": "国立大学法人三重大学が公表した委託先・サプライヤの侵害による事案。漏洩した情報はメールアドレス。公表件数は14,074件。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "国立大学法人三重大学 公式発表",
+        "url": "https://www.mie-u.ac.jp/news/topics/2026/11/anpic.html"
+      },
+      {
+        "title": "三重大学の事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261126-a76498/"
+      }
+    ],
+    "official": true
+  },
+  {
     "id": "auto-20261126-bcf0ff",
     "company": "株式会社シンカ",
     "service": "株式会社シンカ",
@@ -1323,6 +1600,43 @@
       {
         "title": "Philocoffeaの事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20261125-0a8aac/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261125-2237ad",
+    "company": "株式会社サイダス",
+    "service": "株式会社サイダス",
+    "sector": "未分類",
+    "match": {
+      "domains": [
+        "whi-holdings.co.jp"
+      ],
+      "names": [
+        "株式会社サイダス",
+        "サイダス"
+      ]
+    },
+    "disclosed": "2026-11-25",
+    "records": "公表なし",
+    "records_num": null,
+    "categories": [
+      "login_credential"
+    ],
+    "status": "investigating",
+    "scope": "株式会社サイダスが公表した認証情報の悪用・不正ログインによる事案。漏洩した可能性がある情報はログイン認証情報。詳細は出典の公式発表を参照。",
+    "cause": "credential",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "株式会社サイダス 公式発表",
+        "url": "https://www.whi-holdings.co.jp/ja/news/news-20261125.html"
+      },
+      {
+        "title": "サイダスの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261125-2237ad/"
       }
     ],
     "official": true
@@ -2163,6 +2477,43 @@
     "official": true
   },
   {
+    "id": "auto-20261124-bd61be",
+    "company": "株式会社グロービス",
+    "service": "株式会社グロービス",
+    "sector": "未分類",
+    "match": {
+      "domains": [
+        "globis.co.jp"
+      ],
+      "names": [
+        "株式会社グロービス",
+        "グロービス"
+      ]
+    },
+    "disclosed": "2026-11-24",
+    "records": "公表なし",
+    "records_num": null,
+    "categories": [
+      "email"
+    ],
+    "status": "investigating",
+    "scope": "株式会社グロービスが公表した委託先・サプライヤの侵害による事案。漏洩した可能性がある情報はメールアドレス。発覚は2026年11月13日。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "株式会社グロービス 公式発表",
+        "url": "https://globis.co.jp/news/other/13870-2026-11-24/"
+      },
+      {
+        "title": "グロービスの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261124-bd61be/"
+      }
+    ],
+    "official": true
+  },
+  {
     "id": "auto-20261124-d42d7a",
     "company": "四国銀行",
     "service": "四国銀行",
@@ -2328,15 +2679,15 @@
       ]
     },
     "disclosed": "2026-11-22",
-    "records": "公表なし",
-    "records_num": null,
+    "records": "最大96,663件（可能性）",
+    "records_num": 96663,
     "categories": [
       "name",
       "login_credential"
     ],
-    "status": "investigating",
-    "scope": "株式会社インフォネットが公表した不正アクセスによる事案。漏洩した可能性がある情報は氏名、ログイン認証情報。詳細は出典の公式発表を参照。",
-    "cause": "unauthorized_access",
+    "status": "possible",
+    "scope": "株式会社インフォネットが公表したマルウェア感染による事案。漏洩した可能性がある情報は氏名、ログイン認証情報。公表件数は最大96,663件（可能性）。詳細は出典の公式発表を参照。",
+    "cause": "malware",
     "ai_link": "unconfirmed",
     "auto": true,
     "sources": [
@@ -3218,13 +3569,15 @@
       ]
     },
     "disclosed": "2026-11-20",
-    "records": "82,441件",
-    "records_num": 82441,
+    "records": "84,878件",
+    "records_num": 84878,
     "categories": [
-      "email"
+      "email",
+      "name",
+      "phone"
     ],
     "status": "confirmed",
-    "scope": "株式会社マネーフォワードが公表した委託先・サプライヤの侵害による事案。漏洩した情報はメールアドレス。公表件数は82,441件。発覚は2026年11月13日。詳細は出典の公式発表を参照。",
+    "scope": "株式会社マネーフォワードが公表した委託先・サプライヤの侵害による事案。漏洩した情報はメールアドレス、氏名、電話番号。公表件数は84,878件。発覚は2026年11月13日。詳細は出典の公式発表を参照。",
     "cause": "vendor",
     "ai_link": "unconfirmed",
     "auto": true,
@@ -4353,13 +4706,13 @@
       ]
     },
     "disclosed": "2026-11-18",
-    "records": "公表なし",
-    "records_num": null,
+    "records": "最大120,000件（可能性）",
+    "records_num": 120000,
     "categories": [
       "dob"
     ],
-    "status": "investigating",
-    "scope": "株式会社ワコールが公表した委託先・サプライヤの侵害による事案。漏洩した可能性がある情報は生年月日。発覚は2026年11月13日。詳細は出典の公式発表を参照。",
+    "status": "possible",
+    "scope": "株式会社ワコールが公表した委託先・サプライヤの侵害による事案。漏洩した可能性がある情報は生年月日。公表件数は最大120,000件（可能性）。発覚は2026年11月13日。詳細は出典の公式発表を参照。",
     "cause": "vendor",
     "ai_link": "unconfirmed",
     "auto": true,
@@ -5217,8 +5570,8 @@
       ]
     },
     "disclosed": "2026-11-17",
-    "records": "公表なし",
-    "records_num": null,
+    "records": "12,806件",
+    "records_num": 12806,
     "categories": [
       "address",
       "dob",
@@ -5226,8 +5579,8 @@
       "name",
       "phone"
     ],
-    "status": "investigating",
-    "scope": "株式会社三陽商会が公表した委託先・サプライヤの侵害による事案。漏洩した可能性がある情報は住所、生年月日、メールアドレス、氏名、電話番号。発覚は2026年11月16日。詳細は出典の公式発表を参照。",
+    "status": "confirmed",
+    "scope": "株式会社三陽商会が公表した委託先・サプライヤの侵害による事案。漏洩した情報は住所、生年月日、メールアドレス、氏名、電話番号。公表件数は12,806件。発覚は2026年11月16日。詳細は出典の公式発表を参照。",
     "cause": "vendor",
     "ai_link": "unconfirmed",
     "auto": true,
@@ -5257,13 +5610,15 @@
       ]
     },
     "disclosed": "2026-11-17",
-    "records": "公表なし",
-    "records_num": null,
+    "records": "最大19,494件（可能性）",
+    "records_num": 19494,
     "categories": [
+      "email",
+      "name",
       "login_credential"
     ],
-    "status": "investigating",
-    "scope": "日本大学が公表した脆弱性の悪用による事案。漏洩した可能性がある情報はログイン認証情報。発覚は2026年11月5日。詳細は出典の公式発表を参照。",
+    "status": "possible",
+    "scope": "日本大学が公表した脆弱性の悪用による事案。漏洩した可能性がある情報はメールアドレス、氏名、ログイン認証情報。公表件数は最大19,494件（可能性）。発覚は2026年11月5日。詳細は出典の公式発表を参照。",
     "cause": "vulnerability",
     "ai_link": "unconfirmed",
     "auto": true,
@@ -5754,15 +6109,15 @@
       ]
     },
     "disclosed": "2026-11-17",
-    "records": "最大5,980,000件（可能性）",
-    "records_num": 5980000,
+    "records": "最大5,982,813件（可能性）",
+    "records_num": 5982813,
     "categories": [
       "address",
       "dob",
       "name"
     ],
     "status": "possible",
-    "scope": "Francfrancが公表した委託先・サプライヤの侵害による事案。漏洩した可能性がある情報は住所、生年月日、氏名。公表件数は最大5,980,000件（可能性）。発覚は2026年11月15日。詳細は出典の公式発表を参照。",
+    "scope": "Francfrancが公表した委託先・サプライヤの侵害による事案。漏洩した可能性がある情報は住所、生年月日、氏名。公表件数は最大5,982,813件（可能性）。発覚は2026年11月15日。詳細は出典の公式発表を参照。",
     "cause": "vendor",
     "ai_link": "unconfirmed",
     "auto": true,
@@ -9640,7 +9995,9 @@
     "service": "株式会社キッズレーション",
     "sector": "未分類",
     "match": {
-      "domains": [],
+      "domains": [
+        "kidslation.jp"
+      ],
       "names": [
         "株式会社キッズレーション",
         "キッズレーション"
@@ -9662,11 +10019,15 @@
     "auto": true,
     "sources": [
       {
+        "title": "株式会社キッズレーション 公式発表",
+        "url": "https://kidslation.jp/blogs/news/20261112"
+      },
+      {
         "title": "キッズレーションの事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20261112-92b4bf/"
       }
     ],
-    "official": false
+    "official": true
   },
   {
     "id": "auto-20261112-a6938d",
@@ -9674,7 +10035,9 @@
     "service": "株式会社TimeTree",
     "sector": "未分類",
     "match": {
-      "domains": [],
+      "domains": [
+        "timetreeapp.com"
+      ],
       "names": [
         "株式会社TimeTree",
         "TimeTree"
@@ -9693,11 +10056,15 @@
     "auto": true,
     "sources": [
       {
+        "title": "株式会社TimeTree 公式発表",
+        "url": "https://timetreeapp.com/intl/ja/newsroom/2026-11-12/announce"
+      },
+      {
         "title": "TimeTreeの事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20261112-a6938d/"
       }
     ],
-    "official": false
+    "official": true
   },
   {
     "id": "auto-20261112-a83f2e",
@@ -9705,7 +10072,9 @@
     "service": "バルス株式会社",
     "sector": "未分類",
     "match": {
-      "domains": [],
+      "domains": [
+        "zendesk.com"
+      ],
       "names": [
         "バルス株式会社",
         "バルス"
@@ -9727,11 +10096,15 @@
     "auto": true,
     "sources": [
       {
+        "title": "バルス株式会社 公式発表",
+        "url": "https://spwn.zendesk.com/hc/ja/articles/64237644479513--%E9%87%8D%E8%A6%81-%E5%A7%94%E8%A8%97%E5%85%88%E3%81%B8%E3%81%AE%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%81%AB%E3%82%88%E3%82%8B%E3%81%8A%E5%B1%8A%E3%81%91%E5%85%88%E6%83%85%E5%A0%B1%E6%B5%81%E5%87%BA%E3%81%AE%E5%8F%AF%E8%83%BD%E6%80%A7%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E3%81%8A%E8%A9%AB%E3%81%B3%E3%81%A8%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B-%E7%AC%AC%E4%B8%80%E5%A0%B1"
+      },
+      {
         "title": "バルスの事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20261112-a83f2e/"
       }
     ],
-    "official": false
+    "official": true
   },
   {
     "id": "auto-20261112-ac4d73",
