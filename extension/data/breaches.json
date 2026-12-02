@@ -1693,6 +1693,47 @@
     "official": true
   },
   {
+    "id": "auto-20261126-3efeb6",
+    "company": "ヒューマンリソシア株式会社",
+    "service": "ヒューマンリソシア株式会社",
+    "sector": "未分類",
+    "match": {
+      "domains": [
+        "resocia.jp"
+      ],
+      "names": [
+        "ヒューマンリソシア株式会社",
+        "ヒューマンリソシア"
+      ]
+    },
+    "disclosed": "2026-11-26",
+    "records": "45件",
+    "records_num": 45,
+    "categories": [
+      "address",
+      "dob",
+      "email",
+      "name",
+      "phone"
+    ],
+    "status": "confirmed",
+    "scope": "ヒューマンリソシア株式会社が公表した委託先・サプライヤの侵害による事案。漏洩した情報は住所、生年月日、メールアドレス、氏名、電話番号。公表件数は45件。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "ヒューマンリソシア株式会社 公式発表",
+        "url": "https://corporate.resocia.jp/info/news/20261126_info"
+      },
+      {
+        "title": "ヒューマンリソシアの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261126-3efeb6/"
+      }
+    ],
+    "official": true
+  },
+  {
     "id": "auto-20261126-40bf66",
     "company": "株式会社ニューバランスジャパン",
     "service": "株式会社ニューバランスジャパン",
@@ -2338,13 +2379,13 @@
       ]
     },
     "disclosed": "2026-11-25",
-    "records": "184件",
-    "records_num": 184,
+    "records": "185件",
+    "records_num": 185,
     "categories": [
       "email"
     ],
     "status": "confirmed",
-    "scope": "横浜信用金庫が公表した委託先・サプライヤの侵害による事案。漏洩した情報はメールアドレス。公表件数は184件。発覚は2026年11月16日。詳細は出典の公式発表を参照。",
+    "scope": "横浜信用金庫が公表した委託先・サプライヤの侵害による事案。漏洩した情報はメールアドレス。公表件数は185件。発覚は2026年11月16日。詳細は出典の公式発表を参照。",
     "cause": "vendor",
     "ai_link": "unconfirmed",
     "auto": true,
@@ -11534,7 +11575,9 @@
     "service": "株式会社ギフトパッド",
     "sector": "未分類",
     "match": {
-      "domains": [],
+      "domains": [
+        "giftpad.co.jp"
+      ],
       "names": [
         "株式会社ギフトパッド",
         "ギフトパッド"
@@ -11553,11 +11596,15 @@
     "auto": true,
     "sources": [
       {
+        "title": "株式会社ギフトパッド 公式発表",
+        "url": "https://giftpad.co.jp/news/zl69bez5y1n9/"
+      },
+      {
         "title": "ギフトパッドの事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20261111-99047c/"
       }
     ],
-    "official": false
+    "official": true
   },
   {
     "id": "auto-20261111-a223ec",
@@ -11565,7 +11612,9 @@
     "service": "高知市",
     "sector": "公共",
     "match": {
-      "domains": [],
+      "domains": [
+        "city.kochi.kochi.jp"
+      ],
       "names": [
         "高知市"
       ]
@@ -11586,11 +11635,15 @@
     "auto": true,
     "sources": [
       {
+        "title": "高知市 公式発表",
+        "url": "https://www.city.kochi.kochi.jp/site/syokuin-saiyo/2026rokugafusei.html"
+      },
+      {
         "title": "高知市の事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20261111-a223ec/"
       }
     ],
-    "official": false
+    "official": true
   },
   {
     "id": "auto-20261111-a3d0dd",
@@ -11677,7 +11730,9 @@
     "service": "株式会社ラキール",
     "sector": "未分類",
     "match": {
-      "domains": [],
+      "domains": [
+        "lakeel.com"
+      ],
       "names": [
         "株式会社ラキール",
         "ラキール"
@@ -11697,11 +11752,15 @@
     "auto": true,
     "sources": [
       {
+        "title": "株式会社ラキール 公式発表",
+        "url": "https://www.lakeel.com/ja/news-event/news/detail_20261111.html"
+      },
+      {
         "title": "ラキールの事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20261111-d11ce6/"
       }
     ],
-    "official": false
+    "official": true
   },
   {
     "id": "auto-20261111-dd8aaf",
@@ -11739,7 +11798,9 @@
     "service": "株式会社リナビス",
     "sector": "未分類",
     "match": {
-      "domains": [],
+      "domains": [
+        "rinavis.com"
+      ],
       "names": [
         "株式会社リナビス",
         "リナビス"
@@ -11758,11 +11819,15 @@
     "auto": true,
     "sources": [
       {
+        "title": "株式会社リナビス 公式発表",
+        "url": "https://rinavis.com/f/notice_20261111"
+      },
+      {
         "title": "リナビスの事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20261111-f877cf/"
       }
     ],
-    "official": false
+    "official": true
   },
   {
     "id": "auto-20261111-fed956",
