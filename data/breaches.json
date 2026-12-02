@@ -1,5 +1,428 @@
 [
   {
+    "id": "auto-20261202-0a1c4f",
+    "company": "株式会社京都銀行",
+    "service": "株式会社京都銀行",
+    "sector": "金融・保険",
+    "match": {
+      "domains": [
+        "kyotobank.co.jp"
+      ],
+      "names": [
+        "株式会社京都銀行",
+        "京都銀行"
+      ]
+    },
+    "disclosed": "2026-12-02",
+    "records": "10,638件",
+    "records_num": 10638,
+    "categories": [
+      "address",
+      "name",
+      "phone"
+    ],
+    "status": "confirmed",
+    "scope": "株式会社京都銀行が公表した委託先・サプライヤの侵害による事案。漏洩した情報は住所、氏名、電話番号。公表件数は10,638件。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "株式会社京都銀行 公式発表",
+        "url": "https://www.kyotobank.co.jp/news/2026/1202_01.pdf"
+      },
+      {
+        "title": "京都銀行の事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261202-0a1c4f/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261202-1e5bad",
+    "company": "富国生命保険相互会社",
+    "service": "富国生命保険相互会社",
+    "sector": "金融・保険",
+    "match": {
+      "domains": [
+        "fukoku-life.co.jp"
+      ],
+      "names": [
+        "富国生命保険相互会社"
+      ]
+    },
+    "disclosed": "2026-12-02",
+    "records": "最大520,000件（可能性）",
+    "records_num": 520000,
+    "categories": [
+      "address",
+      "bank",
+      "dob",
+      "name",
+      "phone"
+    ],
+    "status": "possible",
+    "scope": "富国生命保険相互会社が公表した不正アクセスによる事案。漏洩した可能性がある情報は住所、銀行口座情報、生年月日、氏名、電話番号。公表件数は最大520,000件（可能性）。発覚は2026年12月1日。詳細は出典の公式発表を参照。",
+    "cause": "unauthorized_access",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "富国生命保険相互会社 公式発表",
+        "url": "https://www.fukoku-life.co.jp/about/news/upload/20261202.pdf"
+      },
+      {
+        "title": "富国生命保険相互会社の事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261202-1e5bad/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261202-2b8f7e",
+    "company": "株式会社ロジック",
+    "service": "株式会社ロジック",
+    "sector": "未分類",
+    "match": {
+      "domains": [
+        "logic-is.co.jp"
+      ],
+      "names": [
+        "株式会社ロジック",
+        "ロジック"
+      ]
+    },
+    "disclosed": "2026-12-02",
+    "records": "公表なし",
+    "records_num": null,
+    "categories": [
+      "address",
+      "dob",
+      "name",
+      "phone"
+    ],
+    "status": "investigating",
+    "scope": "株式会社ロジックが公表した脆弱性の悪用による事案。漏洩した可能性がある情報は住所、生年月日、氏名、電話番号。発覚は2026年11月30日。詳細は出典の公式発表を参照。",
+    "cause": "vulnerability",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "株式会社ロジック 公式発表",
+        "url": "https://logic-is.co.jp/news/detail/441/"
+      },
+      {
+        "title": "ロジックの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261202-2b8f7e/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261202-5c0f88",
+    "company": "山口県",
+    "service": "山口県",
+    "sector": "公共",
+    "match": {
+      "domains": [
+        "pref.yamaguchi.lg.jp"
+      ],
+      "names": [
+        "山口県"
+      ]
+    },
+    "disclosed": "2026-12-02",
+    "records": "最大30件（可能性）",
+    "records_num": 30,
+    "categories": [
+      "address",
+      "dob",
+      "email",
+      "name",
+      "phone"
+    ],
+    "status": "possible",
+    "scope": "山口県が公表した委託先・サプライヤの侵害による事案。漏洩した可能性がある情報は住所、生年月日、メールアドレス、氏名、電話番号。公表件数は最大30件（可能性）。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "山口県 公式発表",
+        "url": "https://www.pref.yamaguchi.lg.jp/press/372270.html"
+      },
+      {
+        "title": "山口県の事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261202-5c0f88/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261202-5c9b12",
+    "company": "日本ニュース時事能力検定協会",
+    "service": "日本ニュース時事能力検定協会",
+    "sector": "団体",
+    "match": {
+      "domains": [
+        "newskentei.jp"
+      ],
+      "names": [
+        "日本ニュース時事能力検定協会"
+      ]
+    },
+    "disclosed": "2026-12-02",
+    "records": "532,300件",
+    "records_num": 532300,
+    "categories": [
+      "address",
+      "dob",
+      "email",
+      "name",
+      "phone"
+    ],
+    "status": "confirmed",
+    "scope": "日本ニュース時事能力検定協会が公表した委託先・サプライヤの侵害による事案。漏洩した情報は住所、生年月日、メールアドレス、氏名、電話番号。公表件数は532,300件。発覚は2026年11月29日。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "日本ニュース時事能力検定協会 公式発表",
+        "url": "https://www.newskentei.jp/pdf/20261202_owabi.pdf"
+      },
+      {
+        "title": "日本ニュース時事能力検定協会の事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261202-5c9b12/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261202-6a765c",
+    "company": "株式会社ビューカード",
+    "service": "株式会社ビューカード",
+    "sector": "金融・保険",
+    "match": {
+      "domains": [],
+      "names": [
+        "株式会社ビューカード",
+        "ビューカード"
+      ]
+    },
+    "disclosed": "2026-12-02",
+    "records": "4,838件",
+    "records_num": 4838,
+    "categories": [
+      "address",
+      "dob",
+      "name",
+      "phone"
+    ],
+    "status": "confirmed",
+    "scope": "株式会社ビューカードが公表した不正アクセスによる事案。漏洩した情報は住所、生年月日、氏名、電話番号。公表件数は4,838件。発覚は2026年12月1日。詳細は出典の公式発表を参照。",
+    "cause": "unauthorized_access",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "ビューカードの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261202-6a765c/"
+      }
+    ],
+    "official": false
+  },
+  {
+    "id": "auto-20261202-8aa5e3",
+    "company": "株式会社安楽亭",
+    "service": "株式会社安楽亭",
+    "sector": "未分類",
+    "match": {
+      "domains": [],
+      "names": [
+        "株式会社安楽亭",
+        "安楽亭"
+      ]
+    },
+    "disclosed": "2026-12-02",
+    "records": "560,000件",
+    "records_num": 560000,
+    "categories": [
+      "address",
+      "dob",
+      "email",
+      "name",
+      "phone"
+    ],
+    "status": "confirmed",
+    "scope": "株式会社安楽亭が公表した不正アクセスによる事案。漏洩した情報は住所、生年月日、メールアドレス、氏名、電話番号。公表件数は560,000件。発覚は2026年11月28日。詳細は出典の公式発表を参照。",
+    "cause": "unauthorized_access",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "安楽亭の事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261202-8aa5e3/"
+      }
+    ],
+    "official": false
+  },
+  {
+    "id": "auto-20261202-a34b3a",
+    "company": "滋賀県",
+    "service": "滋賀県",
+    "sector": "公共",
+    "match": {
+      "domains": [
+        "pref.shiga.lg.jp"
+      ],
+      "names": [
+        "滋賀県"
+      ]
+    },
+    "disclosed": "2026-12-02",
+    "records": "1,433件",
+    "records_num": 1433,
+    "categories": [
+      "address",
+      "dob",
+      "email",
+      "name",
+      "phone"
+    ],
+    "status": "confirmed",
+    "scope": "滋賀県が公表した委託先・サプライヤの侵害による事案。漏洩した情報は住所、生年月日、メールアドレス、氏名、電話番号。公表件数は1,433件。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "滋賀県 公式発表",
+        "url": "https://www.pref.shiga.lg.jp/se00/press-release/35410.html"
+      },
+      {
+        "title": "滋賀県の事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261202-a34b3a/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261202-b1db45",
+    "company": "株式会社オペレーションシェアードサービス",
+    "service": "株式会社オペレーションシェアードサービス",
+    "sector": "サービス",
+    "match": {
+      "domains": [
+        "toysrus.co.jp"
+      ],
+      "names": [
+        "株式会社オペレーションシェアードサービス",
+        "オペレーションシェアードサービス"
+      ]
+    },
+    "disclosed": "2026-12-02",
+    "records": "公表なし",
+    "records_num": null,
+    "categories": [
+      "address",
+      "dob",
+      "email",
+      "name",
+      "phone"
+    ],
+    "status": "investigating",
+    "scope": "株式会社オペレーションシェアードサービスが公表した認証情報の悪用・不正ログインによる事案。漏洩した可能性がある情報は住所、生年月日、メールアドレス、氏名、電話番号。発覚は2026年11月27日。詳細は出典の公式発表を参照。",
+    "cause": "credential",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "株式会社オペレーションシェアードサービス 公式発表",
+        "url": "https://www.toysrus.co.jp/on/demandware.static/-/Sites-ToysRUs_JP-Library/default/01-tru-jp/corporate/pressroom/pdf/news_261202_01.pdf"
+      },
+      {
+        "title": "オペレーションシェアードサービスの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261202-b1db45/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261202-c86a39",
+    "company": "熊本県",
+    "service": "熊本県",
+    "sector": "公共",
+    "match": {
+      "domains": [
+        "pref.kumamoto.jp"
+      ],
+      "names": [
+        "熊本県"
+      ]
+    },
+    "disclosed": "2026-12-02",
+    "records": "公表なし",
+    "records_num": null,
+    "categories": [
+      "address",
+      "dob",
+      "email",
+      "name",
+      "phone"
+    ],
+    "status": "investigating",
+    "scope": "熊本県が公表した委託先・サプライヤの侵害による事案。漏洩した可能性がある情報は住所、生年月日、メールアドレス、氏名、電話番号。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "熊本県 公式発表",
+        "url": "https://www.pref.kumamoto.jp/soshiki/16/285751.html"
+      },
+      {
+        "title": "熊本県の事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261202-c86a39/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261202-d2b946",
+    "company": "株式会社AOKI",
+    "service": "株式会社AOKI",
+    "sector": "未分類",
+    "match": {
+      "domains": [],
+      "names": [
+        "株式会社AOKI",
+        "AOKI"
+      ]
+    },
+    "disclosed": "2026-12-02",
+    "records": "公表なし",
+    "records_num": null,
+    "categories": [
+      "address",
+      "email",
+      "name",
+      "phone"
+    ],
+    "status": "investigating",
+    "scope": "株式会社AOKIが公表した委託先・サプライヤの侵害による事案。漏洩した可能性がある情報は住所、メールアドレス、氏名、電話番号。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "AOKIの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261202-d2b946/"
+      }
+    ],
+    "official": false
+  },
+  {
     "id": "auto-20261201-02ea22",
     "company": "株式会社メディカルノート",
     "service": "株式会社メディカルノート",
@@ -264,6 +687,85 @@
       {
         "title": "深谷市の事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20261201-b48b80/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261201-ee322f",
+    "company": "有限会社パーフェクトピッチ",
+    "service": "有限会社パーフェクトピッチ",
+    "sector": "未分類",
+    "match": {
+      "domains": [
+        "freestyleonline.net"
+      ],
+      "names": [
+        "有限会社パーフェクトピッチ",
+        "パーフェクトピッチ"
+      ]
+    },
+    "disclosed": "2026-12-01",
+    "records": "2,530件",
+    "records_num": 2530,
+    "categories": [
+      "address",
+      "dob",
+      "email",
+      "name",
+      "login_credential",
+      "phone"
+    ],
+    "status": "confirmed",
+    "scope": "有限会社パーフェクトピッチが公表したマルウェア感染による事案。漏洩した情報は住所、生年月日、メールアドレス、氏名、ログイン認証情報、電話番号。公表件数は2,530件。発覚は2026年11月30日。詳細は出典の公式発表を参照。",
+    "cause": "malware",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "有限会社パーフェクトピッチ 公式発表",
+        "url": "https://freestyleonline.net/blog_article.php?ITEM_ID=348"
+      },
+      {
+        "title": "パーフェクトピッチの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261201-ee322f/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261201-f6039a",
+    "company": "ミクスネットワーク株式会社",
+    "service": "ミクスネットワーク株式会社",
+    "sector": "未分類",
+    "match": {
+      "domains": [
+        "catvmics.ne.jp"
+      ],
+      "names": [
+        "ミクスネットワーク株式会社",
+        "ミクスネットワーク"
+      ]
+    },
+    "disclosed": "2026-12-01",
+    "records": "公表なし",
+    "records_num": null,
+    "categories": [
+      "login_credential"
+    ],
+    "status": "investigating",
+    "scope": "ミクスネットワーク株式会社が公表したマルウェア感染による事案。漏洩した可能性がある情報はログイン認証情報。詳細は出典の公式発表を参照。",
+    "cause": "malware",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "ミクスネットワーク株式会社 公式発表",
+        "url": "https://www.catvmics.ne.jp/info/incident_hosting/"
+      },
+      {
+        "title": "ミクスネットワークの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261201-f6039a/"
       }
     ],
     "official": true
@@ -1666,8 +2168,8 @@
       ]
     },
     "disclosed": "2026-11-27",
-    "records": "21,217件",
-    "records_num": 21217,
+    "records": "最大55,000件（可能性）",
+    "records_num": 55000,
     "categories": [
       "address",
       "dob",
@@ -1675,8 +2177,8 @@
       "name",
       "phone"
     ],
-    "status": "confirmed",
-    "scope": "ミズノ株式会社が公表した認証情報の悪用・不正ログインによる事案。漏洩した情報は住所、生年月日、メールアドレス、氏名、電話番号。公表件数は21,217件。発覚は2026年11月25日。詳細は出典の公式発表を参照。",
+    "status": "possible",
+    "scope": "ミズノ株式会社が公表した認証情報の悪用・不正ログインによる事案。漏洩した可能性がある情報は住所、生年月日、メールアドレス、氏名、電話番号。公表件数は最大55,000件（可能性）。発覚は2026年11月25日。詳細は出典の公式発表を参照。",
     "cause": "credential",
     "ai_link": "unconfirmed",
     "auto": true,
@@ -1767,6 +2269,46 @@
       {
         "title": "ニューバランスジャパンの事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20261126-40bf66/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261126-57b5ad",
+    "company": "株式会社FPパートナー",
+    "service": "株式会社FPパートナー",
+    "sector": "未分類",
+    "match": {
+      "domains": [
+        "fpp.jp"
+      ],
+      "names": [
+        "株式会社FPパートナー",
+        "FPパートナー"
+      ]
+    },
+    "disclosed": "2026-11-26",
+    "records": "最大46,273件（可能性）",
+    "records_num": 46273,
+    "categories": [
+      "address",
+      "dob",
+      "name",
+      "phone"
+    ],
+    "status": "possible",
+    "scope": "株式会社FPパートナーが公表した設定不備による事案。漏洩した可能性がある情報は住所、生年月日、氏名、電話番号。公表件数は最大46,273件（可能性）。詳細は出典の公式発表を参照。",
+    "cause": "misconfiguration",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "株式会社FPパートナー 公式発表",
+        "url": "https://www.fpp.jp/fileManager/private/news_2026/20261126_release_information.pdf"
+      },
+      {
+        "title": "FPパートナーの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261126-57b5ad/"
       }
     ],
     "official": true
