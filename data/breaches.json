@@ -2051,8 +2051,8 @@
       ]
     },
     "disclosed": "2026-11-27",
-    "records": "最大8,633件（可能性）",
-    "records_num": 8633,
+    "records": "最大8,351件（可能性）",
+    "records_num": 8351,
     "categories": [
       "address",
       "dob",
@@ -2060,7 +2060,7 @@
       "phone"
     ],
     "status": "possible",
-    "scope": "大学生協事業連合が公表した設定不備による事案。漏洩した可能性がある情報は住所、生年月日、氏名、電話番号。公表件数は最大8,633件（可能性）。発覚は2026年11月25日。詳細は出典の公式発表を参照。",
+    "scope": "大学生協事業連合が公表した設定不備による事案。漏洩した可能性がある情報は住所、生年月日、氏名、電話番号。公表件数は最大8,351件（可能性）。発覚は2026年11月25日。詳細は出典の公式発表を参照。",
     "cause": "misconfiguration",
     "ai_link": "unconfirmed",
     "auto": true,
@@ -12448,7 +12448,9 @@
     "service": "バルテス・ホールディングス株式会社",
     "sector": "未分類",
     "match": {
-      "domains": [],
+      "domains": [
+        "qbook.jp"
+      ],
       "names": [
         "バルテス・ホールディングス株式会社",
         "バルテス・ホールディングス"
@@ -12467,11 +12469,15 @@
     "auto": true,
     "sources": [
       {
+        "title": "バルテス・ホールディングス株式会社 公式発表",
+        "url": "https://www.qbook.jp/news/2594.html"
+      },
+      {
         "title": "バルテス・ホールディングスの事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20261110-54984a/"
       }
     ],
-    "official": false
+    "official": true
   },
   {
     "id": "auto-20261110-7657ae",
@@ -12479,7 +12485,9 @@
     "service": "神戸市",
     "sector": "公共",
     "match": {
-      "domains": [],
+      "domains": [
+        "city.kobe.lg.jp"
+      ],
       "names": [
         "神戸市"
       ]
@@ -12497,11 +12505,15 @@
     "auto": true,
     "sources": [
       {
+        "title": "神戸市 公式発表",
+        "url": "https://www.city.kobe.lg.jp/a95287/031239648142.html"
+      },
+      {
         "title": "神戸市の事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20261110-7657ae/"
       }
     ],
-    "official": false
+    "official": true
   },
   {
     "id": "auto-20261110-9d23f9",

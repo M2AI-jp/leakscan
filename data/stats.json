@@ -2,7 +2,7 @@
   "version": "2026.12.03",
   "incidents": 1016,
   "companies": 953,
-  "records_total": 891317247,
+  "records_total": 891316965,
   "records_note": "重複を含む延べ件数。公表値の単純合計で、実人数ではない。",
   "by_status": {
     "confirmed": 333,
@@ -63,10 +63,10 @@
     "supply_chain": 1
   },
   "high_severity": 164,
-  "official_sources": 763,
+  "official_sources": 765,
   "auto_added": 879,
   "matchable": 1016,
-  "domains": 922,
+  "domains": 924,
   "earliest": "2026-01-07",
   "latest": "2026-12-02"
 }
