@@ -1,5 +1,219 @@
 [
   {
+    "id": "auto-20261203-04b98e",
+    "company": "株式会社アクル",
+    "service": "株式会社アクル",
+    "sector": "未分類",
+    "match": {
+      "domains": [
+        "akuru-inc.com"
+      ],
+      "names": [
+        "株式会社アクル",
+        "アクル"
+      ]
+    },
+    "disclosed": "2026-12-03",
+    "records": "公表なし",
+    "records_num": null,
+    "categories": [
+      "email",
+      "name"
+    ],
+    "status": "investigating",
+    "scope": "株式会社アクルが公表した不正アクセスによる事案。漏洩した可能性がある情報はメールアドレス、氏名。発覚は2026年11月19日。詳細は出典の公式発表を参照。",
+    "cause": "unauthorized_access",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "株式会社アクル 公式発表",
+        "url": "https://akuru-inc.com/news/2026-12-3/"
+      },
+      {
+        "title": "アクルの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261203-04b98e/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261203-210516",
+    "company": "北國総合リース株式会社",
+    "service": "北國総合リース株式会社",
+    "sector": "金融・保険",
+    "match": {
+      "domains": [
+        "ccig.co.jp"
+      ],
+      "names": [
+        "北國総合リース株式会社",
+        "北國総合リース"
+      ]
+    },
+    "disclosed": "2026-12-03",
+    "records": "3,391件",
+    "records_num": 3391,
+    "categories": [
+      "address",
+      "name",
+      "phone"
+    ],
+    "status": "confirmed",
+    "scope": "北國総合リース株式会社が公表した委託先・サプライヤの侵害による事案。漏洩した情報は住所、氏名、電話番号。公表件数は3,391件。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "北國総合リース株式会社 公式発表",
+        "url": "https://www.ccig.co.jp/news/20261203-1/"
+      },
+      {
+        "title": "北國総合リースの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261203-210516/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261203-2b945d",
+    "company": "一般社団法人日本家族計画協会",
+    "service": "一般社団法人日本家族計画協会",
+    "sector": "団体",
+    "match": {
+      "domains": [
+        "jfpa.or.jp"
+      ],
+      "names": [
+        "一般社団法人日本家族計画協会",
+        "日本家族計画協会"
+      ]
+    },
+    "disclosed": "2026-12-03",
+    "records": "公表なし",
+    "records_num": null,
+    "categories": [
+      "dob",
+      "email",
+      "name"
+    ],
+    "status": "investigating",
+    "scope": "一般社団法人日本家族計画協会が公表した委託先・サプライヤの侵害による事案。漏洩した可能性がある情報は生年月日、メールアドレス、氏名。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "一般社団法人日本家族計画協会 公式発表",
+        "url": "https://www.jfpa.or.jp/wp-content/uploads/2026/12/20261203juyo-oshirase.pdf"
+      },
+      {
+        "title": "日本家族計画協会の事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261203-2b945d/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261203-7a7dd1",
+    "company": "株式会社北國銀行",
+    "service": "株式会社北國銀行",
+    "sector": "金融・保険",
+    "match": {
+      "domains": [],
+      "names": [
+        "株式会社北國銀行",
+        "北國銀行"
+      ]
+    },
+    "disclosed": "2026-12-03",
+    "records": "10,368件",
+    "records_num": 10368,
+    "categories": [
+      "address",
+      "bank",
+      "email",
+      "name",
+      "phone"
+    ],
+    "status": "confirmed",
+    "scope": "株式会社北國銀行が公表した不正アクセスによる事案。漏洩した情報は住所、銀行口座情報、メールアドレス、氏名、電話番号。公表件数は10,368件。発覚は2026年12月2日。詳細は出典の公式発表を参照。",
+    "cause": "unauthorized_access",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "北國銀行の事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261203-7a7dd1/"
+      }
+    ],
+    "official": false
+  },
+  {
+    "id": "auto-20261203-7b289b",
+    "company": "株式会社イード",
+    "service": "株式会社イード",
+    "sector": "未分類",
+    "match": {
+      "domains": [],
+      "names": [
+        "株式会社イード",
+        "イード"
+      ]
+    },
+    "disclosed": "2026-12-03",
+    "records": "公表なし",
+    "records_num": null,
+    "categories": [
+      "card"
+    ],
+    "status": "investigating",
+    "scope": "株式会社イードが公表した脆弱性の悪用による事案。漏洩した可能性がある情報はクレジットカード情報。発覚は2026年11月17日。詳細は出典の公式発表を参照。",
+    "cause": "vulnerability",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "イードの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261203-7b289b/"
+      }
+    ],
+    "official": false
+  },
+  {
+    "id": "auto-20261203-872162",
+    "company": "PT. tripla BookandLink Indonesia、tripla Singapore Pte. Ltd.",
+    "service": "PT. tripla BookandLink Indonesia、tripla Singapore Pte. Ltd.",
+    "sector": "未分類",
+    "match": {
+      "domains": [],
+      "names": [
+        "PT. tripla BookandLink Indonesia、tripla Singapore Pte. Ltd."
+      ]
+    },
+    "disclosed": "2026-12-03",
+    "records": "公表なし",
+    "records_num": null,
+    "categories": [
+      "email",
+      "name",
+      "phone"
+    ],
+    "status": "investigating",
+    "scope": "PT. tripla BookandLink Indonesia、tripla Singapore Pte. Ltd.が公表した不正アクセスによる事案。漏洩した可能性がある情報はメールアドレス、氏名、電話番号。発覚は2026年11月26日。詳細は出典の公式発表を参照。",
+    "cause": "unauthorized_access",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "PT. tripla BookandLink Indonesia、tripla Singapore Pte. Ltd.の事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261203-872162/"
+      }
+    ],
+    "official": false
+  },
+  {
     "id": "auto-20261202-0a1c4f",
     "company": "株式会社京都銀行",
     "service": "株式会社京都銀行",
@@ -119,6 +333,47 @@
     "official": true
   },
   {
+    "id": "auto-20261202-3a4700",
+    "company": "株式会社サイバーレコード",
+    "service": "株式会社サイバーレコード",
+    "sector": "未分類",
+    "match": {
+      "domains": [
+        "cyber-records.co.jp"
+      ],
+      "names": [
+        "株式会社サイバーレコード",
+        "サイバーレコード"
+      ]
+    },
+    "disclosed": "2026-12-02",
+    "records": "公表なし",
+    "records_num": null,
+    "categories": [
+      "address",
+      "dob",
+      "email",
+      "name",
+      "phone"
+    ],
+    "status": "investigating",
+    "scope": "株式会社サイバーレコードが公表した認証情報の悪用・不正ログインによる事案。漏洩した可能性がある情報は住所、生年月日、メールアドレス、氏名、電話番号。詳細は出典の公式発表を参照。",
+    "cause": "credential",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "株式会社サイバーレコード 公式発表",
+        "url": "https://www.cyber-records.co.jp/news/announcement20261202/"
+      },
+      {
+        "title": "サイバーレコードの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261202-3a4700/"
+      }
+    ],
+    "official": true
+  },
+  {
     "id": "auto-20261202-5c0f88",
     "company": "山口県",
     "service": "山口県",
@@ -233,6 +488,45 @@
     "official": false
   },
   {
+    "id": "auto-20261202-79e172",
+    "company": "株式会社ユニエイム",
+    "service": "株式会社ユニエイム",
+    "sector": "未分類",
+    "match": {
+      "domains": [
+        "cashier-pos.com"
+      ],
+      "names": [
+        "株式会社ユニエイム",
+        "ユニエイム"
+      ]
+    },
+    "disclosed": "2026-12-02",
+    "records": "3,800件",
+    "records_num": 3800,
+    "categories": [
+      "email",
+      "name",
+      "phone"
+    ],
+    "status": "confirmed",
+    "scope": "株式会社ユニエイムが公表した不正アクセスによる事案。漏洩した情報はメールアドレス、氏名、電話番号。公表件数は3,800件。発覚は2026年12月1日。詳細は出典の公式発表を参照。",
+    "cause": "unauthorized_access",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "株式会社ユニエイム 公式発表",
+        "url": "https://cashier-pos.com/news/unauthorized-access"
+      },
+      {
+        "title": "ユニエイムの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261202-79e172/"
+      }
+    ],
+    "official": true
+  },
+  {
     "id": "auto-20261202-8aa5e3",
     "company": "株式会社安楽亭",
     "service": "株式会社安楽亭",
@@ -344,6 +638,47 @@
       {
         "title": "オペレーションシェアードサービスの事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20261202-b1db45/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261202-bb271e",
+    "company": "manaable株式会社",
+    "service": "manaable株式会社",
+    "sector": "未分類",
+    "match": {
+      "domains": [
+        "manaable.com"
+      ],
+      "names": [
+        "manaable株式会社",
+        "manaable"
+      ]
+    },
+    "disclosed": "2026-12-02",
+    "records": "公表なし",
+    "records_num": null,
+    "categories": [
+      "address",
+      "dob",
+      "email",
+      "name",
+      "phone"
+    ],
+    "status": "investigating",
+    "scope": "manaable株式会社が公表した脆弱性の悪用による事案。漏洩した可能性がある情報は住所、生年月日、メールアドレス、氏名、電話番号。発覚は2026年12月1日。詳細は出典の公式発表を参照。",
+    "cause": "vulnerability",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "manaable株式会社 公式発表",
+        "url": "https://corp.manaable.com/news/2026/news20261202.html"
+      },
+      {
+        "title": "manaableの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261202-bb271e/"
       }
     ],
     "official": true
@@ -543,6 +878,43 @@
     "official": true
   },
   {
+    "id": "auto-20261201-8dfae5",
+    "company": "株式会社ツムラ",
+    "service": "株式会社ツムラ",
+    "sector": "未分類",
+    "match": {
+      "domains": [
+        "tsumura.co.jp"
+      ],
+      "names": [
+        "株式会社ツムラ",
+        "ツムラ"
+      ]
+    },
+    "disclosed": "2026-12-01",
+    "records": "52,933件",
+    "records_num": 52933,
+    "categories": [
+      "email"
+    ],
+    "status": "confirmed",
+    "scope": "株式会社ツムラが公表した委託先・サプライヤの侵害による事案。漏洩した情報はメールアドレス。公表件数は52,933件。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "株式会社ツムラ 公式発表",
+        "url": "https://www.tsumura.co.jp/news/topics/2026/202612011500.html"
+      },
+      {
+        "title": "ツムラの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261201-8dfae5/"
+      }
+    ],
+    "official": true
+  },
+  {
     "id": "auto-20261201-945488",
     "company": "深谷市",
     "service": "深谷市",
@@ -687,6 +1059,46 @@
       {
         "title": "深谷市の事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20261201-b48b80/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261201-d5b12c",
+    "company": "新潟県立看護大学",
+    "service": "新潟県立看護大学",
+    "sector": "教育",
+    "match": {
+      "domains": [
+        "niigata-cn.ac.jp"
+      ],
+      "names": [
+        "新潟県立看護大学"
+      ]
+    },
+    "disclosed": "2026-12-01",
+    "records": "公表なし",
+    "records_num": null,
+    "categories": [
+      "address",
+      "dob",
+      "email",
+      "name",
+      "phone"
+    ],
+    "status": "investigating",
+    "scope": "新潟県立看護大学が公表した不正アクセスによる事案。漏洩した可能性がある情報は住所、生年月日、メールアドレス、氏名、電話番号。発覚は2026年11月30日。詳細は出典の公式発表を参照。",
+    "cause": "unauthorized_access",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "新潟県立看護大学 公式発表",
+        "url": "https://www.niigata-cn.ac.jp/information/2026-1201-1521-12.html"
+      },
+      {
+        "title": "新潟県立看護大学の事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261201-d5b12c/"
       }
     ],
     "official": true
@@ -1509,6 +1921,46 @@
       {
         "title": "ライフネット生命保険の事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20261127-2d3017/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261127-325f33",
+    "company": "栃木県",
+    "service": "栃木県",
+    "sector": "公共",
+    "match": {
+      "domains": [
+        "pref.tochigi.lg.jp"
+      ],
+      "names": [
+        "栃木県"
+      ]
+    },
+    "disclosed": "2026-11-27",
+    "records": "13,650件",
+    "records_num": 13650,
+    "categories": [
+      "address",
+      "dob",
+      "email",
+      "name",
+      "phone"
+    ],
+    "status": "confirmed",
+    "scope": "栃木県が公表した委託先・サプライヤの侵害による事案。漏洩した情報は住所、生年月日、メールアドレス、氏名、電話番号。公表件数は13,650件。発覚は2026年11月25日。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "栃木県 公式発表",
+        "url": "https://www.pref.tochigi.lg.jp/c09/houdou/houdou/nikkanarena.html"
+      },
+      {
+        "title": "栃木県の事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261127-325f33/"
       }
     ],
     "official": true
@@ -4904,6 +5356,46 @@
       {
         "title": "星槎道都大学の事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20261120-f7fd59/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261120-f834cc",
+    "company": "カルチュア・エクスペリエンス株式会社",
+    "service": "カルチュア・エクスペリエンス株式会社",
+    "sector": "未分類",
+    "match": {
+      "domains": [
+        "cl-ex.co.jp"
+      ],
+      "names": [
+        "カルチュア・エクスペリエンス株式会社",
+        "カルチュア・エクスペリエンス"
+      ]
+    },
+    "disclosed": "2026-11-20",
+    "records": "最大744,616件（可能性）",
+    "records_num": 744616,
+    "categories": [
+      "address",
+      "email",
+      "name",
+      "phone"
+    ],
+    "status": "possible",
+    "scope": "カルチュア・エクスペリエンス株式会社が公表した不正アクセスによる事案。漏洩した可能性がある情報は住所、メールアドレス、氏名、電話番号。公表件数は最大744,616件（可能性）。発覚は2026年11月9日。詳細は出典の公式発表を参照。",
+    "cause": "unauthorized_access",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "カルチュア・エクスペリエンス株式会社 公式発表",
+        "url": "https://cl-ex.co.jp/2026/11/20/2513/"
+      },
+      {
+        "title": "カルチュア・エクスペリエンスの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261120-f834cc/"
       }
     ],
     "official": true
@@ -14710,6 +15202,40 @@
       }
     ],
     "official": true
+  },
+  {
+    "id": "auto-20261106-b35db5",
+    "company": "福井県",
+    "service": "福井県",
+    "sector": "公共",
+    "match": {
+      "domains": [],
+      "names": [
+        "福井県"
+      ]
+    },
+    "disclosed": "2026-11-06",
+    "records": "10件",
+    "records_num": 10,
+    "categories": [
+      "address",
+      "dob",
+      "email",
+      "name",
+      "phone"
+    ],
+    "status": "confirmed",
+    "scope": "福井県が公表した設定不備による事案。漏洩した情報は住所、生年月日、メールアドレス、氏名、電話番号。公表件数は10件。発覚は2026年10月29日。詳細は出典の公式発表を参照。",
+    "cause": "misconfiguration",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "福井県の事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261106-b35db5/"
+      }
+    ],
+    "official": false
   },
   {
     "id": "auto-20261106-c3d702",
