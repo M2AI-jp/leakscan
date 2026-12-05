@@ -1,5 +1,228 @@
 [
   {
+    "id": "auto-20261204-0a2b31",
+    "company": "株式会社オートバックスセブン",
+    "service": "株式会社オートバックスセブン",
+    "sector": "未分類",
+    "match": {
+      "domains": [
+        "autobacs.co.jp"
+      ],
+      "names": [
+        "株式会社オートバックスセブン",
+        "オートバックスセブン"
+      ]
+    },
+    "disclosed": "2026-12-04",
+    "records": "最大38,510件（可能性）",
+    "records_num": 38510,
+    "categories": [
+      "address",
+      "email",
+      "name",
+      "phone"
+    ],
+    "status": "possible",
+    "scope": "株式会社オートバックスセブンが公表した脆弱性の悪用による事案。漏洩した可能性がある情報は住所、メールアドレス、氏名、電話番号。公表件数は最大38,510件（可能性）。発覚は2026年11月30日。詳細は出典の公式発表を参照。",
+    "cause": "vulnerability",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "株式会社オートバックスセブン 公式発表",
+        "url": "https://www.autobacs.co.jp/ja/news/news-202612041000.html"
+      },
+      {
+        "title": "オートバックスセブンの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261204-0a2b31/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261204-0fab09",
+    "company": "株式会社大創産業",
+    "service": "株式会社大創産業",
+    "sector": "製造",
+    "match": {
+      "domains": [
+        "daiso-sangyo.co.jp"
+      ],
+      "names": [
+        "株式会社大創産業",
+        "大創産業"
+      ]
+    },
+    "disclosed": "2026-12-04",
+    "records": "266,080件",
+    "records_num": 266080,
+    "categories": [
+      "email",
+      "name",
+      "phone"
+    ],
+    "status": "confirmed",
+    "scope": "株式会社大創産業が公表した不正アクセスによる事案。漏洩した情報はメールアドレス、氏名、電話番号。公表件数は266,080件。発覚は2026年12月1日。詳細は出典の公式発表を参照。",
+    "cause": "unauthorized_access",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "株式会社大創産業 公式発表",
+        "url": "https://www.daiso-sangyo.co.jp/wp-content/uploads/2026/12/cebb524ac5ae51e506d5a38c002c45b7.pdf"
+      },
+      {
+        "title": "大創産業の事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261204-0fab09/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261204-9dc89e",
+    "company": "株式会社フライトソリューションズ",
+    "service": "株式会社フライトソリューションズ",
+    "sector": "IT・ソフトウェア",
+    "match": {
+      "domains": [
+        "flight.co.jp"
+      ],
+      "names": [
+        "株式会社フライトソリューションズ",
+        "フライトソリューションズ"
+      ]
+    },
+    "disclosed": "2026-12-04",
+    "records": "最大15件（可能性）",
+    "records_num": 15,
+    "categories": [
+      "email"
+    ],
+    "status": "possible",
+    "scope": "株式会社フライトソリューションズが公表した不正アクセスによる事案。漏洩した可能性がある情報はメールアドレス。公表件数は最大15件（可能性）。発覚は2026年11月27日。詳細は出典の公式発表を参照。",
+    "cause": "unauthorized_access",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "株式会社フライトソリューションズ 公式発表",
+        "url": "https://www.flight.co.jp/news/20261204%ef%bd%b000/"
+      },
+      {
+        "title": "フライトソリューションズの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261204-9dc89e/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261204-bf8a03",
+    "company": "株式会社メニコン",
+    "service": "株式会社メニコン",
+    "sector": "未分類",
+    "match": {
+      "domains": [
+        "menicon.co.jp"
+      ],
+      "names": [
+        "株式会社メニコン",
+        "メニコン"
+      ]
+    },
+    "disclosed": "2026-12-04",
+    "records": "最大813件（可能性）",
+    "records_num": 813,
+    "categories": [
+      "address",
+      "dob",
+      "email",
+      "name",
+      "phone"
+    ],
+    "status": "possible",
+    "scope": "株式会社メニコンが公表した不正アクセスによる事案。漏洩した可能性がある情報は住所、生年月日、メールアドレス、氏名、電話番号。公表件数は最大813件（可能性）。発覚は2026年12月2日。詳細は出典の公式発表を参照。",
+    "cause": "unauthorized_access",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "株式会社メニコン 公式発表",
+        "url": "https://www.menicon.co.jp/company/news/vol1312.html"
+      },
+      {
+        "title": "メニコンの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261204-bf8a03/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261204-c9bb4f",
+    "company": "新潟県立歴史博物館",
+    "service": "新潟県立歴史博物館",
+    "sector": "公共",
+    "match": {
+      "domains": [],
+      "names": [
+        "新潟県立歴史博物館"
+      ]
+    },
+    "disclosed": "2026-12-04",
+    "records": "公表なし",
+    "records_num": null,
+    "categories": [
+      "email"
+    ],
+    "status": "investigating",
+    "scope": "新潟県立歴史博物館が公表した委託先・サプライヤの侵害による事案。漏洩した可能性がある情報はメールアドレス。発覚は2026年11月26日。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "新潟県立歴史博物館の事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261204-c9bb4f/"
+      }
+    ],
+    "official": false
+  },
+  {
+    "id": "auto-20261204-dc6166",
+    "company": "クルーズ株式会社",
+    "service": "クルーズ株式会社",
+    "sector": "未分類",
+    "match": {
+      "domains": [],
+      "names": [
+        "クルーズ株式会社",
+        "クルーズ"
+      ]
+    },
+    "disclosed": "2026-12-04",
+    "records": "5,150件",
+    "records_num": 5150,
+    "categories": [
+      "address",
+      "bank",
+      "dob",
+      "email",
+      "name",
+      "phone"
+    ],
+    "status": "confirmed",
+    "scope": "クルーズ株式会社が公表した不正アクセスによる事案。漏洩した情報は住所、銀行口座情報、生年月日、メールアドレス、氏名、電話番号。公表件数は5,150件。発覚は2026年12月3日。詳細は出典の公式発表を参照。",
+    "cause": "unauthorized_access",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "クルーズの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261204-dc6166/"
+      }
+    ],
+    "official": false
+  },
+  {
     "id": "auto-20261203-04b98e",
     "company": "株式会社アクル",
     "service": "株式会社アクル",
@@ -33,6 +256,45 @@
       {
         "title": "アクルの事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20261203-04b98e/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261203-128c18",
+    "company": "株式会社フジ・ネクステラ・ラボ",
+    "service": "株式会社フジ・ネクステラ・ラボ",
+    "sector": "IT・ソフトウェア",
+    "match": {
+      "domains": [
+        "fnl.co.jp"
+      ],
+      "names": [
+        "株式会社フジ・ネクステラ・ラボ",
+        "フジ・ネクステラ・ラボ"
+      ]
+    },
+    "disclosed": "2026-12-03",
+    "records": "最大219件（可能性）",
+    "records_num": 219,
+    "categories": [
+      "email",
+      "name",
+      "login_credential"
+    ],
+    "status": "possible",
+    "scope": "株式会社フジ・ネクステラ・ラボが公表した不正アクセスによる事案。漏洩した可能性がある情報はメールアドレス、氏名、ログイン認証情報。公表件数は最大219件（可能性）。発覚は2026年11月27日。詳細は出典の公式発表を参照。",
+    "cause": "unauthorized_access",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "株式会社フジ・ネクステラ・ラボ 公式発表",
+        "url": "https://www.fnl.co.jp/news/item/doc/info20261203.pdf"
+      },
+      {
+        "title": "フジ・ネクステラ・ラボの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261203-128c18/"
       }
     ],
     "official": true
@@ -212,6 +474,44 @@
       }
     ],
     "official": false
+  },
+  {
+    "id": "auto-20261203-ef83c1",
+    "company": "東邦ガス株式会社",
+    "service": "東邦ガス株式会社",
+    "sector": "エネルギー",
+    "match": {
+      "domains": [
+        "tohogas.co.jp"
+      ],
+      "names": [
+        "東邦ガス株式会社",
+        "東邦ガス"
+      ]
+    },
+    "disclosed": "2026-12-03",
+    "records": "218件",
+    "records_num": 218,
+    "categories": [
+      "address",
+      "name"
+    ],
+    "status": "confirmed",
+    "scope": "東邦ガス株式会社が公表した不正アクセスによる事案。漏洩した情報は住所、氏名。公表件数は218件。発覚は2026年12月2日。詳細は出典の公式発表を参照。",
+    "cause": "unauthorized_access",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "東邦ガス株式会社 公式発表",
+        "url": "https://www.tohogas.co.jp/news/pdf/press_1203_01.pdf"
+      },
+      {
+        "title": "東邦ガスの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261203-ef83c1/"
+      }
+    ],
+    "official": true
   },
   {
     "id": "auto-20261202-0a1c4f",
@@ -2315,14 +2615,15 @@
       ]
     },
     "disclosed": "2026-11-27",
-    "records": "最大153,000件（可能性）",
-    "records_num": 153000,
+    "records": "152,924件",
+    "records_num": 152924,
     "categories": [
+      "dob",
       "email"
     ],
-    "status": "possible",
-    "scope": "株式会社ミンカブ・ジ・インフォノイドが公表した不正アクセスによる事案。漏洩した可能性がある情報はメールアドレス。公表件数は最大153,000件（可能性）。発覚は2026年11月25日。詳細は出典の公式発表を参照。",
-    "cause": "unauthorized_access",
+    "status": "confirmed",
+    "scope": "株式会社ミンカブ・ジ・インフォノイドが公表した脆弱性の悪用による事案。漏洩した情報は生年月日、メールアドレス。公表件数は152,924件。発覚は2026年11月25日。詳細は出典の公式発表を参照。",
+    "cause": "vulnerability",
     "ai_link": "unconfirmed",
     "auto": true,
     "sources": [
@@ -2386,8 +2687,8 @@
       ]
     },
     "disclosed": "2026-11-27",
-    "records": "最大2,626件（可能性）",
-    "records_num": 2626,
+    "records": "最大2,629件（可能性）",
+    "records_num": 2629,
     "categories": [
       "address",
       "bank",
@@ -2396,7 +2697,7 @@
       "login_credential"
     ],
     "status": "possible",
-    "scope": "一般社団法人日本マンション管理士会連合会が公表した脆弱性の悪用による事案。漏洩した可能性がある情報は住所、銀行口座情報、生年月日、氏名、ログイン認証情報。公表件数は最大2,626件（可能性）。発覚は2026年11月3日。詳細は出典の公式発表を参照。",
+    "scope": "一般社団法人日本マンション管理士会連合会が公表した脆弱性の悪用による事案。漏洩した可能性がある情報は住所、銀行口座情報、生年月日、氏名、ログイン認証情報。公表件数は最大2,629件（可能性）。発覚は2026年11月3日。詳細は出典の公式発表を参照。",
     "cause": "vulnerability",
     "ai_link": "unconfirmed",
     "auto": true,
@@ -3249,6 +3550,47 @@
       {
         "title": "Philocoffeaの事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20261125-0a8aac/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261125-13488d",
+    "company": "株式会社バリューHR",
+    "service": "株式会社バリューHR",
+    "sector": "未分類",
+    "match": {
+      "domains": [
+        "valuehr.com"
+      ],
+      "names": [
+        "株式会社バリューHR",
+        "バリューHR"
+      ]
+    },
+    "disclosed": "2026-11-25",
+    "records": "128,926件",
+    "records_num": 128926,
+    "categories": [
+      "address",
+      "dob",
+      "email",
+      "name",
+      "phone"
+    ],
+    "status": "confirmed",
+    "scope": "株式会社バリューHRが公表した脆弱性の悪用による事案。漏洩した情報は住所、生年月日、メールアドレス、氏名、電話番号。公表件数は128,926件。発覚は2026年11月21日。詳細は出典の公式発表を参照。",
+    "cause": "vulnerability",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "株式会社バリューHR 公式発表",
+        "url": "https://www.valuehr.com/news/news_20261125.html"
+      },
+      {
+        "title": "バリューHRの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261125-13488d/"
       }
     ],
     "official": true
@@ -11279,10 +11621,11 @@
     "records_num": null,
     "categories": [
       "email",
-      "name"
+      "name",
+      "phone"
     ],
     "status": "investigating",
-    "scope": "株式会社サイバーセキュリティクラウドが公表した認証情報の悪用・不正ログインによる事案。漏洩した可能性がある情報はメールアドレス、氏名。発覚は2026年11月5日。詳細は出典の公式発表を参照。",
+    "scope": "株式会社サイバーセキュリティクラウドが公表した認証情報の悪用・不正ログインによる事案。漏洩した可能性がある情報はメールアドレス、氏名、電話番号。発覚は2026年11月5日。詳細は出典の公式発表を参照。",
     "cause": "credential",
     "ai_link": "unconfirmed",
     "auto": true,
