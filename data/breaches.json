@@ -11610,7 +11610,9 @@
     "service": "株式会社サイバーセキュリティクラウド",
     "sector": "IT・ソフトウェア",
     "match": {
-      "domains": [],
+      "domains": [
+        "cscloud.co.jp"
+      ],
       "names": [
         "株式会社サイバーセキュリティクラウド",
         "サイバーセキュリティクラウド"
@@ -11631,11 +11633,15 @@
     "auto": true,
     "sources": [
       {
+        "title": "株式会社サイバーセキュリティクラウド 公式発表",
+        "url": "https://www.cscloud.co.jp/news/info/20261204/"
+      },
+      {
         "title": "サイバーセキュリティクラウドの事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20261112-1ed178/"
       }
     ],
-    "official": false
+    "official": true
   },
   {
     "id": "auto-20261112-1f88bf",
