@@ -1,5 +1,46 @@
 [
   {
+    "id": "auto-20261206-0ec7cb",
+    "company": "株式会社シグマ",
+    "service": "株式会社シグマ",
+    "sector": "未分類",
+    "match": {
+      "domains": [
+        "sigma-global.com"
+      ],
+      "names": [
+        "株式会社シグマ",
+        "シグマ"
+      ]
+    },
+    "disclosed": "2026-12-06",
+    "records": "最大79,798件（可能性）",
+    "records_num": 79798,
+    "categories": [
+      "address",
+      "email",
+      "name",
+      "login_credential",
+      "phone"
+    ],
+    "status": "possible",
+    "scope": "株式会社シグマが公表した委託先・サプライヤの侵害による事案。漏洩した可能性がある情報は住所、メールアドレス、氏名、ログイン認証情報、電話番号。公表件数は最大79,798件（可能性）。発覚は2026年12月4日。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "株式会社シグマ 公式発表",
+        "url": "https://www.sigma-global.com/jp/news/2026/12/06/012483/"
+      },
+      {
+        "title": "シグマの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261206-0ec7cb/"
+      }
+    ],
+    "official": true
+  },
+  {
     "id": "auto-20261205-952e76",
     "company": "岸和田市",
     "service": "岸和田市",
@@ -35,6 +76,46 @@
       {
         "title": "岸和田市の事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20261205-952e76/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261205-e6b017",
+    "company": "公益財団法人日本テニス協会",
+    "service": "公益財団法人日本テニス協会",
+    "sector": "団体",
+    "match": {
+      "domains": [
+        "jta-membership.jp"
+      ],
+      "names": [
+        "公益財団法人日本テニス協会",
+        "日本テニス協会"
+      ]
+    },
+    "disclosed": "2026-12-05",
+    "records": "6,000件",
+    "records_num": 6000,
+    "categories": [
+      "dob",
+      "email",
+      "name",
+      "phone"
+    ],
+    "status": "confirmed",
+    "scope": "公益財団法人日本テニス協会が公表した不正アクセスによる事案。漏洩した情報は生年月日、メールアドレス、氏名、電話番号。公表件数は6,000件。発覚は2026年12月1日。詳細は出典の公式発表を参照。",
+    "cause": "unauthorized_access",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "公益財団法人日本テニス協会 公式発表",
+        "url": "https://jta-membership.jp/news/51"
+      },
+      {
+        "title": "日本テニス協会の事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261205-e6b017/"
       }
     ],
     "official": true
@@ -270,6 +351,48 @@
     "official": true
   },
   {
+    "id": "auto-20261204-bda706",
+    "company": "レスキュー損害保険株式会社",
+    "service": "レスキュー損害保険株式会社",
+    "sector": "金融・保険",
+    "match": {
+      "domains": [
+        "rescue-sonpo.jp"
+      ],
+      "names": [
+        "レスキュー損害保険株式会社",
+        "レスキュー損害保険"
+      ]
+    },
+    "disclosed": "2026-12-04",
+    "records": "379件",
+    "records_num": 379,
+    "categories": [
+      "address",
+      "bank",
+      "dob",
+      "email",
+      "name",
+      "login_credential"
+    ],
+    "status": "confirmed",
+    "scope": "レスキュー損害保険株式会社が公表した不正アクセスによる事案。漏洩した情報は住所、銀行口座情報、生年月日、メールアドレス、氏名、ログイン認証情報。公表件数は379件。発覚は2026年12月4日。詳細は出典の公式発表を参照。",
+    "cause": "unauthorized_access",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "レスキュー損害保険株式会社 公式発表",
+        "url": "https://www.rescue-sonpo.jp/pdf/20261204.pdf"
+      },
+      {
+        "title": "レスキュー損害保険の事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261204-bda706/"
+      }
+    ],
+    "official": true
+  },
+  {
     "id": "auto-20261204-bf8a03",
     "company": "株式会社メニコン",
     "service": "株式会社メニコン",
@@ -375,6 +498,42 @@
       }
     ],
     "official": false
+  },
+  {
+    "id": "auto-20261204-f922c4",
+    "company": "渋川市",
+    "service": "渋川市",
+    "sector": "公共",
+    "match": {
+      "domains": [
+        "city.shibukawa.lg.jp"
+      ],
+      "names": [
+        "渋川市"
+      ]
+    },
+    "disclosed": "2026-12-04",
+    "records": "547件",
+    "records_num": 547,
+    "categories": [
+      "email"
+    ],
+    "status": "confirmed",
+    "scope": "渋川市が公表した委託先・サプライヤの侵害による事案。漏洩した情報はメールアドレス。公表件数は547件。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "渋川市 公式発表",
+        "url": "https://www.city.shibukawa.lg.jp/kurashi/000015/000016/p015968.html"
+      },
+      {
+        "title": "渋川市の事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261204-f922c4/"
+      }
+    ],
+    "official": true
   },
   {
     "id": "auto-20261203-04b98e",
@@ -527,6 +686,47 @@
       {
         "title": "日本家族計画協会の事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20261203-2b945d/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261203-741367",
+    "company": "公益社団法人鳥取県看護協会",
+    "service": "公益社団法人鳥取県看護協会",
+    "sector": "団体",
+    "match": {
+      "domains": [
+        "tottori-kangokyokai.or.jp"
+      ],
+      "names": [
+        "公益社団法人鳥取県看護協会",
+        "鳥取県看護協会"
+      ]
+    },
+    "disclosed": "2026-12-03",
+    "records": "公表なし",
+    "records_num": null,
+    "categories": [
+      "address",
+      "dob",
+      "email",
+      "name",
+      "phone"
+    ],
+    "status": "investigating",
+    "scope": "公益社団法人鳥取県看護協会が公表した委託先・サプライヤの侵害による事案。漏洩した可能性がある情報は住所、生年月日、メールアドレス、氏名、電話番号。発覚は2026年12月3日。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "公益社団法人鳥取県看護協会 公式発表",
+        "url": "https://tottori-kangokyokai.or.jp/2026/12/03/%e7%a0%94%e4%bf%ae%e7%ae%a1%e7%90%86%e3%82%b7%e3%82%b9%e3%83%86%e3%83%a0%e3%80%8cmanaable%ef%bc%88%e3%83%9e%e3%83%8a%e3%83%96%e3%83%ab%ef%bc%89%e3%80%8d%e3%81%b8%e3%81%ae%e4%b8%8d%e6%ad%a3%e3%82%a2/"
+      },
+      {
+        "title": "鳥取県看護協会の事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261203-741367/"
       }
     ],
     "official": true
@@ -941,6 +1141,46 @@
       {
         "title": "サイバーレコードの事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20261202-3a4700/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261202-3ce1b9",
+    "company": "船橋市",
+    "service": "船橋市",
+    "sector": "公共",
+    "match": {
+      "domains": [
+        "city.funabashi.lg.jp"
+      ],
+      "names": [
+        "船橋市"
+      ]
+    },
+    "disclosed": "2026-12-02",
+    "records": "16件",
+    "records_num": 16,
+    "categories": [
+      "address",
+      "dob",
+      "email",
+      "name",
+      "phone"
+    ],
+    "status": "confirmed",
+    "scope": "船橋市が公表した委託先・サプライヤの侵害による事案。漏洩した情報は住所、生年月日、メールアドレス、氏名、電話番号。公表件数は16件。発覚は2026年12月2日。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "船橋市 公式発表",
+        "url": "https://www.city.funabashi.lg.jp/gakushu/006/p152649.html"
+      },
+      {
+        "title": "船橋市の事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261202-3ce1b9/"
       }
     ],
     "official": true
@@ -16564,6 +16804,36 @@
       }
     ],
     "official": true
+  },
+  {
+    "id": "auto-20261105-6239f6",
+    "company": "北上市",
+    "service": "北上市",
+    "sector": "公共",
+    "match": {
+      "domains": [],
+      "names": [
+        "北上市"
+      ]
+    },
+    "disclosed": "2026-11-05",
+    "records": "840件",
+    "records_num": 840,
+    "categories": [
+      "email"
+    ],
+    "status": "confirmed",
+    "scope": "北上市が公表した委託先・サプライヤの侵害による事案。漏洩した情報はメールアドレス。公表件数は840件。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "北上市の事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261105-6239f6/"
+      }
+    ],
+    "official": false
   },
   {
     "id": "auto-20261105-692064",
