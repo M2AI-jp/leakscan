@@ -1,5 +1,196 @@
 [
   {
+    "id": "auto-20261208-d715f8",
+    "company": "日本直販株式会社",
+    "service": "日本直販株式会社",
+    "sector": "未分類",
+    "match": {
+      "domains": [
+        "666-666.jp"
+      ],
+      "names": [
+        "日本直販株式会社",
+        "日本直販"
+      ]
+    },
+    "disclosed": "2026-12-08",
+    "records": "最大18,000件（可能性）",
+    "records_num": 18000,
+    "categories": [
+      "address",
+      "email",
+      "name",
+      "phone"
+    ],
+    "status": "possible",
+    "scope": "日本直販株式会社が公表した不正アクセスによる事案。漏洩した可能性がある情報は住所、メールアドレス、氏名、電話番号。公表件数は最大18,000件（可能性）。発覚は2026年11月28日。詳細は出典の公式発表を参照。",
+    "cause": "unauthorized_access",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "日本直販株式会社 公式発表",
+        "url": "https://corporate.666-666.jp/news/20261208_notice/"
+      },
+      {
+        "title": "日本直販の事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261208-d715f8/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261208-d803a1",
+    "company": "ヤマイチエステート株式会社",
+    "service": "ヤマイチエステート株式会社",
+    "sector": "未分類",
+    "match": {
+      "domains": [],
+      "names": [
+        "ヤマイチエステート株式会社",
+        "ヤマイチエステート"
+      ]
+    },
+    "disclosed": "2026-12-08",
+    "records": "最大21,490件（可能性）",
+    "records_num": 21490,
+    "categories": [
+      "address",
+      "dob",
+      "email",
+      "name",
+      "phone"
+    ],
+    "status": "possible",
+    "scope": "ヤマイチエステート株式会社が公表したマルウェア感染による事案。漏洩した可能性がある情報は住所、生年月日、メールアドレス、氏名、電話番号。公表件数は最大21,490件（可能性）。発覚は2026年11月30日。詳細は出典の公式発表を参照。",
+    "cause": "malware",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "ヤマイチエステートの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261208-d803a1/"
+      }
+    ],
+    "official": false
+  },
+  {
+    "id": "auto-20261208-de1217",
+    "company": "Piascore 株式会社",
+    "service": "Piascore 株式会社",
+    "sector": "未分類",
+    "match": {
+      "domains": [
+        "piascore.com"
+      ],
+      "names": [
+        "Piascore 株式会社",
+        "Piascore"
+      ]
+    },
+    "disclosed": "2026-12-08",
+    "records": "公表なし",
+    "records_num": null,
+    "categories": [
+      "address",
+      "bank",
+      "email",
+      "name",
+      "login_credential",
+      "phone"
+    ],
+    "status": "investigating",
+    "scope": "Piascore 株式会社が公表した公表されていない／調査中による事案。漏洩した可能性がある情報は住所、銀行口座情報、メールアドレス、氏名、ログイン認証情報、電話番号。発覚は2026年11月10日。詳細は出典の公式発表を参照。",
+    "cause": "unknown",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "Piascore 株式会社 公式発表",
+        "url": "https://piascore.com/ja/%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b/privacy-20261208/"
+      },
+      {
+        "title": "Piascoreの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261208-de1217/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261208-decb99",
+    "company": "株式会社アクティバリューズ",
+    "service": "株式会社アクティバリューズ",
+    "sector": "未分類",
+    "match": {
+      "domains": [
+        "activalues.com"
+      ],
+      "names": [
+        "株式会社アクティバリューズ",
+        "アクティバリューズ"
+      ]
+    },
+    "disclosed": "2026-12-08",
+    "records": "公表なし",
+    "records_num": null,
+    "categories": [
+      "address",
+      "email",
+      "name",
+      "phone"
+    ],
+    "status": "investigating",
+    "scope": "株式会社アクティバリューズが公表した不正アクセスによる事案。漏洩した可能性がある情報は住所、メールアドレス、氏名、電話番号。発覚は2026年12月5日。詳細は出典の公式発表を参照。",
+    "cause": "unauthorized_access",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "株式会社アクティバリューズ 公式発表",
+        "url": "https://activalues.com/articles/news/personal-information-incident-202612-01"
+      },
+      {
+        "title": "アクティバリューズの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261208-decb99/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261208-f19fa4",
+    "company": "株式会社パルコデジタルマーケティング",
+    "service": "株式会社パルコデジタルマーケティング",
+    "sector": "IT・ソフトウェア",
+    "match": {
+      "domains": [],
+      "names": [
+        "株式会社パルコデジタルマーケティング",
+        "パルコデジタルマーケティング"
+      ]
+    },
+    "disclosed": "2026-12-08",
+    "records": "最大139,377件（可能性）",
+    "records_num": 139377,
+    "categories": [
+      "address",
+      "card",
+      "name",
+      "phone"
+    ],
+    "status": "possible",
+    "scope": "株式会社パルコデジタルマーケティングが公表した不正アクセスによる事案。漏洩した可能性がある情報は住所、クレジットカード情報、氏名、電話番号。公表件数は最大139,377件（可能性）。発覚は2026年11月28日。詳細は出典の公式発表を参照。",
+    "cause": "unauthorized_access",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "パルコデジタルマーケティングの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261208-f19fa4/"
+      }
+    ],
+    "official": false
+  },
+  {
     "id": "auto-20261207-13e2ee",
     "company": "東京テアトル株式会社",
     "service": "東京テアトル株式会社",
@@ -218,6 +409,87 @@
       {
         "title": "エレコムの事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20261207-90bf6a/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261207-9a9059",
+    "company": "Check Inn株式会社",
+    "service": "Check Inn株式会社",
+    "sector": "未分類",
+    "match": {
+      "domains": [
+        "checkinn.jp"
+      ],
+      "names": [
+        "Check Inn株式会社",
+        "Check Inn"
+      ]
+    },
+    "disclosed": "2026-12-07",
+    "records": "公表なし",
+    "records_num": null,
+    "categories": [
+      "address",
+      "dob",
+      "email",
+      "name",
+      "phone"
+    ],
+    "status": "investigating",
+    "scope": "Check Inn株式会社が公表した脆弱性の悪用による事案。漏洩した可能性がある情報は住所、生年月日、メールアドレス、氏名、電話番号。詳細は出典の公式発表を参照。",
+    "cause": "vulnerability",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "Check Inn株式会社 公式発表",
+        "url": "https://checkinn.jp/wp-content/uploads/2026/12/checkinn-notice-20261207.pdf"
+      },
+      {
+        "title": "Check Innの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261207-9a9059/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261207-ae5e59",
+    "company": "日本パーカライジング株式会社",
+    "service": "日本パーカライジング株式会社",
+    "sector": "未分類",
+    "match": {
+      "domains": [
+        "parker.co.jp"
+      ],
+      "names": [
+        "日本パーカライジング株式会社",
+        "日本パーカライジング"
+      ]
+    },
+    "disclosed": "2026-12-07",
+    "records": "最大1,360件（可能性）",
+    "records_num": 1360,
+    "categories": [
+      "address",
+      "email",
+      "name",
+      "phone"
+    ],
+    "status": "possible",
+    "scope": "日本パーカライジング株式会社が公表した不正アクセスによる事案。漏洩した可能性がある情報は住所、メールアドレス、氏名、電話番号。公表件数は最大1,360件（可能性）。発覚は2026年12月3日。詳細は出典の公式発表を参照。",
+    "cause": "unauthorized_access",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "日本パーカライジング株式会社 公式発表",
+        "url": "https://www.parker.co.jp/ja/_pdf/topics/261207_security.pdf"
+      },
+      {
+        "title": "日本パーカライジングの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261207-ae5e59/"
       }
     ],
     "official": true
@@ -754,6 +1026,44 @@
       {
         "title": "大創産業の事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20261204-0fab09/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261204-57273c",
+    "company": "小田急電鉄株式会社",
+    "service": "小田急電鉄株式会社",
+    "sector": "交通",
+    "match": {
+      "domains": [
+        "odakyu.jp"
+      ],
+      "names": [
+        "小田急電鉄株式会社",
+        "小田急電鉄"
+      ]
+    },
+    "disclosed": "2026-12-04",
+    "records": "30,723件",
+    "records_num": 30723,
+    "categories": [
+      "email",
+      "name"
+    ],
+    "status": "confirmed",
+    "scope": "小田急電鉄株式会社が公表した委託先・サプライヤの侵害による事案。漏洩した情報はメールアドレス、氏名。公表件数は30,723件。発覚は2026年11月27日。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "小田急電鉄株式会社 公式発表",
+        "url": "https://www.odakyu.jp/notice/sqhj7l0000000pgc-att/sqhj7l0000000pgj.pdf"
+      },
+      {
+        "title": "小田急電鉄の事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261204-57273c/"
       }
     ],
     "official": true
@@ -1365,6 +1675,46 @@
     "official": true
   },
   {
+    "id": "auto-20261203-3aae7c",
+    "company": "アステリア株式会社",
+    "service": "アステリア株式会社",
+    "sector": "未分類",
+    "match": {
+      "domains": [
+        "asteria.com"
+      ],
+      "names": [
+        "アステリア株式会社",
+        "アステリア"
+      ]
+    },
+    "disclosed": "2026-12-03",
+    "records": "最大20,635件（可能性）",
+    "records_num": 20635,
+    "categories": [
+      "address",
+      "email",
+      "name",
+      "phone"
+    ],
+    "status": "possible",
+    "scope": "アステリア株式会社が公表した不正アクセスによる事案。漏洩した可能性がある情報は住所、メールアドレス、氏名、電話番号。公表件数は最大20,635件（可能性）。詳細は出典の公式発表を参照。",
+    "cause": "unauthorized_access",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "アステリア株式会社 公式発表",
+        "url": "https://jp.asteria.com/news/2026120346734/"
+      },
+      {
+        "title": "アステリアの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261203-3aae7c/"
+      }
+    ],
+    "official": true
+  },
+  {
     "id": "auto-20261203-741367",
     "company": "公益社団法人鳥取県看護協会",
     "service": "公益社団法人鳥取県看護協会",
@@ -1712,8 +2062,8 @@
       ]
     },
     "disclosed": "2026-12-02",
-    "records": "最大520,000件（可能性）",
-    "records_num": 520000,
+    "records": "322,234件",
+    "records_num": 322234,
     "categories": [
       "address",
       "bank",
@@ -1721,8 +2071,8 @@
       "name",
       "phone"
     ],
-    "status": "possible",
-    "scope": "富国生命保険相互会社が公表した不正アクセスによる事案。漏洩した可能性がある情報は住所、銀行口座情報、生年月日、氏名、電話番号。公表件数は最大520,000件（可能性）。発覚は2026年12月1日。詳細は出典の公式発表を参照。",
+    "status": "confirmed",
+    "scope": "富国生命保険相互会社が公表した不正アクセスによる事案。漏洩した情報は住所、銀行口座情報、生年月日、氏名、電話番号。公表件数は322,234件。発覚は2026年12月1日。詳細は出典の公式発表を参照。",
     "cause": "unauthorized_access",
     "ai_link": "unconfirmed",
     "auto": true,
@@ -1855,6 +2205,48 @@
       {
         "title": "船橋市の事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20261202-3ce1b9/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261202-4bc4d3",
+    "company": "株式会社パル",
+    "service": "株式会社パル",
+    "sector": "未分類",
+    "match": {
+      "domains": [
+        "palcloset.jp"
+      ],
+      "names": [
+        "株式会社パル",
+        "パル"
+      ]
+    },
+    "disclosed": "2026-12-02",
+    "records": "9,600,000件",
+    "records_num": 9600000,
+    "categories": [
+      "address",
+      "dob",
+      "email",
+      "name",
+      "login_credential",
+      "phone"
+    ],
+    "status": "confirmed",
+    "scope": "株式会社パルが公表した脆弱性の悪用による事案。漏洩した情報は住所、生年月日、メールアドレス、氏名、ログイン認証情報、電話番号。公表件数は9,600,000件。発覚は2026年12月1日。詳細は出典の公式発表を参照。",
+    "cause": "vulnerability",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "株式会社パル 公式発表",
+        "url": "https://www.palcloset.jp/display/article/detail/?acd=261202all_004"
+      },
+      {
+        "title": "パルの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261202-4bc4d3/"
       }
     ],
     "official": true
@@ -4322,6 +4714,45 @@
       {
         "title": "FPパートナーの事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20261126-57b5ad/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261126-5da670",
+    "company": "株式会社くふうカンパニー",
+    "service": "株式会社くふうカンパニー",
+    "sector": "未分類",
+    "match": {
+      "domains": [
+        "kufu.co.jp"
+      ],
+      "names": [
+        "株式会社くふうカンパニー",
+        "くふうカンパニー"
+      ]
+    },
+    "disclosed": "2026-11-26",
+    "records": "公表なし",
+    "records_num": null,
+    "categories": [
+      "email",
+      "name",
+      "login_credential"
+    ],
+    "status": "investigating",
+    "scope": "株式会社くふうカンパニーが公表したマルウェア感染による事案。漏洩した可能性がある情報はメールアドレス、氏名、ログイン認証情報。詳細は出典の公式発表を参照。",
+    "cause": "malware",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "株式会社くふうカンパニー 公式発表",
+        "url": "https://kufu.co.jp/2026/12/03/kufu-announce-6/"
+      },
+      {
+        "title": "くふうカンパニーの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261126-5da670/"
       }
     ],
     "official": true
@@ -8466,6 +8897,41 @@
     "official": true
   },
   {
+    "id": "auto-20261118-de1217",
+    "company": "Piascore 株式会社",
+    "service": "Piascore 株式会社",
+    "sector": "未分類",
+    "match": {
+      "domains": [],
+      "names": [
+        "Piascore 株式会社",
+        "Piascore"
+      ]
+    },
+    "disclosed": "2026-11-18",
+    "records": "公表なし",
+    "records_num": null,
+    "categories": [
+      "address",
+      "dob",
+      "email",
+      "name",
+      "phone"
+    ],
+    "status": "investigating",
+    "scope": "Piascore 株式会社が公表した委託先・サプライヤの侵害による事案。漏洩した可能性がある情報は住所、生年月日、メールアドレス、氏名、電話番号。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "Piascoreの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261118-de1217/"
+      }
+    ],
+    "official": false
+  },
+  {
     "id": "auto-20261118-e10a18",
     "company": "株式会社産経デジタル",
     "service": "株式会社産経デジタル",
@@ -10809,8 +11275,8 @@
       ]
     },
     "disclosed": "2026-11-16",
-    "records": "最大8,220件（可能性）",
-    "records_num": 8220,
+    "records": "最大2,910,000件（可能性）",
+    "records_num": 2910000,
     "categories": [
       "address",
       "dob",
@@ -10821,7 +11287,7 @@
       "phone"
     ],
     "status": "possible",
-    "scope": "株式会社ハンコヤドットコムが公表した脆弱性の悪用による事案。漏洩した可能性がある情報は住所、生年月日、クレジットカード情報、メールアドレス、氏名、ログイン認証情報、電話番号。公表件数は最大8,220件（可能性）。発覚は2026年11月12日。詳細は出典の公式発表を参照。",
+    "scope": "株式会社ハンコヤドットコムが公表した脆弱性の悪用による事案。漏洩した可能性がある情報は住所、生年月日、クレジットカード情報、メールアドレス、氏名、ログイン認証情報、電話番号。公表件数は最大2,910,000件（可能性）。発覚は2026年11月12日。詳細は出典の公式発表を参照。",
     "cause": "vulnerability",
     "ai_link": "unconfirmed",
     "auto": true,
@@ -13200,6 +13666,40 @@
       }
     ],
     "official": true
+  },
+  {
+    "id": "auto-20261112-5a47b3",
+    "company": "株式会社ユナイテッドアローズ",
+    "service": "株式会社ユナイテッドアローズ",
+    "sector": "未分類",
+    "match": {
+      "domains": [],
+      "names": [
+        "株式会社ユナイテッドアローズ",
+        "ユナイテッドアローズ"
+      ]
+    },
+    "disclosed": "2026-11-12",
+    "records": "公表なし",
+    "records_num": null,
+    "categories": [
+      "address",
+      "email",
+      "name",
+      "phone"
+    ],
+    "status": "investigating",
+    "scope": "株式会社ユナイテッドアローズが公表した委託先・サプライヤの侵害による事案。漏洩した可能性がある情報は住所、メールアドレス、氏名、電話番号。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "ユナイテッドアローズの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261112-5a47b3/"
+      }
+    ],
+    "official": false
   },
   {
     "id": "auto-20261112-5d1f85",
