@@ -8902,7 +8902,9 @@
     "service": "Piascore 株式会社",
     "sector": "未分類",
     "match": {
-      "domains": [],
+      "domains": [
+        "piascore.com"
+      ],
       "names": [
         "Piascore 株式会社",
         "Piascore"
@@ -8925,11 +8927,15 @@
     "auto": true,
     "sources": [
       {
+        "title": "Piascore 株式会社 公式発表",
+        "url": "https://piascore.com/ja/%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b/%e9%9b%bb%e5%ad%90%e3%83%81%e3%82%b1%e3%83%83%e3%83%88%e3%82%b5%e3%83%bc%e3%83%93%e3%82%b9%e3%80%8cteket%e3%80%8d%e3%81%b8%e3%81%ae%e4%b8%8d%e6%ad%a3%e3%82%a2%e3%82%af%e3%82%bb%e3%82%b9%e3%81%ab/"
+      },
+      {
         "title": "Piascoreの事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20261118-de1217/"
       }
     ],
-    "official": false
+    "official": true
   },
   {
     "id": "auto-20261118-e10a18",
