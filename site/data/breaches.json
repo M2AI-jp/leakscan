@@ -1,5 +1,197 @@
 [
   {
+    "id": "auto-20261209-a85858",
+    "company": "国民民主党",
+    "service": "国民民主党",
+    "sector": "未分類",
+    "match": {
+      "domains": [
+        "new-kokumin.jp"
+      ],
+      "names": [
+        "国民民主党"
+      ]
+    },
+    "disclosed": "2026-12-09",
+    "records": "879件",
+    "records_num": 879,
+    "categories": [
+      "address",
+      "dob",
+      "email",
+      "name",
+      "phone"
+    ],
+    "status": "confirmed",
+    "scope": "国民民主党が公表した脆弱性の悪用による事案。漏洩した情報は住所、生年月日、メールアドレス、氏名、電話番号。公表件数は879件。発覚は2026年12月4日。詳細は出典の公式発表を参照。",
+    "cause": "vulnerability",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "国民民主党 公式発表",
+        "url": "https://new-kokumin.jp/news/business/20261209_1"
+      },
+      {
+        "title": "国民民主党の事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261209-a85858/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261209-cb7140",
+    "company": "株式会社カーブスジャパン",
+    "service": "株式会社カーブスジャパン",
+    "sector": "未分類",
+    "match": {
+      "domains": [],
+      "names": [
+        "株式会社カーブスジャパン",
+        "カーブスジャパン"
+      ]
+    },
+    "disclosed": "2026-12-09",
+    "records": "最大328,453件（可能性）",
+    "records_num": 328453,
+    "categories": [
+      "address",
+      "email",
+      "name",
+      "phone"
+    ],
+    "status": "possible",
+    "scope": "株式会社カーブスジャパンが公表した委託先・サプライヤの侵害による事案。漏洩した可能性がある情報は住所、メールアドレス、氏名、電話番号。公表件数は最大328,453件（可能性）。発覚は2026年12月9日。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "カーブスジャパンの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261209-cb7140/"
+      }
+    ],
+    "official": false
+  },
+  {
+    "id": "auto-20261209-ccfe32",
+    "company": "東京電力エナジーパートナー株式会社",
+    "service": "東京電力エナジーパートナー株式会社",
+    "sector": "エネルギー",
+    "match": {
+      "domains": [],
+      "names": [
+        "東京電力エナジーパートナー株式会社",
+        "東京電力エナジーパートナー"
+      ]
+    },
+    "disclosed": "2026-12-09",
+    "records": "1,257件",
+    "records_num": 1257,
+    "categories": [
+      "address",
+      "email",
+      "name",
+      "phone"
+    ],
+    "status": "confirmed",
+    "scope": "東京電力エナジーパートナー株式会社が公表した委託先・サプライヤの侵害による事案。漏洩した情報は住所、メールアドレス、氏名、電話番号。公表件数は1,257件。発覚は2026年12月6日。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "東京電力エナジーパートナーの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261209-ccfe32/"
+      }
+    ],
+    "official": false
+  },
+  {
+    "id": "auto-20261209-e31679",
+    "company": "練馬区",
+    "service": "練馬区",
+    "sector": "公共",
+    "match": {
+      "domains": [
+        "city.nerima.tokyo.jp"
+      ],
+      "names": [
+        "練馬区"
+      ]
+    },
+    "disclosed": "2026-12-09",
+    "records": "37件",
+    "records_num": 37,
+    "categories": [
+      "address",
+      "bank",
+      "dob",
+      "email",
+      "name",
+      "phone"
+    ],
+    "status": "confirmed",
+    "scope": "練馬区が公表した委託先・サプライヤの侵害による事案。漏洩した情報は住所、銀行口座情報、生年月日、メールアドレス、氏名、電話番号。公表件数は37件。発覚は2026年12月4日。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "練馬区 公式発表",
+        "url": "https://www.city.nerima.tokyo.jp/kusei/koho/hodo/r8/r812/20261209.files/20261209.pdf"
+      },
+      {
+        "title": "練馬区の事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261209-e31679/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261208-a67213",
+    "company": "株式会社モンベル",
+    "service": "株式会社モンベル",
+    "sector": "未分類",
+    "match": {
+      "domains": [
+        "montbell.jp"
+      ],
+      "names": [
+        "株式会社モンベル",
+        "モンベル"
+      ]
+    },
+    "disclosed": "2026-12-08",
+    "records": "最大4,390,000件（可能性）",
+    "records_num": 4390000,
+    "categories": [
+      "address",
+      "dob",
+      "card",
+      "email",
+      "name",
+      "login_credential",
+      "phone"
+    ],
+    "status": "possible",
+    "scope": "株式会社モンベルが公表した不正アクセスによる事案。漏洩した可能性がある情報は住所、生年月日、クレジットカード情報、メールアドレス、氏名、ログイン認証情報、電話番号。公表件数は最大4,390,000件（可能性）。発覚は2026年12月7日。詳細は出典の公式発表を参照。",
+    "cause": "unauthorized_access",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "株式会社モンベル 公式発表",
+        "url": "https://www.montbell.jp/"
+      },
+      {
+        "title": "モンベルの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261208-a67213/"
+      }
+    ],
+    "official": true
+  },
+  {
     "id": "auto-20261208-d715f8",
     "company": "日本直販株式会社",
     "service": "日本直販株式会社",
@@ -277,14 +469,15 @@
       ]
     },
     "disclosed": "2026-12-07",
-    "records": "公表なし",
-    "records_num": null,
+    "records": "40,427件",
+    "records_num": 40427,
     "categories": [
       "email",
+      "name",
       "login_credential"
     ],
-    "status": "investigating",
-    "scope": "株式会社オロが公表した不正アクセスによる事案。漏洩した可能性がある情報はメールアドレス、ログイン認証情報。発覚は2026年12月6日。詳細は出典の公式発表を参照。",
+    "status": "confirmed",
+    "scope": "株式会社オロが公表した不正アクセスによる事案。漏洩した情報はメールアドレス、氏名、ログイン認証情報。公表件数は40,427件。発覚は2026年12月6日。詳細は出典の公式発表を参照。",
     "cause": "unauthorized_access",
     "ai_link": "unconfirmed",
     "auto": true,
@@ -508,8 +701,8 @@
       ]
     },
     "disclosed": "2026-12-07",
-    "records": "公表なし",
-    "records_num": null,
+    "records": "1件",
+    "records_num": 1,
     "categories": [
       "address",
       "dob",
@@ -517,8 +710,8 @@
       "name",
       "phone"
     ],
-    "status": "investigating",
-    "scope": "高槻市が公表した委託先・サプライヤの侵害による事案。漏洩した可能性がある情報は住所、生年月日、メールアドレス、氏名、電話番号。発覚は2026年12月4日。詳細は出典の公式発表を参照。",
+    "status": "confirmed",
+    "scope": "高槻市が公表した委託先・サプライヤの侵害による事案。漏洩した情報は住所、生年月日、メールアドレス、氏名、電話番号。公表件数は1件。発覚は2026年12月4日。詳細は出典の公式発表を参照。",
     "cause": "vendor",
     "ai_link": "unconfirmed",
     "auto": true,
@@ -2062,8 +2255,8 @@
       ]
     },
     "disclosed": "2026-12-02",
-    "records": "322,234件",
-    "records_num": 322234,
+    "records": "321,917件",
+    "records_num": 321917,
     "categories": [
       "address",
       "bank",
@@ -2072,7 +2265,7 @@
       "phone"
     ],
     "status": "confirmed",
-    "scope": "富国生命保険相互会社が公表した不正アクセスによる事案。漏洩した情報は住所、銀行口座情報、生年月日、氏名、電話番号。公表件数は322,234件。発覚は2026年12月1日。詳細は出典の公式発表を参照。",
+    "scope": "富国生命保険相互会社が公表した不正アクセスによる事案。漏洩した情報は住所、銀行口座情報、生年月日、氏名、電話番号。公表件数は321,917件。発覚は2026年12月1日。詳細は出典の公式発表を参照。",
     "cause": "unauthorized_access",
     "ai_link": "unconfirmed",
     "auto": true,
@@ -2265,8 +2458,8 @@
       ]
     },
     "disclosed": "2026-12-02",
-    "records": "最大30件（可能性）",
-    "records_num": 30,
+    "records": "最大48件（可能性）",
+    "records_num": 48,
     "categories": [
       "address",
       "dob",
@@ -2275,7 +2468,7 @@
       "phone"
     ],
     "status": "possible",
-    "scope": "山口県が公表した委託先・サプライヤの侵害による事案。漏洩した可能性がある情報は住所、生年月日、メールアドレス、氏名、電話番号。公表件数は最大30件（可能性）。詳細は出典の公式発表を参照。",
+    "scope": "山口県が公表した委託先・サプライヤの侵害による事案。漏洩した可能性がある情報は住所、生年月日、メールアドレス、氏名、電話番号。公表件数は最大48件（可能性）。発覚は2026年12月2日。詳細は出典の公式発表を参照。",
     "cause": "vendor",
     "ai_link": "unconfirmed",
     "auto": true,
@@ -2751,6 +2944,47 @@
       {
         "title": "情報通信ネットワークの事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20261201-17310a/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261201-4d0378",
+    "company": "109シネマズ",
+    "service": "109シネマズ",
+    "sector": "未分類",
+    "match": {
+      "domains": [
+        "109cinemas.net"
+      ],
+      "names": [
+        "109シネマズ"
+      ]
+    },
+    "disclosed": "2026-12-01",
+    "records": "最大1,700,000件（可能性）",
+    "records_num": 1700000,
+    "categories": [
+      "address",
+      "dob",
+      "email",
+      "name",
+      "login_credential",
+      "phone"
+    ],
+    "status": "possible",
+    "scope": "109シネマズが公表した不正アクセスによる事案。漏洩した可能性がある情報は住所、生年月日、メールアドレス、氏名、ログイン認証情報、電話番号。公表件数は最大1,700,000件（可能性）。発覚は2026年12月1日。詳細は出典の公式発表を参照。",
+    "cause": "unauthorized_access",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "109シネマズ 公式発表",
+        "url": "https://109cinemas.net/"
+      },
+      {
+        "title": "109シネマズの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261201-4d0378/"
       }
     ],
     "official": true
@@ -4239,10 +4473,11 @@
     "records": "93件",
     "records_num": 93,
     "categories": [
-      "name"
+      "name",
+      "login_credential"
     ],
     "status": "confirmed",
-    "scope": "日産証券株式会社が公表した委託先・サプライヤの侵害による事案。漏洩した情報は氏名。公表件数は93件。発覚は2026年11月26日。詳細は出典の公式発表を参照。",
+    "scope": "日産証券株式会社が公表した委託先・サプライヤの侵害による事案。漏洩した情報は氏名、ログイン認証情報。公表件数は93件。発覚は2026年11月26日。詳細は出典の公式発表を参照。",
     "cause": "vendor",
     "ai_link": "unconfirmed",
     "auto": true,
@@ -6640,15 +6875,15 @@
       ]
     },
     "disclosed": "2026-11-20",
-    "records": "29,134,000件",
-    "records_num": 29134000,
+    "records": "29,194,673件",
+    "records_num": 29194673,
     "categories": [
       "email",
       "name",
       "phone"
     ],
     "status": "confirmed",
-    "scope": "株式会社ZOZOが公表した委託先・サプライヤの侵害による事案。漏洩した情報はメールアドレス、氏名、電話番号。公表件数は29,134,000件。発覚は2026年11月13日。詳細は出典の公式発表を参照。",
+    "scope": "株式会社ZOZOが公表した委託先・サプライヤの侵害による事案。漏洩した情報はメールアドレス、氏名、電話番号。公表件数は29,194,673件。発覚は2026年11月13日。詳細は出典の公式発表を参照。",
     "cause": "vendor",
     "ai_link": "unconfirmed",
     "auto": true,
@@ -10446,14 +10681,13 @@
       ]
     },
     "disclosed": "2026-11-17",
-    "records": "公表なし",
-    "records_num": null,
+    "records": "最大5,312,081件（可能性）",
+    "records_num": 5312081,
     "categories": [
-      "dob",
-      "email"
+      "dob"
     ],
-    "status": "investigating",
-    "scope": "株式会社WOWOWが公表した委託先・サプライヤの侵害による事案。漏洩した可能性がある情報は生年月日、メールアドレス。発覚は2026年11月13日。詳細は出典の公式発表を参照。",
+    "status": "possible",
+    "scope": "株式会社WOWOWが公表した委託先・サプライヤの侵害による事案。漏洩した可能性がある情報は生年月日。公表件数は最大5,312,081件（可能性）。発覚は2026年11月13日。詳細は出典の公式発表を参照。",
     "cause": "vendor",
     "ai_link": "unconfirmed",
     "auto": true,
@@ -13200,15 +13434,16 @@
       ]
     },
     "disclosed": "2026-11-13",
-    "records": "最大3,500,000件（可能性）",
-    "records_num": 3500000,
+    "records": "最大999,557件（可能性）",
+    "records_num": 999557,
     "categories": [
       "address",
+      "email",
       "name",
       "phone"
     ],
     "status": "possible",
-    "scope": "株式会社ヤマダデンキが公表した不正アクセスによる事案。漏洩した可能性がある情報は住所、氏名、電話番号。公表件数は最大3,500,000件（可能性）。発覚は2026年11月12日。詳細は出典の公式発表を参照。",
+    "scope": "株式会社ヤマダデンキが公表した不正アクセスによる事案。漏洩した可能性がある情報は住所、メールアドレス、氏名、電話番号。公表件数は最大999,557件（可能性）。発覚は2026年11月12日。詳細は出典の公式発表を参照。",
     "cause": "unauthorized_access",
     "ai_link": "unconfirmed",
     "auto": true,
@@ -22071,14 +22306,14 @@
       ]
     },
     "disclosed": "2026-11-02",
-    "records": "38,594件",
-    "records_num": 38594,
+    "records": "46,092件",
+    "records_num": 46092,
     "categories": [
       "email",
       "name"
     ],
     "status": "confirmed",
-    "scope": "姫路市が公表した委託先・サプライヤの侵害による事案。漏洩した情報はメールアドレス、氏名。公表件数は38,594件。発覚は2026年10月28日。詳細は出典の公式発表を参照。",
+    "scope": "姫路市が公表した委託先・サプライヤの侵害による事案。漏洩した情報はメールアドレス、氏名。公表件数は46,092件。発覚は2026年10月28日。詳細は出典の公式発表を参照。",
     "cause": "vendor",
     "ai_link": "unconfirmed",
     "auto": true,

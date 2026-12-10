@@ -1,6 +1,7 @@
 domain	id	service	company	disclosed
 0101.co.jp	marui-2026-11	デジタル債	丸井グループ	2026-11-02
 01bank.co.jp	auto-20260821-cc9b28	01銀行株式会社	01銀行株式会社	2026-08-21
+109cinemas.net	auto-20261201-4d0378	109シネマズ	109シネマズ	2026-12-01
 114bank.co.jp	auto-20261112-0513b9	株式会社百十四銀行	株式会社百十四銀行	2026-11-12
 18shinwabank.co.jp	auto-20261105-cafc09	株式会社十八親和銀行	株式会社十八親和銀行	2026-11-05
 2rinkan.jp	auto-20260423-3d2a92	株式会社2りんかんイエローハット	株式会社2りんかんイエローハット	2026-04-23
@@ -161,6 +162,7 @@ city.nagoya.jp	auto-20260828-6303b6	名古屋市	名古屋市	2026-08-28
 city.nasushiobara.tochigi.jp	auto-20261112-2f9013	那須塩原市	那須塩原市	2026-11-12
 city.nerima.tokyo.jp	auto-20260213-e31679	練馬区	練馬区	2026-02-13
 city.nerima.tokyo.jp	auto-20260909-e31679	練馬区	練馬区	2026-09-09
+city.nerima.tokyo.jp	auto-20261209-e31679	練馬区	練馬区	2026-12-09
 city.niigata.lg.jp	auto-20261113-3eb2ff	新潟市	新潟市	2026-11-13
 city.osaka.lg.jp	auto-20261103-e812dc	大阪市	大阪市	2026-11-03
 city.ota.gunma.jp	auto-20261112-f4730a	太田市	太田市	2026-11-12
@@ -546,6 +548,7 @@ monitas.co.jp	monitas-qzoo-2026-10	Qzoo（アンケートモニター）	モニ�
 monodukuri.com	auto-20261029-b5d193	株式会社ブロードリーフ	株式会社ブロードリーフ	2026-10-29
 monogatari.co.jp	yakinikuking-2026-10	焼肉きんぐ公式アプリ	物語コーポレーション	2026-10-05
 monoinv.com	auto-20261029-cba8a3	株式会社MONO Investment	株式会社MONO Investment	2026-10-29
+montbell.jp	auto-20261208-a67213	株式会社モンベル	株式会社モンベル	2026-12-08
 monteroza.co.jp	monteroza-2026-11	白木屋・魚民 等 メールマガジン	モンテローザ	2026-11-04
 morecon.jp	auto-20261028-ae277d	株式会社Rise UP	株式会社Rise UP	2026-10-28
 morisawa.co.jp	auto-20261117-919b93	株式会社モリサワ	株式会社モリサワ	2026-11-17
@@ -578,6 +581,7 @@ neowing.co.jp	auto-20261113-148f81	株式会社ネオ・ウィング	株式会�
 netdreamers.co.jp	netdreamers-2026-11	競馬新聞デイリー馬三郎	ネットドリーマーズ	2026-11-02
 netmile.co.jp	wills-netmile-2026-11	ネットマイル / すぐたま	ウィルズ	2026-11-02
 netprotections.co.jp	np-atobarai-2026-10	NP後払い（請求書再発行システム）	ネットプロテクションズ	2026-10-22
+new-kokumin.jp	auto-20261209-a85858	国民民主党	国民民主党	2026-12-09
 newbalance.jp	auto-20261126-40bf66	株式会社ニューバランスジャパン	株式会社ニューバランスジャパン	2026-11-26
 newskentei.jp	auto-20261202-5c9b12	日本ニュース時事能力検定協会	日本ニュース時事能力検定協会	2026-12-02
 newspicks.com	newspicks-2026-10	NewsPicks	ユーザベース	2026-10-08
