@@ -1,5 +1,502 @@
 [
   {
+    "id": "auto-20261210-19c14b",
+    "company": "ユザワヤ商事株式会社",
+    "service": "ユザワヤ商事株式会社",
+    "sector": "未分類",
+    "match": {
+      "domains": [
+        "yuzawaya.co.jp"
+      ],
+      "names": [
+        "ユザワヤ商事株式会社",
+        "ユザワヤ商事"
+      ]
+    },
+    "disclosed": "2026-12-10",
+    "records": "最大3,116件（可能性）",
+    "records_num": 3116,
+    "categories": [
+      "email",
+      "login_credential"
+    ],
+    "status": "possible",
+    "scope": "ユザワヤ商事株式会社が公表したマルウェア感染による事案。漏洩した可能性がある情報はメールアドレス、ログイン認証情報。公表件数は最大3,116件（可能性）。発覚は2026-12。詳細は出典の公式発表を参照。",
+    "cause": "malware",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "ユザワヤ商事株式会社 公式発表",
+        "url": "https://www.yuzawaya.co.jp/information/report-20261210.html"
+      },
+      {
+        "title": "ユザワヤ商事の事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261210-19c14b/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261210-233c31",
+    "company": "愛知県",
+    "service": "愛知県",
+    "sector": "公共",
+    "match": {
+      "domains": [
+        "pref.aichi.jp"
+      ],
+      "names": [
+        "愛知県"
+      ]
+    },
+    "disclosed": "2026-12-10",
+    "records": "最大3,800件（可能性）",
+    "records_num": 3800,
+    "categories": [
+      "address",
+      "dob",
+      "email",
+      "name",
+      "phone"
+    ],
+    "status": "possible",
+    "scope": "愛知県が公表した委託先・サプライヤの侵害による事案。漏洩した可能性がある情報は住所、生年月日、メールアドレス、氏名、電話番号。公表件数は最大3,800件（可能性）。発覚は2026年12月9日。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "愛知県 公式発表",
+        "url": "https://www.pref.aichi.jp/press-release/kojinjouhou20261210.html"
+      },
+      {
+        "title": "愛知県の事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261210-233c31/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261210-32b1f9",
+    "company": "株式会社学研プロダクツサポート",
+    "service": "株式会社学研プロダクツサポート",
+    "sector": "未分類",
+    "match": {
+      "domains": [],
+      "names": [
+        "株式会社学研プロダクツサポート",
+        "学研プロダクツサポート"
+      ]
+    },
+    "disclosed": "2026-12-10",
+    "records": "最大2,625,279件（可能性）",
+    "records_num": 2625279,
+    "categories": [
+      "address",
+      "dob",
+      "email",
+      "name",
+      "phone"
+    ],
+    "status": "possible",
+    "scope": "株式会社学研プロダクツサポートが公表した脆弱性の悪用による事案。漏洩した可能性がある情報は住所、生年月日、メールアドレス、氏名、電話番号。公表件数は最大2,625,279件（可能性）。発覚は2026年12月9日。詳細は出典の公式発表を参照。",
+    "cause": "vulnerability",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "学研プロダクツサポートの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261210-32b1f9/"
+      }
+    ],
+    "official": false
+  },
+  {
+    "id": "auto-20261210-3d843f",
+    "company": "ジュピターショップチャンネル株式会社",
+    "service": "ジュピターショップチャンネル株式会社",
+    "sector": "未分類",
+    "match": {
+      "domains": [
+        "shopch.jp"
+      ],
+      "names": [
+        "ジュピターショップチャンネル株式会社",
+        "ジュピターショップチャンネル"
+      ]
+    },
+    "disclosed": "2026-12-10",
+    "records": "430件",
+    "records_num": 430,
+    "categories": [
+      "dob",
+      "email",
+      "name",
+      "phone"
+    ],
+    "status": "confirmed",
+    "scope": "ジュピターショップチャンネル株式会社が公表した不正アクセスによる事案。漏洩した情報は生年月日、メールアドレス、氏名、電話番号。公表件数は430件。詳細は出典の公式発表を参照。",
+    "cause": "unauthorized_access",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "ジュピターショップチャンネル株式会社 公式発表",
+        "url": "https://www.shopch.jp/pc/cmn/a/info/notice261210"
+      },
+      {
+        "title": "ジュピターショップチャンネルの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261210-3d843f/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261210-51515f",
+    "company": "カインズ",
+    "service": "カインズ",
+    "sector": "未分類",
+    "match": {
+      "domains": [
+        "cainz.co.jp"
+      ],
+      "names": [
+        "カインズ"
+      ]
+    },
+    "disclosed": "2026-12-10",
+    "records": "最大17,127件（可能性）",
+    "records_num": 17127,
+    "categories": [
+      "email"
+    ],
+    "status": "possible",
+    "scope": "カインズが公表した不正アクセスによる事案。漏洩した可能性がある情報はメールアドレス。公表件数は最大17,127件（可能性）。発覚は2026-12。詳細は出典の公式発表を参照。",
+    "cause": "unauthorized_access",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "カインズ 公式発表",
+        "url": "https://www.cainz.co.jp/news/19269/"
+      },
+      {
+        "title": "カインズの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261210-51515f/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261210-62f6ee",
+    "company": "株式会社フォーイット",
+    "service": "株式会社フォーイット",
+    "sector": "未分類",
+    "match": {
+      "domains": [
+        "for-it.co.jp"
+      ],
+      "names": [
+        "株式会社フォーイット",
+        "フォーイット"
+      ]
+    },
+    "disclosed": "2026-12-10",
+    "records": "最大490,000件（可能性）",
+    "records_num": 490000,
+    "categories": [
+      "address",
+      "bank",
+      "dob",
+      "email",
+      "name",
+      "login_credential",
+      "phone"
+    ],
+    "status": "possible",
+    "scope": "株式会社フォーイットが公表した脆弱性の悪用による事案。漏洩した可能性がある情報は住所、銀行口座情報、生年月日、メールアドレス、氏名、ログイン認証情報、電話番号。公表件数は最大490,000件（可能性）。発覚は2026年12月7日。詳細は出典の公式発表を参照。",
+    "cause": "vulnerability",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "株式会社フォーイット 公式発表",
+        "url": "https://www.for-it.co.jp/pressroom/news/20261210/"
+      },
+      {
+        "title": "フォーイットの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261210-62f6ee/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261210-642663",
+    "company": "株式会社エブリー",
+    "service": "株式会社エブリー",
+    "sector": "未分類",
+    "match": {
+      "domains": [],
+      "names": [
+        "株式会社エブリー",
+        "エブリー"
+      ]
+    },
+    "disclosed": "2026-12-10",
+    "records": "4,289件",
+    "records_num": 4289,
+    "categories": [
+      "email"
+    ],
+    "status": "confirmed",
+    "scope": "株式会社エブリーが公表した不正アクセスによる事案。漏洩した情報はメールアドレス。公表件数は4,289件。発覚は2026年12月9日。詳細は出典の公式発表を参照。",
+    "cause": "unauthorized_access",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "エブリーの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261210-642663/"
+      }
+    ],
+    "official": false
+  },
+  {
+    "id": "auto-20261210-8016bf",
+    "company": "ACworks",
+    "service": "ACworks",
+    "sector": "未分類",
+    "match": {
+      "domains": [
+        "freebieac.com"
+      ],
+      "names": [
+        "ACworks"
+      ]
+    },
+    "disclosed": "2026-12-10",
+    "records": "最大8,773件（可能性）",
+    "records_num": 8773,
+    "categories": [
+      "address",
+      "dob",
+      "email",
+      "name",
+      "login_credential",
+      "phone"
+    ],
+    "status": "possible",
+    "scope": "ACworksが公表した不正アクセスによる事案。漏洩した可能性がある情報は住所、生年月日、メールアドレス、氏名、ログイン認証情報、電話番号。公表件数は最大8,773件（可能性）。発覚は2026年12月2日。詳細は出典の公式発表を参照。",
+    "cause": "unauthorized_access",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "ACworks 公式発表",
+        "url": "https://maintenance.freebieac.com/stage2.html"
+      },
+      {
+        "title": "ACworksの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261210-8016bf/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261210-86ec3d",
+    "company": "一般社団法人全国銀行協会全国銀行個人信用情報センター",
+    "service": "一般社団法人全国銀行協会全国銀行個人信用情報センター",
+    "sector": "金融・保険",
+    "match": {
+      "domains": [
+        "zenginkyo.or.jp"
+      ],
+      "names": [
+        "一般社団法人全国銀行協会全国銀行個人信用情報センター",
+        "全国銀行協会全国銀行個人信用情報センター"
+      ]
+    },
+    "disclosed": "2026-12-10",
+    "records": "最大124,000件（可能性）",
+    "records_num": 124000,
+    "categories": [
+      "address",
+      "dob",
+      "email",
+      "name",
+      "phone"
+    ],
+    "status": "possible",
+    "scope": "一般社団法人全国銀行協会全国銀行個人信用情報センターが公表した不正アクセスによる事案。漏洩した可能性がある情報は住所、生年月日、メールアドレス、氏名、電話番号。公表件数は最大124,000件（可能性）。発覚は2026年12月9日。詳細は出典の公式発表を参照。",
+    "cause": "unauthorized_access",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "一般社団法人全国銀行協会全国銀行個人信用情報センター 公式発表",
+        "url": "https://www.zenginkyo.or.jp/news/2026/n121001/"
+      },
+      {
+        "title": "全国銀行協会全国銀行個人信用情報センターの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261210-86ec3d/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261210-b5ed46",
+    "company": "フィットイージー株式会社",
+    "service": "フィットイージー株式会社",
+    "sector": "未分類",
+    "match": {
+      "domains": [],
+      "names": [
+        "フィットイージー株式会社",
+        "フィットイージー"
+      ]
+    },
+    "disclosed": "2026-12-10",
+    "records": "最大43,183件（可能性）",
+    "records_num": 43183,
+    "categories": [
+      "address",
+      "dob",
+      "email",
+      "name",
+      "phone"
+    ],
+    "status": "possible",
+    "scope": "フィットイージー株式会社が公表した不正アクセスによる事案。漏洩した可能性がある情報は住所、生年月日、メールアドレス、氏名、電話番号。公表件数は最大43,183件（可能性）。発覚は2026年12月8日。詳細は出典の公式発表を参照。",
+    "cause": "unauthorized_access",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "フィットイージーの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261210-b5ed46/"
+      }
+    ],
+    "official": false
+  },
+  {
+    "id": "auto-20261210-f46b9c",
+    "company": "クリエーションライン株式会社",
+    "service": "クリエーションライン株式会社",
+    "sector": "未分類",
+    "match": {
+      "domains": [
+        "creationline.com"
+      ],
+      "names": [
+        "クリエーションライン株式会社",
+        "クリエーションライン"
+      ]
+    },
+    "disclosed": "2026-12-10",
+    "records": "公表なし",
+    "records_num": null,
+    "categories": [
+      "email",
+      "login_credential"
+    ],
+    "status": "investigating",
+    "scope": "クリエーションライン株式会社が公表したマルウェア感染による事案。漏洩した可能性がある情報はメールアドレス、ログイン認証情報。詳細は出典の公式発表を参照。",
+    "cause": "malware",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "クリエーションライン株式会社 公式発表",
+        "url": "https://www.creationline.com/news/85280/"
+      },
+      {
+        "title": "クリエーションラインの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261210-f46b9c/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261209-067787",
+    "company": "株式会社インターナショナルスポーツマーケティング",
+    "service": "株式会社インターナショナルスポーツマーケティング",
+    "sector": "リサーチ",
+    "match": {
+      "domains": [
+        "zebral.jp"
+      ],
+      "names": [
+        "株式会社インターナショナルスポーツマーケティング",
+        "インターナショナルスポーツマーケティング"
+      ]
+    },
+    "disclosed": "2026-12-09",
+    "records": "最大231件（可能性）",
+    "records_num": 231,
+    "categories": [
+      "medical",
+      "name"
+    ],
+    "status": "possible",
+    "scope": "株式会社インターナショナルスポーツマーケティングが公表した脆弱性の悪用による事案。漏洩した可能性がある情報は医療・健康に関する情報、氏名。公表件数は最大231件（可能性）。発覚は2026年12月4日。詳細は出典の公式発表を参照。",
+    "cause": "vulnerability",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "株式会社インターナショナルスポーツマーケティング 公式発表",
+        "url": "https://zebral.jp/topics/company/20261209"
+      },
+      {
+        "title": "インターナショナルスポーツマーケティングの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261209-067787/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261209-555cfd",
+    "company": "ニッセン",
+    "service": "ニッセン",
+    "sector": "未分類",
+    "match": {
+      "domains": [
+        "nissen.co.jp"
+      ],
+      "names": [
+        "ニッセン"
+      ]
+    },
+    "disclosed": "2026-12-09",
+    "records": "公表なし",
+    "records_num": null,
+    "categories": [
+      "address",
+      "dob",
+      "card",
+      "email",
+      "name",
+      "phone"
+    ],
+    "status": "investigating",
+    "scope": "ニッセンが公表した不正アクセスによる事案。漏洩した可能性がある情報は住所、生年月日、クレジットカード情報、メールアドレス、氏名、電話番号。詳細は出典の公式発表を参照。",
+    "cause": "unauthorized_access",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "ニッセン 公式発表",
+        "url": "https://www.nissen.co.jp/oshirase/261208/"
+      },
+      {
+        "title": "ニッセンの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261209-555cfd/"
+      }
+    ],
+    "official": true
+  },
+  {
     "id": "auto-20261209-a85858",
     "company": "国民民主党",
     "service": "国民民主党",
@@ -35,6 +532,44 @@
       {
         "title": "国民民主党の事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20261209-a85858/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261209-c440eb",
+    "company": "株式会社SCREENクリエイティブコミュニケーションズ",
+    "service": "株式会社SCREENクリエイティブコミュニケーションズ",
+    "sector": "未分類",
+    "match": {
+      "domains": [
+        "screen.co.jp"
+      ],
+      "names": [
+        "株式会社SCREENクリエイティブコミュニケーションズ",
+        "SCREENクリエイティブコミュニケーションズ"
+      ]
+    },
+    "disclosed": "2026-12-09",
+    "records": "最大3,187件（可能性）",
+    "records_num": 3187,
+    "categories": [
+      "email",
+      "name"
+    ],
+    "status": "possible",
+    "scope": "株式会社SCREENクリエイティブコミュニケーションズが公表した不正アクセスによる事案。漏洩した可能性がある情報はメールアドレス、氏名。公表件数は最大3,187件（可能性）。発覚は2026年12月8日。詳細は出典の公式発表を参照。",
+    "cause": "unauthorized_access",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "株式会社SCREENクリエイティブコミュニケーションズ 公式発表",
+        "url": "https://www.screen.co.jp/cre/topics/info261209"
+      },
+      {
+        "title": "SCREENクリエイティブコミュニケーションズの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261209-c440eb/"
       }
     ],
     "official": true
@@ -108,6 +643,42 @@
     "official": false
   },
   {
+    "id": "auto-20261209-ded53a",
+    "company": "ヤマレコ",
+    "service": "ヤマレコ",
+    "sector": "未分類",
+    "match": {
+      "domains": [
+        "yamareco.com"
+      ],
+      "names": [
+        "ヤマレコ"
+      ]
+    },
+    "disclosed": "2026-12-09",
+    "records": "最大7件（可能性）",
+    "records_num": 7,
+    "categories": [
+      "email"
+    ],
+    "status": "possible",
+    "scope": "ヤマレコが公表した不正アクセスによる事案。漏洩した可能性がある情報はメールアドレス。公表件数は最大7件（可能性）。詳細は出典の公式発表を参照。",
+    "cause": "unauthorized_access",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "ヤマレコ 公式発表",
+        "url": "https://www.yamareco.com/modules/diary/85874-detail-415554"
+      },
+      {
+        "title": "ヤマレコの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261209-ded53a/"
+      }
+    ],
+    "official": true
+  },
+  {
     "id": "auto-20261209-e31679",
     "company": "練馬区",
     "service": "練馬区",
@@ -144,6 +715,44 @@
       {
         "title": "練馬区の事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20261209-e31679/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261209-f0f81d",
+    "company": "株式会社東急コミュニティー",
+    "service": "株式会社東急コミュニティー",
+    "sector": "未分類",
+    "match": {
+      "domains": [
+        "tokyu-com.co.jp"
+      ],
+      "names": [
+        "株式会社東急コミュニティー",
+        "東急コミュニティー"
+      ]
+    },
+    "disclosed": "2026-12-09",
+    "records": "最大20,000件（可能性）",
+    "records_num": 20000,
+    "categories": [
+      "email",
+      "name"
+    ],
+    "status": "possible",
+    "scope": "株式会社東急コミュニティーが公表した不正アクセスによる事案。漏洩した可能性がある情報はメールアドレス、氏名。公表件数は最大20,000件（可能性）。発覚は2026年12月7日。詳細は出典の公式発表を参照。",
+    "cause": "unauthorized_access",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "株式会社東急コミュニティー 公式発表",
+        "url": "https://www.tokyu-com.co.jp/wp-content/uploads/2026/12/20261209.pdf"
+      },
+      {
+        "title": "東急コミュニティーの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261209-f0f81d/"
       }
     ],
     "official": true
@@ -26248,6 +26857,40 @@
     "official": true
   },
   {
+    "id": "auto-20261028-5efb5a",
+    "company": "東建コーポレーション株式会社",
+    "service": "東建コーポレーション株式会社",
+    "sector": "未分類",
+    "match": {
+      "domains": [],
+      "names": [
+        "東建コーポレーション株式会社",
+        "東建コーポレーション"
+      ]
+    },
+    "disclosed": "2026-10-28",
+    "records": "公表なし",
+    "records_num": null,
+    "categories": [
+      "address",
+      "dob",
+      "name",
+      "phone"
+    ],
+    "status": "investigating",
+    "scope": "東建コーポレーション株式会社が公表したランサムウェアによる事案。漏洩した可能性がある情報は住所、生年月日、氏名、電話番号。詳細は出典の公式発表を参照。",
+    "cause": "ransomware",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "東建コーポレーションの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261028-5efb5a/"
+      }
+    ],
+    "official": false
+  },
+  {
     "id": "auto-20261028-5f823c",
     "company": "渋谷区",
     "service": "渋谷区",
@@ -26792,10 +27435,12 @@
     "records_num": 7,
     "categories": [
       "card",
-      "email"
+      "email",
+      "name",
+      "phone"
     ],
     "status": "confirmed",
-    "scope": "モイ株式会社が公表した不正アクセスによる事案。漏洩した情報はクレジットカード情報、メールアドレス。公表件数は7件。発覚は2026年10月28日。詳細は出典の公式発表を参照。",
+    "scope": "モイ株式会社が公表した不正アクセスによる事案。漏洩した情報はクレジットカード情報、メールアドレス、氏名、電話番号。公表件数は7件。発覚は2026年10月28日。詳細は出典の公式発表を参照。",
     "cause": "unauthorized_access",
     "ai_link": "unconfirmed",
     "auto": true,
