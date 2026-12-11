@@ -2,7 +2,7 @@
   "version": "2026.12.11",
   "incidents": 1116,
   "companies": 1044,
-  "records_total": 923437440,
+  "records_total": 923452440,
   "records_note": "重複を含む延べ件数。公表値の単純合計で、実人数ではない。",
   "by_status": {
     "possible": 460,
