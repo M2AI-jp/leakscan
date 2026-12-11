@@ -1,5 +1,179 @@
 [
   {
+    "id": "auto-20261211-272106",
+    "company": "Central Japan Startup Ecosystem Consortium グローバルイベント実行委員会",
+    "service": "Central Japan Startup Ecosystem Consortium グローバルイベント実行委員会",
+    "sector": "未分類",
+    "match": {
+      "domains": [],
+      "names": [
+        "Central Japan Startup Ecosystem Consortium グローバルイベント実行委員会"
+      ]
+    },
+    "disclosed": "2026-12-11",
+    "records": "最大3,823件（可能性）",
+    "records_num": 3823,
+    "categories": [
+      "address",
+      "dob",
+      "email",
+      "name",
+      "phone"
+    ],
+    "status": "possible",
+    "scope": "Central Japan Startup Ecosystem Consortium グローバルイベント実行委員会が公表した委託先・サプライヤの侵害による事案。漏洩した可能性がある情報は住所、生年月日、メールアドレス、氏名、電話番号。公表件数は最大3,823件（可能性）。発覚は2026年12月10日。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "Central Japan Startup Ecosystem Consortium グローバルイベント実行委員会の事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261211-272106/"
+      }
+    ],
+    "official": false
+  },
+  {
+    "id": "auto-20261211-4349d5",
+    "company": "WebARENA",
+    "service": "WebARENA",
+    "sector": "未分類",
+    "match": {
+      "domains": [
+        "arena.ne.jp"
+      ],
+      "names": [
+        "WebARENA"
+      ]
+    },
+    "disclosed": "2026-12-11",
+    "records": "最大472件（可能性）",
+    "records_num": 472,
+    "categories": [
+      "address",
+      "email",
+      "name",
+      "phone"
+    ],
+    "status": "possible",
+    "scope": "WebARENAが公表した設定不備による事案。漏洩した可能性がある情報は住所、メールアドレス、氏名、電話番号。公表件数は最大472件（可能性）。発覚は2026年11月25日。詳細は出典の公式発表を参照。",
+    "cause": "misconfiguration",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "WebARENA 公式発表",
+        "url": "https://help.arena.ne.jp/hc/ja/articles/45716288375447--2026-12-11-SuiteX-SuiteS-%E3%81%8A%E5%AE%A2%E3%81%95%E3%81%BE%E6%83%85%E5%A0%B1%E3%81%AE%E6%BC%8F%E3%81%88%E3%81%84%E3%81%AE%E5%8F%AF%E8%83%BD%E6%80%A7%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E3%81%8A%E8%A9%AB%E3%81%B3%E3%81%A8%E3%81%94%E5%A0%B1%E5%91%8A"
+      },
+      {
+        "title": "WebARENAの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261211-4349d5/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261211-90d5b9",
+    "company": "総務省統計局",
+    "service": "総務省統計局",
+    "sector": "未分類",
+    "match": {
+      "domains": [],
+      "names": [
+        "総務省統計局"
+      ]
+    },
+    "disclosed": "2026-12-11",
+    "records": "2,274件",
+    "records_num": 2274,
+    "categories": [
+      "address",
+      "dob",
+      "email",
+      "name",
+      "phone"
+    ],
+    "status": "confirmed",
+    "scope": "総務省統計局が公表した脆弱性の悪用による事案。漏洩した情報は住所、生年月日、メールアドレス、氏名、電話番号。公表件数は2,274件。発覚は2026年12月1日。詳細は出典の公式発表を参照。",
+    "cause": "vulnerability",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "総務省統計局の事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261211-90d5b9/"
+      }
+    ],
+    "official": false
+  },
+  {
+    "id": "auto-20261211-946827",
+    "company": "はてな",
+    "service": "はてな",
+    "sector": "未分類",
+    "match": {
+      "domains": [
+        "hatenastaff.com"
+      ],
+      "names": [
+        "はてな"
+      ]
+    },
+    "disclosed": "2026-12-11",
+    "records": "128件",
+    "records_num": 128,
+    "categories": [
+      "email"
+    ],
+    "status": "confirmed",
+    "scope": "はてなが公表した脆弱性の悪用による事案。漏洩した情報はメールアドレス。公表件数は128件。発覚は2026年12月7日。詳細は出典の公式発表を参照。",
+    "cause": "vulnerability",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "はてな 公式発表",
+        "url": "https://hatena-announce.hatenastaff.com/entry/2026/12/11/163000"
+      },
+      {
+        "title": "はてなの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261211-946827/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261211-a15689",
+    "company": "京都マラソン実行委員会",
+    "service": "京都マラソン実行委員会",
+    "sector": "未分類",
+    "match": {
+      "domains": [],
+      "names": [
+        "京都マラソン実行委員会"
+      ]
+    },
+    "disclosed": "2026-12-11",
+    "records": "最大4,457件（可能性）",
+    "records_num": 4457,
+    "categories": [
+      "email",
+      "name"
+    ],
+    "status": "possible",
+    "scope": "京都マラソン実行委員会が公表した委託先・サプライヤの侵害による事案。漏洩した可能性がある情報はメールアドレス、氏名。公表件数は最大4,457件（可能性）。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "京都マラソン実行委員会の事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261211-a15689/"
+      }
+    ],
+    "official": false
+  },
+  {
     "id": "auto-20261210-19c14b",
     "company": "ユザワヤ商事株式会社",
     "service": "ユザワヤ商事株式会社",
@@ -73,6 +247,44 @@
       {
         "title": "愛知県の事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20261210-233c31/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261210-2399fb",
+    "company": "株式会社Aoba-BBT",
+    "service": "株式会社Aoba-BBT",
+    "sector": "未分類",
+    "match": {
+      "domains": [
+        "aoba-bbt.com"
+      ],
+      "names": [
+        "株式会社Aoba-BBT",
+        "Aoba-BBT"
+      ]
+    },
+    "disclosed": "2026-12-10",
+    "records": "公表なし",
+    "records_num": null,
+    "categories": [
+      "email",
+      "name"
+    ],
+    "status": "investigating",
+    "scope": "株式会社Aoba-BBTが公表した不正アクセスによる事案。漏洩した可能性がある情報はメールアドレス、氏名。発覚は2026年12月10日。詳細は出典の公式発表を参照。",
+    "cause": "unauthorized_access",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "株式会社Aoba-BBT 公式発表",
+        "url": "https://aoba-bbt.com/news/topics/6368/"
+      },
+      {
+        "title": "Aoba-BBTの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261210-2399fb/"
       }
     ],
     "official": true
@@ -261,6 +473,43 @@
       }
     ],
     "official": false
+  },
+  {
+    "id": "auto-20261210-778070",
+    "company": "東京海上日動火災保険株式会社",
+    "service": "東京海上日動火災保険株式会社",
+    "sector": "金融・保険",
+    "match": {
+      "domains": [
+        "tokiomarine-nichido.co.jp"
+      ],
+      "names": [
+        "東京海上日動火災保険株式会社",
+        "東京海上日動火災保険"
+      ]
+    },
+    "disclosed": "2026-12-10",
+    "records": "最大15,000件（可能性）",
+    "records_num": 15000,
+    "categories": [
+      "email"
+    ],
+    "status": "possible",
+    "scope": "東京海上日動火災保険株式会社が公表した公表されていない／調査中による事案。漏洩した可能性がある情報はメールアドレス。公表件数は最大15,000件（可能性）。詳細は出典の公式発表を参照。",
+    "cause": "unknown",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "東京海上日動火災保険株式会社 公式発表",
+        "url": "https://www.tokiomarine-nichido.co.jp/company/release/pdf/261210_01.pdf"
+      },
+      {
+        "title": "東京海上日動火災保険の事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261210-778070/"
+      }
+    ],
+    "official": true
   },
   {
     "id": "auto-20261210-8016bf",
@@ -495,6 +744,40 @@
       }
     ],
     "official": true
+  },
+  {
+    "id": "auto-20261209-62622d",
+    "company": "公益社団法人日本コントラクトブリッジ連盟",
+    "service": "公益社団法人日本コントラクトブリッジ連盟",
+    "sector": "団体",
+    "match": {
+      "domains": [],
+      "names": [
+        "公益社団法人日本コントラクトブリッジ連盟",
+        "日本コントラクトブリッジ連盟"
+      ]
+    },
+    "disclosed": "2026-12-09",
+    "records": "11,107件",
+    "records_num": 11107,
+    "categories": [
+      "address",
+      "email",
+      "name",
+      "phone"
+    ],
+    "status": "confirmed",
+    "scope": "公益社団法人日本コントラクトブリッジ連盟が公表した委託先・サプライヤの侵害による事案。漏洩した情報は住所、メールアドレス、氏名、電話番号。公表件数は11,107件。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "日本コントラクトブリッジ連盟の事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261209-62622d/"
+      }
+    ],
+    "official": false
   },
   {
     "id": "auto-20261209-a85858",
@@ -1006,14 +1289,15 @@
       ]
     },
     "disclosed": "2026-12-07",
-    "records": "最大10件（可能性）",
-    "records_num": 10,
+    "records": "最大1,110件（可能性）",
+    "records_num": 1110,
     "categories": [
       "dob",
+      "email",
       "name"
     ],
     "status": "possible",
-    "scope": "東京テアトル株式会社が公表した不正アクセスによる事案。漏洩した可能性がある情報は生年月日、氏名。公表件数は最大10件（可能性）。詳細は出典の公式発表を参照。",
+    "scope": "東京テアトル株式会社が公表した不正アクセスによる事案。漏洩した可能性がある情報は生年月日、メールアドレス、氏名。公表件数は最大1,110件（可能性）。発覚は2026年12月4日。詳細は出典の公式発表を参照。",
     "cause": "unauthorized_access",
     "ai_link": "unconfirmed",
     "auto": true,
@@ -13058,6 +13342,36 @@
       }
     ],
     "official": true
+  },
+  {
+    "id": "auto-20261113-36ef8a",
+    "company": "八戸市",
+    "service": "八戸市",
+    "sector": "公共",
+    "match": {
+      "domains": [],
+      "names": [
+        "八戸市"
+      ]
+    },
+    "disclosed": "2026-11-13",
+    "records": "1,219件",
+    "records_num": 1219,
+    "categories": [
+      "email"
+    ],
+    "status": "confirmed",
+    "scope": "八戸市が公表した委託先・サプライヤの侵害による事案。漏洩した情報はメールアドレス。公表件数は1,219件。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "八戸市の事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261113-36ef8a/"
+      }
+    ],
+    "official": false
   },
   {
     "id": "auto-20261113-3a6b1c",
@@ -34474,15 +34788,15 @@
       ]
     },
     "disclosed": "2026-10-19",
-    "records": "公表なし",
-    "records_num": null,
+    "records": "13,130件",
+    "records_num": 13130,
     "categories": [
       "email",
       "name",
       "phone"
     ],
-    "status": "investigating",
-    "scope": "エンタッチ株式会社が公表したランサムウェアによる事案。漏洩した可能性がある情報はメールアドレス、氏名、電話番号。発覚は2026年10月13日。詳細は出典の公式発表を参照。",
+    "status": "confirmed",
+    "scope": "エンタッチ株式会社が公表したランサムウェアによる事案。漏洩した情報はメールアドレス、氏名、電話番号。公表件数は13,130件。発覚は2026年10月13日。詳細は出典の公式発表を参照。",
     "cause": "ransomware",
     "ai_link": "unconfirmed",
     "auto": true,
