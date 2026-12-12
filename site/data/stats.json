@@ -2,12 +2,12 @@
   "version": "2026.12.12",
   "incidents": 1125,
   "companies": 1053,
-  "records_total": 923505150,
+  "records_total": 923616976,
   "records_note": "重複を含む延べ件数。公表値の単純合計で、実人数ではない。",
   "by_status": {
     "possible": 464,
-    "confirmed": 374,
-    "investigating": 287
+    "confirmed": 375,
+    "investigating": 286
   },
   "by_cause": {
     "vendor": 595,
@@ -62,7 +62,7 @@
     "unconfirmed": 1124,
     "supply_chain": 1
   },
-  "high_severity": 190,
+  "high_severity": 191,
   "official_sources": 843,
   "auto_added": 988,
   "matchable": 1125,

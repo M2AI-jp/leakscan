@@ -939,13 +939,13 @@
       ]
     },
     "disclosed": "2026-12-09",
-    "records": "最大7件（可能性）",
-    "records_num": 7,
+    "records": "最大59,433件（可能性）",
+    "records_num": 59433,
     "categories": [
       "email"
     ],
     "status": "possible",
-    "scope": "ヤマレコが公表した不正アクセスによる事案。漏洩した可能性がある情報はメールアドレス。公表件数は最大7件（可能性）。詳細は出典の公式発表を参照。",
+    "scope": "ヤマレコが公表した不正アクセスによる事案。漏洩した可能性がある情報はメールアドレス。公表件数は最大59,433件（可能性）。詳細は出典の公式発表を参照。",
     "cause": "unauthorized_access",
     "ai_link": "unconfirmed",
     "auto": true,
@@ -2281,13 +2281,17 @@
       ]
     },
     "disclosed": "2026-12-04",
-    "records": "最大15件（可能性）",
-    "records_num": 15,
+    "records": "2,180件",
+    "records_num": 2180,
     "categories": [
-      "email"
+      "address",
+      "email",
+      "name",
+      "login_credential",
+      "phone"
     ],
-    "status": "possible",
-    "scope": "株式会社フライトソリューションズが公表した不正アクセスによる事案。漏洩した可能性がある情報はメールアドレス。公表件数は最大15件（可能性）。発覚は2026年11月27日。詳細は出典の公式発表を参照。",
+    "status": "confirmed",
+    "scope": "株式会社フライトソリューションズが公表した不正アクセスによる事案。漏洩した情報は住所、メールアドレス、氏名、ログイン認証情報、電話番号。公表件数は2,180件。発覚は2026年11月27日。詳細は出典の公式発表を参照。",
     "cause": "unauthorized_access",
     "ai_link": "unconfirmed",
     "auto": true,
@@ -3580,8 +3584,8 @@
       ]
     },
     "disclosed": "2026-12-02",
-    "records": "公表なし",
-    "records_num": null,
+    "records": "最大50,235件（可能性）",
+    "records_num": 50235,
     "categories": [
       "address",
       "dob",
@@ -3589,8 +3593,8 @@
       "name",
       "phone"
     ],
-    "status": "investigating",
-    "scope": "株式会社オペレーションシェアードサービスが公表した認証情報の悪用・不正ログインによる事案。漏洩した可能性がある情報は住所、生年月日、メールアドレス、氏名、電話番号。発覚は2026年11月27日。詳細は出典の公式発表を参照。",
+    "status": "possible",
+    "scope": "株式会社オペレーションシェアードサービスが公表した認証情報の悪用・不正ログインによる事案。漏洩した可能性がある情報は住所、生年月日、メールアドレス、氏名、電話番号。公表件数は最大50,235件（可能性）。発覚は2026年11月27日。詳細は出典の公式発表を参照。",
     "cause": "credential",
     "ai_link": "unconfirmed",
     "auto": true,
