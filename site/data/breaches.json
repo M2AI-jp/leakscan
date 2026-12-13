@@ -7716,7 +7716,9 @@
     "service": "三井金属株式会社",
     "sector": "製造",
     "match": {
-      "domains": [],
+      "domains": [
+        "mitsui-kinzoku.com"
+      ],
       "names": [
         "三井金属株式会社",
         "三井金属"
@@ -7738,11 +7740,15 @@
     "auto": true,
     "sources": [
       {
+        "title": "三井金属株式会社 公式発表",
+        "url": "https://www.mitsui-kinzoku.com/20261124_important_notice.pdf"
+      },
+      {
         "title": "三井金属の事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20261124-de9572/"
       }
     ],
-    "official": false
+    "official": true
   },
   {
     "id": "auto-20261124-e2285a",

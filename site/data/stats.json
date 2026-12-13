@@ -1,5 +1,5 @@
 {
-  "version": "2026.12.13",
+  "version": "2026.12.14",
   "incidents": 1134,
   "companies": 1062,
   "records_total": 928080139,
@@ -63,10 +63,10 @@
     "supply_chain": 1
   },
   "high_severity": 193,
-  "official_sources": 850,
+  "official_sources": 851,
   "auto_added": 997,
   "matchable": 1134,
-  "domains": 1009,
+  "domains": 1010,
   "earliest": "2026-01-07",
   "latest": "2026-12-12"
 }
