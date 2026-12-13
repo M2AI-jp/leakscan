@@ -1,5 +1,82 @@
 [
   {
+    "id": "auto-20261212-7346eb",
+    "company": "株式会社ダイヤモンド社",
+    "service": "株式会社ダイヤモンド社",
+    "sector": "未分類",
+    "match": {
+      "domains": [
+        "diamond.co.jp"
+      ],
+      "names": [
+        "株式会社ダイヤモンド社",
+        "ダイヤモンド社"
+      ]
+    },
+    "disclosed": "2026-12-12",
+    "records": "10,702件",
+    "records_num": 10702,
+    "categories": [
+      "email"
+    ],
+    "status": "confirmed",
+    "scope": "株式会社ダイヤモンド社が公表した委託先・サプライヤの侵害による事案。漏洩した情報はメールアドレス。公表件数は10,702件。発覚は2026年12月10日。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "株式会社ダイヤモンド社 公式発表",
+        "url": "https://www.diamond.co.jp/information/company/mvof9m0000001tq7.html"
+      },
+      {
+        "title": "ダイヤモンド社の事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261212-7346eb/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261212-9817e5",
+    "company": "中国新聞社",
+    "service": "中国新聞社",
+    "sector": "メディア",
+    "match": {
+      "domains": [
+        "chugoku-np.co.jp"
+      ],
+      "names": [
+        "中国新聞社"
+      ]
+    },
+    "disclosed": "2026-12-12",
+    "records": "72,851件",
+    "records_num": 72851,
+    "categories": [
+      "address",
+      "dob",
+      "email",
+      "name",
+      "phone"
+    ],
+    "status": "confirmed",
+    "scope": "中国新聞社が公表した委託先・サプライヤの侵害による事案。漏洩した情報は住所、生年月日、メールアドレス、氏名、電話番号。公表件数は72,851件。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "中国新聞社 公式発表",
+        "url": "https://www.chugoku-np.co.jp/articles/-/938663"
+      },
+      {
+        "title": "中国新聞社の事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261212-9817e5/"
+      }
+    ],
+    "official": true
+  },
+  {
     "id": "auto-20261211-272106",
     "company": "Central Japan Startup Ecosystem Consortium グローバルイベント実行委員会",
     "service": "Central Japan Startup Ecosystem Consortium グローバルイベント実行委員会",
@@ -68,6 +145,121 @@
       {
         "title": "WebARENAの事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20261211-4349d5/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261211-4b11c4",
+    "company": "bravesoft株式会社",
+    "service": "bravesoft株式会社",
+    "sector": "未分類",
+    "match": {
+      "domains": [
+        "bravesoft.co.jp"
+      ],
+      "names": [
+        "bravesoft株式会社",
+        "bravesoft"
+      ]
+    },
+    "disclosed": "2026-12-11",
+    "records": "最大1,980,000件（可能性）",
+    "records_num": 1980000,
+    "categories": [
+      "address",
+      "dob",
+      "email",
+      "name",
+      "phone"
+    ],
+    "status": "possible",
+    "scope": "bravesoft株式会社が公表した認証情報の悪用・不正ログインによる事案。漏洩した可能性がある情報は住所、生年月日、メールアドレス、氏名、電話番号。公表件数は最大1,980,000件（可能性）。発覚は2026年12月10日。詳細は出典の公式発表を参照。",
+    "cause": "credential",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "bravesoft株式会社 公式発表",
+        "url": "https://bravesoft.co.jp/news/20261211/"
+      },
+      {
+        "title": "bravesoftの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261211-4b11c4/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261211-4cff51",
+    "company": "株式会社パルミー",
+    "service": "株式会社パルミー",
+    "sector": "未分類",
+    "match": {
+      "domains": [
+        "palmie.jp"
+      ],
+      "names": [
+        "株式会社パルミー",
+        "パルミー"
+      ]
+    },
+    "disclosed": "2026-12-11",
+    "records": "最大252,675件（可能性）",
+    "records_num": 252675,
+    "categories": [
+      "email",
+      "login_credential"
+    ],
+    "status": "possible",
+    "scope": "株式会社パルミーが公表した不正アクセスによる事案。漏洩した可能性がある情報はメールアドレス、ログイン認証情報。公表件数は最大252,675件（可能性）。詳細は出典の公式発表を参照。",
+    "cause": "unauthorized_access",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "株式会社パルミー 公式発表",
+        "url": "https://www.palmie.jp/subscription_informations/586"
+      },
+      {
+        "title": "パルミーの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261211-4cff51/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261211-5805b8",
+    "company": "西松屋",
+    "service": "西松屋",
+    "sector": "未分類",
+    "match": {
+      "domains": [
+        "24028-net.jp"
+      ],
+      "names": [
+        "西松屋"
+      ]
+    },
+    "disclosed": "2026-12-11",
+    "records": "最大2,140,000件（可能性）",
+    "records_num": 2140000,
+    "categories": [
+      "email"
+    ],
+    "status": "possible",
+    "scope": "西松屋が公表した不正アクセスによる事案。漏洩した可能性がある情報はメールアドレス。公表件数は最大2,140,000件（可能性）。発覚は2026年12月8日。詳細は出典の公式発表を参照。",
+    "cause": "unauthorized_access",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "西松屋 公式発表",
+        "url": "https://www.24028-net.jp/topics_detail.html?info_id=5830"
+      },
+      {
+        "title": "西松屋の事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261211-5805b8/"
       }
     ],
     "official": true
@@ -667,6 +859,40 @@
     "official": true
   },
   {
+    "id": "auto-20261210-fd704b",
+    "company": "常磐興産株式会社",
+    "service": "常磐興産株式会社",
+    "sector": "未分類",
+    "match": {
+      "domains": [],
+      "names": [
+        "常磐興産株式会社",
+        "常磐興産"
+      ]
+    },
+    "disclosed": "2026-12-10",
+    "records": "最大10,150件（可能性）",
+    "records_num": 10150,
+    "categories": [
+      "address",
+      "email",
+      "name",
+      "phone"
+    ],
+    "status": "possible",
+    "scope": "常磐興産株式会社が公表した委託先・サプライヤの侵害による事案。漏洩した可能性がある情報は住所、メールアドレス、氏名、電話番号。公表件数は最大10,150件（可能性）。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "常磐興産の事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261210-fd704b/"
+      }
+    ],
+    "official": false
+  },
+  {
     "id": "auto-20261209-067787",
     "company": "株式会社インターナショナルスポーツマーケティング",
     "service": "株式会社インターナショナルスポーツマーケティング",
@@ -1041,6 +1267,47 @@
     "official": true
   },
   {
+    "id": "auto-20261208-2090d9",
+    "company": "株式会社スカラコミュニケーションズ",
+    "service": "株式会社スカラコミュニケーションズ",
+    "sector": "未分類",
+    "match": {
+      "domains": [
+        "scala-com.jp"
+      ],
+      "names": [
+        "株式会社スカラコミュニケーションズ",
+        "スカラコミュニケーションズ"
+      ]
+    },
+    "disclosed": "2026-12-08",
+    "records": "公表なし",
+    "records_num": null,
+    "categories": [
+      "address",
+      "email",
+      "name",
+      "login_credential",
+      "phone"
+    ],
+    "status": "investigating",
+    "scope": "株式会社スカラコミュニケーションズが公表したマルウェア感染による事案。漏洩した可能性がある情報は住所、メールアドレス、氏名、ログイン認証情報、電話番号。発覚は2026年12月4日。詳細は出典の公式発表を参照。",
+    "cause": "malware",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "株式会社スカラコミュニケーションズ 公式発表",
+        "url": "https://scala-com.jp/news/2026/12-1/"
+      },
+      {
+        "title": "スカラコミュニケーションズの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261208-2090d9/"
+      }
+    ],
+    "official": true
+  },
+  {
     "id": "auto-20261208-a67213",
     "company": "株式会社モンベル",
     "service": "株式会社モンベル",
@@ -1273,6 +1540,47 @@
       }
     ],
     "official": false
+  },
+  {
+    "id": "auto-20261208-faa175",
+    "company": "公益社団法人千葉県看護協会",
+    "service": "公益社団法人千葉県看護協会",
+    "sector": "団体",
+    "match": {
+      "domains": [
+        "cna.or.jp"
+      ],
+      "names": [
+        "公益社団法人千葉県看護協会",
+        "千葉県看護協会"
+      ]
+    },
+    "disclosed": "2026-12-08",
+    "records": "公表なし",
+    "records_num": null,
+    "categories": [
+      "address",
+      "dob",
+      "email",
+      "name",
+      "phone"
+    ],
+    "status": "investigating",
+    "scope": "公益社団法人千葉県看護協会が公表した委託先・サプライヤの侵害による事案。漏洩した可能性がある情報は住所、生年月日、メールアドレス、氏名、電話番号。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "公益社団法人千葉県看護協会 公式発表",
+        "url": "https://www.cna.or.jp/news/page_519.html"
+      },
+      {
+        "title": "千葉県看護協会の事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261208-faa175/"
+      }
+    ],
+    "official": true
   },
   {
     "id": "auto-20261207-13e2ee",
@@ -7403,6 +7711,40 @@
     "official": true
   },
   {
+    "id": "auto-20261124-de9572",
+    "company": "三井金属株式会社",
+    "service": "三井金属株式会社",
+    "sector": "製造",
+    "match": {
+      "domains": [],
+      "names": [
+        "三井金属株式会社",
+        "三井金属"
+      ]
+    },
+    "disclosed": "2026-11-24",
+    "records": "最大6,021件（可能性）",
+    "records_num": 6021,
+    "categories": [
+      "address",
+      "email",
+      "name",
+      "phone"
+    ],
+    "status": "possible",
+    "scope": "三井金属株式会社が公表した不正アクセスによる事案。漏洩した可能性がある情報は住所、メールアドレス、氏名、電話番号。公表件数は最大6,021件（可能性）。詳細は出典の公式発表を参照。",
+    "cause": "unauthorized_access",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "三井金属の事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261124-de9572/"
+      }
+    ],
+    "official": false
+  },
+  {
     "id": "auto-20261124-e2285a",
     "company": "株式会社石橋楽器店",
     "service": "株式会社石橋楽器店",
@@ -12733,8 +13075,8 @@
       ]
     },
     "disclosed": "2026-11-14",
-    "records": "公表なし",
-    "records_num": null,
+    "records": "1,153件",
+    "records_num": 1153,
     "categories": [
       "address",
       "dob",
@@ -12742,8 +13084,8 @@
       "name",
       "phone"
     ],
-    "status": "investigating",
-    "scope": "跡見学園中学校高等学校が公表した委託先・サプライヤの侵害による事案。漏洩した可能性がある情報は住所、生年月日、メールアドレス、氏名、電話番号。詳細は出典の公式発表を参照。",
+    "status": "confirmed",
+    "scope": "跡見学園中学校高等学校が公表した委託先・サプライヤの侵害による事案。漏洩した情報は住所、生年月日、メールアドレス、氏名、電話番号。公表件数は1,153件。詳細は出典の公式発表を参照。",
     "cause": "vendor",
     "ai_link": "unconfirmed",
     "auto": true,
@@ -19745,13 +20087,13 @@
       ]
     },
     "disclosed": "2026-11-05",
-    "records": "公表なし",
-    "records_num": null,
+    "records": "14,915件",
+    "records_num": 14915,
     "categories": [
       "email"
     ],
-    "status": "investigating",
-    "scope": "株式会社十八親和銀行が公表した委託先・サプライヤの侵害による事案。漏洩した可能性がある情報はメールアドレス。詳細は出典の公式発表を参照。",
+    "status": "confirmed",
+    "scope": "株式会社十八親和銀行が公表した委託先・サプライヤの侵害による事案。漏洩した情報はメールアドレス。公表件数は14,915件。詳細は出典の公式発表を参照。",
     "cause": "vendor",
     "ai_link": "unconfirmed",
     "auto": true,
@@ -22266,13 +22608,13 @@
       ]
     },
     "disclosed": "2026-11-03",
-    "records": "公表なし",
-    "records_num": null,
+    "records": "4,696件",
+    "records_num": 4696,
     "categories": [
       "email"
     ],
-    "status": "investigating",
-    "scope": "大津市が公表した委託先・サプライヤの侵害による事案。漏洩した可能性がある情報はメールアドレス。詳細は出典の公式発表を参照。",
+    "status": "confirmed",
+    "scope": "大津市が公表した委託先・サプライヤの侵害による事案。漏洩した情報はメールアドレス。公表件数は4,696件。詳細は出典の公式発表を参照。",
     "cause": "vendor",
     "ai_link": "unconfirmed",
     "auto": true,
@@ -33386,16 +33728,17 @@
       ]
     },
     "disclosed": "2026-10-22",
-    "records": "最大30,000件（可能性）",
-    "records_num": 30000,
+    "records": "公表なし",
+    "records_num": null,
     "categories": [
       "address",
       "dob",
       "email",
-      "name"
+      "name",
+      "phone"
     ],
-    "status": "possible",
-    "scope": "四国旅客鉄道株式会社が公表した委託先・サプライヤの侵害による事案。漏洩した可能性がある情報は住所、生年月日、メールアドレス、氏名。公表件数は最大30,000件（可能性）。詳細は出典の公式発表を参照。",
+    "status": "investigating",
+    "scope": "四国旅客鉄道株式会社が公表した委託先・サプライヤの侵害による事案。漏洩した可能性がある情報は住所、生年月日、メールアドレス、氏名、電話番号。詳細は出典の公式発表を参照。",
     "cause": "vendor",
     "ai_link": "unconfirmed",
     "auto": true,
