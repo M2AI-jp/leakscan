@@ -37,6 +37,46 @@
     "official": true
   },
   {
+    "id": "auto-20261212-80525b",
+    "company": "三谷産業株式会社",
+    "service": "三谷産業株式会社",
+    "sector": "未分類",
+    "match": {
+      "domains": [
+        "mitani.co.jp"
+      ],
+      "names": [
+        "三谷産業株式会社",
+        "三谷産業"
+      ]
+    },
+    "disclosed": "2026-12-12",
+    "records": "最大3,695件（可能性）",
+    "records_num": 3695,
+    "categories": [
+      "address",
+      "email",
+      "name",
+      "phone"
+    ],
+    "status": "possible",
+    "scope": "三谷産業株式会社が公表した委託先・サプライヤの侵害による事案。漏洩した可能性がある情報は住所、メールアドレス、氏名、電話番号。公表件数は最大3,695件（可能性）。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "三谷産業株式会社 公式発表",
+        "url": "https://www.mitani.co.jp/news/261212"
+      },
+      {
+        "title": "三谷産業の事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261212-80525b/"
+      }
+    ],
+    "official": true
+  },
+  {
     "id": "auto-20261212-9817e5",
     "company": "中国新聞社",
     "service": "中国新聞社",
@@ -72,6 +112,48 @@
       {
         "title": "中国新聞社の事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20261212-9817e5/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261212-fbe992",
+    "company": "株式会社カルティブ",
+    "service": "株式会社カルティブ",
+    "sector": "未分類",
+    "match": {
+      "domains": [
+        "cultive.co.jp"
+      ],
+      "names": [
+        "株式会社カルティブ",
+        "カルティブ"
+      ]
+    },
+    "disclosed": "2026-12-12",
+    "records": "2,919件",
+    "records_num": 2919,
+    "categories": [
+      "address",
+      "bank",
+      "email",
+      "name",
+      "login_credential",
+      "phone"
+    ],
+    "status": "confirmed",
+    "scope": "株式会社カルティブが公表した脆弱性の悪用による事案。漏洩した情報は住所、銀行口座情報、メールアドレス、氏名、ログイン認証情報、電話番号。公表件数は2,919件。発覚は2026年12月12日。詳細は出典の公式発表を参照。",
+    "cause": "vulnerability",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "株式会社カルティブ 公式発表",
+        "url": "https://cultive.co.jp/archives/12917"
+      },
+      {
+        "title": "カルティブの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261212-fbe992/"
       }
     ],
     "official": true
@@ -265,6 +347,44 @@
     "official": true
   },
   {
+    "id": "auto-20261211-8fa5cb",
+    "company": "エバーリッジ株式会社",
+    "service": "エバーリッジ株式会社",
+    "sector": "未分類",
+    "match": {
+      "domains": [
+        "everidge.co.jp"
+      ],
+      "names": [
+        "エバーリッジ株式会社",
+        "エバーリッジ"
+      ]
+    },
+    "disclosed": "2026-12-11",
+    "records": "公表なし",
+    "records_num": null,
+    "categories": [
+      "email",
+      "phone"
+    ],
+    "status": "investigating",
+    "scope": "エバーリッジ株式会社が公表した委託先・サプライヤの侵害による事案。漏洩した可能性がある情報はメールアドレス、電話番号。発覚は2026年12月10日。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "エバーリッジ株式会社 公式発表",
+        "url": "https://www.everidge.co.jp/news/article/H4qrObem"
+      },
+      {
+        "title": "エバーリッジの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261211-8fa5cb/"
+      }
+    ],
+    "official": true
+  },
+  {
     "id": "auto-20261211-90d5b9",
     "company": "総務省統計局",
     "service": "総務省統計局",
@@ -364,6 +484,83 @@
       }
     ],
     "official": false
+  },
+  {
+    "id": "auto-20261211-be8609",
+    "company": "金ケ崎町",
+    "service": "金ケ崎町",
+    "sector": "公共",
+    "match": {
+      "domains": [
+        "town.kanegasaki.iwate.jp"
+      ],
+      "names": [
+        "金ケ崎町"
+      ]
+    },
+    "disclosed": "2026-12-11",
+    "records": "112件",
+    "records_num": 112,
+    "categories": [
+      "dob",
+      "email"
+    ],
+    "status": "confirmed",
+    "scope": "金ケ崎町が公表した委託先・サプライヤの侵害による事案。漏洩した情報は生年月日、メールアドレス。公表件数は112件。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "金ケ崎町 公式発表",
+        "url": "https://www.town.kanegasaki.iwate.jp/articles/2026121000017/"
+      },
+      {
+        "title": "金ケ崎町の事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261211-be8609/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261211-c92a34",
+    "company": "山形県",
+    "service": "山形県",
+    "sector": "公共",
+    "match": {
+      "domains": [
+        "pref.yamagata.jp"
+      ],
+      "names": [
+        "山形県"
+      ]
+    },
+    "disclosed": "2026-12-11",
+    "records": "最大3,633件（可能性）",
+    "records_num": 3633,
+    "categories": [
+      "address",
+      "dob",
+      "email",
+      "name",
+      "phone"
+    ],
+    "status": "possible",
+    "scope": "山形県が公表した委託先・サプライヤの侵害による事案。漏洩した可能性がある情報は住所、生年月日、メールアドレス、氏名、電話番号。公表件数は最大3,633件（可能性）。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "山形県 公式発表",
+        "url": "https://www.pref.yamagata.jp/documents/55697/press-kangofuseiaccess.pdf"
+      },
+      {
+        "title": "山形県の事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261211-c92a34/"
+      }
+    ],
+    "official": true
   },
   {
     "id": "auto-20261210-19c14b",
@@ -570,14 +767,17 @@
       ]
     },
     "disclosed": "2026-12-10",
-    "records": "最大17,127件（可能性）",
-    "records_num": 17127,
+    "records": "最大388,135件（可能性）",
+    "records_num": 388135,
     "categories": [
-      "email"
+      "address",
+      "email",
+      "name",
+      "phone"
     ],
     "status": "possible",
-    "scope": "カインズが公表した不正アクセスによる事案。漏洩した可能性がある情報はメールアドレス。公表件数は最大17,127件（可能性）。発覚は2026-12。詳細は出典の公式発表を参照。",
-    "cause": "unauthorized_access",
+    "scope": "カインズが公表した脆弱性の悪用による事案。漏洩した可能性がある情報は住所、メールアドレス、氏名、電話番号。公表件数は最大388,135件（可能性）。発覚は2026-12。詳細は出典の公式発表を参照。",
+    "cause": "vulnerability",
     "ai_link": "unconfirmed",
     "auto": true,
     "sources": [
@@ -819,6 +1019,47 @@
       }
     ],
     "official": false
+  },
+  {
+    "id": "auto-20261210-dfd059",
+    "company": "株式会社ヒマラヤ",
+    "service": "株式会社ヒマラヤ",
+    "sector": "未分類",
+    "match": {
+      "domains": [
+        "hmry.jp"
+      ],
+      "names": [
+        "株式会社ヒマラヤ",
+        "ヒマラヤ"
+      ]
+    },
+    "disclosed": "2026-12-10",
+    "records": "最大162,241件（可能性）",
+    "records_num": 162241,
+    "categories": [
+      "address",
+      "dob",
+      "email",
+      "name",
+      "phone"
+    ],
+    "status": "possible",
+    "scope": "株式会社ヒマラヤが公表した委託先・サプライヤの侵害による事案。漏洩した可能性がある情報は住所、生年月日、メールアドレス、氏名、電話番号。公表件数は最大162,241件（可能性）。発覚は2026年12月7日。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "株式会社ヒマラヤ 公式発表",
+        "url": "https://www.hmry.jp/news/news-5275/"
+      },
+      {
+        "title": "ヒマラヤの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261210-dfd059/"
+      }
+    ],
+    "official": true
   },
   {
     "id": "auto-20261210-f46b9c",
@@ -3327,6 +3568,43 @@
       {
         "title": "赤ちゃん本舗の事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20261203-bedef0/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261203-dfd059",
+    "company": "株式会社ヒマラヤ",
+    "service": "株式会社ヒマラヤ",
+    "sector": "未分類",
+    "match": {
+      "domains": [
+        "hmry.jp"
+      ],
+      "names": [
+        "株式会社ヒマラヤ",
+        "ヒマラヤ"
+      ]
+    },
+    "disclosed": "2026-12-03",
+    "records": "40,110件",
+    "records_num": 40110,
+    "categories": [
+      "email"
+    ],
+    "status": "confirmed",
+    "scope": "株式会社ヒマラヤが公表した委託先・サプライヤの侵害による事案。漏洩した情報はメールアドレス。公表件数は40,110件。発覚は2026年11月13日。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "株式会社ヒマラヤ 公式発表",
+        "url": "https://www.hmry.jp/news/news-5256/"
+      },
+      {
+        "title": "ヒマラヤの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261203-dfd059/"
       }
     ],
     "official": true
