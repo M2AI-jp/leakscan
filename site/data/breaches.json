@@ -1,5 +1,422 @@
 [
   {
+    "id": "auto-20261214-01eab9",
+    "company": "忍者ツールズ",
+    "service": "忍者ツールズ",
+    "sector": "未分類",
+    "match": {
+      "domains": [
+        "ninja.co.jp"
+      ],
+      "names": [
+        "忍者ツールズ"
+      ]
+    },
+    "disclosed": "2026-12-14",
+    "records": "公表なし",
+    "records_num": null,
+    "categories": [
+      "email",
+      "login_credential"
+    ],
+    "status": "investigating",
+    "scope": "忍者ツールズが公表した不正アクセスによる事案。漏洩した可能性がある情報はメールアドレス、ログイン認証情報。発覚は2026年12月7日。詳細は出典の公式発表を参照。",
+    "cause": "unauthorized_access",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "忍者ツールズ 公式発表",
+        "url": "https://www.ninja.co.jp/information/all_category/14127/"
+      },
+      {
+        "title": "忍者ツールズの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261214-01eab9/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261214-1cb5b2",
+    "company": "株式会社ひとまいる",
+    "service": "株式会社ひとまいる",
+    "sector": "未分類",
+    "match": {
+      "domains": [],
+      "names": [
+        "株式会社ひとまいる",
+        "ひとまいる"
+      ]
+    },
+    "disclosed": "2026-12-14",
+    "records": "1,291,116件",
+    "records_num": 1291116,
+    "categories": [
+      "address",
+      "dob",
+      "email",
+      "name",
+      "phone"
+    ],
+    "status": "confirmed",
+    "scope": "株式会社ひとまいるが公表した脆弱性の悪用による事案。漏洩した情報は住所、生年月日、メールアドレス、氏名、電話番号。公表件数は1,291,116件。発覚は2026年12月11日。詳細は出典の公式発表を参照。",
+    "cause": "vulnerability",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "ひとまいるの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261214-1cb5b2/"
+      }
+    ],
+    "official": false
+  },
+  {
+    "id": "auto-20261214-1d2818",
+    "company": "一般社団法人日本損害保険協会",
+    "service": "一般社団法人日本損害保険協会",
+    "sector": "金融・保険",
+    "match": {
+      "domains": [
+        "sonpo.or.jp"
+      ],
+      "names": [
+        "一般社団法人日本損害保険協会",
+        "日本損害保険協会"
+      ]
+    },
+    "disclosed": "2026-12-14",
+    "records": "最大20,879件（可能性）",
+    "records_num": 20879,
+    "categories": [
+      "dob",
+      "email",
+      "name"
+    ],
+    "status": "possible",
+    "scope": "一般社団法人日本損害保険協会が公表した認証情報の悪用・不正ログインによる事案。漏洩した可能性がある情報は生年月日、メールアドレス、氏名。公表件数は最大20,879件（可能性）。発覚は2026年12月9日。詳細は出典の公式発表を参照。",
+    "cause": "credential",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "一般社団法人日本損害保険協会 公式発表",
+        "url": "https://www.sonpo.or.jp/news/release/2026/cbqhip0000000lfp-att/261214_01.pdf"
+      },
+      {
+        "title": "日本損害保険協会の事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261214-1d2818/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261214-4ab138",
+    "company": "JBCC株式会社",
+    "service": "JBCC株式会社",
+    "sector": "未分類",
+    "match": {
+      "domains": [
+        "jbcc.co.jp"
+      ],
+      "names": [
+        "JBCC株式会社",
+        "JBCC"
+      ]
+    },
+    "disclosed": "2026-12-14",
+    "records": "公表なし",
+    "records_num": null,
+    "categories": [
+      "email"
+    ],
+    "status": "investigating",
+    "scope": "JBCC株式会社が公表した不正アクセスによる事案。漏洩した可能性がある情報はメールアドレス。発覚は2026年12月10日。詳細は出典の公式発表を参照。",
+    "cause": "unauthorized_access",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "JBCC株式会社 公式発表",
+        "url": "https://www.jbcc.co.jp/news/2026/12/14/8674.html"
+      },
+      {
+        "title": "JBCCの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261214-4ab138/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261214-551a77",
+    "company": "ラコステ",
+    "service": "ラコステ",
+    "sector": "未分類",
+    "match": {
+      "domains": [
+        "lacoste.jp"
+      ],
+      "names": [
+        "ラコステ"
+      ]
+    },
+    "disclosed": "2026-12-14",
+    "records": "26,701件",
+    "records_num": 26701,
+    "categories": [
+      "address",
+      "dob",
+      "card",
+      "email",
+      "name",
+      "phone"
+    ],
+    "status": "confirmed",
+    "scope": "ラコステが公表した不正アクセスによる事案。漏洩した情報は住所、生年月日、クレジットカード情報、メールアドレス、氏名、電話番号。公表件数は26,701件。発覚は2026年12月8日。詳細は出典の公式発表を参照。",
+    "cause": "unauthorized_access",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "ラコステ 公式発表",
+        "url": "https://www.lacoste.jp/important-annoucement"
+      },
+      {
+        "title": "ラコステの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261214-551a77/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261214-55c3d2",
+    "company": "株式会社リベロ",
+    "service": "株式会社リベロ",
+    "sector": "未分類",
+    "match": {
+      "domains": [],
+      "names": [
+        "株式会社リベロ",
+        "リベロ"
+      ]
+    },
+    "disclosed": "2026-12-14",
+    "records": "4,558件",
+    "records_num": 4558,
+    "categories": [
+      "email",
+      "phone"
+    ],
+    "status": "confirmed",
+    "scope": "株式会社リベロが公表した脆弱性の悪用による事案。漏洩した情報はメールアドレス、電話番号。公表件数は4,558件。発覚は2026年12月9日。詳細は出典の公式発表を参照。",
+    "cause": "vulnerability",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "リベロの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261214-55c3d2/"
+      }
+    ],
+    "official": false
+  },
+  {
+    "id": "auto-20261214-8908d3",
+    "company": "株式会社奥村組",
+    "service": "株式会社奥村組",
+    "sector": "未分類",
+    "match": {
+      "domains": [
+        "okumuragumi.co.jp"
+      ],
+      "names": [
+        "株式会社奥村組",
+        "奥村組"
+      ]
+    },
+    "disclosed": "2026-12-14",
+    "records": "最大3,800件（可能性）",
+    "records_num": 3800,
+    "categories": [
+      "address",
+      "email",
+      "name",
+      "phone"
+    ],
+    "status": "possible",
+    "scope": "株式会社奥村組が公表した脆弱性の悪用による事案。漏洩した可能性がある情報は住所、メールアドレス、氏名、電話番号。公表件数は最大3,800件（可能性）。発覚は2026年12月8日。詳細は出典の公式発表を参照。",
+    "cause": "vulnerability",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "株式会社奥村組 公式発表",
+        "url": "https://www.okumuragumi.co.jp/newsrelease/2026/post-81.html"
+      },
+      {
+        "title": "奥村組の事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261214-8908d3/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261214-a12698",
+    "company": "万葉倶楽部株式会社",
+    "service": "万葉倶楽部株式会社",
+    "sector": "未分類",
+    "match": {
+      "domains": [
+        "manyo.co.jp"
+      ],
+      "names": [
+        "万葉倶楽部株式会社",
+        "万葉倶楽部"
+      ]
+    },
+    "disclosed": "2026-12-14",
+    "records": "最大3,132件（可能性）",
+    "records_num": 3132,
+    "categories": [
+      "email",
+      "name",
+      "phone"
+    ],
+    "status": "possible",
+    "scope": "万葉倶楽部株式会社が公表した委託先・サプライヤの侵害による事案。漏洩した可能性がある情報はメールアドレス、氏名、電話番号。公表件数は最大3,132件（可能性）。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "万葉倶楽部株式会社 公式発表",
+        "url": "https://manyo.co.jp/oshirase-20261214/"
+      },
+      {
+        "title": "万葉倶楽部の事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261214-a12698/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261214-a22bc6",
+    "company": "Just MyShop",
+    "service": "Just MyShop",
+    "sector": "未分類",
+    "match": {
+      "domains": [
+        "justmyshop.com"
+      ],
+      "names": [
+        "Just MyShop"
+      ]
+    },
+    "disclosed": "2026-12-14",
+    "records": "最大1,485,216件（可能性）",
+    "records_num": 1485216,
+    "categories": [
+      "address",
+      "dob",
+      "email",
+      "name",
+      "phone"
+    ],
+    "status": "possible",
+    "scope": "Just MyShopが公表した不正アクセスによる事案。漏洩した可能性がある情報は住所、生年月日、メールアドレス、氏名、電話番号。公表件数は最大1,485,216件（可能性）。発覚は2026年12月8日。詳細は出典の公式発表を参照。",
+    "cause": "unauthorized_access",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "Just MyShop 公式発表",
+        "url": "https://www.justmyshop.com/top/info/info_2026121401.html"
+      },
+      {
+        "title": "Just MyShopの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261214-a22bc6/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261214-e6f97b",
+    "company": "株式会社ヨドバシカメラ",
+    "service": "株式会社ヨドバシカメラ",
+    "sector": "小売",
+    "match": {
+      "domains": [
+        "global.yodobashi"
+      ],
+      "names": [
+        "株式会社ヨドバシカメラ",
+        "ヨドバシカメラ"
+      ]
+    },
+    "disclosed": "2026-12-14",
+    "records": "10,432,119件",
+    "records_num": 10432119,
+    "categories": [
+      "email"
+    ],
+    "status": "confirmed",
+    "scope": "株式会社ヨドバシカメラが公表した不正アクセスによる事案。漏洩した情報はメールアドレス。公表件数は10,432,119件。発覚は2026年12月10日。詳細は出典の公式発表を参照。",
+    "cause": "unauthorized_access",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "株式会社ヨドバシカメラ 公式発表",
+        "url": "https://global.yodobashi/announcement/2382/"
+      },
+      {
+        "title": "ヨドバシカメラの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261214-e6f97b/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261213-74451b",
+    "company": "ウォンテッドリー株式会社",
+    "service": "ウォンテッドリー株式会社",
+    "sector": "未分類",
+    "match": {
+      "domains": [
+        "wantedlyinc.com"
+      ],
+      "names": [
+        "ウォンテッドリー株式会社",
+        "ウォンテッドリー"
+      ]
+    },
+    "disclosed": "2026-12-13",
+    "records": "公表なし",
+    "records_num": null,
+    "categories": [
+      "dob",
+      "email",
+      "name",
+      "phone"
+    ],
+    "status": "investigating",
+    "scope": "ウォンテッドリー株式会社が公表した脆弱性の悪用による事案。漏洩した可能性がある情報は生年月日、メールアドレス、氏名、電話番号。発覚は2026年12月13日。詳細は出典の公式発表を参照。",
+    "cause": "vulnerability",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "ウォンテッドリー株式会社 公式発表",
+        "url": "https://wantedlyinc.com/notice/1.html"
+      },
+      {
+        "title": "ウォンテッドリーの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261213-74451b/"
+      }
+    ],
+    "official": true
+  },
+  {
     "id": "auto-20261212-7346eb",
     "company": "株式会社ダイヤモンド社",
     "service": "株式会社ダイヤモンド社",
@@ -455,6 +872,43 @@
     "official": true
   },
   {
+    "id": "auto-20261211-9ba0e7",
+    "company": "スターツ出版株式会社",
+    "service": "スターツ出版株式会社",
+    "sector": "メディア",
+    "match": {
+      "domains": [
+        "starts-pub.jp"
+      ],
+      "names": [
+        "スターツ出版株式会社",
+        "スターツ出版"
+      ]
+    },
+    "disclosed": "2026-12-11",
+    "records": "公表なし",
+    "records_num": null,
+    "categories": [
+      "email"
+    ],
+    "status": "investigating",
+    "scope": "スターツ出版株式会社が公表した不正アクセスによる事案。漏洩した可能性がある情報はメールアドレス。発覚は2026年12月11日。詳細は出典の公式発表を参照。",
+    "cause": "unauthorized_access",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "スターツ出版株式会社 公式発表",
+        "url": "https://starts-pub.jp/info20261211"
+      },
+      {
+        "title": "スターツ出版の事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261211-9ba0e7/"
+      }
+    ],
+    "official": true
+  },
+  {
     "id": "auto-20261211-a15689",
     "company": "京都マラソン実行委員会",
     "service": "京都マラソン実行委員会",
@@ -659,10 +1113,11 @@
     "records_num": null,
     "categories": [
       "email",
-      "name"
+      "name",
+      "login_credential"
     ],
     "status": "investigating",
-    "scope": "株式会社Aoba-BBTが公表した不正アクセスによる事案。漏洩した可能性がある情報はメールアドレス、氏名。発覚は2026年12月10日。詳細は出典の公式発表を参照。",
+    "scope": "株式会社Aoba-BBTが公表した不正アクセスによる事案。漏洩した可能性がある情報はメールアドレス、氏名、ログイン認証情報。発覚は2026年12月10日。詳細は出典の公式発表を参照。",
     "cause": "unauthorized_access",
     "ai_link": "unconfirmed",
     "auto": true,
@@ -1245,6 +1700,48 @@
       }
     ],
     "official": false
+  },
+  {
+    "id": "auto-20261209-944f58",
+    "company": "株式会社ユニグラフィック",
+    "service": "株式会社ユニグラフィック",
+    "sector": "未分類",
+    "match": {
+      "domains": [
+        "aobagasou.com"
+      ],
+      "names": [
+        "株式会社ユニグラフィック",
+        "ユニグラフィック"
+      ]
+    },
+    "disclosed": "2026-12-09",
+    "records": "最大110,000件（可能性）",
+    "records_num": 110000,
+    "categories": [
+      "address",
+      "dob",
+      "email",
+      "name",
+      "login_credential",
+      "phone"
+    ],
+    "status": "possible",
+    "scope": "株式会社ユニグラフィックが公表したマルウェア感染による事案。漏洩した可能性がある情報は住所、生年月日、メールアドレス、氏名、ログイン認証情報、電話番号。公表件数は最大110,000件（可能性）。発覚は2026年12月9日。詳細は出典の公式発表を参照。",
+    "cause": "malware",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "株式会社ユニグラフィック 公式発表",
+        "url": "https://www.aobagasou.com/post/%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%81%AB%E3%82%88%E3%82%8B%E5%80%8B%E4%BA%BA%E6%83%85%E5%A0%B1%E6%BC%8F%E3%81%88%E3%81%84%E3%81%AE%E5%8F%AF%E8%83%BD%E6%80%A7%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E3%81%8A%E8%A9%AB%E3%81%B3%E3%81%A8%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B%EF%BC%88%E7%AC%AC%E4%B8%80%E5%A0%B1%EF%BC%89"
+      },
+      {
+        "title": "ユニグラフィックの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261209-944f58/"
+      }
+    ],
+    "official": true
   },
   {
     "id": "auto-20261209-a85858",
@@ -1875,8 +2372,8 @@
       ]
     },
     "disclosed": "2026-12-07",
-    "records": "最大42,000件（可能性）",
-    "records_num": 42000,
+    "records": "45,602件",
+    "records_num": 45602,
     "categories": [
       "address",
       "bank",
@@ -1885,8 +2382,8 @@
       "name",
       "phone"
     ],
-    "status": "possible",
-    "scope": "株式会社ODKソリューションズが公表した不正アクセスによる事案。漏洩した可能性がある情報は住所、銀行口座情報、生年月日、メールアドレス、氏名、電話番号。公表件数は最大42,000件（可能性）。発覚は2026年12月2日。詳細は出典の公式発表を参照。",
+    "status": "confirmed",
+    "scope": "株式会社ODKソリューションズが公表した不正アクセスによる事案。漏洩した情報は住所、銀行口座情報、生年月日、メールアドレス、氏名、電話番号。公表件数は45,602件。発覚は2026年12月2日。詳細は出典の公式発表を参照。",
     "cause": "unauthorized_access",
     "ai_link": "unconfirmed",
     "auto": true,

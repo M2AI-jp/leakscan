@@ -1,37 +1,37 @@
 {
-  "version": "2026.12.14",
-  "incidents": 1141,
-  "companies": 1068,
-  "records_total": 928663857,
+  "version": "2026.12.15",
+  "incidents": 1154,
+  "companies": 1081,
+  "records_total": 942044980,
   "records_note": "重複を含む延べ件数。公表値の単純合計で、実人数ではない。",
   "by_status": {
-    "confirmed": 383,
-    "possible": 471,
-    "investigating": 287
+    "investigating": 291,
+    "confirmed": 388,
+    "possible": 475
   },
   "by_cause": {
-    "vendor": 605,
-    "vulnerability": 84,
+    "unauthorized_access": 254,
+    "vulnerability": 88,
+    "credential": 60,
+    "vendor": 606,
     "misconfiguration": 59,
-    "credential": 59,
-    "unauthorized_access": 248,
-    "malware": 43,
+    "malware": 44,
     "unknown": 14,
     "ransomware": 23,
     "saas": 5,
     "api": 1
   },
   "by_sector": {
-    "未分類": 542,
-    "メディア": 33,
+    "未分類": 552,
+    "金融・保険": 80,
+    "小売": 33,
+    "メディア": 34,
     "公共": 143,
-    "金融・保険": 79,
     "リサーチ": 17,
     "団体": 42,
     "エネルギー": 20,
     "IT・ソフトウェア": 35,
     "旅行": 17,
-    "小売": 32,
     "製造": 13,
     "交通": 19,
     "ゲーム": 7,
@@ -59,14 +59,14 @@
     "メディア・予約": 1
   },
   "by_ai_link": {
-    "unconfirmed": 1140,
+    "unconfirmed": 1153,
     "supply_chain": 1
   },
-  "high_severity": 194,
-  "official_sources": 858,
-  "auto_added": 1004,
-  "matchable": 1141,
-  "domains": 1017,
+  "high_severity": 198,
+  "official_sources": 869,
+  "auto_added": 1017,
+  "matchable": 1154,
+  "domains": 1028,
   "earliest": "2026-01-07",
-  "latest": "2026-12-12"
+  "latest": "2026-12-14"
 }
