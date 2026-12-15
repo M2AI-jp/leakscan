@@ -1627,6 +1627,47 @@
     "official": true
   },
   {
+    "id": "auto-20261209-0a816f",
+    "company": "東急パワーサプライ",
+    "service": "東急パワーサプライ",
+    "sector": "未分類",
+    "match": {
+      "domains": [
+        "tokyu-ps.co.jp"
+      ],
+      "names": [
+        "東急パワーサプライ"
+      ]
+    },
+    "disclosed": "2026-12-09",
+    "records": "最大653,000件（可能性）",
+    "records_num": 653000,
+    "categories": [
+      "address",
+      "bank",
+      "email",
+      "name",
+      "login_credential",
+      "phone"
+    ],
+    "status": "possible",
+    "scope": "東急パワーサプライが公表した不正アクセスによる事案。漏洩した可能性がある情報は住所、銀行口座情報、メールアドレス、氏名、ログイン認証情報、電話番号。公表件数は最大653,000件（可能性）。詳細は出典の公式発表を参照。",
+    "cause": "unauthorized_access",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "東急パワーサプライ 公式発表",
+        "url": "https://www.tokyu-ps.co.jp/home/denkigas/information/2026/12091500/"
+      },
+      {
+        "title": "東急パワーサプライの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261209-0a816f/"
+      }
+    ],
+    "official": true
+  },
+  {
     "id": "auto-20261209-555cfd",
     "company": "ニッセン",
     "service": "ニッセン",
@@ -2492,8 +2533,8 @@
       "phone"
     ],
     "status": "investigating",
-    "scope": "JR西日本ホテルズが公表した委託先・サプライヤの侵害による事案。漏洩した可能性がある情報は住所、メールアドレス、氏名、電話番号。詳細は出典の公式発表を参照。",
-    "cause": "vendor",
+    "scope": "JR西日本ホテルズが公表した設定不備による事案。漏洩した可能性がある情報は住所、メールアドレス、氏名、電話番号。詳細は出典の公式発表を参照。",
+    "cause": "misconfiguration",
     "ai_link": "unconfirmed",
     "auto": true,
     "sources": [
@@ -3215,8 +3256,8 @@
       ]
     },
     "disclosed": "2026-12-04",
-    "records": "最大42,000件（可能性）",
-    "records_num": 42000,
+    "records": "45,602件",
+    "records_num": 45602,
     "categories": [
       "address",
       "bank",
@@ -3225,9 +3266,9 @@
       "name",
       "phone"
     ],
-    "status": "possible",
-    "scope": "PWM日本証券株式会社が公表した委託先・サプライヤの侵害による事案。漏洩した可能性がある情報は住所、銀行口座情報、生年月日、メールアドレス、氏名、電話番号。公表件数は最大42,000件（可能性）。詳細は出典の公式発表を参照。",
-    "cause": "vendor",
+    "status": "confirmed",
+    "scope": "PWM日本証券株式会社が公表した設定不備による事案。漏洩した情報は住所、銀行口座情報、生年月日、メールアドレス、氏名、電話番号。公表件数は45,602件。詳細は出典の公式発表を参照。",
+    "cause": "misconfiguration",
     "ai_link": "unconfirmed",
     "auto": true,
     "sources": [
