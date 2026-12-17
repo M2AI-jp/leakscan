@@ -1,5 +1,197 @@
 [
   {
+    "id": "auto-20261216-39346a",
+    "company": "サワイグループホールディングス株式会社",
+    "service": "サワイグループホールディングス株式会社",
+    "sector": "未分類",
+    "match": {
+      "domains": [
+        "sawaigroup.holdings"
+      ],
+      "names": [
+        "サワイグループホールディングス株式会社",
+        "サワイグループホールディングス"
+      ]
+    },
+    "disclosed": "2026-12-16",
+    "records": "公表なし",
+    "records_num": null,
+    "categories": [
+      "bank"
+    ],
+    "status": "investigating",
+    "scope": "サワイグループホールディングス株式会社が公表した委託先・サプライヤの侵害による事案。漏洩した可能性がある情報は銀行口座情報。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "サワイグループホールディングス株式会社 公式発表",
+        "url": "https://www.sawaigroup.holdings/release/detail/pr_151120"
+      },
+      {
+        "title": "サワイグループホールディングスの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261216-39346a/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261216-5cad96",
+    "company": "株式会社竹中工務店",
+    "service": "株式会社竹中工務店",
+    "sector": "不動産",
+    "match": {
+      "domains": [
+        "takenaka.co.jp"
+      ],
+      "names": [
+        "株式会社竹中工務店",
+        "竹中工務店"
+      ]
+    },
+    "disclosed": "2026-12-16",
+    "records": "980件",
+    "records_num": 980,
+    "categories": [
+      "email",
+      "name",
+      "phone"
+    ],
+    "status": "confirmed",
+    "scope": "株式会社竹中工務店が公表した不正アクセスによる事案。漏洩した情報はメールアドレス、氏名、電話番号。公表件数は980件。発覚は2026年11月24日。詳細は出典の公式発表を参照。",
+    "cause": "unauthorized_access",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "株式会社竹中工務店 公式発表",
+        "url": "https://www.takenaka.co.jp/newslog/2026/12/03/"
+      },
+      {
+        "title": "竹中工務店の事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261216-5cad96/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261216-75b206",
+    "company": "公募ガイド社",
+    "service": "公募ガイド社",
+    "sector": "未分類",
+    "match": {
+      "domains": [
+        "koubo.jp"
+      ],
+      "names": [
+        "公募ガイド社"
+      ]
+    },
+    "disclosed": "2026-12-16",
+    "records": "93,790件",
+    "records_num": 93790,
+    "categories": [
+      "email"
+    ],
+    "status": "confirmed",
+    "scope": "公募ガイド社が公表した不正アクセスによる事案。漏洩した情報はメールアドレス。公表件数は93,790件。発覚は2026年12月11日。詳細は出典の公式発表を参照。",
+    "cause": "unauthorized_access",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "公募ガイド社 公式発表",
+        "url": "https://koubo.jp/notification/1618"
+      },
+      {
+        "title": "公募ガイド社の事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261216-75b206/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261216-8fd67f",
+    "company": "名古屋鉄道株式会社",
+    "service": "名古屋鉄道株式会社",
+    "sector": "交通",
+    "match": {
+      "domains": [
+        "meitetsu.co.jp"
+      ],
+      "names": [
+        "名古屋鉄道株式会社",
+        "名古屋鉄道"
+      ]
+    },
+    "disclosed": "2026-12-16",
+    "records": "最大600,000件（可能性）",
+    "records_num": 600000,
+    "categories": [
+      "address",
+      "dob",
+      "email",
+      "name",
+      "login_credential",
+      "phone"
+    ],
+    "status": "possible",
+    "scope": "名古屋鉄道株式会社が公表した不正アクセスによる事案。漏洩した可能性がある情報は住所、生年月日、メールアドレス、氏名、ログイン認証情報、電話番号。公表件数は最大600,000件（可能性）。発覚は2026年12月15日。詳細は出典の公式発表を参照。",
+    "cause": "unauthorized_access",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "名古屋鉄道株式会社 公式発表",
+        "url": "https://www.meitetsu.co.jp/profile/news/2026/__icsFiles/afieldfile/2026/12/16/26-12-16pointservice_3.pdf"
+      },
+      {
+        "title": "名古屋鉄道の事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261216-8fd67f/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261216-dc4766",
+    "company": "公益財団法人日本棋院",
+    "service": "公益財団法人日本棋院",
+    "sector": "団体",
+    "match": {
+      "domains": [
+        "nihonkiin.or.jp"
+      ],
+      "names": [
+        "公益財団法人日本棋院",
+        "日本棋院"
+      ]
+    },
+    "disclosed": "2026-12-16",
+    "records": "284件",
+    "records_num": 284,
+    "categories": [
+      "email",
+      "login_credential"
+    ],
+    "status": "confirmed",
+    "scope": "公益財団法人日本棋院が公表した脆弱性の悪用による事案。漏洩した情報はメールアドレス、ログイン認証情報。公表件数は284件。発覚は2026年12月8日。詳細は出典の公式発表を参照。",
+    "cause": "vulnerability",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "公益財団法人日本棋院 公式発表",
+        "url": "https://www.nihonkiin.or.jp/news/etc/post_1040.html"
+      },
+      {
+        "title": "日本棋院の事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261216-dc4766/"
+      }
+    ],
+    "official": true
+  },
+  {
     "id": "auto-20261215-2cf8b8",
     "company": "株式会社ネットスターズ",
     "service": "株式会社ネットスターズ",
@@ -180,6 +372,41 @@
       {
         "title": "クロスプラスの事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20261215-a50205/"
+      }
+    ],
+    "official": false
+  },
+  {
+    "id": "auto-20261215-caf9f0",
+    "company": "株式会社日本政策金融公庫",
+    "service": "株式会社日本政策金融公庫",
+    "sector": "未分類",
+    "match": {
+      "domains": [],
+      "names": [
+        "株式会社日本政策金融公庫",
+        "日本政策金融公庫"
+      ]
+    },
+    "disclosed": "2026-12-15",
+    "records": "13件",
+    "records_num": 13,
+    "categories": [
+      "address",
+      "dob",
+      "email",
+      "name",
+      "phone"
+    ],
+    "status": "confirmed",
+    "scope": "株式会社日本政策金融公庫が公表した認証情報の悪用・不正ログインによる事案。漏洩した情報は住所、生年月日、メールアドレス、氏名、電話番号。公表件数は13件。詳細は出典の公式発表を参照。",
+    "cause": "credential",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "日本政策金融公庫の事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261215-caf9f0/"
       }
     ],
     "official": false
@@ -447,6 +674,47 @@
     "official": true
   },
   {
+    "id": "auto-20261214-653c2b",
+    "company": "株式会社デンサン",
+    "service": "株式会社デンサン",
+    "sector": "未分類",
+    "match": {
+      "domains": [
+        "densan-soft.co.jp"
+      ],
+      "names": [
+        "株式会社デンサン",
+        "デンサン"
+      ]
+    },
+    "disclosed": "2026-12-14",
+    "records": "最大91,002件（可能性）",
+    "records_num": 91002,
+    "categories": [
+      "address",
+      "bank",
+      "dob",
+      "name",
+      "phone"
+    ],
+    "status": "possible",
+    "scope": "株式会社デンサンが公表した不正アクセスによる事案。漏洩した可能性がある情報は住所、銀行口座情報、生年月日、氏名、電話番号。公表件数は最大91,002件（可能性）。発覚は2026年12月11日。詳細は出典の公式発表を参照。",
+    "cause": "unauthorized_access",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "株式会社デンサン 公式発表",
+        "url": "https://www.densan-soft.co.jp/news/%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%81%AB%E3%82%88%E3%82%8B%E5%80%8B%E4%BA%BA%E6%83%85%E5%A0%B1%E7%AD%89%E3%81%AE%E6%BC%8F%E3%81%88%E3%81%84%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B/"
+      },
+      {
+        "title": "デンサンの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261214-653c2b/"
+      }
+    ],
+    "official": true
+  },
+  {
     "id": "auto-20261214-7edeed",
     "company": "CCNet",
     "service": "CCNet",
@@ -600,6 +868,44 @@
       {
         "title": "Just MyShopの事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20261214-a22bc6/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261214-e1aa73",
+    "company": "医療法人一祐会",
+    "service": "医療法人一祐会",
+    "sector": "医療・ヘルスケア",
+    "match": {
+      "domains": [
+        "fujimoto-hp.com"
+      ],
+      "names": [
+        "医療法人一祐会",
+        "一祐会"
+      ]
+    },
+    "disclosed": "2026-12-14",
+    "records": "公表なし",
+    "records_num": null,
+    "categories": [
+      "email",
+      "name"
+    ],
+    "status": "investigating",
+    "scope": "医療法人一祐会が公表した委託先・サプライヤの侵害による事案。漏洩した可能性がある情報はメールアドレス、氏名。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "医療法人一祐会 公式発表",
+        "url": "https://www.fujimoto-hp.com/hp-info/%E3%80%90%E9%87%8D%E8%A6%81%E3%80%91%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%81%AB%E3%82%88%E3%82%8B%E5%80%8B%E4%BA%BA%E6%83%85%E5%A0%B1%E6%BC%8F%E3%81%88%E3%81%84%E3%81%AE%E3%81%8A/"
+      },
+      {
+        "title": "一祐会の事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261214-e1aa73/"
       }
     ],
     "official": true
@@ -881,6 +1187,48 @@
     "official": true
   },
   {
+    "id": "auto-20261211-053545",
+    "company": "佐渡汽船株式会社",
+    "service": "佐渡汽船株式会社",
+    "sector": "未分類",
+    "match": {
+      "domains": [
+        "sadokisen.co.jp"
+      ],
+      "names": [
+        "佐渡汽船株式会社",
+        "佐渡汽船"
+      ]
+    },
+    "disclosed": "2026-12-11",
+    "records": "公表なし",
+    "records_num": null,
+    "categories": [
+      "address",
+      "dob",
+      "email",
+      "name",
+      "login_credential",
+      "phone"
+    ],
+    "status": "investigating",
+    "scope": "佐渡汽船株式会社が公表した不正アクセスによる事案。漏洩した可能性がある情報は住所、生年月日、メールアドレス、氏名、ログイン認証情報、電話番号。発覚は2026年12月11日。詳細は出典の公式発表を参照。",
+    "cause": "unauthorized_access",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "佐渡汽船株式会社 公式発表",
+        "url": "https://www.sadokisen.co.jp/news/20261211-2/"
+      },
+      {
+        "title": "佐渡汽船の事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261211-053545/"
+      }
+    ],
+    "official": true
+  },
+  {
     "id": "auto-20261211-272106",
     "company": "Central Japan Startup Ecosystem Consortium グローバルイベント実行委員会",
     "service": "Central Japan Startup Ecosystem Consortium グローバルイベント実行委員会",
@@ -913,6 +1261,47 @@
       }
     ],
     "official": false
+  },
+  {
+    "id": "auto-20261211-3e62c5",
+    "company": "株式会社こうべ未来都市機構",
+    "service": "株式会社こうべ未来都市機構",
+    "sector": "団体",
+    "match": {
+      "domains": [
+        "kfcc.co.jp"
+      ],
+      "names": [
+        "株式会社こうべ未来都市機構",
+        "こうべ未来都市機構"
+      ]
+    },
+    "disclosed": "2026-12-11",
+    "records": "最大10件（可能性）",
+    "records_num": 10,
+    "categories": [
+      "address",
+      "dob",
+      "email",
+      "name",
+      "phone"
+    ],
+    "status": "possible",
+    "scope": "株式会社こうべ未来都市機構が公表した委託先・サプライヤの侵害による事案。漏洩した可能性がある情報は住所、生年月日、メールアドレス、氏名、電話番号。公表件数は最大10件（可能性）。発覚は2026年12月10日。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "株式会社こうべ未来都市機構 公式発表",
+        "url": "https://www.kfcc.co.jp/archives/2940"
+      },
+      {
+        "title": "こうべ未来都市機構の事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261211-3e62c5/"
+      }
+    ],
+    "official": true
   },
   {
     "id": "auto-20261211-4349d5",
@@ -2009,6 +2398,44 @@
       {
         "title": "東急パワーサプライの事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20261209-0a816f/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261209-4c4d9d",
+    "company": "MARK STYLER株式会社",
+    "service": "MARK STYLER株式会社",
+    "sector": "未分類",
+    "match": {
+      "domains": [
+        "mark-styler.co.jp"
+      ],
+      "names": [
+        "MARK STYLER株式会社",
+        "MARK STYLER"
+      ]
+    },
+    "disclosed": "2026-12-09",
+    "records": "52件",
+    "records_num": 52,
+    "categories": [
+      "card",
+      "name"
+    ],
+    "status": "confirmed",
+    "scope": "MARK STYLER株式会社が公表した不正アクセスによる事案。漏洩した情報はクレジットカード情報、氏名。公表件数は52件。発覚は2026年12月9日。詳細は出典の公式発表を参照。",
+    "cause": "unauthorized_access",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "MARK STYLER株式会社 公式発表",
+        "url": "https://www.mark-styler.co.jp/important/53.html"
+      },
+      {
+        "title": "MARK STYLERの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261209-4c4d9d/"
       }
     ],
     "official": true
@@ -3722,14 +4149,14 @@
       ]
     },
     "disclosed": "2026-12-04",
-    "records": "3,887件",
-    "records_num": 3887,
+    "records": "4,038件",
+    "records_num": 4038,
     "categories": [
       "email",
       "login_credential"
     ],
     "status": "confirmed",
-    "scope": "日本ガスグループが公表した委託先・サプライヤの侵害による事案。漏洩した情報はメールアドレス、ログイン認証情報。公表件数は3,887件。詳細は出典の公式発表を参照。",
+    "scope": "日本ガスグループが公表した委託先・サプライヤの侵害による事案。漏洩した情報はメールアドレス、ログイン認証情報。公表件数は4,038件。詳細は出典の公式発表を参照。",
     "cause": "vendor",
     "ai_link": "unconfirmed",
     "auto": true,
@@ -5855,6 +6282,41 @@
       }
     ],
     "official": true
+  },
+  {
+    "id": "auto-20261130-4c4d9d",
+    "company": "MARK STYLER株式会社",
+    "service": "MARK STYLER株式会社",
+    "sector": "未分類",
+    "match": {
+      "domains": [],
+      "names": [
+        "MARK STYLER株式会社",
+        "MARK STYLER"
+      ]
+    },
+    "disclosed": "2026-11-30",
+    "records": "319件",
+    "records_num": 319,
+    "categories": [
+      "address",
+      "dob",
+      "email",
+      "name",
+      "phone"
+    ],
+    "status": "confirmed",
+    "scope": "MARK STYLER株式会社が公表した設定不備による事案。漏洩した情報は住所、生年月日、メールアドレス、氏名、電話番号。公表件数は319件。発覚は2026年11月22日。詳細は出典の公式発表を参照。",
+    "cause": "misconfiguration",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "MARK STYLERの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261130-4c4d9d/"
+      }
+    ],
+    "official": false
   },
   {
     "id": "auto-20261130-4d51a0",
@@ -11146,8 +11608,8 @@
       ]
     },
     "disclosed": "2026-11-18",
-    "records": "最大8,000件（可能性）",
-    "records_num": 8000,
+    "records": "4,897件",
+    "records_num": 4897,
     "categories": [
       "address",
       "card",
@@ -11155,8 +11617,8 @@
       "name",
       "phone"
     ],
-    "status": "possible",
-    "scope": "株式会社六花亭が公表した脆弱性の悪用による事案。漏洩した可能性がある情報は住所、クレジットカード情報、メールアドレス、氏名、電話番号。公表件数は最大8,000件（可能性）。発覚は2026年11月18日。詳細は出典の公式発表を参照。",
+    "status": "confirmed",
+    "scope": "株式会社六花亭が公表した脆弱性の悪用による事案。漏洩した情報は住所、クレジットカード情報、メールアドレス、氏名、電話番号。公表件数は4,897件。発覚は2026年11月18日。詳細は出典の公式発表を参照。",
     "cause": "vulnerability",
     "ai_link": "unconfirmed",
     "auto": true,
