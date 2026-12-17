@@ -6289,7 +6289,9 @@
     "service": "MARK STYLER株式会社",
     "sector": "未分類",
     "match": {
-      "domains": [],
+      "domains": [
+        "mark-styler.co.jp"
+      ],
       "names": [
         "MARK STYLER株式会社",
         "MARK STYLER"
@@ -6312,11 +6314,15 @@
     "auto": true,
     "sources": [
       {
+        "title": "MARK STYLER株式会社 公式発表",
+        "url": "https://www.mark-styler.co.jp/important/50.html"
+      },
+      {
         "title": "MARK STYLERの事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20261130-4c4d9d/"
       }
     ],
-    "official": false
+    "official": true
   },
   {
     "id": "auto-20261130-4d51a0",

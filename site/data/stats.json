@@ -63,10 +63,10 @@
     "supply_chain": 1
   },
   "high_severity": 210,
-  "official_sources": 888,
+  "official_sources": 889,
   "auto_added": 1042,
   "matchable": 1179,
-  "domains": 1048,
+  "domains": 1049,
   "earliest": "2026-01-07",
   "latest": "2026-12-16"
 }
