@@ -162,6 +162,39 @@
     "official": true
   },
   {
+    "id": "auto-20261217-704962",
+    "company": "東京電力パワーグリッド株式会社",
+    "service": "東京電力パワーグリッド株式会社",
+    "sector": "エネルギー",
+    "match": {
+      "domains": [],
+      "names": [
+        "東京電力パワーグリッド株式会社",
+        "東京電力パワーグリッド"
+      ]
+    },
+    "disclosed": "2026-12-17",
+    "records": "最大240件（可能性）",
+    "records_num": 240,
+    "categories": [
+      "email",
+      "name",
+      "phone"
+    ],
+    "status": "possible",
+    "scope": "東京電力パワーグリッド株式会社が公表した委託先・サプライヤの侵害による事案。漏洩した可能性がある情報はメールアドレス、氏名、電話番号。公表件数は最大240件（可能性）。発覚は2026年12月2日。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "東京電力パワーグリッドの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261217-704962/"
+      }
+    ],
+    "official": false
+  },
+  {
     "id": "auto-20261217-739f1b",
     "company": "株式会社愛媛銀行",
     "service": "株式会社愛媛銀行",
@@ -985,6 +1018,43 @@
       {
         "title": "日本損害保険協会の事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20261214-1d2818/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261214-3b378d",
+    "company": "知多メディアスネットワーク株式会社",
+    "service": "知多メディアスネットワーク株式会社",
+    "sector": "メディア",
+    "match": {
+      "domains": [
+        "medias.co.jp"
+      ],
+      "names": [
+        "知多メディアスネットワーク株式会社",
+        "知多メディアスネットワーク"
+      ]
+    },
+    "disclosed": "2026-12-14",
+    "records": "4件",
+    "records_num": 4,
+    "categories": [
+      "dob"
+    ],
+    "status": "confirmed",
+    "scope": "知多メディアスネットワーク株式会社が公表した不正アクセスによる事案。漏洩した情報は生年月日。公表件数は4件。発覚は2026年12月13日。詳細は出典の公式発表を参照。",
+    "cause": "unauthorized_access",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "知多メディアスネットワーク株式会社 公式発表",
+        "url": "https://www.medias.co.jp/news/news0209556/"
+      },
+      {
+        "title": "知多メディアスネットワークの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261214-3b378d/"
       }
     ],
     "official": true
@@ -16105,6 +16175,37 @@
       }
     ],
     "official": true
+  },
+  {
+    "id": "auto-20261113-44bd21",
+    "company": "地域商社やまぐち株式会社",
+    "service": "地域商社やまぐち株式会社",
+    "sector": "未分類",
+    "match": {
+      "domains": [],
+      "names": [
+        "地域商社やまぐち株式会社",
+        "地域商社やまぐち"
+      ]
+    },
+    "disclosed": "2026-11-13",
+    "records": "3,287件",
+    "records_num": 3287,
+    "categories": [
+      "email"
+    ],
+    "status": "confirmed",
+    "scope": "地域商社やまぐち株式会社が公表した委託先・サプライヤの侵害による事案。漏洩した情報はメールアドレス。公表件数は3,287件。発覚は2026年11月12日。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "地域商社やまぐちの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261113-44bd21/"
+      }
+    ],
+    "official": false
   },
   {
     "id": "auto-20261113-47ed28",
