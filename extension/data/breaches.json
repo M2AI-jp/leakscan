@@ -1,5 +1,317 @@
 [
   {
+    "id": "auto-20261217-3d9606",
+    "company": "SBIネオバンキングシステム株式会社",
+    "service": "SBIネオバンキングシステム株式会社",
+    "sector": "IT・ソフトウェア",
+    "match": {
+      "domains": [
+        "sbineobanking.co.jp"
+      ],
+      "names": [
+        "SBIネオバンキングシステム株式会社",
+        "SBIネオバンキングシステム"
+      ]
+    },
+    "disclosed": "2026-12-17",
+    "records": "公表なし",
+    "records_num": null,
+    "categories": [
+      "bank",
+      "dob",
+      "email",
+      "name"
+    ],
+    "status": "investigating",
+    "scope": "SBIネオバンキングシステム株式会社が公表した脆弱性の悪用による事案。漏洩した可能性がある情報は銀行口座情報、生年月日、メールアドレス、氏名。発覚は2026年12月16日。詳細は出典の公式発表を参照。",
+    "cause": "vulnerability",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "SBIネオバンキングシステム株式会社 公式発表",
+        "url": "https://www.sbineobanking.co.jp/news/20261217"
+      },
+      {
+        "title": "SBIネオバンキングシステムの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261217-3d9606/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261217-45a382",
+    "company": "株式会社宮崎銀行",
+    "service": "株式会社宮崎銀行",
+    "sector": "金融・保険",
+    "match": {
+      "domains": [
+        "miyagin.co.jp"
+      ],
+      "names": [
+        "株式会社宮崎銀行",
+        "宮崎銀行"
+      ]
+    },
+    "disclosed": "2026-12-17",
+    "records": "公表なし",
+    "records_num": null,
+    "categories": [
+      "bank",
+      "dob",
+      "email",
+      "name",
+      "phone"
+    ],
+    "status": "investigating",
+    "scope": "株式会社宮崎銀行が公表した委託先・サプライヤの侵害による事案。漏洩した可能性がある情報は銀行口座情報、生年月日、メールアドレス、氏名、電話番号。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "株式会社宮崎銀行 公式発表",
+        "url": "https://www.miyagin.co.jp/cms-hjeg2ccyg8jy/wp-content/uploads/2026/12/20261217.pdf"
+      },
+      {
+        "title": "宮崎銀行の事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261217-45a382/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261217-46ec04",
+    "company": "藤田医科大学",
+    "service": "藤田医科大学",
+    "sector": "教育",
+    "match": {
+      "domains": [
+        "fujita-hu.ac.jp"
+      ],
+      "names": [
+        "藤田医科大学"
+      ]
+    },
+    "disclosed": "2026-12-17",
+    "records": "最大20,000件（可能性）",
+    "records_num": 20000,
+    "categories": [
+      "address",
+      "dob",
+      "email",
+      "medical",
+      "name",
+      "login_credential",
+      "phone"
+    ],
+    "status": "possible",
+    "scope": "藤田医科大学が公表したマルウェア感染による事案。漏洩した可能性がある情報は住所、生年月日、メールアドレス、医療・健康に関する情報、氏名、ログイン認証情報、電話番号。公表件数は最大20,000件（可能性）。詳細は出典の公式発表を参照。",
+    "cause": "malware",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "藤田医科大学 公式発表",
+        "url": "https://www.fujita-hu.ac.jp/admission/vsfo8q000002m76q-att/vsfo8q000002m79q.pdf"
+      },
+      {
+        "title": "藤田医科大学の事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261217-46ec04/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261217-537d14",
+    "company": "Hamee株式会社",
+    "service": "Hamee株式会社",
+    "sector": "未分類",
+    "match": {
+      "domains": [
+        "hamee.co.jp"
+      ],
+      "names": [
+        "Hamee株式会社",
+        "Hamee"
+      ]
+    },
+    "disclosed": "2026-12-17",
+    "records": "267,982件",
+    "records_num": 267982,
+    "categories": [
+      "email",
+      "name",
+      "phone"
+    ],
+    "status": "confirmed",
+    "scope": "Hamee株式会社が公表した委託先・サプライヤの侵害による事案。漏洩した情報はメールアドレス、氏名、電話番号。公表件数は267,982件。発覚は2026年12月13日。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "Hamee株式会社 公式発表",
+        "url": "https://hamee.co.jp/news/Wjwfod24"
+      },
+      {
+        "title": "Hameeの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261217-537d14/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261217-739f1b",
+    "company": "株式会社愛媛銀行",
+    "service": "株式会社愛媛銀行",
+    "sector": "金融・保険",
+    "match": {
+      "domains": [
+        "himegin.co.jp"
+      ],
+      "names": [
+        "株式会社愛媛銀行",
+        "愛媛銀行"
+      ]
+    },
+    "disclosed": "2026-12-17",
+    "records": "公表なし",
+    "records_num": null,
+    "categories": [
+      "bank",
+      "email"
+    ],
+    "status": "investigating",
+    "scope": "株式会社愛媛銀行が公表した委託先・サプライヤの侵害による事案。漏洩した可能性がある情報は銀行口座情報、メールアドレス。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "株式会社愛媛銀行 公式発表",
+        "url": "https://www.himegin.co.jp/new_csr/pdf/20261217_1.pdf"
+      },
+      {
+        "title": "愛媛銀行の事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261217-739f1b/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261217-74e29a",
+    "company": "株式会社山口フィナンシャルグループ",
+    "service": "株式会社山口フィナンシャルグループ",
+    "sector": "金融・保険",
+    "match": {
+      "domains": [
+        "ymfg.co.jp"
+      ],
+      "names": [
+        "株式会社山口フィナンシャルグループ",
+        "山口フィナンシャルグループ"
+      ]
+    },
+    "disclosed": "2026-12-17",
+    "records": "公表なし",
+    "records_num": null,
+    "categories": [
+      "bank",
+      "dob",
+      "email",
+      "name",
+      "phone"
+    ],
+    "status": "investigating",
+    "scope": "株式会社山口フィナンシャルグループが公表した委託先・サプライヤの侵害による事案。漏洩した可能性がある情報は銀行口座情報、生年月日、メールアドレス、氏名、電話番号。発覚は2026年12月16日。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "株式会社山口フィナンシャルグループ 公式発表",
+        "url": "https://www.ymfg.co.jp/files/76368d8eae0bfa136fa33a146a1c0957ccb7ed3be937745d5a18369306c25987"
+      },
+      {
+        "title": "山口フィナンシャルグループの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261217-74e29a/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261217-80a769",
+    "company": "幼児活動研究会株式会社",
+    "service": "幼児活動研究会株式会社",
+    "sector": "未分類",
+    "match": {
+      "domains": [],
+      "names": [
+        "幼児活動研究会株式会社",
+        "幼児活動研究会"
+      ]
+    },
+    "disclosed": "2026-12-17",
+    "records": "公表なし",
+    "records_num": null,
+    "categories": [
+      "email"
+    ],
+    "status": "investigating",
+    "scope": "幼児活動研究会株式会社が公表した脆弱性の悪用による事案。漏洩した可能性がある情報はメールアドレス。詳細は出典の公式発表を参照。",
+    "cause": "vulnerability",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "幼児活動研究会の事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261217-80a769/"
+      }
+    ],
+    "official": false
+  },
+  {
+    "id": "auto-20261217-e51dbf",
+    "company": "エン株式会社",
+    "service": "エン株式会社",
+    "sector": "未分類",
+    "match": {
+      "domains": [
+        "en-japan.com"
+      ],
+      "names": [
+        "エン株式会社",
+        "エン"
+      ]
+    },
+    "disclosed": "2026-12-17",
+    "records": "最大222,409件（可能性）",
+    "records_num": 222409,
+    "categories": [
+      "address",
+      "email",
+      "name",
+      "phone"
+    ],
+    "status": "possible",
+    "scope": "エン株式会社が公表した認証情報の悪用・不正ログインによる事案。漏洩した可能性がある情報は住所、メールアドレス、氏名、電話番号。公表件数は最大222,409件（可能性）。発覚は2026年12月7日。詳細は出典の公式発表を参照。",
+    "cause": "credential",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "エン株式会社 公式発表",
+        "url": "https://corp.en-japan.com/newsrelease/2026/46720.html"
+      },
+      {
+        "title": "エンの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261217-e51dbf/"
+      }
+    ],
+    "official": true
+  },
+  {
     "id": "auto-20261216-39346a",
     "company": "サワイグループホールディングス株式会社",
     "service": "サワイグループホールディングス株式会社",
@@ -32,6 +344,124 @@
       {
         "title": "サワイグループホールディングスの事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20261216-39346a/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261216-394473",
+    "company": "jinjer株式会社",
+    "service": "jinjer株式会社",
+    "sector": "未分類",
+    "match": {
+      "domains": [
+        "jinjer.co.jp"
+      ],
+      "names": [
+        "jinjer株式会社",
+        "jinjer"
+      ]
+    },
+    "disclosed": "2026-12-16",
+    "records": "31件",
+    "records_num": 31,
+    "categories": [
+      "email",
+      "name",
+      "phone"
+    ],
+    "status": "confirmed",
+    "scope": "jinjer株式会社が公表した不正アクセスによる事案。漏洩した情報はメールアドレス、氏名、電話番号。公表件数は31件。発覚は2026年12月13日。詳細は出典の公式発表を参照。",
+    "cause": "unauthorized_access",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "jinjer株式会社 公式発表",
+        "url": "https://jinjer.co.jp/news/post-14956/"
+      },
+      {
+        "title": "jinjerの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261216-394473/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261216-47f22f",
+    "company": "株式会社シロ",
+    "service": "株式会社シロ",
+    "sector": "未分類",
+    "match": {
+      "domains": [
+        "shiro-shiro.jp"
+      ],
+      "names": [
+        "株式会社シロ",
+        "シロ"
+      ]
+    },
+    "disclosed": "2026-12-16",
+    "records": "公表なし",
+    "records_num": null,
+    "categories": [
+      "card",
+      "name"
+    ],
+    "status": "investigating",
+    "scope": "株式会社シロが公表した脆弱性の悪用による事案。漏洩した可能性がある情報はクレジットカード情報、氏名。発覚は2026年12月16日。詳細は出典の公式発表を参照。",
+    "cause": "vulnerability",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "株式会社シロ 公式発表",
+        "url": "https://hello.shiro-shiro.jp/news/2026/12/post-2.html"
+      },
+      {
+        "title": "シロの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261216-47f22f/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261216-488188",
+    "company": "水島ガス株式会社",
+    "service": "水島ガス株式会社",
+    "sector": "エネルギー",
+    "match": {
+      "domains": [
+        "mizushima-gas.co.jp"
+      ],
+      "names": [
+        "水島ガス株式会社",
+        "水島ガス"
+      ]
+    },
+    "disclosed": "2026-12-16",
+    "records": "1,968件",
+    "records_num": 1968,
+    "categories": [
+      "address",
+      "email",
+      "name",
+      "login_credential",
+      "phone"
+    ],
+    "status": "confirmed",
+    "scope": "水島ガス株式会社が公表した委託先・サプライヤの侵害による事案。漏洩した情報は住所、メールアドレス、氏名、ログイン認証情報、電話番号。公表件数は1,968件。発覚は2026年12月10日。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "水島ガス株式会社 公式発表",
+        "url": "https://www.mizushima-gas.co.jp/cgi-image/5931/5931_HKEBrmxNYyhXzfzjsaEvacGYctobuVpUKyCFJXViQwcpRExyNB.pdf"
+      },
+      {
+        "title": "水島ガスの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261216-488188/"
       }
     ],
     "official": true
@@ -71,6 +501,43 @@
       {
         "title": "竹中工務店の事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20261216-5cad96/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261216-610024",
+    "company": "株式会社サードウェーブ",
+    "service": "株式会社サードウェーブ",
+    "sector": "未分類",
+    "match": {
+      "domains": [
+        "dospara.co.jp"
+      ],
+      "names": [
+        "株式会社サードウェーブ",
+        "サードウェーブ"
+      ]
+    },
+    "disclosed": "2026-12-16",
+    "records": "最大907,217件（可能性）",
+    "records_num": 907217,
+    "categories": [
+      "email"
+    ],
+    "status": "possible",
+    "scope": "株式会社サードウェーブが公表した委託先・サプライヤの侵害による事案。漏洩した可能性がある情報はメールアドレス。公表件数は最大907,217件（可能性）。発覚は2026年12月13日。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "株式会社サードウェーブ 公式発表",
+        "url": "https://www.dospara.co.jp/event/info-261216.html"
+      },
+      {
+        "title": "サードウェーブの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261216-610024/"
       }
     ],
     "official": true
@@ -12694,6 +13161,37 @@
     "official": true
   },
   {
+    "id": "auto-20261117-537d14",
+    "company": "Hamee株式会社",
+    "service": "Hamee株式会社",
+    "sector": "未分類",
+    "match": {
+      "domains": [],
+      "names": [
+        "Hamee株式会社",
+        "Hamee"
+      ]
+    },
+    "disclosed": "2026-11-17",
+    "records": "298件",
+    "records_num": 298,
+    "categories": [
+      "email"
+    ],
+    "status": "confirmed",
+    "scope": "Hamee株式会社が公表した委託先・サプライヤの侵害による事案。漏洩した情報はメールアドレス。公表件数は298件。発覚は2026年11月12日。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "Hameeの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261117-537d14/"
+      }
+    ],
+    "official": false
+  },
+  {
     "id": "auto-20261117-545464",
     "company": "日本大学",
     "service": "日本大学",
@@ -13347,6 +13845,40 @@
       }
     ],
     "official": true
+  },
+  {
+    "id": "auto-20261117-a7a79f",
+    "company": "チャットプラス株式会社",
+    "service": "チャットプラス株式会社",
+    "sector": "未分類",
+    "match": {
+      "domains": [],
+      "names": [
+        "チャットプラス株式会社",
+        "チャットプラス"
+      ]
+    },
+    "disclosed": "2026-11-17",
+    "records": "最大19,138件（可能性）",
+    "records_num": 19138,
+    "categories": [
+      "address",
+      "email",
+      "name",
+      "phone"
+    ],
+    "status": "possible",
+    "scope": "チャットプラス株式会社が公表したマルウェア感染による事案。漏洩した可能性がある情報は住所、メールアドレス、氏名、電話番号。公表件数は最大19,138件（可能性）。発覚は2026年11月17日。詳細は出典の公式発表を参照。",
+    "cause": "malware",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "チャットプラスの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261117-a7a79f/"
+      }
+    ],
+    "official": false
   },
   {
     "id": "auto-20261117-a9aebb",
