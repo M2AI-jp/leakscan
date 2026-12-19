@@ -4348,8 +4348,8 @@
       "phone"
     ],
     "status": "possible",
-    "scope": "株式会社モンベルが公表した不正アクセスによる事案。漏洩した可能性がある情報は住所、生年月日、クレジットカード情報、メールアドレス、氏名、ログイン認証情報、電話番号。公表件数は最大4,390,000件（可能性）。発覚は2026年12月7日。詳細は出典の公式発表を参照。",
-    "cause": "unauthorized_access",
+    "scope": "株式会社モンベルが公表した脆弱性の悪用による事案。漏洩した可能性がある情報は住所、生年月日、クレジットカード情報、メールアドレス、氏名、ログイン認証情報、電話番号。公表件数は最大4,390,000件（可能性）。発覚は2026年12月7日。詳細は出典の公式発表を参照。",
+    "cause": "vulnerability",
     "ai_link": "unconfirmed",
     "auto": true,
     "sources": [
@@ -4611,15 +4611,15 @@
       ]
     },
     "disclosed": "2026-12-07",
-    "records": "最大1,110件（可能性）",
-    "records_num": 1110,
+    "records": "最大1,113件（可能性）",
+    "records_num": 1113,
     "categories": [
       "dob",
       "email",
       "name"
     ],
     "status": "possible",
-    "scope": "東京テアトル株式会社が公表した不正アクセスによる事案。漏洩した可能性がある情報は生年月日、メールアドレス、氏名。公表件数は最大1,110件（可能性）。発覚は2026年12月4日。詳細は出典の公式発表を参照。",
+    "scope": "東京テアトル株式会社が公表した不正アクセスによる事案。漏洩した可能性がある情報は生年月日、メールアドレス、氏名。公表件数は最大1,113件（可能性）。発覚は2026年12月4日。詳細は出典の公式発表を参照。",
     "cause": "unauthorized_access",
     "ai_link": "unconfirmed",
     "auto": true,
@@ -5014,6 +5014,47 @@
       {
         "title": "大塚商会の事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20261207-c7e37a/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261207-cc5c96",
+    "company": "株式会社ディエスジャパン",
+    "service": "株式会社ディエスジャパン",
+    "sector": "未分類",
+    "match": {
+      "domains": [
+        "dsj.co.jp"
+      ],
+      "names": [
+        "株式会社ディエスジャパン",
+        "ディエスジャパン"
+      ]
+    },
+    "disclosed": "2026-12-07",
+    "records": "1,636件",
+    "records_num": 1636,
+    "categories": [
+      "address",
+      "email",
+      "name",
+      "login_credential",
+      "phone"
+    ],
+    "status": "confirmed",
+    "scope": "株式会社ディエスジャパンが公表した不正アクセスによる事案。漏洩した情報は住所、メールアドレス、氏名、ログイン認証情報、電話番号。公表件数は1,636件。発覚は2026年12月4日。詳細は出典の公式発表を参照。",
+    "cause": "unauthorized_access",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "株式会社ディエスジャパン 公式発表",
+        "url": "https://www.dsj.co.jp/%E3%80%8Ceco-choice-web%E3%82%B5%E3%82%A4%E3%83%88%E3%80%8D%E3%81%B8%E3%81%AE%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%81%AB%E3%82%88%E3%82%8B%E5%80%8B%E4%BA%BA%E6%83%85%E5%A0%B1/"
+      },
+      {
+        "title": "ディエスジャパンの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261207-cc5c96/"
       }
     ],
     "official": true
@@ -11009,8 +11050,8 @@
       ]
     },
     "disclosed": "2026-11-21",
-    "records": "最大3,796件（可能性）",
-    "records_num": 3796,
+    "records": "最大3,890件（可能性）",
+    "records_num": 3890,
     "categories": [
       "address",
       "dob",
@@ -11019,7 +11060,7 @@
       "phone"
     ],
     "status": "possible",
-    "scope": "株式会社メルカリが公表した委託先・サプライヤの侵害による事案。漏洩した可能性がある情報は住所、生年月日、メールアドレス、氏名、電話番号。公表件数は最大3,796件（可能性）。発覚は2026年11月10日。詳細は出典の公式発表を参照。",
+    "scope": "株式会社メルカリが公表した委託先・サプライヤの侵害による事案。漏洩した可能性がある情報は住所、生年月日、メールアドレス、氏名、電話番号。公表件数は最大3,890件（可能性）。発覚は2026年11月10日。詳細は出典の公式発表を参照。",
     "cause": "vendor",
     "ai_link": "unconfirmed",
     "auto": true,

@@ -1,16 +1,16 @@
 {
   "version": "2026.12.19",
-  "incidents": 1223,
-  "companies": 1146,
-  "records_total": 951549867,
+  "incidents": 1224,
+  "companies": 1147,
+  "records_total": 951551600,
   "records_note": "重複を含む延べ件数。公表値の単純合計で、実人数ではない。",
   "by_status": {
-    "confirmed": 421,
+    "confirmed": 422,
     "possible": 493,
     "investigating": 309
   },
   "by_cause": {
-    "vulnerability": 107,
+    "vulnerability": 108,
     "unauthorized_access": 275,
     "vendor": 625,
     "misconfiguration": 63,
@@ -24,7 +24,7 @@
   "by_sector": {
     "金融・保険": 86,
     "人材": 4,
-    "未分類": 593,
+    "未分類": 594,
     "交通": 21,
     "公共": 147,
     "医療・ヘルスケア": 20,
@@ -59,14 +59,14 @@
     "メディア・予約": 1
   },
   "by_ai_link": {
-    "unconfirmed": 1222,
+    "unconfirmed": 1223,
     "supply_chain": 1
   },
-  "high_severity": 224,
-  "official_sources": 920,
-  "auto_added": 1086,
-  "matchable": 1223,
-  "domains": 1080,
+  "high_severity": 225,
+  "official_sources": 921,
+  "auto_added": 1087,
+  "matchable": 1224,
+  "domains": 1081,
   "earliest": "2026-01-07",
   "latest": "2026-12-18"
 }
