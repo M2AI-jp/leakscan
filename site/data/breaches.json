@@ -536,6 +536,45 @@
     "official": true
   },
   {
+    "id": "auto-20261217-27ad49",
+    "company": "フリュー株式会社",
+    "service": "フリュー株式会社",
+    "sector": "未分類",
+    "match": {
+      "domains": [
+        "furyu.jp"
+      ],
+      "names": [
+        "フリュー株式会社",
+        "フリュー"
+      ]
+    },
+    "disclosed": "2026-12-17",
+    "records": "129,000件",
+    "records_num": 129000,
+    "categories": [
+      "email",
+      "name",
+      "phone"
+    ],
+    "status": "confirmed",
+    "scope": "フリュー株式会社が公表した委託先・サプライヤの侵害による事案。漏洩した情報はメールアドレス、氏名、電話番号。公表件数は129,000件。発覚は2026年12月13日。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "フリュー株式会社 公式発表",
+        "url": "https://www.furyu.jp/news/2026/12/information/"
+      },
+      {
+        "title": "フリューの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261217-27ad49/"
+      }
+    ],
+    "official": true
+  },
+  {
     "id": "auto-20261217-3d9606",
     "company": "SBIネオバンキングシステム株式会社",
     "service": "SBIネオバンキングシステム株式会社",
@@ -1072,6 +1111,83 @@
     "official": true
   },
   {
+    "id": "auto-20261216-18c9a6",
+    "company": "東洋大学",
+    "service": "東洋大学",
+    "sector": "教育",
+    "match": {
+      "domains": [
+        "toyo.ac.jp"
+      ],
+      "names": [
+        "東洋大学"
+      ]
+    },
+    "disclosed": "2026-12-16",
+    "records": "最大4,500件（可能性）",
+    "records_num": 4500,
+    "categories": [
+      "email",
+      "name",
+      "login_credential"
+    ],
+    "status": "possible",
+    "scope": "東洋大学が公表した委託先・サプライヤの侵害による事案。漏洩した可能性がある情報はメールアドレス、氏名、ログイン認証情報。公表件数は最大4,500件（可能性）。発覚は2026年12月1日。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "東洋大学 公式発表",
+        "url": "https://www.toyo.ac.jp/nyushi/news/2026/20261216_02/"
+      },
+      {
+        "title": "東洋大学の事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261216-18c9a6/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261216-1abe73",
+    "company": "株式会社アミーゴ",
+    "service": "株式会社アミーゴ",
+    "sector": "未分類",
+    "match": {
+      "domains": [
+        "amigo-pet.co.jp"
+      ],
+      "names": [
+        "株式会社アミーゴ",
+        "アミーゴ"
+      ]
+    },
+    "disclosed": "2026-12-16",
+    "records": "最大5,552件（可能性）",
+    "records_num": 5552,
+    "categories": [
+      "email",
+      "name",
+      "phone"
+    ],
+    "status": "possible",
+    "scope": "株式会社アミーゴが公表したマルウェア感染による事案。漏洩した可能性がある情報はメールアドレス、氏名、電話番号。公表件数は最大5,552件（可能性）。詳細は出典の公式発表を参照。",
+    "cause": "malware",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "株式会社アミーゴ 公式発表",
+        "url": "https://amigo-pet.co.jp/amigo_cms/wp-content/uploads/2026/12/%E5%BD%93%E7%A4%BEWeb%E3%82%B5%E3%82%A4%E3%83%88%E3%81%B8%E3%81%AE%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%81%AB%E3%82%88%E3%82%8B%E5%80%8B%E4%BA%BA%E6%83%85%E5%A0%B1%E6%BC%8F%E3%81%88%E3%81%84%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E3%81%8A%E8%A9%AB%E3%81%B3%E3%81%A8%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B-1.pdf"
+      },
+      {
+        "title": "アミーゴの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261216-1abe73/"
+      }
+    ],
+    "official": true
+  },
+  {
     "id": "auto-20261216-39346a",
     "company": "サワイグループホールディングス株式会社",
     "service": "サワイグループホールディングス株式会社",
@@ -1227,6 +1343,45 @@
     "official": true
   },
   {
+    "id": "auto-20261216-4ea2a2",
+    "company": "株式会社大林組",
+    "service": "株式会社大林組",
+    "sector": "未分類",
+    "match": {
+      "domains": [
+        "obayashi.co.jp"
+      ],
+      "names": [
+        "株式会社大林組",
+        "大林組"
+      ]
+    },
+    "disclosed": "2026-12-16",
+    "records": "公表なし",
+    "records_num": null,
+    "categories": [
+      "email",
+      "name",
+      "phone"
+    ],
+    "status": "investigating",
+    "scope": "株式会社大林組が公表した脆弱性の悪用による事案。漏洩した可能性がある情報はメールアドレス、氏名、電話番号。発覚は2026年12月10日。詳細は出典の公式発表を参照。",
+    "cause": "vulnerability",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "株式会社大林組 公式発表",
+        "url": "https://www.obayashi.co.jp/news/detail/news20261216_1.html"
+      },
+      {
+        "title": "大林組の事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261216-4ea2a2/"
+      }
+    ],
+    "official": true
+  },
+  {
     "id": "auto-20261216-5cad96",
     "company": "株式会社竹中工務店",
     "service": "株式会社竹中工務店",
@@ -1303,6 +1458,45 @@
     "official": true
   },
   {
+    "id": "auto-20261216-74a020",
+    "company": "大林道路株式会社",
+    "service": "大林道路株式会社",
+    "sector": "未分類",
+    "match": {
+      "domains": [
+        "obayashi-road.co.jp"
+      ],
+      "names": [
+        "大林道路株式会社",
+        "大林道路"
+      ]
+    },
+    "disclosed": "2026-12-16",
+    "records": "公表なし",
+    "records_num": null,
+    "categories": [
+      "email",
+      "name",
+      "login_credential"
+    ],
+    "status": "investigating",
+    "scope": "大林道路株式会社が公表した不正アクセスによる事案。漏洩した可能性がある情報はメールアドレス、氏名、ログイン認証情報。発覚は2026年12月10日。詳細は出典の公式発表を参照。",
+    "cause": "unauthorized_access",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "大林道路株式会社 公式発表",
+        "url": "https://www.obayashi-road.co.jp/news/10142.html"
+      },
+      {
+        "title": "大林道路の事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261216-74a020/"
+      }
+    ],
+    "official": true
+  },
+  {
     "id": "auto-20261216-75b206",
     "company": "公募ガイド社",
     "service": "公募ガイド社",
@@ -1334,6 +1528,46 @@
       {
         "title": "公募ガイド社の事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20261216-75b206/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261216-7e53dc",
+    "company": "WING HOBBY STORE",
+    "service": "WING HOBBY STORE",
+    "sector": "未分類",
+    "match": {
+      "domains": [
+        "wing-hobby.com"
+      ],
+      "names": [
+        "WING HOBBY STORE"
+      ]
+    },
+    "disclosed": "2026-12-16",
+    "records": "4,786件",
+    "records_num": 4786,
+    "categories": [
+      "address",
+      "dob",
+      "email",
+      "name",
+      "phone"
+    ],
+    "status": "confirmed",
+    "scope": "WING HOBBY STOREが公表した設定不備による事案。漏洩した情報は住所、生年月日、メールアドレス、氏名、電話番号。公表件数は4,786件。発覚は2026年12月7日。詳細は出典の公式発表を参照。",
+    "cause": "misconfiguration",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "WING HOBBY STORE 公式発表",
+        "url": "https://wing-hobby.com/"
+      },
+      {
+        "title": "WING HOBBY STOREの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261216-7e53dc/"
       }
     ],
     "official": true
@@ -1716,6 +1950,82 @@
       }
     ],
     "official": false
+  },
+  {
+    "id": "auto-20261215-dfee1e",
+    "company": "株式会社コロプラ",
+    "service": "株式会社コロプラ",
+    "sector": "未分類",
+    "match": {
+      "domains": [
+        "colopl.co.jp"
+      ],
+      "names": [
+        "株式会社コロプラ",
+        "コロプラ"
+      ]
+    },
+    "disclosed": "2026-12-15",
+    "records": "146件",
+    "records_num": 146,
+    "categories": [
+      "name"
+    ],
+    "status": "confirmed",
+    "scope": "株式会社コロプラが公表したマルウェア感染による事案。漏洩した情報は氏名。公表件数は146件。発覚は2026年12月8日。詳細は出典の公式発表を参照。",
+    "cause": "malware",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "株式会社コロプラ 公式発表",
+        "url": "https://colopl.co.jp/news/other/2026121502.php"
+      },
+      {
+        "title": "コロプラの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261215-dfee1e/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261215-fbffc3",
+    "company": "株式会社日経HR",
+    "service": "株式会社日経HR",
+    "sector": "未分類",
+    "match": {
+      "domains": [
+        "nikkeihr.co.jp"
+      ],
+      "names": [
+        "株式会社日経HR",
+        "日経HR"
+      ]
+    },
+    "disclosed": "2026-12-15",
+    "records": "公表なし",
+    "records_num": null,
+    "categories": [
+      "address",
+      "email",
+      "name"
+    ],
+    "status": "investigating",
+    "scope": "株式会社日経HRが公表した不正アクセスによる事案。漏洩した可能性がある情報は住所、メールアドレス、氏名。詳細は出典の公式発表を参照。",
+    "cause": "unauthorized_access",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "株式会社日経HR 公式発表",
+        "url": "https://www.nikkeihr.co.jp/news/2026/1215646.html"
+      },
+      {
+        "title": "日経HRの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261215-fbffc3/"
+      }
+    ],
+    "official": true
   },
   {
     "id": "auto-20261214-01eab9",
@@ -10534,6 +10844,39 @@
       }
     ],
     "official": true
+  },
+  {
+    "id": "auto-20261124-8dae6f",
+    "company": "株式会社ウィテラス",
+    "service": "株式会社ウィテラス",
+    "sector": "未分類",
+    "match": {
+      "domains": [],
+      "names": [
+        "株式会社ウィテラス",
+        "ウィテラス"
+      ]
+    },
+    "disclosed": "2026-11-24",
+    "records": "最大1,822件（可能性）",
+    "records_num": 1822,
+    "categories": [
+      "email",
+      "name",
+      "phone"
+    ],
+    "status": "possible",
+    "scope": "株式会社ウィテラスが公表した認証情報の悪用・不正ログインによる事案。漏洩した可能性がある情報はメールアドレス、氏名、電話番号。公表件数は最大1,822件（可能性）。発覚は2026年11月18日。詳細は出典の公式発表を参照。",
+    "cause": "credential",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "ウィテラスの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261124-8dae6f/"
+      }
+    ],
+    "official": false
   },
   {
     "id": "auto-20261124-96044d",
