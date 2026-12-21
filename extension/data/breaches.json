@@ -1,5 +1,115 @@
 [
   {
+    "id": "auto-20261219-0e7e1f",
+    "company": "岐阜県",
+    "service": "岐阜県",
+    "sector": "公共",
+    "match": {
+      "domains": [
+        "pref.gifu.lg.jp"
+      ],
+      "names": [
+        "岐阜県"
+      ]
+    },
+    "disclosed": "2026-12-19",
+    "records": "最大480件（可能性）",
+    "records_num": 480,
+    "categories": [
+      "email"
+    ],
+    "status": "possible",
+    "scope": "岐阜県が公表した不正アクセスによる事案。漏洩した可能性がある情報はメールアドレス。公表件数は最大480件（可能性）。発覚は2026年12月18日。詳細は出典の公式発表を参照。",
+    "cause": "unauthorized_access",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "岐阜県 公式発表",
+        "url": "https://www.pref.gifu.lg.jp/site/pressrelease/532986.html"
+      },
+      {
+        "title": "岐阜県の事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261219-0e7e1f/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261219-3e1c6e",
+    "company": "昭島ガス株式会社",
+    "service": "昭島ガス株式会社",
+    "sector": "エネルギー",
+    "match": {
+      "domains": [
+        "akishimagas.co.jp"
+      ],
+      "names": [
+        "昭島ガス株式会社",
+        "昭島ガス"
+      ]
+    },
+    "disclosed": "2026-12-19",
+    "records": "公表なし",
+    "records_num": null,
+    "categories": [
+      "name"
+    ],
+    "status": "investigating",
+    "scope": "昭島ガス株式会社が公表した委託先・サプライヤの侵害による事案。漏洩した可能性がある情報は氏名。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "昭島ガス株式会社 公式発表",
+        "url": "https://www.akishimagas.co.jp/wp-content/uploads/2026/12/2026.12.19.pdf"
+      },
+      {
+        "title": "昭島ガスの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261219-3e1c6e/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261219-822130",
+    "company": "ZIPAIR",
+    "service": "ZIPAIR",
+    "sector": "未分類",
+    "match": {
+      "domains": [
+        "zipair.net"
+      ],
+      "names": [
+        "ZIPAIR"
+      ]
+    },
+    "disclosed": "2026-12-19",
+    "records": "最大97,000件（可能性）",
+    "records_num": 97000,
+    "categories": [
+      "email",
+      "name"
+    ],
+    "status": "possible",
+    "scope": "ZIPAIRが公表した委託先・サプライヤの侵害による事案。漏洩した可能性がある情報はメールアドレス、氏名。公表件数は最大97,000件（可能性）。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "ZIPAIR 公式発表",
+        "url": "https://www.zipair.net/ja/important/470"
+      },
+      {
+        "title": "ZIPAIRの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261219-822130/"
+      }
+    ],
+    "official": true
+  },
+  {
     "id": "auto-20261218-217e27",
     "company": "株式会社パン・パシフィック・インターナショナルフィナンシャルサービス",
     "service": "株式会社パン・パシフィック・インターナショナルフィナンシャルサービス",
@@ -157,6 +267,43 @@
     "official": true
   },
   {
+    "id": "auto-20261218-47e87a",
+    "company": "一般社団法人日本自動車工業会",
+    "service": "一般社団法人日本自動車工業会",
+    "sector": "製造",
+    "match": {
+      "domains": [
+        "jama.or.jp"
+      ],
+      "names": [
+        "一般社団法人日本自動車工業会",
+        "日本自動車工業会"
+      ]
+    },
+    "disclosed": "2026-12-18",
+    "records": "54,221件",
+    "records_num": 54221,
+    "categories": [
+      "email"
+    ],
+    "status": "confirmed",
+    "scope": "一般社団法人日本自動車工業会が公表した委託先・サプライヤの侵害による事案。漏洩した情報はメールアドレス。公表件数は54,221件。発覚は2026年12月17日。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "一般社団法人日本自動車工業会 公式発表",
+        "url": "https://www.jama.or.jp/release/news_release/2026/3960/"
+      },
+      {
+        "title": "日本自動車工業会の事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261218-47e87a/"
+      }
+    ],
+    "official": true
+  },
+  {
     "id": "auto-20261218-57204e",
     "company": "東日本旅客鉄道株式会社",
     "service": "東日本旅客鉄道株式会社",
@@ -189,6 +336,47 @@
       {
         "title": "東日本旅客鉄道の事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20261218-57204e/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261218-58b818",
+    "company": "順天堂大学",
+    "service": "順天堂大学",
+    "sector": "教育",
+    "match": {
+      "domains": [
+        "juntendo.ac.jp"
+      ],
+      "names": [
+        "順天堂大学"
+      ]
+    },
+    "disclosed": "2026-12-18",
+    "records": "公表なし",
+    "records_num": null,
+    "categories": [
+      "address",
+      "dob",
+      "email",
+      "name",
+      "login_credential",
+      "phone"
+    ],
+    "status": "investigating",
+    "scope": "順天堂大学が公表した脆弱性の悪用による事案。漏洩した可能性がある情報は住所、生年月日、メールアドレス、氏名、ログイン認証情報、電話番号。発覚は2026年12月15日。詳細は出典の公式発表を参照。",
+    "cause": "vulnerability",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "順天堂大学 公式発表",
+        "url": "https://www.juntendo.ac.jp/news/29537.html"
+      },
+      {
+        "title": "順天堂大学の事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261218-58b818/"
       }
     ],
     "official": true
@@ -271,6 +459,78 @@
       }
     ],
     "official": true
+  },
+  {
+    "id": "auto-20261218-aa9719",
+    "company": "リットーミュージック",
+    "service": "リットーミュージック",
+    "sector": "未分類",
+    "match": {
+      "domains": [
+        "rittor-music.co.jp"
+      ],
+      "names": [
+        "リットーミュージック"
+      ]
+    },
+    "disclosed": "2026-12-18",
+    "records": "公表なし",
+    "records_num": null,
+    "categories": [
+      "address",
+      "email",
+      "name",
+      "login_credential",
+      "phone"
+    ],
+    "status": "investigating",
+    "scope": "リットーミュージックが公表した委託先・サプライヤの侵害による事案。漏洩した可能性がある情報は住所、メールアドレス、氏名、ログイン認証情報、電話番号。発覚は2026年12月15日。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "リットーミュージック 公式発表",
+        "url": "https://www.rittor-music.co.jp/news/detail/21519/"
+      },
+      {
+        "title": "リットーミュージックの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261218-aa9719/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261218-b06dab",
+    "company": "国立研究開発法人新エネルギー・産業技術総合開発機構",
+    "service": "国立研究開発法人新エネルギー・産業技術総合開発機構",
+    "sector": "エネルギー",
+    "match": {
+      "domains": [],
+      "names": [
+        "国立研究開発法人新エネルギー・産業技術総合開発機構"
+      ]
+    },
+    "disclosed": "2026-12-18",
+    "records": "1,819件",
+    "records_num": 1819,
+    "categories": [
+      "email",
+      "name",
+      "phone"
+    ],
+    "status": "confirmed",
+    "scope": "国立研究開発法人新エネルギー・産業技術総合開発機構が公表した不正アクセスによる事案。漏洩した情報はメールアドレス、氏名、電話番号。公表件数は1,819件。発覚は2026年10月30日。詳細は出典の公式発表を参照。",
+    "cause": "unauthorized_access",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "国立研究開発法人新エネルギー・産業技術総合開発機構の事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261218-b06dab/"
+      }
+    ],
+    "official": false
   },
   {
     "id": "auto-20261218-c01cd8",
@@ -1648,6 +1908,45 @@
       {
         "title": "日本棋院の事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20261216-dc4766/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261216-f0f35d",
+    "company": "株式会社ボードウォーク",
+    "service": "株式会社ボードウォーク",
+    "sector": "未分類",
+    "match": {
+      "domains": [
+        "boardwalk-inc.jp"
+      ],
+      "names": [
+        "株式会社ボードウォーク",
+        "ボードウォーク"
+      ]
+    },
+    "disclosed": "2026-12-16",
+    "records": "147件",
+    "records_num": 147,
+    "categories": [
+      "email",
+      "name",
+      "login_credential"
+    ],
+    "status": "confirmed",
+    "scope": "株式会社ボードウォークが公表した脆弱性の悪用による事案。漏洩した情報はメールアドレス、氏名、ログイン認証情報。公表件数は147件。詳細は出典の公式発表を参照。",
+    "cause": "vulnerability",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "株式会社ボードウォーク 公式発表",
+        "url": "https://boardwalk-inc.jp/news/1075/"
+      },
+      {
+        "title": "ボードウォークの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261216-f0f35d/"
       }
     ],
     "official": true
@@ -3225,6 +3524,43 @@
       {
         "title": "西松屋の事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20261211-5805b8/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261211-76e0c5",
+    "company": "株式会社ニッスイ",
+    "service": "株式会社ニッスイ",
+    "sector": "未分類",
+    "match": {
+      "domains": [
+        "nissui.co.jp"
+      ],
+      "names": [
+        "株式会社ニッスイ",
+        "ニッスイ"
+      ]
+    },
+    "disclosed": "2026-12-11",
+    "records": "最大1,710,000件（可能性）",
+    "records_num": 1710000,
+    "categories": [
+      "email"
+    ],
+    "status": "possible",
+    "scope": "株式会社ニッスイが公表した委託先・サプライヤの侵害による事案。漏洩した可能性がある情報はメールアドレス。公表件数は最大1,710,000件（可能性）。発覚は2026年12月10日。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "株式会社ニッスイ 公式発表",
+        "url": "https://www.nissui.co.jp/news/20261211.html"
+      },
+      {
+        "title": "ニッスイの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261211-76e0c5/"
       }
     ],
     "official": true
@@ -12690,6 +13026,39 @@
       }
     ],
     "official": true
+  },
+  {
+    "id": "auto-20261119-0de3a7",
+    "company": "Supership株式会社",
+    "service": "Supership株式会社",
+    "sector": "未分類",
+    "match": {
+      "domains": [],
+      "names": [
+        "Supership株式会社",
+        "Supership"
+      ]
+    },
+    "disclosed": "2026-11-19",
+    "records": "774件",
+    "records_num": 774,
+    "categories": [
+      "email",
+      "name",
+      "login_credential"
+    ],
+    "status": "confirmed",
+    "scope": "Supership株式会社が公表した脆弱性の悪用による事案。漏洩した情報はメールアドレス、氏名、ログイン認証情報。公表件数は774件。発覚は2026年11月11日。詳細は出典の公式発表を参照。",
+    "cause": "vulnerability",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "Supershipの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261119-0de3a7/"
+      }
+    ],
+    "official": false
   },
   {
     "id": "auto-20261119-1b5555",
