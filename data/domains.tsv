@@ -5,6 +5,7 @@ domain	id	service	company	disclosed
 114bank.co.jp	auto-20261112-0513b9	株式会社百十四銀行	株式会社百十四銀行	2026-11-12
 18shinwabank.co.jp	auto-20261105-cafc09	株式会社十八親和銀行	株式会社十八親和銀行	2026-11-05
 24028-net.jp	auto-20261211-5805b8	西松屋	西松屋	2026-12-11
+2nd-rtl.com	auto-20261220-17ed37	株式会社セカンドリテイリング	株式会社セカンドリテイリング	2026-12-20
 2rinkan.jp	auto-20260423-3d2a92	株式会社2りんかんイエローハット	株式会社2りんかんイエローハット	2026-04-23
 2rinkan.jp	auto-20261106-3d2a92	株式会社2りんかんイエローハット	株式会社2りんかんイエローハット	2026-11-06
 373news.com	auto-20261022-265b1a	南日本新聞社	南日本新聞社	2026-10-22
@@ -142,6 +143,7 @@ city.adachi.tokyo.jp	auto-20260824-7931a5	足立区	足立区	2026-08-24
 city.chikugo.lg.jp	auto-20261207-dd0288	筑後市	筑後市	2026-12-07
 city.chitose.lg.jp	auto-20261027-ef3946	千歳市	千歳市	2026-10-27
 city.chuo.lg.jp	auto-20261030-d185df	中央区	中央区	2026-10-30
+city.daisen.lg.jp	auto-20261218-d54fa1	大仙市	大仙市	2026-12-18
 city.edogawa.tokyo.jp	auto-20261105-2eb8c9	江戸川区	江戸川区	2026-11-05
 city.fukaya.saitama.jp	auto-20261201-945488	深谷市	深谷市	2026-12-01
 city.fukaya.saitama.jp	auto-20261201-b48b80	深谷市	深谷市	2026-12-01
@@ -356,6 +358,7 @@ gametrade.jp	auto-20261028-658517	株式会社ゲームトレード	株式会社
 generics.co.jp	auto-20261028-f551ae	ジェネリック製薬株式会社	ジェネリック製薬株式会社	2026-10-28
 getchu.com	auto-20261104-e60526	株式会社ゲインズ	株式会社ゲインズ	2026-11-04
 gettiis.jp	auto-20261019-269903	株式会社リンクステーション	株式会社リンクステーション	2026-10-19
+gflex.co.jp	auto-20261218-0959f2	株式会社G.FLEX	株式会社G.FLEX	2026-12-18
 gfse.jp	auto-20261113-298c1b	株式会社GFS Education	株式会社GFS Education	2026-11-13
 gfse.jp	auto-20261113-af8096	株式会社GFS Education	株式会社GFS Education	2026-11-13
 giants.jp	auto-20261113-8c4f6b	読売巨人軍	読売巨人軍	2026-11-13
@@ -569,6 +572,7 @@ mandom.co.jp	auto-20261120-5d4fbe	株式会社マンダム	株式会社マンダ
 manyo.co.jp	auto-20261214-a12698	万葉倶楽部株式会社	万葉倶楽部株式会社	2026-12-14
 mark-styler.co.jp	auto-20261130-4c4d9d	MARK STYLER株式会社	MARK STYLER株式会社	2026-11-30
 mark-styler.co.jp	auto-20261209-4c4d9d	MARK STYLER株式会社	MARK STYLER株式会社	2026-12-09
+maruig.co.jp	auto-20261221-10014a	丸井織物株式会社	丸井織物株式会社	2026-12-21
 maruigroup.jp	marui-2026-11	デジタル債	丸井グループ	2026-11-02
 marutakakogyo.com	auto-20260729-9aa80c	丸高興業株式会社	丸高興業株式会社	2026-03-13
 matsui.co.jp	matsui-sec-2026-11	メール配信	松井証券	2026-11-05
@@ -596,6 +600,9 @@ metro.tokyo.lg.jp	auto-20260525-160b3c	東京都(デジタルサービス局)	�
 metro.tokyo.lg.jp	auto-20260527-a914c4	東京都(保健医療局)	東京都(保健医療局)	2026-05-27
 metro.tokyo.lg.jp	auto-20261110-ce76fe	東京都	東京都	2026-11-10
 mie-u.ac.jp	auto-20261126-a76498	国立大学法人三重大学	国立大学法人三重大学	2026-11-26
+milbon.com	auto-20261221-1edb19	株式会社ミルボン	株式会社ミルボン	2026-12-21
+milbon.com	auto-20261221-53c14f	株式会社ミルボン	株式会社ミルボン	2026-12-21
+milbon.com	auto-20261221-95ea9f	株式会社ミルボン	株式会社ミルボン	2026-12-21
 misumi.co.jp	auto-20261117-bfd064	株式会社ミスミグループ本社	株式会社ミスミグループ本社	2026-11-17
 mitani.co.jp	auto-20261212-80525b	三谷産業株式会社	三谷産業株式会社	2026-12-12
 mitsui-direct.co.jp	auto-20261105-a0986e	三井ダイレクト損害保険株式会社	三井ダイレクト損害保険株式会社	2026-11-05
@@ -762,6 +769,7 @@ plala.or.jp	sonet-plala-2026-10	So-net / plala	ソニーネットワークコミ
 playtruejapan.org	auto-20261102-cd1671	公益財団法人日本アンチ・ドーピング機構	公益財団法人日本アンチ・ドーピング機構	2026-11-02
 plenus.co.jp	hottomotto-2026-11	ほっともっと	プレナス	2026-11-05
 poke-m.com	auto-20261118-1f7c8c	株式会社雨風太陽	株式会社雨風太陽	2026-11-18
+pokecazilla.com	auto-20261221-39178b	株式会社カブキ	株式会社カブキ	2026-12-21
 pokepay.jp	auto-20261114-80a1a8	株式会社ポケットチェンジ	株式会社ポケットチェンジ	2026-11-14
 pref.aichi.jp	auto-20261210-233c31	愛知県	愛知県	2026-12-10
 pref.chiba.lg.jp	auto-20261020-b32ae2	千葉県	千葉県	2026-10-20
@@ -994,6 +1002,7 @@ tohoku-frontier.co.jp	auto-20261017-7aaed3	東北電力フロンティア株式�
 tohoku-frontier.co.jp	auto-20261022-7aaed3	東北電力フロンティア株式会社	東北電力フロンティア株式会社	2026-10-22
 tokiomarine-nichido.co.jp	auto-20261210-778070	東京海上日動火災保険株式会社	東京海上日動火災保険株式会社	2026-12-10
 tokuma.jp	auto-20261026-9bc75b	株式会社徳間書店	株式会社徳間書店	2026-10-26
+tokushinkai.or.jp	auto-20261221-193427	医療法人徳真会グループ	医療法人徳真会グループ	2026-12-21
 tokyo-gas.co.jp	auto-20261112-3ffef1	東京ガス株式会社	東京ガス株式会社	2026-11-12
 tokyometro.jp	tokyometro-metpo-2026-09	メトポ（Tokyo Metro ポイント）	東京メトロ	2026-09-30
 tokyu-com.co.jp	auto-20261209-f0f81d	株式会社東急コミュニティー	株式会社東急コミュニティー	2026-12-09
@@ -1022,6 +1031,8 @@ trustbank.co.jp	auto-20261005-652495	株式会社トラストバンク	株式会
 trustbank.co.jp	auto-20261019-652495	株式会社トラストバンク	株式会社トラストバンク	2026-10-19
 trustlogin.com	gmo-trustlogin-2026-10	トラスト・ログイン	GMOグローバルサイン・ホールディングス	2026-10-31
 tsi-holdings.com	auto-20261127-13bb73	株式会社TSIホールディングス	株式会社TSIホールディングス	2026-11-17
+tsr-net.co.jp	auto-20261221-21e02f	東京商工リサーチ	東京商工リサーチ	2026-12-21
+tsu-airportline.co.jp	auto-20261218-35ff5c	津エアポートライン株式会社	津エアポートライン株式会社	2026-12-18
 tsukaeru.net	auto-20261107-d67706	使えるねっと	使えるねっと	2026-11-07
 tsumura.co.jp	auto-20261201-8dfae5	株式会社ツムラ	株式会社ツムラ	2026-12-01
 tsuyoshinagabuchi.com	auto-20261026-cf7cca	株式会社コウズ	株式会社コウズ	2026-10-26
@@ -1062,6 +1073,7 @@ whiteessence.com	whiteessence-2026-10	ホワイトエッセンス 会員	ホワ�
 wills.co.jp	auto-20261030-2b3610	株式会社ウィル	株式会社ウィル	2026-10-30
 wing-hobby.com	auto-20261216-7e53dc	WING HOBBY STORE	WING HOBBY STORE	2026-12-16
 workman.co.jp	workman-2026-11	メールマガジン	ワークマン	2026-11-04
+worksap.co.jp	auto-20261221-0307af	株式会社ワークスアプリケーションズ	株式会社ワークスアプリケーションズ	2026-12-21
 world.co.jp	world-ragtag-2026-10	RAGTAG / Tin Pan Alley	ワールド子会社（ティンパンアレイ）	2026-10-30
 wow-world.co.jp	auto-20261120-91f180	株式会社WOW WORLD	株式会社WOW WORLD	2026-11-20
 wowow.co.jp	auto-20261117-f73086	株式会社WOWOW	株式会社WOWOW	2026-11-17

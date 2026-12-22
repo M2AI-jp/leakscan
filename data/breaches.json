@@ -1,5 +1,450 @@
 [
   {
+    "id": "auto-20261221-0307af",
+    "company": "株式会社ワークスアプリケーションズ",
+    "service": "株式会社ワークスアプリケーションズ",
+    "sector": "未分類",
+    "match": {
+      "domains": [
+        "worksap.co.jp"
+      ],
+      "names": [
+        "株式会社ワークスアプリケーションズ",
+        "ワークスアプリケーションズ"
+      ]
+    },
+    "disclosed": "2026-12-21",
+    "records": "最大10,054件（可能性）",
+    "records_num": 10054,
+    "categories": [
+      "email",
+      "name"
+    ],
+    "status": "possible",
+    "scope": "株式会社ワークスアプリケーションズが公表した不正アクセスによる事案。漏洩した可能性がある情報はメールアドレス、氏名。公表件数は最大10,054件（可能性）。発覚は2026年12月11日。詳細は出典の公式発表を参照。",
+    "cause": "unauthorized_access",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "株式会社ワークスアプリケーションズ 公式発表",
+        "url": "https://www.worksap.co.jp/about/news/20261221-04/"
+      },
+      {
+        "title": "ワークスアプリケーションズの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261221-0307af/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261221-10014a",
+    "company": "丸井織物株式会社",
+    "service": "丸井織物株式会社",
+    "sector": "未分類",
+    "match": {
+      "domains": [
+        "maruig.co.jp"
+      ],
+      "names": [
+        "丸井織物株式会社",
+        "丸井織物"
+      ]
+    },
+    "disclosed": "2026-12-21",
+    "records": "公表なし",
+    "records_num": null,
+    "categories": [
+      "address",
+      "email",
+      "name",
+      "phone"
+    ],
+    "status": "investigating",
+    "scope": "丸井織物株式会社が公表した不正アクセスによる事案。漏洩した可能性がある情報は住所、メールアドレス、氏名、電話番号。詳細は出典の公式発表を参照。",
+    "cause": "unauthorized_access",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "丸井織物株式会社 公式発表",
+        "url": "https://www.maruig.co.jp/11477"
+      },
+      {
+        "title": "丸井織物の事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261221-10014a/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261221-193427",
+    "company": "医療法人徳真会グループ",
+    "service": "医療法人徳真会グループ",
+    "sector": "医療・ヘルスケア",
+    "match": {
+      "domains": [
+        "tokushinkai.or.jp"
+      ],
+      "names": [
+        "医療法人徳真会グループ",
+        "徳真会グループ"
+      ]
+    },
+    "disclosed": "2026-12-21",
+    "records": "公表なし",
+    "records_num": null,
+    "categories": [
+      "address",
+      "dob",
+      "email",
+      "medical",
+      "name",
+      "login_credential",
+      "phone"
+    ],
+    "status": "investigating",
+    "scope": "医療法人徳真会グループが公表した脆弱性の悪用による事案。漏洩した可能性がある情報は住所、生年月日、メールアドレス、医療・健康に関する情報、氏名、ログイン認証情報、電話番号。詳細は出典の公式発表を参照。",
+    "cause": "vulnerability",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "医療法人徳真会グループ 公式発表",
+        "url": "https://www.tokushinkai.or.jp/group_information/43051-2/"
+      },
+      {
+        "title": "徳真会グループの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261221-193427/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261221-1edb19",
+    "company": "株式会社ミルボン",
+    "service": "株式会社ミルボン",
+    "sector": "未分類",
+    "match": {
+      "domains": [
+        "milbon.com"
+      ],
+      "names": [
+        "株式会社ミルボン",
+        "ミルボン"
+      ]
+    },
+    "disclosed": "2026-12-21",
+    "records": "47,245件",
+    "records_num": 47245,
+    "categories": [
+      "address",
+      "phone"
+    ],
+    "status": "confirmed",
+    "scope": "株式会社ミルボンが公表した委託先・サプライヤの侵害による事案。漏洩した情報は住所、電話番号。公表件数は47,245件。発覚は2026年12月10日。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "株式会社ミルボン 公式発表",
+        "url": "https://www.milbon.com/ja/news/detail_003254.html"
+      },
+      {
+        "title": "ミルボンの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261221-1edb19/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261221-21e02f",
+    "company": "東京商工リサーチ",
+    "service": "東京商工リサーチ",
+    "sector": "リサーチ",
+    "match": {
+      "domains": [
+        "tsr-net.co.jp"
+      ],
+      "names": [
+        "東京商工リサーチ"
+      ]
+    },
+    "disclosed": "2026-12-21",
+    "records": "公表なし",
+    "records_num": null,
+    "categories": [
+      "name"
+    ],
+    "status": "investigating",
+    "scope": "東京商工リサーチが公表した不正アクセスによる事案。漏洩した可能性がある情報は氏名。詳細は出典の公式発表を参照。",
+    "cause": "unauthorized_access",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "東京商工リサーチ 公式発表",
+        "url": "https://www.tsr-net.co.jp/release/detail/1203671_1522.html"
+      },
+      {
+        "title": "東京商工リサーチの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261221-21e02f/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261221-2447a7",
+    "company": "広島県教育委員会",
+    "service": "広島県教育委員会",
+    "sector": "教育",
+    "match": {
+      "domains": [],
+      "names": [
+        "広島県教育委員会"
+      ]
+    },
+    "disclosed": "2026-12-21",
+    "records": "最大1,994件（可能性）",
+    "records_num": 1994,
+    "categories": [
+      "email"
+    ],
+    "status": "possible",
+    "scope": "広島県教育委員会が公表した委託先・サプライヤの侵害による事案。漏洩した可能性がある情報はメールアドレス。公表件数は最大1,994件（可能性）。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "広島県教育委員会の事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261221-2447a7/"
+      }
+    ],
+    "official": false
+  },
+  {
+    "id": "auto-20261221-27ed22",
+    "company": "大和証券株式会社",
+    "service": "大和証券株式会社",
+    "sector": "金融・保険",
+    "match": {
+      "domains": [],
+      "names": [
+        "大和証券株式会社",
+        "大和証券"
+      ]
+    },
+    "disclosed": "2026-12-21",
+    "records": "243件",
+    "records_num": 243,
+    "categories": [
+      "name"
+    ],
+    "status": "confirmed",
+    "scope": "大和証券株式会社が公表した不正アクセスによる事案。漏洩した情報は氏名。公表件数は243件。発覚は2026年12月18日。詳細は出典の公式発表を参照。",
+    "cause": "unauthorized_access",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "大和証券の事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261221-27ed22/"
+      }
+    ],
+    "official": false
+  },
+  {
+    "id": "auto-20261221-39178b",
+    "company": "株式会社カブキ",
+    "service": "株式会社カブキ",
+    "sector": "未分類",
+    "match": {
+      "domains": [
+        "pokecazilla.com"
+      ],
+      "names": [
+        "株式会社カブキ",
+        "カブキ"
+      ]
+    },
+    "disclosed": "2026-12-21",
+    "records": "公表なし",
+    "records_num": null,
+    "categories": [
+      "email",
+      "login_credential"
+    ],
+    "status": "investigating",
+    "scope": "株式会社カブキが公表した不正アクセスによる事案。漏洩した可能性がある情報はメールアドレス、ログイン認証情報。発覚は2026年12月17日。詳細は出典の公式発表を参照。",
+    "cause": "unauthorized_access",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "株式会社カブキ 公式発表",
+        "url": "https://pokecazilla.com/column/notice-20261221/"
+      },
+      {
+        "title": "カブキの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261221-39178b/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261221-53c14f",
+    "company": "株式会社ミルボン",
+    "service": "株式会社ミルボン",
+    "sector": "未分類",
+    "match": {
+      "domains": [
+        "milbon.com"
+      ],
+      "names": [
+        "株式会社ミルボン",
+        "ミルボン"
+      ]
+    },
+    "disclosed": "2026-12-21",
+    "records": "公表なし",
+    "records_num": null,
+    "categories": [
+      "address",
+      "email",
+      "phone"
+    ],
+    "status": "investigating",
+    "scope": "株式会社ミルボンが公表した委託先・サプライヤの侵害による事案。漏洩した可能性がある情報は住所、メールアドレス、電話番号。発覚は2026年12月15日。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "株式会社ミルボン 公式発表",
+        "url": "https://www.milbon.com/ja/news/detail_003254.html"
+      },
+      {
+        "title": "ミルボンの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261221-53c14f/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261221-95ea9f",
+    "company": "株式会社ミルボン",
+    "service": "株式会社ミルボン",
+    "sector": "未分類",
+    "match": {
+      "domains": [
+        "milbon.com"
+      ],
+      "names": [
+        "株式会社ミルボン",
+        "ミルボン"
+      ]
+    },
+    "disclosed": "2026-12-21",
+    "records": "公表なし",
+    "records_num": null,
+    "categories": [
+      "name"
+    ],
+    "status": "investigating",
+    "scope": "株式会社ミルボンが公表した不正アクセスによる事案。漏洩した可能性がある情報は氏名。発覚は2026年12月10日。詳細は出典の公式発表を参照。",
+    "cause": "unauthorized_access",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "株式会社ミルボン 公式発表",
+        "url": "https://www.milbon.com/ja/news/detail_003255.html"
+      },
+      {
+        "title": "ミルボンの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261221-95ea9f/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261221-ed3b88",
+    "company": "株式会社ファンケル",
+    "service": "株式会社ファンケル",
+    "sector": "未分類",
+    "match": {
+      "domains": [],
+      "names": [
+        "株式会社ファンケル",
+        "ファンケル"
+      ]
+    },
+    "disclosed": "2026-12-21",
+    "records": "670,712件",
+    "records_num": 670712,
+    "categories": [
+      "address",
+      "dob",
+      "email",
+      "name",
+      "phone"
+    ],
+    "status": "confirmed",
+    "scope": "株式会社ファンケルが公表した不正アクセスによる事案。漏洩した情報は住所、生年月日、メールアドレス、氏名、電話番号。公表件数は670,712件。発覚は2026年12月17日。詳細は出典の公式発表を参照。",
+    "cause": "unauthorized_access",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "ファンケルの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261221-ed3b88/"
+      }
+    ],
+    "official": false
+  },
+  {
+    "id": "auto-20261220-17ed37",
+    "company": "株式会社セカンドリテイリング",
+    "service": "株式会社セカンドリテイリング",
+    "sector": "小売",
+    "match": {
+      "domains": [
+        "2nd-rtl.com"
+      ],
+      "names": [
+        "株式会社セカンドリテイリング",
+        "セカンドリテイリング"
+      ]
+    },
+    "disclosed": "2026-12-20",
+    "records": "253件",
+    "records_num": 253,
+    "categories": [
+      "address",
+      "name",
+      "login_credential",
+      "phone"
+    ],
+    "status": "confirmed",
+    "scope": "株式会社セカンドリテイリングが公表した脆弱性の悪用による事案。漏洩した情報は住所、氏名、ログイン認証情報、電話番号。公表件数は253件。発覚は2026年12月19日。詳細は出典の公式発表を参照。",
+    "cause": "vulnerability",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "株式会社セカンドリテイリング 公式発表",
+        "url": "https://2nd-rtl.com/news/82654/"
+      },
+      {
+        "title": "セカンドリテイリングの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261220-17ed37/"
+      }
+    ],
+    "official": true
+  },
+  {
     "id": "auto-20261219-0e7e1f",
     "company": "岐阜県",
     "service": "岐阜県",
@@ -105,6 +550,46 @@
       {
         "title": "ZIPAIRの事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20261219-822130/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261218-0959f2",
+    "company": "株式会社G.FLEX",
+    "service": "株式会社G.FLEX",
+    "sector": "未分類",
+    "match": {
+      "domains": [
+        "gflex.co.jp"
+      ],
+      "names": [
+        "株式会社G.FLEX",
+        "G.FLEX"
+      ]
+    },
+    "disclosed": "2026-12-18",
+    "records": "公表なし",
+    "records_num": null,
+    "categories": [
+      "address",
+      "email",
+      "name",
+      "phone"
+    ],
+    "status": "investigating",
+    "scope": "株式会社G.FLEXが公表した不正アクセスによる事案。漏洩した可能性がある情報は住所、メールアドレス、氏名、電話番号。発覚は2026年12月14日。詳細は出典の公式発表を参照。",
+    "cause": "unauthorized_access",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "株式会社G.FLEX 公式発表",
+        "url": "https://www.gflex.co.jp/news/news-261218/"
+      },
+      {
+        "title": "G.FLEXの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261218-0959f2/"
       }
     ],
     "official": true
@@ -223,6 +708,46 @@
       {
         "title": "TASAKIの事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20261218-30e6d2/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261218-35ff5c",
+    "company": "津エアポートライン株式会社",
+    "service": "津エアポートライン株式会社",
+    "sector": "未分類",
+    "match": {
+      "domains": [
+        "tsu-airportline.co.jp"
+      ],
+      "names": [
+        "津エアポートライン株式会社",
+        "津エアポートライン"
+      ]
+    },
+    "disclosed": "2026-12-18",
+    "records": "最大317,512件（可能性）",
+    "records_num": 317512,
+    "categories": [
+      "dob",
+      "email",
+      "name",
+      "phone"
+    ],
+    "status": "possible",
+    "scope": "津エアポートライン株式会社が公表した委託先・サプライヤの侵害による事案。漏洩した可能性がある情報は生年月日、メールアドレス、氏名、電話番号。公表件数は最大317,512件（可能性）。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "津エアポートライン株式会社 公式発表",
+        "url": "https://tsu-airportline.co.jp/15737/"
+      },
+      {
+        "title": "津エアポートラインの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261218-35ff5c/"
       }
     ],
     "official": true
@@ -609,6 +1134,46 @@
       {
         "title": "キャッシュレス推進協議会の事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20261218-cafdb0/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261218-d54fa1",
+    "company": "大仙市",
+    "service": "大仙市",
+    "sector": "公共",
+    "match": {
+      "domains": [
+        "city.daisen.lg.jp"
+      ],
+      "names": [
+        "大仙市"
+      ]
+    },
+    "disclosed": "2026-12-18",
+    "records": "公表なし",
+    "records_num": null,
+    "categories": [
+      "address",
+      "dob",
+      "email",
+      "name",
+      "phone"
+    ],
+    "status": "investigating",
+    "scope": "大仙市が公表した委託先・サプライヤの侵害による事案。漏洩した可能性がある情報は住所、生年月日、メールアドレス、氏名、電話番号。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "大仙市 公式発表",
+        "url": "https://www.city.daisen.lg.jp/archive/p20261217140715"
+      },
+      {
+        "title": "大仙市の事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261218-d54fa1/"
       }
     ],
     "official": true
@@ -1541,11 +2106,13 @@
     "records": "公表なし",
     "records_num": null,
     "categories": [
+      "address",
       "card",
-      "name"
+      "name",
+      "phone"
     ],
     "status": "investigating",
-    "scope": "株式会社シロが公表した脆弱性の悪用による事案。漏洩した可能性がある情報はクレジットカード情報、氏名。発覚は2026年12月16日。詳細は出典の公式発表を参照。",
+    "scope": "株式会社シロが公表した脆弱性の悪用による事案。漏洩した可能性がある情報は住所、クレジットカード情報、氏名、電話番号。発覚は2026年12月16日。詳細は出典の公式発表を参照。",
     "cause": "vulnerability",
     "ai_link": "unconfirmed",
     "auto": true,
@@ -4143,8 +4710,8 @@
       ]
     },
     "disclosed": "2026-12-10",
-    "records": "最大388,135件（可能性）",
-    "records_num": 388135,
+    "records": "最大1,758,036件（可能性）",
+    "records_num": 1758036,
     "categories": [
       "address",
       "email",
@@ -4152,7 +4719,7 @@
       "phone"
     ],
     "status": "possible",
-    "scope": "カインズが公表した脆弱性の悪用による事案。漏洩した可能性がある情報は住所、メールアドレス、氏名、電話番号。公表件数は最大388,135件（可能性）。発覚は2026-12。詳細は出典の公式発表を参照。",
+    "scope": "カインズが公表した脆弱性の悪用による事案。漏洩した可能性がある情報は住所、メールアドレス、氏名、電話番号。公表件数は最大1,758,036件（可能性）。発覚は2026-12。詳細は出典の公式発表を参照。",
     "cause": "vulnerability",
     "ai_link": "unconfirmed",
     "auto": true,
@@ -4411,8 +4978,8 @@
       ]
     },
     "disclosed": "2026-12-10",
-    "records": "最大162,241件（可能性）",
-    "records_num": 162241,
+    "records": "122,171件",
+    "records_num": 122171,
     "categories": [
       "address",
       "dob",
@@ -4420,8 +4987,8 @@
       "name",
       "phone"
     ],
-    "status": "possible",
-    "scope": "株式会社ヒマラヤが公表した委託先・サプライヤの侵害による事案。漏洩した可能性がある情報は住所、生年月日、メールアドレス、氏名、電話番号。公表件数は最大162,241件（可能性）。発覚は2026年12月7日。詳細は出典の公式発表を参照。",
+    "status": "confirmed",
+    "scope": "株式会社ヒマラヤが公表した委託先・サプライヤの侵害による事案。漏洩した情報は住所、生年月日、メールアドレス、氏名、電話番号。公表件数は122,171件。発覚は2026年12月7日。詳細は出典の公式発表を参照。",
     "cause": "vendor",
     "ai_link": "unconfirmed",
     "auto": true,
