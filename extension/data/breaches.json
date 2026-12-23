@@ -1,5 +1,269 @@
 [
   {
+    "id": "auto-20261222-1fee2e",
+    "company": "群馬県",
+    "service": "群馬県",
+    "sector": "公共",
+    "match": {
+      "domains": [
+        "pref.gunma.jp"
+      ],
+      "names": [
+        "群馬県"
+      ]
+    },
+    "disclosed": "2026-12-22",
+    "records": "139件",
+    "records_num": 139,
+    "categories": [
+      "address",
+      "email",
+      "name",
+      "phone"
+    ],
+    "status": "confirmed",
+    "scope": "群馬県が公表した委託先・サプライヤの侵害による事案。漏洩した情報は住所、メールアドレス、氏名、電話番号。公表件数は139件。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "群馬県 公式発表",
+        "url": "https://www.pref.gunma.jp/site/houdou/787955.html"
+      },
+      {
+        "title": "群馬県の事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261222-1fee2e/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261222-2e4caf",
+    "company": "スターバックスコーヒージャパン株式会社",
+    "service": "スターバックスコーヒージャパン株式会社",
+    "sector": "飲食",
+    "match": {
+      "domains": [
+        "starbucks.co.jp"
+      ],
+      "names": [
+        "スターバックスコーヒージャパン株式会社",
+        "スターバックスコーヒージャパン"
+      ]
+    },
+    "disclosed": "2026-12-22",
+    "records": "公表なし",
+    "records_num": null,
+    "categories": [
+      "name"
+    ],
+    "status": "investigating",
+    "scope": "スターバックスコーヒージャパン株式会社が公表した認証情報の悪用・不正ログインによる事案。漏洩した可能性がある情報は氏名。発覚は2026年12月14日。詳細は出典の公式発表を参照。",
+    "cause": "credential",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "スターバックスコーヒージャパン株式会社 公式発表",
+        "url": "https://www.starbucks.co.jp/notice/20270101/"
+      },
+      {
+        "title": "スターバックスコーヒージャパンの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261222-2e4caf/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261222-3a857a",
+    "company": "群馬県",
+    "service": "群馬県",
+    "sector": "公共",
+    "match": {
+      "domains": [
+        "pref.gunma.jp"
+      ],
+      "names": [
+        "群馬県"
+      ]
+    },
+    "disclosed": "2026-12-22",
+    "records": "最大101件（可能性）",
+    "records_num": 101,
+    "categories": [
+      "email",
+      "name",
+      "login_credential"
+    ],
+    "status": "possible",
+    "scope": "群馬県が公表した委託先・サプライヤの侵害による事案。漏洩した可能性がある情報はメールアドレス、氏名、ログイン認証情報。公表件数は最大101件（可能性）。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "群馬県 公式発表",
+        "url": "https://www.pref.gunma.jp/site/houdou/787973.html"
+      },
+      {
+        "title": "群馬県の事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261222-3a857a/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261222-450a2e",
+    "company": "千葉県営水道",
+    "service": "千葉県営水道",
+    "sector": "公共",
+    "match": {
+      "domains": [],
+      "names": [
+        "千葉県営水道"
+      ]
+    },
+    "disclosed": "2026-12-22",
+    "records": "519件",
+    "records_num": 519,
+    "categories": [
+      "name"
+    ],
+    "status": "confirmed",
+    "scope": "千葉県営水道が公表した委託先・サプライヤの侵害による事案。漏洩した情報は氏名。公表件数は519件。発覚は2026年12月15日。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "千葉県営水道の事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261222-450a2e/"
+      }
+    ],
+    "official": false
+  },
+  {
+    "id": "auto-20261222-4c17e9",
+    "company": "株式会社ココスジャパン",
+    "service": "株式会社ココスジャパン",
+    "sector": "未分類",
+    "match": {
+      "domains": [
+        "cocos-jpn.co.jp"
+      ],
+      "names": [
+        "株式会社ココスジャパン",
+        "ココスジャパン"
+      ]
+    },
+    "disclosed": "2026-12-22",
+    "records": "最大1,149,405件（可能性）",
+    "records_num": 1149405,
+    "categories": [
+      "email",
+      "name",
+      "phone"
+    ],
+    "status": "possible",
+    "scope": "株式会社ココスジャパンが公表した不正アクセスによる事案。漏洩した可能性がある情報はメールアドレス、氏名、電話番号。公表件数は最大1,149,405件（可能性）。発覚は2026年12月17日。詳細は出典の公式発表を参照。",
+    "cause": "unauthorized_access",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "株式会社ココスジャパン 公式発表",
+        "url": "https://www.cocos-jpn.co.jp/news/2026/notice/1222-126271.html"
+      },
+      {
+        "title": "ココスジャパンの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261222-4c17e9/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261222-7ab422",
+    "company": "新潟県",
+    "service": "新潟県",
+    "sector": "公共",
+    "match": {
+      "domains": [
+        "pref.niigata.lg.jp"
+      ],
+      "names": [
+        "新潟県"
+      ]
+    },
+    "disclosed": "2026-12-22",
+    "records": "355件",
+    "records_num": 355,
+    "categories": [
+      "address",
+      "email",
+      "name",
+      "phone"
+    ],
+    "status": "confirmed",
+    "scope": "新潟県が公表した委託先・サプライヤの侵害による事案。漏洩した情報は住所、メールアドレス、氏名、電話番号。公表件数は355件。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "新潟県 公式発表",
+        "url": "https://www.pref.niigata.lg.jp/sec/kourei/kozinjohorouei1222.html"
+      },
+      {
+        "title": "新潟県の事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261222-7ab422/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261222-e38013",
+    "company": "一般社団法人日本専門医機構",
+    "service": "一般社団法人日本専門医機構",
+    "sector": "団体",
+    "match": {
+      "domains": [
+        "jmsb.or.jp"
+      ],
+      "names": [
+        "一般社団法人日本専門医機構",
+        "日本専門医機構"
+      ]
+    },
+    "disclosed": "2026-12-22",
+    "records": "公表なし",
+    "records_num": null,
+    "categories": [
+      "address",
+      "dob",
+      "email",
+      "name",
+      "login_credential",
+      "phone"
+    ],
+    "status": "investigating",
+    "scope": "一般社団法人日本専門医機構が公表した委託先・サプライヤの侵害による事案。漏洩した可能性がある情報は住所、生年月日、メールアドレス、氏名、ログイン認証情報、電話番号。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "一般社団法人日本専門医機構 公式発表",
+        "url": "https://jmsb.or.jp/senkoi_news/71910/"
+      },
+      {
+        "title": "日本専門医機構の事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261222-e38013/"
+      }
+    ],
+    "official": true
+  },
+  {
     "id": "auto-20261221-0307af",
     "company": "株式会社ワークスアプリケーションズ",
     "service": "株式会社ワークスアプリケーションズ",
@@ -256,6 +520,46 @@
     "official": false
   },
   {
+    "id": "auto-20261221-2d600c",
+    "company": "株式会社メイテツコム",
+    "service": "株式会社メイテツコム",
+    "sector": "未分類",
+    "match": {
+      "domains": [
+        "meitetsucom.co.jp"
+      ],
+      "names": [
+        "株式会社メイテツコム",
+        "メイテツコム"
+      ]
+    },
+    "disclosed": "2026-12-21",
+    "records": "公表なし",
+    "records_num": null,
+    "categories": [
+      "dob",
+      "email",
+      "name",
+      "phone"
+    ],
+    "status": "investigating",
+    "scope": "株式会社メイテツコムが公表した不正アクセスによる事案。漏洩した可能性がある情報は生年月日、メールアドレス、氏名、電話番号。発覚は2026年12月16日。詳細は出典の公式発表を参照。",
+    "cause": "unauthorized_access",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "株式会社メイテツコム 公式発表",
+        "url": "https://www.meitetsucom.co.jp/?p=2617"
+      },
+      {
+        "title": "メイテツコムの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261221-2d600c/"
+      }
+    ],
+    "official": true
+  },
+  {
     "id": "auto-20261221-39178b",
     "company": "株式会社カブキ",
     "service": "株式会社カブキ",
@@ -289,6 +593,46 @@
       {
         "title": "カブキの事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20261221-39178b/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261221-51a4a9",
+    "company": "株式会社TalentX",
+    "service": "株式会社TalentX",
+    "sector": "未分類",
+    "match": {
+      "domains": [
+        "talentx.co.jp"
+      ],
+      "names": [
+        "株式会社TalentX",
+        "TalentX"
+      ]
+    },
+    "disclosed": "2026-12-21",
+    "records": "公表なし",
+    "records_num": null,
+    "categories": [
+      "dob",
+      "email",
+      "name",
+      "phone"
+    ],
+    "status": "investigating",
+    "scope": "株式会社TalentXが公表した不正アクセスによる事案。漏洩した可能性がある情報は生年月日、メールアドレス、氏名、電話番号。発覚は2026年12月20日。詳細は出典の公式発表を参照。",
+    "cause": "unauthorized_access",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "株式会社TalentX 公式発表",
+        "url": "https://talentx.co.jp/news/info/n261221"
+      },
+      {
+        "title": "TalentXの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261221-51a4a9/"
       }
     ],
     "official": true
@@ -333,6 +677,86 @@
     "official": true
   },
   {
+    "id": "auto-20261221-65ba73",
+    "company": "OLTA株式会社",
+    "service": "OLTA株式会社",
+    "sector": "未分類",
+    "match": {
+      "domains": [
+        "olta.co.jp"
+      ],
+      "names": [
+        "OLTA株式会社",
+        "OLTA"
+      ]
+    },
+    "disclosed": "2026-12-21",
+    "records": "公表なし",
+    "records_num": null,
+    "categories": [
+      "address",
+      "bank",
+      "my_number",
+      "name",
+      "phone"
+    ],
+    "status": "investigating",
+    "scope": "OLTA株式会社が公表した設定不備による事案。漏洩した可能性がある情報は住所、銀行口座情報、マイナンバー、氏名、電話番号。発覚は2026年12月21日。詳細は出典の公式発表を参照。",
+    "cause": "misconfiguration",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "OLTA株式会社 公式発表",
+        "url": "https://corp.olta.co.jp/information/2026-1221"
+      },
+      {
+        "title": "OLTAの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261221-65ba73/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261221-76c963",
+    "company": "和歌山県立医科大学",
+    "service": "和歌山県立医科大学",
+    "sector": "教育",
+    "match": {
+      "domains": [
+        "wakayama-med.ac.jp"
+      ],
+      "names": [
+        "和歌山県立医科大学"
+      ]
+    },
+    "disclosed": "2026-12-21",
+    "records": "最大12,194件（可能性）",
+    "records_num": 12194,
+    "categories": [
+      "address",
+      "email",
+      "name",
+      "phone"
+    ],
+    "status": "possible",
+    "scope": "和歌山県立医科大学が公表した委託先・サプライヤの侵害による事案。漏洩した可能性がある情報は住所、メールアドレス、氏名、電話番号。公表件数は最大12,194件（可能性）。発覚は2026年12月14日。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "和歌山県立医科大学 公式発表",
+        "url": "https://www.wakayama-med.ac.jp/info/osirase.html"
+      },
+      {
+        "title": "和歌山県立医科大学の事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261221-76c963/"
+      }
+    ],
+    "official": true
+  },
+  {
     "id": "auto-20261221-95ea9f",
     "company": "株式会社ミルボン",
     "service": "株式会社ミルボン",
@@ -365,6 +789,86 @@
       {
         "title": "ミルボンの事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20261221-95ea9f/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261221-b6aebc",
+    "company": "株式会社大丸鋲螺製作所",
+    "service": "株式会社大丸鋲螺製作所",
+    "sector": "製造",
+    "match": {
+      "domains": [
+        "daimaru-neji.co.jp"
+      ],
+      "names": [
+        "株式会社大丸鋲螺製作所",
+        "大丸鋲螺製作所"
+      ]
+    },
+    "disclosed": "2026-12-21",
+    "records": "1,941件",
+    "records_num": 1941,
+    "categories": [
+      "address",
+      "dob",
+      "email",
+      "name",
+      "login_credential",
+      "phone"
+    ],
+    "status": "confirmed",
+    "scope": "株式会社大丸鋲螺製作所が公表した設定不備による事案。漏洩した情報は住所、生年月日、メールアドレス、氏名、ログイン認証情報、電話番号。公表件数は1,941件。発覚は2026年12月8日。詳細は出典の公式発表を参照。",
+    "cause": "misconfiguration",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "株式会社大丸鋲螺製作所 公式発表",
+        "url": "https://daimaru-neji.co.jp/user_data/news_20261221"
+      },
+      {
+        "title": "大丸鋲螺製作所の事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261221-b6aebc/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261221-b72167",
+    "company": "ハーマンズ株式会社",
+    "service": "ハーマンズ株式会社",
+    "sector": "未分類",
+    "match": {
+      "domains": [
+        "akibaoo.co.jp"
+      ],
+      "names": [
+        "ハーマンズ株式会社",
+        "ハーマンズ"
+      ]
+    },
+    "disclosed": "2026-12-21",
+    "records": "494件",
+    "records_num": 494,
+    "categories": [
+      "address",
+      "name"
+    ],
+    "status": "confirmed",
+    "scope": "ハーマンズ株式会社が公表した脆弱性の悪用による事案。漏洩した情報は住所、氏名。公表件数は494件。詳細は出典の公式発表を参照。",
+    "cause": "vulnerability",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "ハーマンズ株式会社 公式発表",
+        "url": "https://www.akibaoo.co.jp/static/n/20261221/"
+      },
+      {
+        "title": "ハーマンズの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261221-b72167/"
       }
     ],
     "official": true
@@ -671,6 +1175,46 @@
     "official": false
   },
   {
+    "id": "auto-20261218-2d696d",
+    "company": "興和化成株式会社",
+    "service": "興和化成株式会社",
+    "sector": "未分類",
+    "match": {
+      "domains": [
+        "kowa-kasei.co.jp"
+      ],
+      "names": [
+        "興和化成株式会社",
+        "興和化成"
+      ]
+    },
+    "disclosed": "2026-12-18",
+    "records": "公表なし",
+    "records_num": null,
+    "categories": [
+      "address",
+      "email",
+      "name",
+      "phone"
+    ],
+    "status": "investigating",
+    "scope": "興和化成株式会社が公表した不正アクセスによる事案。漏洩した可能性がある情報は住所、メールアドレス、氏名、電話番号。発覚は2026年12月11日。詳細は出典の公式発表を参照。",
+    "cause": "unauthorized_access",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "興和化成株式会社 公式発表",
+        "url": "https://www.kowa-kasei.co.jp/wp2/wp-content/uploads/2026/12/%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%81%AB%E3%82%88%E3%82%8B%E6%83%85%E5%A0%B1%E6%BC%8F%E6%B4%A9%E3%81%AE%E5%8F%AF%E8%83%BD%E6%80%A7%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E3%81%8A%E8%A9%AB%E3%81%B3%E3%81%A8%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B.pdf"
+      },
+      {
+        "title": "興和化成の事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261218-2d696d/"
+      }
+    ],
+    "official": true
+  },
+  {
     "id": "auto-20261218-30e6d2",
     "company": "株式会社TASAKI",
     "service": "株式会社TASAKI",
@@ -942,6 +1486,43 @@
       {
         "title": "パスコの事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20261218-688c41/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261218-715309",
+    "company": "富士フイルムビジネスイノベーション株式会社",
+    "service": "富士フイルムビジネスイノベーション株式会社",
+    "sector": "未分類",
+    "match": {
+      "domains": [
+        "fujifilm.com"
+      ],
+      "names": [
+        "富士フイルムビジネスイノベーション株式会社",
+        "富士フイルムビジネスイノベーション"
+      ]
+    },
+    "disclosed": "2026-12-18",
+    "records": "最大15件（可能性）",
+    "records_num": 15,
+    "categories": [
+      "email"
+    ],
+    "status": "possible",
+    "scope": "富士フイルムビジネスイノベーション株式会社が公表した不正アクセスによる事案。漏洩した可能性がある情報はメールアドレス。公表件数は最大15件（可能性）。詳細は出典の公式発表を参照。",
+    "cause": "unauthorized_access",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "富士フイルムビジネスイノベーション株式会社 公式発表",
+        "url": "https://www.fujifilm.com/fb/ja/news/14942"
+      },
+      {
+        "title": "富士フイルムビジネスイノベーションの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261218-715309/"
       }
     ],
     "official": true
@@ -1454,8 +2035,8 @@
       ]
     },
     "disclosed": "2026-12-17",
-    "records": "公表なし",
-    "records_num": null,
+    "records": "最大1,600件（可能性）",
+    "records_num": 1600,
     "categories": [
       "bank",
       "dob",
@@ -1463,8 +2044,8 @@
       "name",
       "phone"
     ],
-    "status": "investigating",
-    "scope": "株式会社宮崎銀行が公表した委託先・サプライヤの侵害による事案。漏洩した可能性がある情報は銀行口座情報、生年月日、メールアドレス、氏名、電話番号。詳細は出典の公式発表を参照。",
+    "status": "possible",
+    "scope": "株式会社宮崎銀行が公表した委託先・サプライヤの侵害による事案。漏洩した可能性がある情報は銀行口座情報、生年月日、メールアドレス、氏名、電話番号。公表件数は最大1,600件（可能性）。発覚は2026年12月16日。詳細は出典の公式発表を参照。",
     "cause": "vendor",
     "ai_link": "unconfirmed",
     "auto": true,
@@ -2459,12 +3040,16 @@
     "records": "284件",
     "records_num": 284,
     "categories": [
+      "address",
+      "dob",
       "email",
-      "login_credential"
+      "name",
+      "login_credential",
+      "phone"
     ],
     "status": "confirmed",
-    "scope": "公益財団法人日本棋院が公表した脆弱性の悪用による事案。漏洩した情報はメールアドレス、ログイン認証情報。公表件数は284件。発覚は2026年12月8日。詳細は出典の公式発表を参照。",
-    "cause": "vulnerability",
+    "scope": "公益財団法人日本棋院が公表した認証情報の悪用・不正ログインによる事案。漏洩した情報は住所、生年月日、メールアドレス、氏名、ログイン認証情報、電話番号。公表件数は284件。発覚は2026年12月8日。詳細は出典の公式発表を参照。",
+    "cause": "credential",
     "ai_link": "unconfirmed",
     "auto": true,
     "sources": [
@@ -3797,8 +4382,8 @@
       ]
     },
     "disclosed": "2026-12-12",
-    "records": "2,919件",
-    "records_num": 2919,
+    "records": "2,912件",
+    "records_num": 2912,
     "categories": [
       "address",
       "bank",
@@ -3808,7 +4393,7 @@
       "phone"
     ],
     "status": "confirmed",
-    "scope": "株式会社カルティブが公表した脆弱性の悪用による事案。漏洩した情報は住所、銀行口座情報、メールアドレス、氏名、ログイン認証情報、電話番号。公表件数は2,919件。発覚は2026年12月12日。詳細は出典の公式発表を参照。",
+    "scope": "株式会社カルティブが公表した脆弱性の悪用による事案。漏洩した情報は住所、銀行口座情報、メールアドレス、氏名、ログイン認証情報、電話番号。公表件数は2,912件。発覚は2026年12月12日。詳細は出典の公式発表を参照。",
     "cause": "vulnerability",
     "ai_link": "unconfirmed",
     "auto": true,
@@ -4259,13 +4844,13 @@
       ]
     },
     "disclosed": "2026-12-11",
-    "records": "128件",
-    "records_num": 128,
+    "records": "129件",
+    "records_num": 129,
     "categories": [
       "email"
     ],
     "status": "confirmed",
-    "scope": "はてなが公表した脆弱性の悪用による事案。漏洩した情報はメールアドレス。公表件数は128件。発覚は2026年12月7日。詳細は出典の公式発表を参照。",
+    "scope": "はてなが公表した脆弱性の悪用による事案。漏洩した情報はメールアドレス。公表件数は129件。発覚は2026年12月7日。詳細は出典の公式発表を参照。",
     "cause": "vulnerability",
     "ai_link": "unconfirmed",
     "auto": true,
@@ -33149,13 +33734,14 @@
       ]
     },
     "disclosed": "2026-10-28",
-    "records": "公表なし",
-    "records_num": null,
+    "records": "最大2,003件（可能性）",
+    "records_num": 2003,
     "categories": [
-      "unknown"
+      "email",
+      "name"
     ],
-    "status": "investigating",
-    "scope": "電力・ガス取引監視等委員会が公表した不正アクセスによる事案。発覚は2026年10月28日。詳細は出典の公式発表を参照。",
+    "status": "possible",
+    "scope": "電力・ガス取引監視等委員会が公表した不正アクセスによる事案。漏洩した可能性がある情報はメールアドレス、氏名。公表件数は最大2,003件（可能性）。発覚は2026年10月28日。詳細は出典の公式発表を参照。",
     "cause": "unauthorized_access",
     "ai_link": "unconfirmed",
     "auto": true,
