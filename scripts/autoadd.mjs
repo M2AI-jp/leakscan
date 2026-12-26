@@ -12,14 +12,14 @@ import { readFileSync, writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
 import {
-  fetchFeedOrSkip, isPersonal, knownIndex, isKnown, normCompany,
+  fetchFeedOrSkip, isPersonal, knownIndex, isKnown,
   categoriesOf, causeOf, statusOf, recordsOf, scopeOf
 } from './lib/source-feed.mjs';
 import { guessSector } from './lib/sector.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
-const MAX_PER_RUN = Number(process.env.MAX_PER_RUN || 60);
-const MAX_AGE_DAYS = Number(process.env.MAX_AGE_DAYS || 45);   // 0 = 制限なし
+const MAX_PER_RUN = Number(process.env.MAX_PER_RUN || 0);
+const MAX_AGE_DAYS = Number(process.env.MAX_AGE_DAYS || 0);   // 0 = 制限なし
 
 const db = JSON.parse(readFileSync(join(ROOT, 'data/breaches.json'), 'utf8'));
 const meta = JSON.parse(readFileSync(join(ROOT, 'data/meta.json'), 'utf8'));
@@ -48,7 +48,7 @@ function shortName(name) {
 }
 
 const feed = await fetchFeedOrSkip('事案の自動追記');
-const idx = knownIndex(db);
+const idx = knownIndex(db, new Set(feed.incidents.map(i => i.id)));
 const cutoff = MAX_AGE_DAYS
   ? new Date(Date.now() - MAX_AGE_DAYS * 86400000).toISOString().slice(0, 10)
   : '0000-00-00';
@@ -63,7 +63,7 @@ const added = [];
 const skipped = [];
 
 for (const inc of cands) {
-  if (added.length >= MAX_PER_RUN) break;
+  if (MAX_PER_RUN && added.length >= MAX_PER_RUN) break;
 
   const company = String(inc.organization.name || '').trim();
   const disclosed = String(inc.dates.first_published || '');
@@ -74,11 +74,6 @@ for (const inc of cands) {
 
   /* 連名の事案は先頭の1社を代表にする。名前は使える形のものだけ残す */
   const names = [...new Set([company, shortName(company)])].filter(usableName);
-  if (!names.length) {
-    skipped.push(`${company}: 表示名として使える形にならない`);
-    continue;
-  }
-
   const r = recordsOf(inc);
   const entry = {
     id: `auto-${inc.id}`,
@@ -102,14 +97,14 @@ for (const inc of cands) {
 
   db.push(entry);
   idx.byId.add(inc.id);
-  idx.named.push({ id: entry.id, day: Date.parse(disclosed) || 0, tokens: [normCompany(company)] });
+
   added.push(entry);
 }
 
 db.sort((a, b) => String(b.disclosed).localeCompare(String(a.disclosed)) || a.id.localeCompare(b.id));
 writeFileSync(join(ROOT, 'data/breaches.json'), JSON.stringify(db, null, 2) + '\n');
 
-console.log(`対象候補 ${cands.length} 件 / 今回の上限 ${MAX_PER_RUN} 件`);
+console.log(`対象候補 ${cands.length} 件 / 今回の上限 ${MAX_PER_RUN || "制限なし"}`);
 console.log(`${added.length} 件を自動追記`);
 for (const e of added) console.log(`  + ${e.disclosed}  ${e.sector.padEnd(12)} ${e.company}`);
 if (skipped.length) {

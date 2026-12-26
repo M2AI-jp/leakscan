@@ -169,7 +169,7 @@ function sameName(a, b) {
 const SAME_INCIDENT_DAYS = 60;
 
 /** 既存データベースから、既に収録済みと判断する手がかりを作る */
-export function knownIndex(db) {
+export function knownIndex(db, activeIds = new Set()) {
   const byId = new Set();
   const named = [];
   for (const e of db) {
@@ -177,8 +177,12 @@ export function knownIndex(db) {
       const m = /incidents\/([0-9a-z-]+)\//.exec(s.url);
       if (m) byId.add(m[1]);
     }
+    // 現在の配信に別のIDで存在する事案は、同じ組織・同日でも区別する。
+    // 手入力分や配信から消えた旧IDは、二重掲載を避けるため確認に回す。
+    if (e.auto && activeIds.has(e.id.replace(/^auto-/, ''))) continue;
     named.push({
       id: e.id,
+      legacyAuto: !!e.auto,
       day: Date.parse(e.disclosed) || 0,
       tokens: nameTokens(e.company, e.service)
     });
@@ -192,6 +196,7 @@ export function isKnown(inc, idx) {
   const tokens = nameTokens(inc.organization.name);
   const day = Date.parse(inc.dates.first_published) || 0;
   for (const e of idx.named) {
+    if (e.legacyAuto && day !== e.day) continue;
     if (Math.abs(day - e.day) > SAME_INCIDENT_DAYS * 86400000) continue;
     if (e.tokens.some((t) => tokens.some((u) => sameName(t, u)))) return 'company';
   }
@@ -222,7 +227,7 @@ export async function fetchFeed(opts) {
       const res = await fetch(FEED_URL, { headers: UA, signal: AbortSignal.timeout(60000) });
       if (!res.ok) { last = `HTTP ${res.status}`; continue; }
       const j = await res.json();
-      if (!j || !Array.isArray(j.incidents)) { last = '形が想定と違う'; continue; }
+      if (!j || !Array.isArray(j.incidents) || !j.incidents.length || (j.count != null && j.count !== j.incidents.length) || new Set(j.incidents.map(i => i.id)).size !== j.incidents.length) { last = '形が想定と違う'; continue; }
       return j;
     } catch (e) {
       last = String((e && e.message) || e);
@@ -232,16 +237,23 @@ export async function fetchFeed(opts) {
 }
 
 /**
- * 情報源が取れなかった日は、その処理を飛ばして終了する。
+ * 情報源が取れなかった日は失敗を通知する。
  * データは前日のまま残り、翌日の実行でまた試される。
  */
 export async function fetchFeedOrSkip(label) {
   try {
-    return await fetchFeed();
+    // 日次処理では同じ配信内容で追記・同期・照合する。
+    const cache = process.env.LEAKSCAN_FEED_SNAPSHOT;
+    if (!cache) return await fetchFeed();
+    const fs = await import('node:fs');
+    if (fs.existsSync(cache)) return JSON.parse(fs.readFileSync(cache, 'utf8'));
+    const data = await fetchFeed();
+    fs.writeFileSync(cache, JSON.stringify(data), { flag: 'wx' });
+    return data;
   } catch (e) {
     console.log(`SKIP\t${label}: ${(e && e.message) || e}`);
     console.log('情報源に届かなかったため、この処理は飛ばします。データは変更していません。');
-    process.exit(0);
+    process.exit(1);
   }
 }
 

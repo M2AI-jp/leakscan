@@ -38,9 +38,12 @@ jobs:
         continue-on-error: true
         run: node scripts/check-sources.mjs | tee /tmp/links.txt
 
+      - run: echo "LEAKSCAN_FEED_SNAPSHOT=$RUNNER_TEMP/incidents.json" >> "$GITHUB_ENV"
+
       - name: 未収録の事案を収集
         id: collect
         run: |
+          set -o pipefail
           node scripts/collect.mjs | tee /tmp/collect.txt
           echo "found=$(grep -c '^CAND' /tmp/collect.txt || true)" >> "$GITHUB_OUTPUT"
           echo "skipped=$(grep -c '^SKIP' /tmp/collect.txt || true)" >> "$GITHUB_OUTPUT"
@@ -48,14 +51,24 @@ jobs:
       - name: 事案を自動追記
         id: autoadd
         env:
-          MAX_PER_RUN: '60'
-          MAX_AGE_DAYS: '45'
+          MAX_PER_RUN: '0'
+          MAX_AGE_DAYS: '0'
         run: |
+          set -o pipefail
           node scripts/autoadd.mjs | tee /tmp/autoadd.txt
           echo "added=$(grep -oE '^[0-9]+ 件を自動追記' /tmp/autoadd.txt | grep -oE '^[0-9]+' || echo 0)" >> "$GITHUB_OUTPUT"
 
       - name: 既存の自動追記分を情報源と同期
         run: node scripts/refresh-auto.mjs
+
+      - name: 全件照合と追加情報源の確認
+        run: |
+          python3 scripts/notices.py
+          node scripts/osaka.mjs
+          node scripts/coverage.mjs
+          if ! git diff --quiet -- review; then
+            echo '確認候補が更新されました。review/feed.json と review/notices.json を確認してください。' >> "$GITHUB_STEP_SUMMARY"
+          fi
 
       - name: 照合ドメインを公式発表から補完
         id: resolve
@@ -70,6 +83,7 @@ jobs:
         run: |
           node scripts/stamp.mjs
           node scripts/validate.mjs
+          set -eo pipefail
           node scripts/build.mjs | tee /tmp/build.txt
           # 共有画像の作り直しにはブラウザが要るのでここでは作れない。
           # 件数がずれたら下のIssueで知らせる。
@@ -79,6 +93,7 @@ jobs:
           node test/match.test.js
           node test/domains.test.mjs
           node test/feed.test.mjs
+          node test/coverage.test.mjs
           node test/db-mirror.test.mjs
           node test/sanitize.test.mjs
           node test/stamp.test.mjs
@@ -94,7 +109,7 @@ jobs:
         run: |
           git config user.name  "leakscan-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          if git diff --quiet; then
+          if [ -z "$(git status --porcelain)" ]; then
             echo "変更なし"
           else
             git add -A
@@ -130,8 +145,8 @@ jobs:
           {
             echo "日次ジョブが人の確認を必要とする変化を検出しました。"
             echo
-            echo "> **重要**: 新しい事案の追加は必ず人間が公式発表を読んでから行ってください。"
-            echo "> 自動抽出はしません（誤った企業名の公開を防ぐため）。"
+            echo "> **重要**: review/ の候補は公式発表を読んでから追加してください。"
+            echo "> 個人情報の項目を確認できた配信データは自動で追加されます。"
             echo
             echo "## 自動追記"
             echo '```'

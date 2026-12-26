@@ -192,6 +192,14 @@ city.nerima.tokyo.jp	auto-20260909-e31679	練馬区	練馬区	2026-09-09
 city.nerima.tokyo.jp	auto-20261209-e31679	練馬区	練馬区	2026-12-09
 city.niigata.lg.jp	auto-20261113-3eb2ff	新潟市	新潟市	2026-11-13
 city.osaka.lg.jp	auto-20261103-e812dc	大阪市	大阪市	2026-11-03
+city.osaka.lg.jp	osaka-0000679194	生野区役所	大阪市	2026-05-19
+city.osaka.lg.jp	osaka-0000680432	大阪市保健所	大阪市	2026-06-04
+city.osaka.lg.jp	osaka-0000687145	大阪市立総合生涯学習センター	大阪市	2026-09-08
+city.osaka.lg.jp	osaka-0000687654	大阪市立美術館	大阪市	2026-09-24
+city.osaka.lg.jp	osaka-0000688772	大阪歴史博物館	大阪市	2026-10-08
+city.osaka.lg.jp	osaka-0000695173	大阪市立美術館	大阪市	2026-12-22
+city.osaka.lg.jp	osaka-fire-20260820	消防局北消防署	大阪市	2026-08-20
+city.osaka.lg.jp	osaka-library-20261216	早川福祉会館点字図書室	大阪市	2026-12-16
 city.ota.gunma.jp	auto-20261112-f4730a	太田市	太田市	2026-11-12
 city.ota.tokyo.jp	auto-20261009-36fa60	大田区	大田区	2026-10-09
 city.ota.tokyo.jp	auto-20261028-36fa60	大田区	大田区	2026-10-28
@@ -633,6 +641,7 @@ metro.tokyo.lg.jp	auto-20260525-160b3c	東京都(デジタルサービス局)	�
 metro.tokyo.lg.jp	auto-20260527-a914c4	東京都(保健医療局)	東京都(保健医療局)	2026-05-27
 metro.tokyo.lg.jp	auto-20261110-ce76fe	東京都	東京都	2026-11-10
 mie-u.ac.jp	auto-20261126-a76498	国立大学法人三重大学	国立大学法人三重大学	2026-11-26
+mie-u.ac.jp	mie-u-20260807	三重大学 教務システム	国立大学法人三重大学	2026-08-07
 milbon.com	auto-20261221-1edb19	株式会社ミルボン	株式会社ミルボン	2026-12-21
 milbon.com	auto-20261221-53c14f	株式会社ミルボン	株式会社ミルボン	2026-12-21
 milbon.com	auto-20261221-95ea9f	株式会社ミルボン	株式会社ミルボン	2026-12-21
@@ -1141,6 +1150,7 @@ yakult.co.jp	yakult-2026-10	ヤクルト 問い合わせ窓口	ヤクルト本�
 yamada-holdings.jp	auto-20261113-b5b284	株式会社ヤマダデンキ	株式会社ヤマダデンキ	2026-11-13
 yamagatabank.co.jp	auto-20261124-27cf13	株式会社山形銀行	株式会社山形銀行	2026-11-24
 yamagatabank.co.jp	auto-20261127-27cf13	株式会社山形銀行	株式会社山形銀行	2026-11-27
+yamaguchi-u.ac.jp	yamaguchi-u-20261006	山口大学 教職員のメール	山口大学	2026-10-06
 yamakei.co.jp	auto-20261221-1db6c2	山と溪谷社	山と溪谷社	2026-12-21
 yamap.co.jp	auto-20261126-bef1da	株式会社ヤマップ	株式会社ヤマップ	2026-11-26
 yamareco.com	auto-20261209-ded53a	ヤマレコ	ヤマレコ	2026-12-09

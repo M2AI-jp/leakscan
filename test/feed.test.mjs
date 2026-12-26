@@ -116,6 +116,11 @@ ok('事案IDが一致すれば同一',
   isKnown({ id: '20260101-aaaaaa', organization: { name: '無関係' }, dates: { first_published: '2026-01-01' } }, idx) === 'id');
 ok('無関係な企業は未収録', K('株式会社まったく別の会社', '2026-11-06') === '');
 
+const active = knownIndex([{ ...db[5], auto: true, id: 'auto-20260101-aaaaaa' }], new Set(['20260101-aaaaaa', '20260101-bbbbbb']));
+const second = { id: '20260101-bbbbbb', organization: { name: 'テスト' }, dates: { first_published: '2026-11-06' } };
+eq('同じ組織で同日に別の事案が公表された場合は追加する', isKnown(second, active), '');
+eq('旧IDや手入力との重複は要確認', isKnown(second, idx), 'company');
+eq('同じIDを再取得しても追加しない', isKnown({ ...second, id: '20260101-aaaaaa' }, active), 'id');
 section('9. 業種の推定');
 eq('都道府県', guessSector('富山県'), '公共');
 eq('市', guessSector('鴨川市'), '公共');

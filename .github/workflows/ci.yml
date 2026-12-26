@@ -23,6 +23,7 @@ jobs:
           node test/match.test.js
           node test/domains.test.mjs
           node test/feed.test.mjs
+          node test/coverage.test.mjs
           node test/db-mirror.test.mjs
           node test/sanitize.test.mjs
           node test/stamp.test.mjs

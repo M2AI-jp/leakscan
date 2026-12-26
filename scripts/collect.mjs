@@ -11,7 +11,7 @@ const db = JSON.parse(readFileSync(join(ROOT, 'data/breaches.json'), 'utf8'));
 const MAX_AGE_DAYS = Number(process.env.MAX_AGE_DAYS || 0);   // 0 = 制限なし
 
 const feed = await fetchFeedOrSkip('未収録の事案の収集');
-const idx = knownIndex(db);
+const idx = knownIndex(db, new Set(feed.incidents.map(i => i.id)));
 const cutoff = MAX_AGE_DAYS
   ? new Date(Date.now() - MAX_AGE_DAYS * 86400000).toISOString().slice(0, 10)
   : '0000-00-00';
@@ -32,7 +32,7 @@ for (const inc of feed.incidents) {
 cands.sort((a, b) => String(b.dates.first_published).localeCompare(String(a.dates.first_published)));
 
 console.log(`情報源 ${feed.incidents.length} 件 / 個人情報を含む ${personal} 件`);
-console.log(`既収録 ${known.id + known.company} 件（事案ID一致 ${known.id} / 企業名と公表月一致 ${known.company}）`);
+console.log(`照合済み ${known.id + known.company} 件（事案ID一致 ${known.id} / 要確認の組織名・日付一致 ${known.company}）`);
 if (MAX_AGE_DAYS) console.log(`${MAX_AGE_DAYS}日より前のため対象外 ${old} 件`);
 console.log(`未収録 ${cands.length} 件\n`);
 
