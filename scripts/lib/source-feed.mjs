@@ -174,7 +174,7 @@ export function knownIndex(db, activeIds = new Set()) {
   const named = [];
   for (const e of db) {
     for (const s of e.sources || []) {
-      const m = /incidents\/([0-9a-z-]+)\//.exec(s.url);
+      const m = /^https:\/\/incidents\.seory\.co\.jp\/incidents\/([0-9a-z-]+)\//.exec(s.url);
       if (m) byId.add(m[1]);
     }
     // 現在の配信に別のIDで存在する事案は、同じ組織・同日でも区別する。

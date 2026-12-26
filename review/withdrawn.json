@@ -1,0 +1,22 @@
+[
+  {
+    "id": "auto-20261030-8abe63",
+    "reason": "11月24日に日本製薬工業協会がPRAISE-NETの登録メールアドレスの流出を否定しました。",
+    "url": "https://www.jpma.or.jp/news_room/release/2026/c3ueho000000odwc-att/20261124.pdf"
+  },
+  {
+    "id": "auto-20261026-360822",
+    "reason": "11月19日の調査結果で登録メールアドレスの漏えいは確認されませんでした。",
+    "url": "https://regza.live/news/2026-news/20261119"
+  },
+  {
+    "id": "jreast-2026-10",
+    "reason": "10月15日にJR東日本が漏えいはなかったと公表しました。",
+    "url": "https://www.jreast.co.jp/press/2026/20261009_ho02.pdf"
+  },
+  {
+    "id": "auto-20261023-e8a85e",
+    "reason": "11月13日の調査結果で個人情報の持ち出しが否定されました。",
+    "url": "https://www.release.tdnet.info/inbs/140120261113579653.pdf"
+  }
+]

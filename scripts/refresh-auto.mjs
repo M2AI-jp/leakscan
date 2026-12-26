@@ -24,6 +24,7 @@ const feed = await fetchFeedOrSkip('自動追記分の同期');
 const byId = new Map(feed.incidents.map((i) => [i.id, i]));
 
 let touched = 0, sectors = 0, missing = 0;
+const absent = [];
 const changes = [];
 
 for (const e of db) {
@@ -37,11 +38,11 @@ for (const e of db) {
   if (!e.auto) continue;
 
   const srcId = (e.sources || [])
-    .map((s) => /incidents\/([0-9a-z-]+)\//.exec(s.url))
+    .map((s) => /^https:\/\/incidents\.seory\.co\.jp\/incidents\/([0-9a-z-]+)\//.exec(s.url))
     .filter(Boolean)
     .map((m) => m[1])[0];
   const inc = srcId && byId.get(srcId);
-  if (!inc) { missing++; continue; }
+  if (!inc) { missing++; absent.push({id:e.id, organization:e.company, url:e.sources[0]?.url, reason:'配信から消えたため、続報や取り下げの有無を確認してください。'}); continue; }
 
   const before = JSON.stringify([e.categories, e.cause, e.status, e.records, e.records_num, e.scope]);
   const r = recordsOf(inc);
@@ -60,6 +61,7 @@ for (const e of db) {
 db.sort((a, b) => String(b.disclosed).localeCompare(String(a.disclosed)) || a.id.localeCompare(b.id));
 writeFileSync(join(ROOT, 'data/breaches.json'), JSON.stringify(db, null, 2) + '\n');
 
+writeFileSync(join(ROOT, 'review/absent.json'), JSON.stringify(absent,null,2)+'\n');
 console.log(`情報源 ${feed.incidents.length} 件を参照`);
 console.log(`自動追記分を更新: ${touched} 件`);
 console.log(`業種を補完: ${sectors} 件`);

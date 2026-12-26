@@ -173,6 +173,7 @@
     const results = Object.create(null);
     let queries = 0;
     let settled = 0;
+    let incomplete = 0;
     let token = Date.now() % 100000;
 
     const report = (note) => {
@@ -203,9 +204,12 @@
         if (String(err.message).startsWith('cancelled')) throw err;
         /* one retry, then give up on this batch and report it as unscanned */
         try {
+          queries++;
           res = await runSearch(query, sync, token++);
         } catch (err2) {
-          for (const svc of batch) { settled++; }
+          if (cancelled || err2.message === 'cancelled') throw err2;
+          incomplete += batch.length;
+          settled += batch.length;
           report('一部の照会がタイムアウトしました');
           return;
         }
@@ -234,6 +238,7 @@
         await scanBatch(unfound.slice(0, mid));
         await scanBatch(unfound.slice(mid));
       } else {
+        if (truncated) incomplete += unfound.length;
         settled += unfound.length;
       }
       report();
@@ -256,7 +261,8 @@
       cancelled: error === 'cancelled',
       error: error && error !== 'cancelled' ? error : null,
       queries,
-      scanned: services.length,
+      scanned: settled - incomplete,
+      incomplete,
       matches: Object.values(results)
     };
   }

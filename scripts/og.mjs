@@ -3,7 +3,7 @@
  *   node scripts/og.mjs
  *
  * 数字は data/stats.json から入れるので、件数が増えれば作り直すだけで追従する。
- * Chromium は おことづけの広告工場のものを借りる（あちらには書き込まない）。 */
+ * Playwright が使える環境で実行する。 */
 import { createRequire } from 'node:module';
 import { readFileSync, writeFileSync, mkdirSync, readdirSync } from 'node:fs';
 import { dirname, join } from 'node:path';
@@ -42,18 +42,18 @@ body{background:#0c0f14;color:#e8ecf3;
   <b>情報漏洩チェッカー<i>2026</i></b>
 </div>
 <div>
-  <div class="k">2026年に漏洩した個人情報</div>
+  <div class="k">2026年公表の個人情報漏えい・漏えいの可能性</div>
   <div class="n">${num}<u>件</u></div>
-  <div class="sub">${stats.incidents}件・${stats.companies}社の公表値の合計（重複を含むのべ件数）</div>
+  <div class="sub">${stats.incidents}件の事案・${stats.companies}組織（調査中・重複を含む延べ件数）</div>
 </div>
 <div class="cs">
   <span>完全無料</span><span>登録不要</span><span>本文は読まない</span><span>外部送信なし</span>
 </div>
 </html>`;
 
-const require = createRequire('/Users/amano/dev/okotozuke-ads/package.json');
+const require = createRequire(import.meta.url);
 const { chromium } = require('playwright');
-const browser = await chromium.launch({ args: ['--force-color-profile=srgb', '--font-render-hinting=none'] });
+const browser = await chromium.launch({ executablePath: process.env.CHROME_BIN || undefined, args: ['--force-color-profile=srgb', '--font-render-hinting=none'] });
 const page = await browser.newPage({ viewport: { width: 1200, height: 630 }, deviceScaleFactor: 1 });
 await page.setContent(html, { waitUntil: 'load' });
 await page.evaluate(() => document.fonts.ready);
@@ -65,7 +65,7 @@ await browser.close();
 /* 画像の中の数字と og:image:alt が食い違わないよう、alt はここで書く。
  * 手で写すと、件数が増えたときに必ずどちらかが取り残される。 */
 const plain = stats.records_total.toLocaleString('en-US');
-const alt = `2026年に漏洩した個人情報 ${plain}件`;
+const alt = `2026年公表の個人情報漏えい・漏えいの可能性 ${plain}件`;
 let touched = 0;
 const SITE = join(ROOT, 'site');
 for (const f of readdirSync(SITE).filter((x) => x.endsWith('.html')).sort()) {

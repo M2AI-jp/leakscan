@@ -65,6 +65,8 @@
      日付として通ってしまう（本物のJSONには現れないが、絞っておく方が安い）。 */
   const day = (v) => (typeof v === 'string' && DATE_OK.test(v) ? v : '');
 
+  const revision = (m) => Number.isSafeInteger(m.dataRevision) && m.dataRevision >= 0 ? m.dataRevision : 0;
+
   LeakScan.load = async function () {
     const [meta, entries, ghMeta] = await Promise.all([
       fetch('data/meta.json', { cache: 'no-cache' }).then((r) => r.json()),
@@ -75,7 +77,8 @@
     if (!ghMeta || typeof ghMeta !== 'object') return site;
 
     /* あちらのデータが新しい日。事案ごと取り直す。 */
-    if (day(ghMeta.updated) > day(meta.updated)) {
+    if (day(ghMeta.updated) > day(meta.updated) ||
+        (day(ghMeta.updated) === day(meta.updated) && revision(ghMeta) > revision(meta))) {
       const ghEntries = await ghFetch('breaches.json');
       if (Array.isArray(ghEntries) && ghEntries.length) {
         return { meta: ghMeta, entries: ghEntries, from: 'github' };
@@ -100,12 +103,12 @@
   /* ---------- severity ----------
      3 = 金銭・なりすまし直結 / 2 = 連絡先・属性 / 1 = 識別子のみ         */
   const SEV3 = ['card', 'bank', 'password', 'id_document', 'my_number', 'login_credential'];
-  const SEV2 = ['name', 'address', 'phone', 'dob', 'password_hash', 'medical', 'point_balance', 'purchase_history', 'employment'];
+  const SEV2 = ['name', 'address', 'phone', 'dob', 'password_hash', 'medical', 'point_balance', 'purchase_history', 'employment', 'gender', 'grades', 'license_number'];
   LeakScan.severity = function (cats) {
     if (!cats || !cats.length) return 0;
     if (cats.some((c) => SEV3.includes(c))) return 3;
     if (cats.some((c) => SEV2.includes(c))) return 2;
-    if (cats.includes('email') || cats.includes('member_id')) return 1;
+    if (cats.includes('email') || cats.includes('member_id') || cats.includes('identifier')) return 1;
     return 0;
   };
   LeakScan.sevLabel = ['不明', '低', '中', '高'];
@@ -113,7 +116,7 @@
   /* ---------- formatting ---------- */
   LeakScan.fmtNum = function (n) {
     if (n == null) return '—';
-    if (n >= 100000000) return (n / 100000000).toFixed(n >= 1000000000 ? 0 : 2).replace(/\.?0+$/, '') + '億件';
+    if (n >= 100000000) return Number((n / 100000000).toFixed(2)) + '億件';
     if (n >= 10000) return Math.round(n / 10000).toLocaleString('ja-JP') + '万件';
     return n.toLocaleString('ja-JP') + '件';
   };
@@ -204,10 +207,11 @@
         <div class="entry-rec"><b>${esc(e.records)}</b></div>
         <div class="badges">
           <span class="badge s-${esc(e.status)}">${esc(meta.status_labels[e.status] || e.status)}</span>
-          <span class="badge src-${official ? 'o' : 's'}">${official ? '公式発表あり' : '報道による'}</span>
+          <span class="badge src-${official ? 'o' : 's'}">${official ? '公式発表あり' : '報道・集計資料'}</span>
           <span class="badge sev-${sev}">危険度 ${esc(LeakScan.sevLabel[sev])}</span>
           <span class="badge">${esc(meta.cause_labels[e.cause] || e.cause)}</span>
           <span class="badge">${esc(e.sector)}</span>
+          ${e.listing_only ? '<span class="badge">一覧のみ掲載</span>' : ''}
           ${cats}
         </div>
         ${e.scope ? `<div class="entry-scope">${esc(e.scope)}</div>` : ''}

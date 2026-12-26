@@ -78,7 +78,8 @@ for (const e of entries) {
     err(id, 'match.domains / match.names が配列でない');
     continue;
   }
-  if (!m.domains.length && !m.names.length) warn(id, '照合パターンが無いため拡張機能では検出されない');
+  if (e.listing_only && (m.domains.length || m.names.length)) err(id, '一覧専用の事案には照合パターンを設定できません');
+  if (!e.listing_only && !m.domains.length && !m.names.length) warn(id, '照合パターンが無いため拡張機能では検出されない');
 
   for (const d of m.domains) {
     if (d !== String(d).toLowerCase()) err(id, `domain は小文字で: ${d}`);

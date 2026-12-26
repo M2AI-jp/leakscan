@@ -29,19 +29,25 @@ jobs:
 
       - name: 情報源の更新を検出
         id: watch
+        continue-on-error: true
         run: |
+          set -o pipefail
           node scripts/watch-sources.mjs | tee /tmp/watch.txt
           echo "changed=$(grep -c '^CHANGED' /tmp/watch.txt || true)" >> "$GITHUB_OUTPUT"
 
       - name: 出典リンクの生存確認
         id: links
         continue-on-error: true
-        run: node scripts/check-sources.mjs | tee /tmp/links.txt
+        if: github.event_name == 'workflow_dispatch' || github.event.schedule == '0 23 * * *'
+        run: |
+          set -o pipefail
+          node scripts/check-sources.mjs | tee /tmp/links.txt
 
       - run: echo "LEAKSCAN_FEED_SNAPSHOT=$RUNNER_TEMP/incidents.json" >> "$GITHUB_ENV"
 
       - name: 未収録の事案を収集
         id: collect
+        continue-on-error: true
         run: |
           set -o pipefail
           node scripts/collect.mjs | tee /tmp/collect.txt
@@ -50,6 +56,7 @@ jobs:
 
       - name: 事案を自動追記
         id: autoadd
+        continue-on-error: true
         env:
           MAX_PER_RUN: '0'
           MAX_AGE_DAYS: '0'
@@ -59,15 +66,44 @@ jobs:
           echo "added=$(grep -oE '^[0-9]+ 件を自動追記' /tmp/autoadd.txt | grep -oE '^[0-9]+' || echo 0)" >> "$GITHUB_OUTPUT"
 
       - name: 既存の自動追記分を情報源と同期
+        id: refresh
+        continue-on-error: true
         run: node scripts/refresh-auto.mjs
 
       - name: 全件照合と追加情報源の確認
         run: |
-          python3 scripts/notices.py
-          node scripts/osaka.mjs
-          node scripts/coverage.mjs
+          failures=0
+          for script in scripts/hackd.mjs scripts/breachcheck.mjs scripts/coverage.mjs; do
+            if ! node "$script"; then
+              echo "::warning::$script の更新に失敗しました"
+              echo "- $script の更新に失敗しました。次の定時実行で再試行します。" >> "$GITHUB_STEP_SUMMARY"
+              failures=$((failures + 1))
+            fi
+          done
+          for script in scripts/notices.py scripts/osaka_monthly.py; do
+            if ! python3 -B "$script"; then
+              echo "::warning::$script の更新に失敗しました"
+              echo "- $script の更新に失敗しました。次の定時実行で再試行します。" >> "$GITHUB_STEP_SUMMARY"
+              failures=$((failures + 1))
+            fi
+          done
+          if ! node scripts/osaka.mjs; then
+            echo '大阪市の反映処理に失敗しました。次の定時実行で再試行します。' >> "$GITHUB_STEP_SUMMARY"
+            failures=$((failures + 1))
+          fi
+          echo "独立した収集処理の失敗数は $failures 件です。" >> "$GITHUB_STEP_SUMMARY"
+          if [ '${{ steps.collect.outcome }}' = failure ] || [ '${{ steps.autoadd.outcome }}' = failure ] || [ '${{ steps.refresh.outcome }}' = failure ]; then
+            echo 'セキュリコからの取得または反映で失敗しました。次の定時実行で再試行します。' >> "$GITHUB_STEP_SUMMARY"
+          fi
           if ! git diff --quiet -- review; then
-            echo '確認候補が更新されました。review/feed.json と review/notices.json を確認してください。' >> "$GITHUB_STEP_SUMMARY"
+            echo '確認候補が更新されました。review/ 内の各情報源の候補を確認してください。' >> "$GITHUB_STEP_SUMMARY"
+          fi
+
+      - name: 国内の公表資料へのリンクを確認
+        if: github.event_name == 'workflow_dispatch' || github.event.schedule == '0 23 * * *'
+        run: |
+          if ! python3 -B scripts/disclosures.py; then
+            echo '公表資料一覧に取得失敗があります。次回の収集で再試行します。' >> "$GITHUB_STEP_SUMMARY"
           fi
 
       - name: 照合ドメインを公式発表から補完
@@ -96,8 +132,12 @@ jobs:
           node test/coverage.test.mjs
           node test/db-mirror.test.mjs
           node test/sanitize.test.mjs
+          node test/scan.test.mjs
           node test/stamp.test.mjs
           node test/site-load.test.mjs
+          node test/hackd.test.mjs
+          node test/breachcheck.test.mjs
+          python3 -B -m unittest discover -s test -p '*_test.py'
 
       - name: 検証に失敗したら自動追記を取り消す
         if: failure()

@@ -17,6 +17,7 @@ import {
 } from './lib/source-feed.mjs';
 import { guessSector } from './lib/sector.mjs';
 
+import { decisions } from './lib/review.mjs';
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const MAX_PER_RUN = Number(process.env.MAX_PER_RUN || 0);
 const MAX_AGE_DAYS = Number(process.env.MAX_AGE_DAYS || 0);   // 0 = 制限なし
@@ -55,6 +56,7 @@ const cutoff = MAX_AGE_DAYS
 
 const cands = feed.incidents
   .filter((inc) => isPersonal(inc))
+  .filter(inc => decisions.get(inc.id)?.action !== 'exclude')
   .filter((inc) => String(inc.dates.first_published || '') >= cutoff)
   .filter((inc) => !isKnown(inc, idx))
   .sort((a, b) => String(b.dates.first_published).localeCompare(String(a.dates.first_published)));

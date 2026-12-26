@@ -6,6 +6,7 @@ import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
 import { fetchFeedOrSkip, isPersonal, knownIndex, isKnown, recordsOf, categoriesOf, causeOf, statusOf } from './lib/source-feed.mjs';
 
+import { decisions } from './lib/review.mjs';
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const db = JSON.parse(readFileSync(join(ROOT, 'data/breaches.json'), 'utf8'));
 const MAX_AGE_DAYS = Number(process.env.MAX_AGE_DAYS || 0);   // 0 = 制限なし
@@ -20,7 +21,7 @@ let personal = 0, known = { id: 0, company: 0 }, old = 0;
 const cands = [];
 
 for (const inc of feed.incidents) {
-  if (!isPersonal(inc)) continue;
+  if (!isPersonal(inc) || decisions.get(inc.id)?.action === 'exclude') continue;
   personal++;
   const pub = String(inc.dates.first_published || '');
   if (pub < cutoff) { old++; continue; }

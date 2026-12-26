@@ -1,0 +1,15 @@
+import assert from 'node:assert/strict';
+import { importHackd } from '../scripts/hackd.mjs';
+const orgs={organizations:[{id:'a',name_ja:'試験大学'},{id:'b',name_ja:'検査市'}]};
+const incident=(id,extra={})=>({id,summary:{ja:'メールアドレスが漏えいしたと発表しました。'},affected_orgs:[{org:'a',disclosed:'2026-01-01',data_types:['email'],records_affected:4,records_qualifier:'exact'}],sources:[{id:'notice',title:'公表',url:'https://example.ac.jp/'+id}],...extra});
+let data={incidents:[incident('one')]};
+let r=importHackd([],data,orgs);assert.equal(r.added,1);assert.equal(r.db[0].status,'confirmed');
+assert.equal(importHackd(r.db,data,orgs).added,0);
+assert.equal(importHackd(r.db,{incidents:[incident('two')]},orgs).review[0].reason,'既存組織の事案との同一性を要確認');
+assert.equal(importHackd([],{incidents:[incident('denied',{summary:{ja:'個人情報の漏えいは確認されなかった。'}})]},orgs).added,0);
+assert.equal(importHackd([],{incidents:[incident('unclear',{summary:{ja:'個人情報が漏えいした可能性があります。'}})]},orgs).db[0].status,'possible');
+const multi=incident('multi');multi.affected_orgs.push({...multi.affected_orgs[0],org:'b'});
+assert.equal(importHackd([],{incidents:[multi]},orgs).added,0);
+const changed=incident('one');changed.affected_orgs[0].records_affected=9;
+assert.equal(importHackd(r.db,{incidents:[changed]},orgs).review[0].reason,'掲載済み事案の続報を要確認');
+console.log('HackD取込の7ケースを確認');

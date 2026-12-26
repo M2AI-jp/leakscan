@@ -1,0 +1,463 @@
+[
+  {
+    "name": "北海道",
+    "url": "https://www.pref.hokkaido.lg.jp/news/rss.xml",
+    "format": "rss"
+  },
+  {
+    "name": "青森県",
+    "url": "https://www.pref.aomori.lg.jp/rss/feed.rss",
+    "format": "rss"
+  },
+  {
+    "name": "岩手県",
+    "url": "https://www.pref.iwate.jp/#topics1",
+    "format": "html"
+  },
+  {
+    "name": "宮城県",
+    "url": "https://www.pref.miyagi.jp/release/release.xml",
+    "format": "rss"
+  },
+  {
+    "name": "秋田県",
+    "url": "https://www.pref.akita.lg.jp/feed/news.xml",
+    "format": "rss"
+  },
+  {
+    "name": "山形県",
+    "url": "https://www.pref.yamagata.jp/houdou/press.xml",
+    "format": "rss"
+  },
+  {
+    "name": "福島県",
+    "url": "https://www.pref.fukushima.lg.jp/rss/10/sub8.xml",
+    "format": "rss"
+  },
+  {
+    "name": "茨城県",
+    "url": "https://www.pref.ibaraki.jp/news.xml",
+    "format": "rss"
+  },
+  {
+    "name": "栃木県",
+    "url": "https://www.pref.tochigi.lg.jp/kensei/kouhou/houdou/houdou.xml",
+    "format": "rss"
+  },
+  {
+    "name": "群馬県",
+    "url": "https://www.pref.gunma.jp/rss/10/list5.xml",
+    "format": "rss"
+  },
+  {
+    "name": "埼玉県",
+    "url": "https://www.pref.saitama.lg.jp/news/news.xml",
+    "format": "rss"
+  },
+  {
+    "name": "千葉県",
+    "url": "https://www.pref.chiba.lg.jp/homepage/shinchaku/shinchaku.xml",
+    "format": "rss"
+  },
+  {
+    "name": "東京都",
+    "url": "https://www.metro.tokyo.lg.jp/index.html/-/asset_publisher/knkg/rss",
+    "format": "rss"
+  },
+  {
+    "name": "神奈川県",
+    "url": "https://www.pref.kanagawa.jp/news/news.xml",
+    "format": "rss"
+  },
+  {
+    "name": "新潟県",
+    "url": "https://www.pref.niigata.lg.jp/rss/10/list2.xml",
+    "format": "rss"
+  },
+  {
+    "name": "富山県",
+    "url": "https://www.pref.toyama.jp/kensei/kouhou/houdou/press.xml",
+    "format": "rss"
+  },
+  {
+    "name": "石川県",
+    "url": "https://www.pref.ishikawa.lg.jp/shinchaku/shinchaku.xml",
+    "format": "rss"
+  },
+  {
+    "name": "福井県",
+    "url": "https://www.pref.fukui.lg.jp/news.xml",
+    "format": "rss"
+  },
+  {
+    "name": "山梨県",
+    "url": "https://www.pref.yamanashi.jp/release/release.xml",
+    "format": "rss"
+  },
+  {
+    "name": "長野県",
+    "url": "https://www.pref.nagano.lg.jp/kensei/koho/pressreleases/pressreleases.xml",
+    "format": "rss"
+  },
+  {
+    "name": "岐阜県",
+    "url": "https://www.pref.gifu.lg.jp/site/pressrelease/",
+    "format": "html"
+  },
+  {
+    "name": "静岡県",
+    "url": "https://www.pref.shizuoka.jp/news.rss",
+    "format": "rss"
+  },
+  {
+    "name": "三重県",
+    "url": "https://www.pref.mie.lg.jp/app/rss/hodo_rss",
+    "format": "rss"
+  },
+  {
+    "name": "滋賀県",
+    "url": "https://www.pref.shiga.lg.jp/cgi-bin/press/index.php",
+    "format": "html"
+  },
+  {
+    "name": "京都府",
+    "url": "https://www.pref.kyoto.jp/press/index.html",
+    "format": "html"
+  },
+  {
+    "name": "大阪府",
+    "url": "https://www.pref.osaka.lg.jp/shinchaku/shinchaku.xml",
+    "format": "rss"
+  },
+  {
+    "name": "兵庫県",
+    "url": "https://web.pref.hyogo.lg.jp/shinchaku.xml",
+    "format": "rss"
+  },
+  {
+    "name": "奈良県",
+    "url": "https://www.pref.nara.lg.jp/press/press.xml",
+    "format": "rss"
+  },
+  {
+    "name": "和歌山県",
+    "url": "https://www.pref.wakayama.lg.jp/whatsnew/news.xml",
+    "format": "rss"
+  },
+  {
+    "name": "鳥取県",
+    "url": "https://www.pref.tottori.lg.jp/xml/pressrelease_RSS/all.xml",
+    "format": "rss"
+  },
+  {
+    "name": "島根県",
+    "url": "https://www.pref.shimane.lg.jp/top_news.rdf",
+    "format": "rss"
+  },
+  {
+    "name": "岡山県",
+    "url": "https://www.pref.okayama.lg.jp/rss/10/site-3.xml",
+    "format": "rss"
+  },
+  {
+    "name": "広島県",
+    "url": "https://www.pref.hiroshima.lg.jp/rss/10/list1.xml",
+    "format": "rss"
+  },
+  {
+    "name": "山口県",
+    "url": "https://www.pref.yamaguchi.lg.jp/rss/10/list5.xml",
+    "format": "rss"
+  },
+  {
+    "name": "徳島県",
+    "url": "https://www.pref.tokushima.lg.jp/kenseijoho/hodoteikyoshiryo/",
+    "format": "html"
+  },
+  {
+    "name": "香川県",
+    "url": "https://www.pref.kagawa.lg.jp/list/1001192.html",
+    "format": "html"
+  },
+  {
+    "name": "愛媛県",
+    "url": "https://www.pref.ehime.jp/rss/20/list5.xml",
+    "format": "rss"
+  },
+  {
+    "name": "高知県",
+    "url": "https://www.pref.kochi.lg.jp/category/kubun/news/index.rss",
+    "format": "rss"
+  },
+  {
+    "name": "福岡県",
+    "url": "https://www.pref.fukuoka.lg.jp/soshiki/list1-1.html",
+    "format": "html"
+  },
+  {
+    "name": "佐賀県",
+    "url": "https://www.pref.saga.lg.jp/new_list.xml",
+    "format": "rss"
+  },
+  {
+    "name": "長崎県",
+    "url": "https://www.pref.nagasaki.lg.jp/doc/index.html",
+    "format": "html"
+  },
+  {
+    "name": "熊本県",
+    "url": "https://www.pref.kumamoto.jp/rss/10/list1.xml",
+    "format": "rss"
+  },
+  {
+    "name": "大分県",
+    "url": "https://www.pref.oita.jp/rss/10/list1.xml",
+    "format": "rss"
+  },
+  {
+    "name": "宮崎県",
+    "url": "https://www.pref.miyazaki.lg.jp/kisha/hodo.xml",
+    "format": "rss"
+  },
+  {
+    "name": "鹿児島県",
+    "url": "https://www.pref.kagoshima.jp/saishin/saishin.xml",
+    "format": "rss"
+  },
+  {
+    "name": "沖縄県",
+    "url": "https://www.pref.okinawa.lg.jp/#topics2",
+    "format": "html"
+  },
+  {
+    "name": "札幌市",
+    "url": "https://www.city.sapporo.jp/shisei/koho_kocho/koho/hodo/index.html",
+    "format": "html"
+  },
+  {
+    "name": "仙台市",
+    "url": "https://www.city.sendai.jp/shinchaku/shinchaku.xml",
+    "format": "rss"
+  },
+  {
+    "name": "さいたま市",
+    "url": "https://www.city.saitama.lg.jp/news.html",
+    "format": "html"
+  },
+  {
+    "name": "千葉市",
+    "url": "https://www.city.chiba.jp/oshirase/oshirase_new.html",
+    "format": "html"
+  },
+  {
+    "name": "川崎市",
+    "url": "https://www.city.kawasaki.jp/templates/prs/0-Curr.html",
+    "format": "html"
+  },
+  {
+    "name": "相模原市",
+    "url": "https://www.city.sagamihara.kanagawa.jp/rss.rss",
+    "format": "rss"
+  },
+  {
+    "name": "新潟市",
+    "url": "https://www.city.niigata.lg.jp/shisei/koho/houdou/{ym}.html",
+    "format": "html"
+  },
+  {
+    "name": "静岡市",
+    "url": "https://www.city.shizuoka.lg.jp/oshirase.xml",
+    "format": "rss"
+  },
+  {
+    "name": "浜松市",
+    "url": "https://www.city.hamamatsu.shizuoka.jp/shise/koho/koho/hodohappyo/index.html",
+    "format": "html"
+  },
+  {
+    "name": "名古屋市",
+    "url": "https://www.city.nagoya.jp/houdou/index.html",
+    "format": "html"
+  },
+  {
+    "name": "京都市",
+    "url": "https://www.city.kyoto.lg.jp/publicity/0-Curr.html",
+    "format": "html"
+  },
+  {
+    "name": "大阪市",
+    "url": "https://www.city.osaka.lg.jp/hodoshiryo/rss.xml",
+    "format": "rss"
+  },
+  {
+    "name": "堺市",
+    "url": "https://www.city.sakai.lg.jp/newlist/index.html",
+    "format": "html"
+  },
+  {
+    "name": "岡山市",
+    "url": "https://www.city.okayama.jp/rss/rss.xml",
+    "format": "rss"
+  },
+  {
+    "name": "広島市",
+    "url": "https://www.city.hiroshima.lg.jp/news.rss",
+    "format": "rss"
+  },
+  {
+    "name": "北九州市",
+    "url": "https://www.city.kitakyushu.lg.jp/info.rdf",
+    "format": "rss"
+  },
+  {
+    "name": "福岡市",
+    "url": "https://www.city.fukuoka.lg.jp/shisei/kouhou-hodo/hodo-happyo/index.html",
+    "format": "html"
+  },
+  {
+    "name": "千代田区",
+    "url": "https://www.city.chiyoda.lg.jp/shinchaku/shinchaku.xml",
+    "format": "rss"
+  },
+  {
+    "name": "中央区",
+    "url": "https://www.city.chuo.lg.jp/shinchaku/shinchaku.xml",
+    "format": "rss"
+  },
+  {
+    "name": "港区",
+    "url": "https://www.city.minato.tokyo.jp/kouhou/kuse/koho/index-houdou.html",
+    "format": "html"
+  },
+  {
+    "name": "新宿区",
+    "url": "https://www.city.shinjuku.lg.jp/top_rss.rdf",
+    "format": "rss"
+  },
+  {
+    "name": "文京区",
+    "url": "https://www.city.bunkyo.lg.jp/kuseijouhou/kouhou/houdou/index.html",
+    "format": "html"
+  },
+  {
+    "name": "台東区",
+    "url": "https://www.city.taito.lg.jp/rss_news.xml",
+    "format": "rss"
+  },
+  {
+    "name": "墨田区",
+    "url": "https://www.city.sumida.lg.jp/kuseijoho/kouhoukatudou/houdou/wadai/index.html",
+    "format": "html"
+  },
+  {
+    "name": "江東区",
+    "url": "https://www.city.koto.lg.jp/press/shinchaku/shinchaku.xml",
+    "format": "rss"
+  },
+  {
+    "name": "品川区",
+    "url": "https://www.city.shinagawa.tokyo.jp/kusei/press_release/index.html",
+    "format": "html"
+  },
+  {
+    "name": "目黒区",
+    "url": "https://www.city.meguro.tokyo.jp/oshirase/rss_news.xml",
+    "format": "rss"
+  },
+  {
+    "name": "大田区",
+    "url": "https://www.city.ota.tokyo.jp/kuseijoho/press/index.html",
+    "format": "html"
+  },
+  {
+    "name": "渋谷区",
+    "url": "https://www.city.shibuya.tokyo.jp/contents/news/",
+    "format": "html"
+  },
+  {
+    "name": "中野区",
+    "url": "https://www.city.tokyo-nakano.lg.jp/kusei/public/houdou/index.html",
+    "format": "html"
+  },
+  {
+    "name": "杉並区",
+    "url": "https://www.city.suginami.tokyo.jp/news/oshirase.xml",
+    "format": "rss"
+  },
+  {
+    "name": "豊島区",
+    "url": "https://www.city.toshima.lg.jp/013/kuse/koho/hodo/hodo/index.html",
+    "format": "html"
+  },
+  {
+    "name": "荒川区",
+    "url": "https://www.city.arakawa.tokyo.jp/kouhou/houdou/index.html",
+    "format": "html"
+  },
+  {
+    "name": "板橋区",
+    "url": "https://www.city.itabashi.tokyo.jp/kusei/kouhou/houdou/index.html",
+    "format": "html"
+  },
+  {
+    "name": "練馬区",
+    "url": "https://www.city.nerima.tokyo.jp/kusei/koho/hodo/index.html",
+    "format": "html"
+  },
+  {
+    "name": "足立区",
+    "url": "https://www.city.adachi.tokyo.jp/shinchaku/shinchaku.xml",
+    "format": "rss"
+  },
+  {
+    "name": "葛飾区",
+    "url": "https://www.city.katsushika.lg.jp/news.rss",
+    "format": "rss"
+  },
+  {
+    "name": "江戸川区",
+    "url": "https://www.city.edogawa.tokyo.jp/news/shinchaku.xml",
+    "format": "rss"
+  },
+  {
+    "name": "横浜市",
+    "url": "https://www.city.yokohama.lg.jp/city-info/koho-kocho/press/rss_news.xml",
+    "format": "rss"
+  },
+  {
+    "name": "神戸市",
+    "url": "https://www.city.kobe.lg.jp/a57337/shise/press/index.html",
+    "format": "html"
+  },
+  {
+    "name": "世田谷区",
+    "url": "https://www.city.setagaya.lg.jp/shinchaku/shinchaku.xml",
+    "format": "rss"
+  },
+  {
+    "name": "熊本市",
+    "url": "https://www.city.kumamoto.jp/list04254.html",
+    "format": "html",
+    "follow": "monthly"
+  },
+  {
+    "name": "北区",
+    "url": "https://www.city.kita.lg.jp/news.rss",
+    "format": "rss"
+  },
+  {
+    "name": "愛知県",
+    "url": "https://www.pref.aichi.jp/rss/10/list7.xml",
+    "format": "rss"
+  },
+  {
+    "name": "Security NEXT",
+    "url": "https://www.security-next.com/feed",
+    "format": "rss"
+  },
+  {
+    "name": "山口大学",
+    "url": "https://www.yamaguchi-u.ac.jp/news/",
+    "format": "html"
+  }
+]

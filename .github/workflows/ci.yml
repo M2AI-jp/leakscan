@@ -26,8 +26,12 @@ jobs:
           node test/coverage.test.mjs
           node test/db-mirror.test.mjs
           node test/sanitize.test.mjs
+          node test/scan.test.mjs
           node test/stamp.test.mjs
           node test/site-load.test.mjs
+          node test/hackd.test.mjs
+          node test/breachcheck.test.mjs
+          python3 -B -m unittest discover -s test -p '*_test.py'
 
       - name: 生成物が最新か確認
         run: |

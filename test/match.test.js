@@ -148,6 +148,8 @@ ok('AI断定なし（国内事案でai_link=confirmedがない）',
   !entries.some((e) => e.ai_link === 'confirmed' && e.id !== 'litellm-supplychain-2026-10'));
 
 section('8. 対応アドバイス');
+ok('マイナンバーは危険度3', A.severity(['my_number']) === 3);
+ok('登録できる全項目に説明がある', Object.keys(require('../data/meta.json').categories).every(c=>A.adviceFor([c]).length));
 ok('カード漏洩は危険度3', A.severity(['card', 'name']) === 3);
 ok('メールのみは危険度1', A.severity(['email']) === 1);
 ok('パスワード漏洩で「今すぐ」が出る', A.adviceFor(['password']).some((a) => a.urgency === 3));

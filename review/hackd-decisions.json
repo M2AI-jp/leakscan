@@ -1,0 +1,5430 @@
+[
+  {
+    "id": "hackd-51557849e6d5ab435470",
+    "fingerprint": "cef212ca378f1c2ce0cac1302561fdc885e936a446109e3709bb5a510904b965",
+    "action": "add",
+    "target": "hackd-51557849e6d5ab435470",
+    "source": "https://www.mhlw.go.jp/stf/newpage_78189.html"
+  },
+  {
+    "id": "hackd-6beedeaed0e4c3031373",
+    "fingerprint": "ade0fed4735faa4125884af78845c0c601511eee0fd8b84b26ed20b8cb00e984",
+    "action": "add",
+    "target": "hackd-6beedeaed0e4c3031373",
+    "source": "https://www.suntory.co.jp/note/detail/261223_008220.html"
+  },
+  {
+    "id": "hackd-7d6b9ca2e99041ed1ab3",
+    "fingerprint": "7b7cf0b1eed12c664cc91b732464bf59af6db09d1093bf88341c74219a456bd9",
+    "action": "add",
+    "target": "hackd-7d6b9ca2e99041ed1ab3",
+    "source": "https://www.suntory.co.jp/note/detail/261223_008220.html"
+  },
+  {
+    "id": "hackd-37ce2951c87b6dd1f25a",
+    "fingerprint": "86954e67e9c77c0ea821c65890c24179c28fcc752f60b8fa78e79430fd72c040",
+    "action": "add",
+    "target": "hackd-37ce2951c87b6dd1f25a",
+    "source": "https://nw.tohoku-epco.co.jp/news/pdf/__icsFiles/afieldfile/2026/12/23/261223001_1.pdf"
+  },
+  {
+    "id": "hackd-a36f1681a96acfbda590",
+    "fingerprint": "f107d2de70e5c48462b50ea14889ef5e04b2e8bd511aa6e47e72df19bddd1d5b",
+    "action": "add",
+    "target": "hackd-a36f1681a96acfbda590"
+  },
+  {
+    "id": "hackd-ca3b396ed7081b039c99",
+    "fingerprint": "6d754648827f26bec062dd625b23900a6c1179c666378d46812df93cc104ad4b",
+    "action": "exclude",
+    "target": null,
+    "note": "金券コードの不正使用のみが示され、個人情報の漏えいは確認されていません。"
+  },
+  {
+    "id": "hackd-3514045583d774053048",
+    "fingerprint": "a4d537c46ae57094b5c4d8731d0c43148410fe197536e94d2d0910ac033d2adb",
+    "action": "add",
+    "target": "hackd-3514045583d774053048",
+    "source": "https://www.konami.com/sportsclub/corporate/notice/2026/12/17/"
+  },
+  {
+    "id": "hackd-6e40126f3691625852c4",
+    "fingerprint": "6f19763926c631f916dfcf1954338d5df1502ee9ad97e0f81c539a944c18b2f3",
+    "action": "add",
+    "target": "hackd-6e40126f3691625852c4",
+    "source": "https://www.metro.tokyo.lg.jp/information/press/2026/12/2026121741"
+  },
+  {
+    "id": "hackd-5a6f00cd97da0e48e196",
+    "fingerprint": "6d79d71f1287b6041cd7b6dbf81dd62562b13cd3bbc893cf3ab28492b9cd8caf",
+    "action": "add",
+    "target": "hackd-5a6f00cd97da0e48e196"
+  },
+  {
+    "id": "hackd-9d8b4a1576e741e348b8",
+    "fingerprint": "5485946819386e85b70902ccaebe44ac066d0f1f43283c61d4e2b1fe9c614ad7",
+    "action": "exclude",
+    "target": null,
+    "note": "法人向けサービスの侵害とデータ調査のみで、個人情報への影響が示されていません。"
+  },
+  {
+    "id": "hackd-3e56fb8a1f3fdc4e3c06",
+    "fingerprint": "4cb99f7d429e8c8fbabae25d6d4ae7c99f587c46825c3876572ef957d6e32828",
+    "action": "add",
+    "target": "hackd-3e56fb8a1f3fdc4e3c06",
+    "source": "https://tohtetsu.co.jp/information/entry-935.html"
+  },
+  {
+    "id": "hackd-ad4d4351fa28650ce638",
+    "fingerprint": "dbbdb953d6f8fbdb6ab417b46cb3f81f1f4cd99d3d6bd21fa760571838502a7b",
+    "action": "exclude",
+    "target": null,
+    "note": "サーバー停止は公表されていますが、個人情報の漏えいやその可能性の記述がありません。"
+  },
+  {
+    "id": "hackd-801682e47445d4e41522",
+    "fingerprint": "1ea401e0567bcbbd779043f6cf691a5236d9db1bf488d647f72d8b73a263021a",
+    "action": "add",
+    "target": "hackd-801682e47445d4e41522"
+  },
+  {
+    "id": "hackd-2b1948b16ad0b35163f7",
+    "fingerprint": "bb17b658059002d99eb300ecf84127ff1b3c9a3e3bf78b90e6916870f5763b0c",
+    "action": "exclude",
+    "target": null,
+    "note": "不正アクセスの試行に伴う予防的な停止で、個人情報への侵害を示す記述がありません。"
+  },
+  {
+    "id": "hackd-fbb60a6cf4f75ea9559d",
+    "fingerprint": "15babf0839fcfc5daa088a05333f7875d05f3ad9aa1675295110dc6c76c2e76c",
+    "action": "add",
+    "target": "hackd-fbb60a6cf4f75ea9559d"
+  },
+  {
+    "id": "hackd-74a95ae8685156102821",
+    "fingerprint": "c7b079f609db307e4e70252e115d456e9c6696cd02e3b35df097d089dd3fb173",
+    "action": "exclude",
+    "target": null,
+    "note": "ビービーエフは被害システムの運営委託先であり、確認できた発表の対象はアンダーカバーの顧客情報です。",
+    "source": "https://moreta.jp/incidents/2026-12-11-undercover/"
+  },
+  {
+    "id": "hackd-11632a166366468047cc",
+    "fingerprint": "a0f299167e952965ed19bd3457de2256246fb05b74ad4361353f6e604834b30b",
+    "action": "add",
+    "target": "hackd-11632a166366468047cc"
+  },
+  {
+    "id": "hackd-f75bee521a0e1a2a1ef6",
+    "fingerprint": "9816ed74020cf630009c4d57c7ee78fa9ba8460c454cc22a9f82cb0b40b723c4",
+    "action": "exclude",
+    "target": null,
+    "note": "3,823件の対象はテックガラの登録情報であり、愛知県選挙管理委員会の個人情報事故としての根拠がありません。",
+    "source": "https://moreta.jp/incidents/2026-12-11-central-japan-startup-techgala/"
+  },
+  {
+    "id": "hackd-997640984ee37ebf2b5d",
+    "fingerprint": "a977bd971621dcf4c90290c0361d07ca8b893282d8a63fda56da5baf2336a673",
+    "action": "add",
+    "target": "hackd-997640984ee37ebf2b5d"
+  },
+  {
+    "id": "hackd-2c2785859ec9ffdc333f",
+    "fingerprint": "7a974b613eceeea4c11338920fde1643b5f24c17b7dc8c4b05d3fa19c76ec487",
+    "action": "exclude",
+    "target": null,
+    "note": "共有された説明ではMatlantisの環境への侵入や個人情報への影響は確認できません。"
+  },
+  {
+    "id": "hackd-b093f5b846df7ba03cce",
+    "fingerprint": "fbb28feeef72e2c08b68caa7a65d908307ec2358e5747583d340d2225826a53a",
+    "action": "exclude",
+    "target": null,
+    "note": "ランサムウェア被害と情報流出の調査のみで、個人情報への影響は記載されていません。"
+  },
+  {
+    "id": "hackd-421a2cb5bb1eeebee306",
+    "fingerprint": "1895216ac3163b79f3a6a7cff9f15a792388d10258bff20b3e88a0c4eefadbe8",
+    "action": "exclude",
+    "target": null,
+    "note": "近畿大学の第三報で、同大学の学生・卒業生等の情報漏えいは確認されていないと公表されています。",
+    "source": "https://www.kindai.ac.jp/news-pr/important/2026/12/052672.html"
+  },
+  {
+    "id": "hackd-7cd57c6ba6a4474a05f1",
+    "fingerprint": "ff70c549b6d9c62da8651d685e1bd18c57b943044bfc6efb3b525eeeaf8e97d8",
+    "action": "exclude",
+    "target": null,
+    "note": "12月14日の大学発表の後、12月23日にNTT西日本が公表した対象9大学に含まれていません。",
+    "source": "https://www.ntt-west.co.jp/newscms/news/15636/3_20261223.pdf"
+  },
+  {
+    "id": "hackd-441833649c74fcdbc2e2",
+    "fingerprint": "620765ed76c071330cfd9c6affda28dc007c398b9148e56957247caca91a19e2",
+    "action": "link",
+    "target": "edu3-osakakeizai-20261211",
+    "source": "https://www.osaka-ue.ac.jp/file/general/39819"
+  },
+  {
+    "id": "hackd-1f4cfa46204ddf37fc3e",
+    "fingerprint": "8a5808eaf3a1da047c0a84e58f7543a19cbc453ee98cfe53efa2a7af518c17c2",
+    "action": "exclude",
+    "target": null,
+    "note": "大和大学は12月18日に、同大学の情報は漏えいしていないとの報告を受けたと公表しています。",
+    "source": "https://www.yamato-u.ac.jp/wp/wp-content/uploads/2026/12/NTT西日本不正アクセス20261218_HP掲載用.pdf"
+  },
+  {
+    "id": "hackd-9aaab4e9469f2e608a17",
+    "fingerprint": "cdc539d496d79c14ef0483a768226cbb644c8497c47f7c44df214acf8ef61646",
+    "action": "exclude",
+    "target": null,
+    "note": "ZEN大学は12月18日の追記で、同大学の情報漏えいは確認されなかったと公表しています。",
+    "source": "https://zen.ac.jp/news/20261212_announcement"
+  },
+  {
+    "id": "hackd-42370488ccdc74c3bab7",
+    "fingerprint": "993f6458492701ee9dd6192d692a089140fcf9e412448b264e430001c6ca1f5e",
+    "action": "exclude",
+    "target": null,
+    "note": "大阪経済法科大学の続報で、学生・卒業生の情報漏えいは確認されなかったと公表されています。",
+    "source": "https://keiho-u.ac.jp/news/vpcg5p0000006jm2.html"
+  },
+  {
+    "id": "hackd-5e698ff8db801e1902ae",
+    "fingerprint": "bea56a7ca49f61b77dea8c202642cd806498d347c74698767341dd1135fbe3df",
+    "action": "add",
+    "target": "hackd-5e698ff8db801e1902ae",
+    "source": "https://www.kansai-u.ac.jp/ja/about/pr/news/2026/12/post_95451.html"
+  },
+  {
+    "id": "hackd-23f59834a16f8af060c1",
+    "fingerprint": "9f66d3a60bab5086f2abcfee04d62343dbd3715384eeda55f6602bf7181f96d9",
+    "action": "add",
+    "target": "hackd-23f59834a16f8af060c1"
+  },
+  {
+    "id": "hackd-de057985d774de6cbbcc",
+    "fingerprint": "ae685bd373ef495d4dbcaefe33989cb6f122f19e61a3b906296ffd8919196d69",
+    "action": "add",
+    "target": "hackd-de057985d774de6cbbcc"
+  },
+  {
+    "id": "hackd-b75ac7d8483a5c75417a",
+    "fingerprint": "a2d86a2a25f8069868c56bf17b339bbcbf4750037556e9cb13a436facd4192c8",
+    "action": "exclude",
+    "target": null,
+    "note": "新聞制作システムの障害についての公表で、個人情報への影響は記載されていません。"
+  },
+  {
+    "id": "hackd-3b1e53fff6840871fafc",
+    "fingerprint": "c8909d32e4ca21a488c3f6cc4484e89d3c68277e0041f3fb6510f1b412747937",
+    "action": "exclude",
+    "target": null,
+    "note": "ウェブサイトの改ざんについての公表で、個人情報への影響は記載されていません。"
+  },
+  {
+    "id": "hackd-a64d600bce8e2156a353",
+    "fingerprint": "4f90f5962d8750024dabf0b2360b0f3907ed11445ac956308cb550d2422d53f1",
+    "action": "exclude",
+    "target": null,
+    "note": "管理サーバーへの侵入とサービス停止の情報のみで、個人情報への具体的な影響は確認できません。"
+  },
+  {
+    "id": "hackd-ac7bf46d4314ac3c1de9",
+    "fingerprint": "7ecd5c0277d5c1338049640f177bfc92b1860f1b838956ffc3e9b8412db0a045",
+    "action": "exclude",
+    "target": null,
+    "note": "共通の侵害概要のみで、Cygamesの個人情報への影響は確認できません。"
+  },
+  {
+    "id": "hackd-402c634d9131516e0b60",
+    "fingerprint": "30d38ce286bd7e035725113a1e1df001fc93256c36407b390382eca47eb1db7a",
+    "action": "exclude",
+    "target": null,
+    "note": "共通の侵害概要のみで、北海道日本ハムファイターズの個人情報への影響は確認できません。"
+  },
+  {
+    "id": "hackd-66bd118fa9ab629a389d",
+    "fingerprint": "95493a4a10e06a55ea9e68f61a4e8d3ca467f6bc9f03812c1564856b4532fc6f",
+    "action": "exclude",
+    "target": null,
+    "note": "提供資料には当該組織の個人情報の流出やその可能性を示す具体的な記述がありません。"
+  },
+  {
+    "id": "hackd-52e5187c8af5522fab9e",
+    "fingerprint": "948c7b902b6110788b449ba55f383548335d399887d0225643ed63e5dd028e0c",
+    "action": "exclude",
+    "target": null,
+    "note": "提供資料には当該組織の個人情報の流出やその可能性を示す具体的な記述がありません。"
+  },
+  {
+    "id": "hackd-eb8856d1fe82420a17b7",
+    "fingerprint": "d18977a748e920d35b5f2d6c55abcc18eaa5216bb803072238b5b78cfbbee80f",
+    "action": "add",
+    "target": "hackd-eb8856d1fe82420a17b7",
+    "source": "https://shop.liveincomfort.co.jp/blog/2026/12/16/%E3%80%90%E9%87%8D%E8%A6%81%E3%80%91%E3%83%A1%E3%83%BC%E3%83%AB%E9%85%8D%E4%BF%A1%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9%E3%81%B8%E3%81%AE%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%81%AB/"
+  },
+  {
+    "id": "hackd-41bf9d850c0c95082bc2",
+    "fingerprint": "5a57ee21662bf0ba4608e2a733968365285f7e5715932daf59b4a2306d34ce58",
+    "action": "exclude",
+    "target": null,
+    "note": "提供資料には当該組織の個人情報の流出やその可能性を示す具体的な記述がありません。"
+  },
+  {
+    "id": "hackd-de5b814deffa8cb0b8e4",
+    "fingerprint": "3c617d477b109025b6f36ac51588ddef5db4aaafaff3f652104c0af469c9cf93",
+    "action": "exclude",
+    "target": null,
+    "note": "提供資料には当該組織の個人情報の流出やその可能性を示す具体的な記述がありません。"
+  },
+  {
+    "id": "hackd-45434a971d247984e42b",
+    "fingerprint": "e73eaff599d8bac8bec3f4b2ec6dd621739c5294b2521cd9593b2408df4722e3",
+    "action": "exclude",
+    "target": null,
+    "note": "提供資料には当該組織の個人情報の流出やその可能性を示す具体的な記述がありません。"
+  },
+  {
+    "id": "hackd-97e3ad719c2d125b7016",
+    "fingerprint": "d65aea8ed1054058c28f64f87b8a9b9da6ce6a2766e600f2def79e76792d1e3c",
+    "action": "exclude",
+    "target": null,
+    "note": "提供資料には当該組織の個人情報の流出やその可能性を示す具体的な記述がありません。"
+  },
+  {
+    "id": "hackd-7a29202e154be3841516",
+    "fingerprint": "041c5facf9e88bae6d523568cc9e10133b787abacf48a8db42d60569d4aa8cac",
+    "action": "add",
+    "target": "hackd-7a29202e154be3841516",
+    "source": "https://fs2.magicalir.net/tdnet/2026/7562/20261202590749.pdf"
+  },
+  {
+    "id": "hackd-2d62394a3a2f2a9cacf2",
+    "fingerprint": "04d07f23e68abda35cd4c0985058a5be52aeb6138657af7df48aa89b557a3e53",
+    "action": "exclude",
+    "target": null,
+    "note": "提供資料には当該組織の個人情報の流出やその可能性を示す具体的な記述がありません。"
+  },
+  {
+    "id": "hackd-483f508002679ff7a1e8",
+    "fingerprint": "5f777063c2aef55c0b191afce50003d2e60ba769a29f6b53afbfa48fbe868ffd",
+    "action": "exclude",
+    "target": null,
+    "note": "厚生労働省事業のサイト運営受託者としての記載であり、博報堂固有の顧客や従業員の被害は確認できません。",
+    "source": "https://www.mhlw.go.jp/stf/newpage_77767.html"
+  },
+  {
+    "id": "hackd-9dcf29645e20ac9ef917",
+    "fingerprint": "38eb3e30e6031e4687b6f1706760873e2961bf69b16fec5332ba09534b889c0f",
+    "action": "exclude",
+    "target": null,
+    "note": "厚生労働省事業のサイト運営再委託先としての記載であり、コクーンエイト固有の個人情報被害は確認できません。",
+    "source": "https://www.mhlw.go.jp/stf/newpage_77767.html"
+  },
+  {
+    "id": "hackd-bb6598c8ae5c11c2288e",
+    "fingerprint": "92f7a0ecfd11d9d112d8bd6b125c42007f73ea3f54e27862a302d37185bb6460",
+    "action": "exclude",
+    "target": null,
+    "note": "提供資料には当該組織の個人情報の流出やその可能性を示す具体的な記述がありません。"
+  },
+  {
+    "id": "hackd-765b25e20910344b9c15",
+    "fingerprint": "86010027b07056867e09027b945c51acde6d4d0a58209b6bc50e560f9df36bcd",
+    "action": "exclude",
+    "target": null,
+    "note": "提供資料には当該組織の個人情報の流出やその可能性を示す具体的な記述がありません。"
+  },
+  {
+    "id": "hackd-c9b770000a7c5af2f868",
+    "fingerprint": "71996d14a8d6f40ba1cb46b85ce5a89cfbfb42ace9541e9383a34efaf617d74f",
+    "action": "exclude",
+    "target": null,
+    "note": "提供資料には当該組織の個人情報の流出やその可能性を示す具体的な記述がありません。"
+  },
+  {
+    "id": "hackd-5c284e40d9757bf8e8ed",
+    "fingerprint": "f84438e97f5fb2bafe6c4a4097d912e445a1583d9d6acc9c453bd0873311eb0a",
+    "action": "exclude",
+    "target": null,
+    "note": "提供資料には当該組織の個人情報の流出やその可能性を示す具体的な記述がありません。"
+  },
+  {
+    "id": "hackd-cbe4563e6a6c6c0d7f88",
+    "fingerprint": "38c4f03c1323e75d344ad736e3d81710a6900db52170d0711ba7ffd4297454a3",
+    "action": "exclude",
+    "target": null,
+    "note": "提供資料には当該組織の個人情報の流出やその可能性を示す具体的な記述がありません。"
+  },
+  {
+    "id": "hackd-7ed0341a053b394f17c7",
+    "fingerprint": "4d3b895f7851bb2688af936af2283410d900ab6eba53928bd2a09838776f1d82",
+    "action": "exclude",
+    "target": null,
+    "note": "提供資料には当該組織の個人情報の流出やその可能性を示す具体的な記述がありません。"
+  },
+  {
+    "id": "hackd-d118d800b29174248d11",
+    "fingerprint": "29e181f7883a5a64689f2440dde7c5e626b04376c081b003855a9e9feedc4cbe",
+    "action": "exclude",
+    "target": null,
+    "note": "提供資料には当該組織の個人情報の流出やその可能性を示す具体的な記述がありません。"
+  },
+  {
+    "id": "hackd-0045cb3711c736c8e1e5",
+    "fingerprint": "1e15d20c21f00c3154eebc4c7a3f228c9b3a1e8412f8dc270afb0c5bb72515ec",
+    "action": "exclude",
+    "target": null,
+    "note": "提供資料には当該組織の個人情報の流出やその可能性を示す具体的な記述がありません。"
+  },
+  {
+    "id": "hackd-0168c328e1434e7d9251",
+    "fingerprint": "e303de1a3af71b1c8d22cbcfbf66bb786c971b486f7208d4b39730bb9e66e46f",
+    "action": "link",
+    "target": "medical-reviewed-3006"
+  },
+  {
+    "id": "hackd-24c73498ebd77358d931",
+    "fingerprint": "090abe1f0e32aed9da0908c4ba0ee83027e944efa9d267cd83f248646eef221f",
+    "action": "add",
+    "target": "hackd-24c73498ebd77358d931"
+  },
+  {
+    "id": "hackd-eb3ddf164214a78f22c3",
+    "fingerprint": "67fcea61bf8a2aca8fe9969074f11b5d312962e18d7009b57d681fdbce99870e",
+    "action": "add",
+    "target": "hackd-eb3ddf164214a78f22c3",
+    "source": "https://www.city.himeji.lg.jp/sangyo/0000034861.html"
+  },
+  {
+    "id": "hackd-abf2eebfdba65b4d324f",
+    "fingerprint": "a016e49d75d82e8a39afb303f6dfa34af282fb44b4830b8a2cdac970dde245c6",
+    "action": "exclude",
+    "target": null,
+    "note": "エイシスの事故についての記載のみで、viviON自身の個人情報への影響は裏づけられていません。"
+  },
+  {
+    "id": "hackd-e79007bac5673127d41d",
+    "fingerprint": "11bbbde402a38a70cddf84df9e0734c8442a54df9eb79b090872d5a929caa5ed",
+    "action": "add",
+    "target": "hackd-e79007bac5673127d41d"
+  },
+  {
+    "id": "hackd-eef320523ff30f1399c1",
+    "fingerprint": "67302207a8bf698041646a57b12585ac70b60bcc457955f4ea699840336338a4",
+    "action": "add",
+    "target": "hackd-eef320523ff30f1399c1"
+  },
+  {
+    "id": "hackd-9fa10be5fade8a438062",
+    "fingerprint": "b3555b346cb2cd3c70d753ddca0fd70127e6696e419d5898431868f3fa9dbf5e",
+    "action": "exclude",
+    "target": null,
+    "note": "確認された対象はLEGOLAND Japanの年間パスポート購入者であり、accessoはプラットフォーム提供側として記載されています。",
+    "source": "https://www.legoland.jp/operation/news/news-release/news20261118/"
+  },
+  {
+    "id": "hackd-393664980d4fa666d0b7",
+    "fingerprint": "14cb606f5a8ae7ca31015865a83950154a4312017ef32fca4956b051e7e71483",
+    "action": "exclude",
+    "target": null,
+    "note": "確認された対象は仙台市メール配信サービスの利用者であり、インクレイブは運用委託先として記載されています。",
+    "source": "https://www.city.sendai.jp/ict-kikaku/kisha/20261118.html"
+  },
+  {
+    "id": "hackd-2a794506c8801581b9cb",
+    "fingerprint": "9de97ec32cfffed772db8a8d2330cd5be21d6d64727d5129e2fc5280f894cd6e",
+    "action": "exclude",
+    "target": null,
+    "note": "公表された対象は石川県サイトの利用者4名であり、NECは被害システムの提供側として記載されています。",
+    "source": "https://www.pref.ishikawa.lg.jp/shinkou/documents/ishikawanowa1118.pdf"
+  },
+  {
+    "id": "hackd-5138ecaa87ac979c80e9",
+    "fingerprint": "7f020f2f3e60c224148e9338fa8cde1ee5bdb5022153984996e136611153b67e",
+    "action": "exclude",
+    "target": null,
+    "note": "石川県の契約先として記載されているのみで、同社自身の個人情報への影響は確認できません。"
+  },
+  {
+    "id": "hackd-ce90c97c05474c59ce31",
+    "fingerprint": "b65fac9abfb854d6d2ecbca8058b212266fdc630a4e051d966f6b65b9be01198",
+    "action": "exclude",
+    "target": null,
+    "note": "子会社への不正アクセスは記載されていますが、同社の個人情報への影響は確認できません。"
+  },
+  {
+    "id": "hackd-93f3659573f9babfa22d",
+    "fingerprint": "744b42f04771ef66d48b30f4cb69fe9bb9071b459ff62a899d4a69a0a82bfbc7",
+    "action": "add",
+    "target": "hackd-93f3659573f9babfa22d",
+    "source": "https://www.thk.com/jp/ja/news/company/article-19112026-1.html"
+  },
+  {
+    "id": "hackd-109332882907fe56b574",
+    "fingerprint": "a67a0911afea0ee35e06c7588ff8e26e2d9eb6c133e5c7b029b51ac7b55e1f00",
+    "action": "add",
+    "target": "hackd-109332882907fe56b574",
+    "source": "https://www.lib.keio.ac.jp/news/012397_Jp.html"
+  },
+  {
+    "id": "hackd-94ff03ab0a59340f3606",
+    "fingerprint": "7e386dde18248cbf742850cc24ba1f8e484ebec35d643d9b67a731060cd51c5d",
+    "action": "add",
+    "target": "hackd-94ff03ab0a59340f3606",
+    "source": "https://www.the-chara.com/view/news/20261117185025"
+  },
+  {
+    "id": "hackd-59f945a0a06bdd2cfb15",
+    "fingerprint": "772b70d462e4b0a72d20bcab501f0e1291ff980b14d11615b03b9fd67bcaef08",
+    "action": "add",
+    "target": "hackd-59f945a0a06bdd2cfb15"
+  },
+  {
+    "id": "hackd-b48dfc40abc3cf551cd7",
+    "fingerprint": "05c93b9ec5e02eb423f9e855806d6b2bd1a876b37dedaffe1c44045d6519550a",
+    "action": "exclude",
+    "target": null,
+    "note": "ランサムウェア被害と情報流出の調査のみで、個人情報への影響は記載されていません。"
+  },
+  {
+    "id": "hackd-798151ab7eb1f138bd6a",
+    "fingerprint": "d4ffdb0b04b533597f2fecf597fb994a559351d48a1f1c67447bc6630cf23553",
+    "action": "add",
+    "target": "hackd-798151ab7eb1f138bd6a",
+    "source": "https://corp.world.co.jp/news/company/2026/15602/"
+  },
+  {
+    "id": "hackd-cc05de3ef4e16867687d",
+    "fingerprint": "ec683aca2c95d91646a5df5a181292d7f13126fe13a50947f9e75ec996106510",
+    "action": "add",
+    "target": "hackd-cc05de3ef4e16867687d",
+    "source": "https://corp.schoo.jp/post/YjVdh3ny"
+  },
+  {
+    "id": "hackd-223532eb23c62a8cca0c",
+    "fingerprint": "8127c68c505f69635adbd545b26936b724003cfebf10f19895751a9ea255ecf7",
+    "action": "add",
+    "target": "hackd-223532eb23c62a8cca0c"
+  },
+  {
+    "id": "hackd-86f1207ed9ea325915bf",
+    "fingerprint": "bc8849c40033f2137d20d72ea388a72a4bf486a92fda41c6a3c264bb83d5d0eb",
+    "action": "add",
+    "target": "hackd-86f1207ed9ea325915bf",
+    "source": "https://www.plus.co.jp/news/202611/infoqmg2h0mviu/"
+  },
+  {
+    "id": "hackd-b77a0229a22560e541fd",
+    "fingerprint": "fbf29c1ed9f1e0be747ade97ecc2e575633340f4278963bb044dd50b0681b851",
+    "action": "add",
+    "target": "hackd-b77a0229a22560e541fd",
+    "source": "https://kurashiru.co.jp/news/update/d8yg20boxz"
+  },
+  {
+    "id": "hackd-3579a74df0efc53e661a",
+    "fingerprint": "f102eb0efe6ab23b35dc32b25de964855a161843596acabddd07e9980205208d",
+    "action": "add",
+    "target": "hackd-3579a74df0efc53e661a",
+    "source": "https://www.ragtag.jp/info/261120-karte/"
+  },
+  {
+    "id": "hackd-dd81f7aac24917ea27ee",
+    "fingerprint": "f323ef650d0fe45385d1c8c37a9f2018b64a02ffd80d58cf8521de1cd75b20f5",
+    "action": "add",
+    "target": "hackd-dd81f7aac24917ea27ee",
+    "source": "https://phoneappli.net/2026/11/20261120-news.html"
+  },
+  {
+    "id": "hackd-634db575270c20f32079",
+    "fingerprint": "1922116cee3b170df9fa45cd0abb21b6daf3fad1f5481862d06d4c082f5520ba",
+    "action": "exclude",
+    "target": null,
+    "note": "公式発表はKARTE基盤の侵害とサービス停止についてのもので、RightTouch自身の個人情報への影響は特定されていません。",
+    "source": "https://righttouch.co.jp/news/icg_4uus"
+  },
+  {
+    "id": "hackd-da739f0a80c46bef9798",
+    "fingerprint": "0d5234d54ced36f285ef6b07241880fdcc2e60248104ca13fde2bde7fd33c346",
+    "action": "add",
+    "target": "hackd-da739f0a80c46bef9798",
+    "source": "https://www.rakuten-sec.co.jp/web/info/info20261210-02.html"
+  },
+  {
+    "id": "hackd-a936f2f810883bea8680",
+    "fingerprint": "b3f0c78fa7255dfc80041234adaadeb9dbd60a5b05349ad749031a4e254d5b7f",
+    "action": "add",
+    "target": "hackd-a936f2f810883bea8680",
+    "source": "https://www.valuebooks.jp/notice/20261116"
+  },
+  {
+    "id": "hackd-a887afff78e4640a350e",
+    "fingerprint": "40f0d116215d1e380b26c5f58b57b5f67082831f57343c83c267eafc3fd4e10a",
+    "action": "add",
+    "target": "hackd-a887afff78e4640a350e"
+  },
+  {
+    "id": "hackd-1932f0b65c5955fb7f17",
+    "fingerprint": "ab52f0a70eca078beb5045fc35e998425a9f5015caa4d28026c1967c4f6543ba",
+    "action": "add",
+    "target": "hackd-1932f0b65c5955fb7f17",
+    "source": "https://www.flowerkitchen-web.com/c/shopgide/shopnews/news"
+  },
+  {
+    "id": "hackd-a63005d806d3db07e06d",
+    "fingerprint": "4972ffebfee2d0a71fa56b673bf4c72b6502bc9e42fe1bfba9837245dfceb37c",
+    "action": "add",
+    "target": "hackd-a63005d806d3db07e06d"
+  },
+  {
+    "id": "hackd-3cb57aebe94c26ddcfbe",
+    "fingerprint": "bfad76c43c81f81ad56efa382b752e4f475a48e8b8ee0d379fcd6c3b23dd31d8",
+    "action": "add",
+    "target": "hackd-3cb57aebe94c26ddcfbe"
+  },
+  {
+    "id": "hackd-7be6472af3d35ccc2d4a",
+    "fingerprint": "04d73d7fdacd0cfc74f0d3277765495a80c6df9d7dfc469db012ff23f5028495",
+    "action": "add",
+    "target": "hackd-7be6472af3d35ccc2d4a"
+  },
+  {
+    "id": "hackd-0bdbcd5977309d41bf47",
+    "fingerprint": "0d4d6540fd88204acd395cbd47f9e257fd5d82446bb0e615418dc16591011907",
+    "action": "add",
+    "target": "hackd-0bdbcd5977309d41bf47"
+  },
+  {
+    "id": "hackd-5bc1857f9b4af92f1100",
+    "fingerprint": "fdeb42563eae087bcd1a6aaa60f0818ecf22917166cda33b93fa85556c49835e",
+    "action": "add",
+    "target": "hackd-5bc1857f9b4af92f1100"
+  },
+  {
+    "id": "hackd-afd1b0db607c668c9d22",
+    "fingerprint": "5a22d156f26f05500970fd15a686e80c889f2326c0295690a6ebd5cf2c865fc3",
+    "action": "add",
+    "target": "hackd-afd1b0db607c668c9d22",
+    "source": "https://www.cs-ao.jp/view/news/20261119195839"
+  },
+  {
+    "id": "hackd-5a82d36d40b1eb7ff952",
+    "fingerprint": "311656c33fd8d46f4bd839ee6a421e621bcb895efa364d94021b193d591df97a",
+    "action": "add",
+    "target": "hackd-5a82d36d40b1eb7ff952"
+  },
+  {
+    "id": "hackd-b7bc2c7ed4e2fdf808ec",
+    "fingerprint": "09f285e35cefa701a6eb668b9b5e4bf46c9a529b2915e177a18d4d965a1489bb",
+    "action": "add",
+    "target": "hackd-b7bc2c7ed4e2fdf808ec"
+  },
+  {
+    "id": "hackd-d6f24fd10e8e659654ba",
+    "fingerprint": "7e995a60ffb11532844117ae04cae004b320e8e2bd99415d41a446dc928dd0e9",
+    "action": "add",
+    "target": "hackd-d6f24fd10e8e659654ba",
+    "source": "https://www.rakuten.co.jp/namefree/contents/topics/goqinfo/"
+  },
+  {
+    "id": "hackd-de4a031773de9232662a",
+    "fingerprint": "a13f1c4b3aa9898a03a6c13ebb3e7f728f389c23181891f721c8c2dd3de5d0bb",
+    "action": "add",
+    "target": "hackd-de4a031773de9232662a"
+  },
+  {
+    "id": "hackd-eb360a7a6910290a0d85",
+    "fingerprint": "2adebf5580b8781f7ab2cccce1b88c972f23a99d8099b04bb66a6a43e66bc876",
+    "action": "add",
+    "target": "hackd-eb360a7a6910290a0d85"
+  },
+  {
+    "id": "hackd-e6093e8f35dbadb456e5",
+    "fingerprint": "d8274b36e34bb086d09e74191bb0ebeeec65be9281ce757b6fadd949ec6cd08f",
+    "action": "add",
+    "target": "hackd-e6093e8f35dbadb456e5"
+  },
+  {
+    "id": "hackd-e88493d27e217720f563",
+    "fingerprint": "c6f2bfcfda4ef960bb1e6e583b449000475f1e3c6b9e676ec771bd677485e113",
+    "action": "add",
+    "target": "hackd-e88493d27e217720f563"
+  },
+  {
+    "id": "hackd-f03950d4d8cd43d5a320",
+    "fingerprint": "deefd01bd41e9aac73a399bd44adaa43287aceb07d95280a1d4beb2ad8e27c32",
+    "action": "add",
+    "target": "hackd-f03950d4d8cd43d5a320"
+  },
+  {
+    "id": "hackd-3a60ce84e5b4b901be57",
+    "fingerprint": "23ee54a26de8661b2b3e5094f0f58c054618f2fc3e2cc64389cb596c6b75def5",
+    "action": "add",
+    "target": "hackd-3a60ce84e5b4b901be57"
+  },
+  {
+    "id": "hackd-1612890e8e92773fa4e0",
+    "fingerprint": "fb27d7fe5aa5bfd383d692a217ee2946476f96f5d8fc421c9e7ceaf9683651b9",
+    "action": "add",
+    "target": "hackd-1612890e8e92773fa4e0"
+  },
+  {
+    "id": "hackd-6741b48343e8c442b103",
+    "fingerprint": "142764397e9696bcf355ad6c1dd554561601db94aa69119b7ae6239a24fd4f80",
+    "action": "add",
+    "target": "hackd-6741b48343e8c442b103"
+  },
+  {
+    "id": "hackd-793bba517ce94d469230",
+    "fingerprint": "16aa2056bc9e903b25f7cf52354d985106f365e563efa1a21cfce5857d94d556",
+    "action": "add",
+    "target": "hackd-793bba517ce94d469230"
+  },
+  {
+    "id": "hackd-28fccb970b641aab2420",
+    "fingerprint": "a555669e9421bb9afc037e2c5d215639636fbce0ae36b97997184aec1e631d05",
+    "action": "add",
+    "target": "hackd-28fccb970b641aab2420",
+    "source": "https://aderia-retro.com/pages/20261111"
+  },
+  {
+    "id": "hackd-1e2b05968c8adfad1fc9",
+    "fingerprint": "b56300495e9c02bf3b63a5a907083dc46900462894db37201393a1f98563ea41",
+    "action": "add",
+    "target": "hackd-1e2b05968c8adfad1fc9"
+  },
+  {
+    "id": "hackd-f41ea82dfa6dce27b647",
+    "fingerprint": "6ef46d3bb5b14e5dce558f06b113eee48fcd81f1985087d72f180d3a7b39bc8e",
+    "action": "add",
+    "target": "hackd-f41ea82dfa6dce27b647"
+  },
+  {
+    "id": "hackd-59a6a5a7f34518954f14",
+    "fingerprint": "906f0c38cc628cf04cee1cd9dbc89d5a6a15f3b3c21257b0be519dcc61641029",
+    "action": "add",
+    "target": "hackd-59a6a5a7f34518954f14"
+  },
+  {
+    "id": "hackd-d5f6b37ec207ca25976d",
+    "fingerprint": "044293d2a46ee747a0f35c317dbb5cfa5b19b56b0a94bb93f6cd028fca7e188b",
+    "action": "add",
+    "target": "hackd-d5f6b37ec207ca25976d"
+  },
+  {
+    "id": "hackd-d2edafbe12dd2ef70bf2",
+    "fingerprint": "61845fac326534b5e2a1868b870195ab2583cef4d5d21f9b891381f0da2084de",
+    "action": "add",
+    "target": "hackd-d2edafbe12dd2ef70bf2",
+    "source": "https://runart.jp/2026/11/13/openlogi-security-notice/"
+  },
+  {
+    "id": "hackd-a46332bafea8a2fb9cc5",
+    "fingerprint": "60962afd8bbeeef37b882b89d9c4c7d5562003d772b5fd5bc6a406d29d2a4a0e",
+    "action": "add",
+    "target": "hackd-a46332bafea8a2fb9cc5"
+  },
+  {
+    "id": "hackd-fdb9cddfbdf53bfea8f6",
+    "fingerprint": "cc24c779a53961f3ea4c0fe5c7bbb747e3bdd15ba2ba769e8df63fad86cb1ac1",
+    "action": "add",
+    "target": "hackd-fdb9cddfbdf53bfea8f6"
+  },
+  {
+    "id": "hackd-aecb0038c54ab0e5bd7d",
+    "fingerprint": "c55815ec0c4d81e7daedc5c43da4d400cf349d5364d88430d09fd1e512ca8ac7",
+    "action": "add",
+    "target": "hackd-aecb0038c54ab0e5bd7d"
+  },
+  {
+    "id": "hackd-8fb7362b8a8de38076fe",
+    "fingerprint": "921be8a6e1e872e707a716642000babfede62bcac84b8f159953a92210acd9b1",
+    "action": "exclude",
+    "target": null,
+    "note": "医学生物学研究所の発表ではビズウインドは開発・保守委託先であり、ビズウインド自身の個人情報への影響は示されていません。",
+    "source": "https://www.mbl.co.jp/company/info_list/20261218.html"
+  },
+  {
+    "id": "hackd-c9b800bbfe9329ad6599",
+    "fingerprint": "9a3a2d254b34053b4bfa39dda7f5c179dd6765477ce70b5b03eefa51f03d29b7",
+    "action": "add",
+    "target": "hackd-c9b800bbfe9329ad6599",
+    "source": "https://www.mbl.co.jp/company/info_list/20261222.html"
+  },
+  {
+    "id": "hackd-a0cf4489ac722d2fbc51",
+    "fingerprint": "057213126a96cdce0465229908b46cc2516eb6cee959318d01e585a7d0967462",
+    "action": "exclude",
+    "target": null,
+    "note": "Notionの発表ではFireworks AIは処理委託先であり、国内組織としての独立した個人情報被害の公表には当たりません。",
+    "source": "https://www.notion.com/security/advisories/security-incident-involving-a-third-party-ai-vendor"
+  },
+  {
+    "id": "hackd-e2fd76788840d0ef6184",
+    "fingerprint": "9a3af84cf741f05832cb5a76131912a0c41fa604bc181319436d02a4cc9aaa08",
+    "action": "add",
+    "target": "hackd-e2fd76788840d0ef6184"
+  },
+  {
+    "id": "hackd-e33f4c85a34147a6c877",
+    "fingerprint": "d1a9b20255dbbb569a57a8f998720523b709b9e5819bad476332bb6dd4c5b556",
+    "action": "add",
+    "target": "hackd-e33f4c85a34147a6c877"
+  },
+  {
+    "id": "hackd-63d25d4ebd6c9db268a1",
+    "fingerprint": "962084bdb3ef238a450084f9317ec155cff240de1f6b73136808803ac87b438b",
+    "action": "add",
+    "target": "hackd-63d25d4ebd6c9db268a1"
+  },
+  {
+    "id": "hackd-c58078486047a2f2b9f9",
+    "fingerprint": "b7475d438d66c83da56e2d4c34c5877724d6a325568926fb59e59af70471ce79",
+    "action": "add",
+    "target": "hackd-c58078486047a2f2b9f9",
+    "source": "https://corp.moneyforward.com/news/info/corp/20261119-mf-press-2/"
+  },
+  {
+    "id": "hackd-ca3501d0d621862ff23e",
+    "fingerprint": "39cbc091b1c3a967d4aefa33a6d148c2af1144d73e254be72e27328d88268891",
+    "action": "add",
+    "target": "hackd-ca3501d0d621862ff23e",
+    "source": "https://corp.moneyforward.com/news/info/corp/20261119-mf-press-2/"
+  },
+  {
+    "id": "hackd-e0bf37a8f4663c50b5fb",
+    "fingerprint": "8d88ec11f9df1f62d3b8b824b80fa8b7ac69b502805ee6e627fcd22f69a6b80a",
+    "action": "add",
+    "target": "hackd-e0bf37a8f4663c50b5fb"
+  },
+  {
+    "id": "hackd-5cbbf28fd0d30e419092",
+    "fingerprint": "ab2ff36bc610e79252bf29080026d80ea50c4905ef48b050d3cd3b485cf082ff",
+    "action": "add",
+    "target": "hackd-5cbbf28fd0d30e419092"
+  },
+  {
+    "id": "hackd-b107a2010229b93821bb",
+    "fingerprint": "bdbe6f110875f25fbabd8d8d5fb1f8b1d172c896631f5ddfd570758e04504e38",
+    "action": "add",
+    "target": "hackd-b107a2010229b93821bb",
+    "source": "https://kkti.jp/info/410/"
+  },
+  {
+    "id": "hackd-8b55bb148f5a159b14b0",
+    "fingerprint": "62327aa33c714134eab34c52574c1c29b9a29ec09999874f2180fe07ba2b6573",
+    "action": "add",
+    "target": "hackd-8b55bb148f5a159b14b0",
+    "source": "https://kkti.jp/info/410/"
+  },
+  {
+    "id": "hackd-d131ac1c70fc709e424e",
+    "fingerprint": "b14952afbd63b26bf6399cb996ef88588e4e56baea0bf0c72ce9bde8aebe0937",
+    "action": "add",
+    "target": "hackd-d131ac1c70fc709e424e",
+    "source": "https://www.pref.gunma.jp/page/782816.html"
+  },
+  {
+    "id": "hackd-991f6282c05f8eaca70d",
+    "fingerprint": "c93032df1379e63cca6fcb404ac361b09b56163de589589aa5594d8b1949c1c3",
+    "action": "add",
+    "target": "hackd-991f6282c05f8eaca70d",
+    "source": "https://www.city.hino.lg.jp/kosodate/1008312/jidokan/1009226/1032419.html"
+  },
+  {
+    "id": "hackd-531ef9f2eb9177ddbee9",
+    "fingerprint": "b206afcee5099de5e89844b7b8a056bd72db1ffb3b970ec81e67dde45beef968",
+    "action": "exclude",
+    "target": null,
+    "note": "アララ経由の被害発表はサントリーマーケティング＆コマースによるもので、持株会社自身への影響は確認できません。",
+    "source": "https://ieno-bar.suntory.co.jp/new/2026-11-24-100354.html"
+  },
+  {
+    "id": "hackd-ca9d04eacd9fb8cbca06",
+    "fingerprint": "0e3bd2d6f668d8a9a640dc8d738e7b6ab2e561b74ac1b1861da3846bcd7f9e4f",
+    "action": "exclude",
+    "target": null,
+    "note": "確認できた発表は沖縄銀行の顧客情報に関するもので、LENDYは侵害された委託先としての記載にとどまります。",
+    "source": "https://www.okinawa-bank.co.jp/news_release/2026110600037/file_contents/nr.pdf"
+  },
+  {
+    "id": "hackd-81195a9593a7c67f664e",
+    "fingerprint": "e25f18c418da049f383bb5e2000373c7002abed882726ff64d40eed9572ee33b",
+    "action": "exclude",
+    "target": null,
+    "note": "ウェブサイトの改ざんは確認されていますが、個人情報への影響の記述がありません。"
+  },
+  {
+    "id": "hackd-437c1db68cb534db6694",
+    "fingerprint": "26b9677b6e905c2f90d6eab96bca76212d366b6dddec1eff8440898814d3c776",
+    "action": "exclude",
+    "target": null,
+    "note": "調査で個人情報の漏えいが確認されなかったとされているため対象外としました。"
+  },
+  {
+    "id": "hackd-307731de41e59148c0a4",
+    "fingerprint": "bbd90a7573bd0f20d782b9f616f8e1766b11bb564a177d905eec71b1ee475fd0",
+    "action": "add",
+    "target": "hackd-307731de41e59148c0a4"
+  },
+  {
+    "id": "hackd-2f57b7972457925e5593",
+    "fingerprint": "274c34d4f8aa0f837f29206cbc7d9c6edc5ac4cd1f0bdac22129eb656381cf68",
+    "action": "add",
+    "target": "hackd-2f57b7972457925e5593"
+  },
+  {
+    "id": "hackd-0703bef17f11eaa8a484",
+    "fingerprint": "d2212e7b25e2c5ff769310198478649133bbd2541078e23466f21fec7d3606de",
+    "action": "add",
+    "target": "hackd-0703bef17f11eaa8a484"
+  },
+  {
+    "id": "hackd-08de01e2e3647baf8f92",
+    "fingerprint": "1bd02d8a2a13aba8419e64903dcc7dca51bc6af4544fd143364a099a08a53d88",
+    "action": "add",
+    "target": "hackd-08de01e2e3647baf8f92",
+    "source": "https://minkabu.co.jp/20261106_4174/"
+  },
+  {
+    "id": "hackd-ba629af68085e1900048",
+    "fingerprint": "30d83aec6b6e362eadbaba454202bf2dec9a829f613b0ac3e9d80614680d2435",
+    "action": "add",
+    "target": "hackd-ba629af68085e1900048"
+  },
+  {
+    "id": "hackd-7bfe6568bebfc21a2604",
+    "fingerprint": "8f87028e473529c598d081ef26afaf388f5bfe0b12dd125631648fb3d67a04d5",
+    "action": "add",
+    "target": "hackd-7bfe6568bebfc21a2604"
+  },
+  {
+    "id": "hackd-0c1b4d418d0ceb9da272",
+    "fingerprint": "7e8ce206539313e4bb43a4756bf483b3b462b020a40ffa2ae2cada77b7d1fc27",
+    "action": "add",
+    "target": "hackd-0c1b4d418d0ceb9da272"
+  },
+  {
+    "id": "hackd-cc0b7d974c6d0d37e278",
+    "fingerprint": "064e40696ddf116fd4a593cd63b3a0c135b92968c7451eab9abd04332c998643",
+    "action": "add",
+    "target": "hackd-cc0b7d974c6d0d37e278"
+  },
+  {
+    "id": "hackd-28fcced6761ffb572d17",
+    "fingerprint": "461535c0ca52d146840dab7de6f26ab68e6b21bdb1e4ac896f8d10b5ae66aab1",
+    "action": "add",
+    "target": "hackd-28fcced6761ffb572d17"
+  },
+  {
+    "id": "hackd-48dfdf6935b1e342768d",
+    "fingerprint": "d741ff62fcceb0c76e4572bee940123c58a813df3dcb7ca8105b3055ece53c1e",
+    "action": "add",
+    "target": "hackd-48dfdf6935b1e342768d"
+  },
+  {
+    "id": "hackd-73752cb0e5b7de3c4394",
+    "fingerprint": "9fd13aa405e57c0912de31f51da209edc899673eb069b7a6087b988b8363a2b2",
+    "action": "add",
+    "target": "hackd-73752cb0e5b7de3c4394"
+  },
+  {
+    "id": "hackd-004ce8d3252f20edf513",
+    "fingerprint": "eb48839f8e4e8c5e03b8aede83cd6564a067f3cb0cbf796d617df61c4f0831fb",
+    "action": "exclude",
+    "target": null,
+    "note": "調査結果で個人情報の漏えいが確認されなかったため対象外としました。"
+  },
+  {
+    "id": "hackd-39786f4e76af65e417a3",
+    "fingerprint": "b7d04d1c33382c598960b9e2a69b4a4aa9984781ea82eb919e48ce9b2793749a",
+    "action": "add",
+    "target": "hackd-39786f4e76af65e417a3"
+  },
+  {
+    "id": "hackd-e4a751e5dc507a656b25",
+    "fingerprint": "be7c81da2bc52498212037205394679ca63c727fe033b9758a3949a844f1233a",
+    "action": "add",
+    "target": "hackd-e4a751e5dc507a656b25"
+  },
+  {
+    "id": "hackd-226112e2e1552373a0db",
+    "fingerprint": "7fb888ee01c0175c87824c7781fc53350762b46eab26676b0ca3b28d302f2e6e",
+    "action": "add",
+    "target": "hackd-226112e2e1552373a0db"
+  },
+  {
+    "id": "hackd-b4f2d705bc75b73ded7e",
+    "fingerprint": "00e96a760be163d4f56e9c1a7e2b7875add47bd429feaad75fc8113986704b93",
+    "action": "add",
+    "target": "hackd-b4f2d705bc75b73ded7e"
+  },
+  {
+    "id": "hackd-93737de8bcecb6e6b07a",
+    "fingerprint": "9bee0965b858e7b72dcd22d1ff1b15c35832d00d7e8c1c85fd8b5e6cb04aa9a0",
+    "action": "add",
+    "target": "hackd-93737de8bcecb6e6b07a"
+  },
+  {
+    "id": "hackd-8855c18d6fb71d63f331",
+    "fingerprint": "33f3cc91638ac99207c29c381d111b73cae1fa959a670b1827fc2f802028104d",
+    "action": "add",
+    "target": "hackd-8855c18d6fb71d63f331"
+  },
+  {
+    "id": "hackd-d1f56401ccae9c2eb37b",
+    "fingerprint": "230186adcafb2adeb61edfc9d3641fbefd9c399cc8a44549f656836e87b1f43c",
+    "action": "add",
+    "target": "hackd-d1f56401ccae9c2eb37b",
+    "source": "https://www.bandainamco.co.jp/files/2026111620HPE794A8E4B88DE6ADA3E382A2E382AFE382BBE3.pdf"
+  },
+  {
+    "id": "hackd-5054501bbe07c7e3cd98",
+    "fingerprint": "f8f44e182d53a82f3979cc449a3284a77015a98405fa777b2899c1c9d3c848cb",
+    "action": "exclude",
+    "target": null,
+    "note": "持株会社自身の個人情報への影響は記載されていません。"
+  },
+  {
+    "id": "hackd-706fa425f62c880687fd",
+    "fingerprint": "9ab162e8d691056854499f825ea7837f7ff8770c04a21f995053e63dfbaab9ff",
+    "action": "exclude",
+    "target": null,
+    "note": "個人情報の流出は確認されず、eギフトの不正発行のみが報告されています。"
+  },
+  {
+    "id": "hackd-915ab8f0663db0d53455",
+    "fingerprint": "a79c8deeb94e683891f92326ae26e6a572ea1fbcf56ada77d997dd8c3778e141",
+    "action": "exclude",
+    "target": null,
+    "note": "不正ログインは確認されていますが、個人情報の閲覧や漏えいの記述がありません。"
+  },
+  {
+    "id": "hackd-90f2ffd24934375222b5",
+    "fingerprint": "264521a066c64fc87bf65c89fdc998d56f262513e490be61ded41aa59fa163ea",
+    "action": "exclude",
+    "target": null,
+    "note": "11月11日の第2報で、自社の配信先情報が持ち出されたデータに含まれないと確認されています。",
+    "source": "https://www.japex.co.jp/news/uploads/pdf/JAPEX20261111_update_Leak_information_j.pdf"
+  },
+  {
+    "id": "hackd-9a6a8baf4cf363c9a630",
+    "fingerprint": "616c60b9bcadaffe9856e6a5236e8836bc6e783a9bcdd55aec8109c634bba71d",
+    "action": "add",
+    "target": "hackd-9a6a8baf4cf363c9a630"
+  },
+  {
+    "id": "hackd-e50186916b805c7350f8",
+    "fingerprint": "5a4a4f163aaa59b8a7645770ef56cd5bd8cce13686ea8c2c75692f7cc267ca12",
+    "action": "add",
+    "target": "hackd-e50186916b805c7350f8"
+  },
+  {
+    "id": "hackd-74bd9b6a97f1217d0356",
+    "fingerprint": "1bc689369d993a555cb7c3ee9ae3ab241d086681647967a0f6d14caec4540d4f",
+    "action": "exclude",
+    "target": null,
+    "note": "Swymは改ざんされた外部アプリの提供元であり、自社保管データへのアクセスは確認されていないと説明されています。",
+    "source": "https://www.teiss.co.uk/news/seiko-suspends-online-store-features-following-vendor-security-breach-18413"
+  },
+  {
+    "id": "hackd-68161d0d744337765599",
+    "fingerprint": "aca0c6cd79b2133492375b895c8f873ae7c39abdf4489c59be5d4bf133249767",
+    "action": "add",
+    "target": "hackd-68161d0d744337765599",
+    "source": "https://scan.netsecurity.ne.jp/article/2026/11/02/56643.html"
+  },
+  {
+    "id": "hackd-bce2953306511293b214",
+    "fingerprint": "014e52806228ad8860ede9fc10aae79418c209e24316915b44fa616e4a688f63",
+    "action": "exclude",
+    "target": null,
+    "note": "システム障害の報告であり、個人情報の流出可能性を裏付ける記述がありません。"
+  },
+  {
+    "id": "hackd-4c783f45c4055d460ff4",
+    "fingerprint": "b3911c461c3a49e54ae079fbed814dc01f949b46aa47ca8f770174a7a10bef3c",
+    "action": "exclude",
+    "target": null,
+    "note": "市の発表はふるさとチョイス全体の漏えいと注意喚起であり、焼津市の寄付者への個別の影響は示されていません。",
+    "source": "https://www.city.yaizu.lg.jp/life/tax/keiji-other/other-tax/furusato/20261021furusatochoice.html"
+  },
+  {
+    "id": "hackd-81e1f4b02ceb887b4592",
+    "fingerprint": "469133c26042a9890ee49859fbdd92e2aeb3ef4b66f2b7085f9902b1cb99c21a",
+    "action": "add",
+    "target": "hackd-81e1f4b02ceb887b4592",
+    "source": "https://scan.netsecurity.ne.jp/article/2026/10/23/56556.html"
+  },
+  {
+    "id": "hackd-03b5b5c84aec18bc7ca0",
+    "fingerprint": "ce8393df6fa0ee0a0119497167fef3270562c50d8354cc499c0fe3bdf4d64f81",
+    "action": "add",
+    "target": "hackd-03b5b5c84aec18bc7ca0"
+  },
+  {
+    "id": "hackd-cc474f5fb72e3e08bc54",
+    "fingerprint": "97e433313ccda95d97f8fde612c1cdef83274670b548c79ca1a203c3491d913a",
+    "action": "add",
+    "target": "hackd-cc474f5fb72e3e08bc54"
+  },
+  {
+    "id": "hackd-925d4aa804166f9bbe54",
+    "fingerprint": "117ba147f0dfe4d19eef4ebaa71108716f1afca3e6261d0059e097bc432bdac8",
+    "action": "add",
+    "target": "hackd-925d4aa804166f9bbe54"
+  },
+  {
+    "id": "hackd-a90cf293c6a7491a3a0a",
+    "fingerprint": "f09ca11245dda7f7bceae9e6362b51f3da447398a35d3b065a636b34787de671",
+    "action": "exclude",
+    "target": null,
+    "note": "システムの予防的停止のみで、個人情報への影響は確認されていません。"
+  },
+  {
+    "id": "hackd-2507fe33881524f9e439",
+    "fingerprint": "3dfd5f1ba0f90bdcd4a94ca9db0441d731b05d60f1382b051e2de8a37ba56048",
+    "action": "add",
+    "target": "hackd-2507fe33881524f9e439",
+    "source": "https://www.town.kunitomi.miyazaki.jp/main/disaster/page002556.html"
+  },
+  {
+    "id": "hackd-4b82099b9b4bd1a19736",
+    "fingerprint": "55c8b36b11e6bbaf2a16c5507493211c0417eba9762416cd13fe25ff6a6373d4",
+    "action": "exclude",
+    "target": null,
+    "note": "対象企業自身の個人情報への影響は記載されていません。"
+  },
+  {
+    "id": "hackd-ef58309fe4dbe8173587",
+    "fingerprint": "3bc48998c94a606573ee69ac0512af66eb3603becf1ac7fac98846fefb1e4b4f",
+    "action": "add",
+    "target": "hackd-ef58309fe4dbe8173587"
+  },
+  {
+    "id": "hackd-852d8aa40e5c4a0fdb43",
+    "fingerprint": "b657b3e929069dc886b194b79e2907d60de22519fdfde18d7c32878ec2640b48",
+    "action": "exclude",
+    "target": null,
+    "note": "確認できた影響は委託元の医療従事者・従業員情報であり、医薬情報ネット自身の個人情報への影響は確認できません。",
+    "source": "https://security.qutori.jp/disclosures/2026-10.html"
+  },
+  {
+    "id": "hackd-c2a67f14ee215cc21ffd",
+    "fingerprint": "25e29d3f03fdad5d91ae9b64fa07d40a63799395c22eb16a8f4941a6e3bbbae9",
+    "action": "add",
+    "target": "hackd-c2a67f14ee215cc21ffd"
+  },
+  {
+    "id": "hackd-475b1446e9fb24a79d9c",
+    "fingerprint": "59680e6ab187928a28594e8ee900ca256df7a894eb8b280d7b5f0983e835b099",
+    "action": "add",
+    "target": "hackd-475b1446e9fb24a79d9c"
+  },
+  {
+    "id": "hackd-e47063db2f5299938602",
+    "fingerprint": "0e932ee3878db98fa9d79316a89cd863a838a277f158eef3d0c46472ab35907d",
+    "action": "add",
+    "target": "hackd-e47063db2f5299938602"
+  },
+  {
+    "id": "hackd-aab3f42773971ff40919",
+    "fingerprint": "ffbc7232c808bf02bd4c46d9a99d8975926d2ec88982c6155a0af906228ed00a",
+    "action": "add",
+    "target": "hackd-aab3f42773971ff40919",
+    "source": "https://storage.googleapis.com/disclosed-file-bucket-d4575ee/20261005545891/1/general.pdf"
+  },
+  {
+    "id": "hackd-3814a183c4a61ea93771",
+    "fingerprint": "a79f7ba5516a8f24133bf052551a9d552ee4eb050680197ca319d6c92c8d9477",
+    "action": "add",
+    "target": "hackd-3814a183c4a61ea93771",
+    "source": "https://www.itmedia.co.jp/news/article/2610/06/2000002067/"
+  },
+  {
+    "id": "hackd-e025e922f3776f10e18e",
+    "fingerprint": "101b9f62e63e831134e94008c3796c33814bfb9406e9acddfe55606192e06c9d",
+    "action": "add",
+    "target": "hackd-e025e922f3776f10e18e"
+  },
+  {
+    "id": "hackd-2bb3494eee5178e5baeb",
+    "fingerprint": "564d955e0be46e6394b3baa33497c29f931127cf20b306a9cc6a5612673b4903",
+    "action": "review",
+    "target": null,
+    "note": "確認できた日経ナショナルジオグラフィックへの影響は10月16日公表の開発用クラウド侵害であり、候補のMicrosoft 365事案との対応は確認できません。",
+    "source": "https://www.rouei-navi.jp/incidents/nikkei-2026/"
+  },
+  {
+    "id": "hackd-546d9e38f792932a960d",
+    "fingerprint": "a968b4425797cb8531672f76030d95a04a2298a9d3e9e26262b380e08773357c",
+    "action": "add",
+    "target": "hackd-546d9e38f792932a960d"
+  },
+  {
+    "id": "hackd-3bc85a0ad2fad97c2ecb",
+    "fingerprint": "2623821ea6444f77ad9a8dc12fccd20ad55ab86336def9068f2511a74d8c2cc9",
+    "action": "add",
+    "target": "hackd-3bc85a0ad2fad97c2ecb"
+  },
+  {
+    "id": "hackd-8543e2aecbd730959ce0",
+    "fingerprint": "847aea16b1212eaf8a762c233a58493deb75274d70c0fabe3b204b058f8a21b0",
+    "action": "exclude",
+    "target": null,
+    "note": "本文は子会社タイムズモビリティの事故であり、パーク24自身の個人情報への影響は記載されていない。"
+  },
+  {
+    "id": "hackd-576bd094163e551e33d5",
+    "fingerprint": "8829d82ff37f0cc0e72cc666f660e8b5d3f8476799da0b265633082c9b07c647",
+    "action": "add",
+    "target": "hackd-576bd094163e551e33d5",
+    "source": "https://www.daiko-printing.co.jp/information/2037/"
+  },
+  {
+    "id": "hackd-712538eb789ca45bae54",
+    "fingerprint": "8621f7eb16a4142ef4cb3eb82db20f8112cdeadafc9a8ddc24613aa39288f3bc",
+    "action": "exclude",
+    "target": null,
+    "note": "本文は大興印刷の事故であり、カルビーの個人情報への影響は記載されていない。"
+  },
+  {
+    "id": "hackd-e3e752e7731d303177df",
+    "fingerprint": "f429d772bc0fe3e79317befdb0ce2fde5ac1299d42bab9210ea861a8d4ac526c",
+    "action": "add",
+    "target": "hackd-e3e752e7731d303177df"
+  },
+  {
+    "id": "hackd-ea8f1e6630f492c25871",
+    "fingerprint": "81a9db5edb3f3d5893bd4a5728ae39f8324d739fa68b6d7c2ea8b7e108a36dbb",
+    "action": "add",
+    "target": "hackd-ea8f1e6630f492c25871"
+  },
+  {
+    "id": "hackd-c662c8083a893cef2172",
+    "fingerprint": "ffffee451790ff402455bfd77fb3690ca2c5b3cad3871b863a0b33bdae7e1213",
+    "action": "exclude",
+    "target": null,
+    "note": "サーバ侵害と調査の記載のみで、個人情報への影響は示されていない。"
+  },
+  {
+    "id": "hackd-247c65294a6598b8913f",
+    "fingerprint": "940690b15e0c318cce9c94c51b3e5d495304104e03f50089448df3f31ea8c6cb",
+    "action": "add",
+    "target": "hackd-247c65294a6598b8913f",
+    "source": "https://abahouse.co.jp/news/2005/"
+  },
+  {
+    "id": "hackd-820a7740033586d824af",
+    "fingerprint": "4fb8120847be7444c1c07f8c4eb0a34ba80628392d63b9d76a2f9125ca1d1211",
+    "action": "exclude",
+    "target": null,
+    "note": "顧客情報へのアクセスは確認されず、記載は管理画面への侵入と社員の認証情報窃取に限られる。"
+  },
+  {
+    "id": "hackd-69cd9d938d03276a56a2",
+    "fingerprint": "aa6d6eb2f196beec489dcaa3893f1fe53820d945ec9833c51973bca43a8b9bb1",
+    "action": "exclude",
+    "target": null,
+    "note": "顧客のサーバ領域への侵害のみで、個人情報への影響は記載されていない。"
+  },
+  {
+    "id": "hackd-68980edcb72c3620e88b",
+    "fingerprint": "c165dcfe5cd1464645e79d9e751d9978e8b9ab4885f9133888bbd5eeda701b90",
+    "action": "add",
+    "target": "hackd-68980edcb72c3620e88b"
+  },
+  {
+    "id": "hackd-d8572bb517be79d5cd32",
+    "fingerprint": "77fb2f6d079b8bcd12fef1ac66ec95e3b0b7db4b338d2183f95e7411eb27eba8",
+    "action": "add",
+    "target": "hackd-d8572bb517be79d5cd32"
+  },
+  {
+    "id": "hackd-7123e2205bca6901064b",
+    "fingerprint": "fb927275e3ae7bbb46ff042fd63444660550935158f013efdd3bb74a17bf85e2",
+    "action": "add",
+    "target": "hackd-7123e2205bca6901064b"
+  },
+  {
+    "id": "hackd-1cb1e136abcd3069b287",
+    "fingerprint": "3e5a3c60b42d7831841feb04307c79a478d498967bade86f9e38a5f660635d8c",
+    "action": "exclude",
+    "target": null,
+    "note": "サイト改ざんはあるが、個人情報の流出は確認されていない。"
+  },
+  {
+    "id": "hackd-593cf9659dee8ffd2ee0",
+    "fingerprint": "834041eb6bd10c1be24e7fbbc176f6f6ba7da5c524ff57607a5f249aa5ec8ad9",
+    "action": "exclude",
+    "target": null,
+    "note": "サイト改ざんのみで、個人情報への影響は記載されていない。"
+  },
+  {
+    "id": "hackd-125f45e67302e4dd7d57",
+    "fingerprint": "d3619d133870108b56d9d32d7f7d921cd36b7c856e53ef0eaa9694cc34f297ea",
+    "action": "exclude",
+    "target": null,
+    "note": "個人情報の流出は否定されている。"
+  },
+  {
+    "id": "hackd-90b696fa3c751988a315",
+    "fingerprint": "aabe0f162a0584415b010bd24efa0f86b7571c1b4b7a8466b7c2091be5405b75",
+    "action": "exclude",
+    "target": null,
+    "note": "個人情報の流出は否定されている。"
+  },
+  {
+    "id": "hackd-b9295aae08551e189250",
+    "fingerprint": "c3762287a87d2211729ba499ed422c5671256a7f6a37577292afa5c1920afd6f",
+    "action": "add",
+    "target": "hackd-b9295aae08551e189250"
+  },
+  {
+    "id": "hackd-21701a320308c2622321",
+    "fingerprint": "adfd3d6480c4eb6e547a0c54e939533fc58abc665e7daee4648a8c059e792fbf",
+    "action": "add",
+    "target": "hackd-21701a320308c2622321"
+  },
+  {
+    "id": "hackd-cec270dbd4b21b5f6cc3",
+    "fingerprint": "0762dc2149c8206ebf0b7af57373186d7a61299cd0c07edef6f8981e0d4163c4",
+    "action": "exclude",
+    "target": null,
+    "note": "個人情報を保存しておらず、流出も否定されている。"
+  },
+  {
+    "id": "hackd-850e948816b3ad08a4c5",
+    "fingerprint": "15fda25700225e67242ff01279be6d225c567f4cb81b84afe353e0b53eed0cf7",
+    "action": "add",
+    "target": "hackd-850e948816b3ad08a4c5"
+  },
+  {
+    "id": "hackd-d976964b6245d6e10cca",
+    "fingerprint": "fd9f349261dfd52dbd95df52914f7701fc2f694677d1f604b076195293866a5c",
+    "action": "add",
+    "target": "hackd-d976964b6245d6e10cca",
+    "source": "https://itpostjp.com/security/yoshinoya-applynow-unauthorized-access/"
+  },
+  {
+    "id": "hackd-4c1117db64722b389e61",
+    "fingerprint": "6b429d9621cd039b3143185b486439fec9f82a564e9d1da8fb33685921603697",
+    "action": "add",
+    "target": "hackd-4c1117db64722b389e61",
+    "source": "https://itpostjp.com/security/yoshinoya-applynow-unauthorized-access/"
+  },
+  {
+    "id": "hackd-3fb8b38153bc5909a53c",
+    "fingerprint": "03ed614fd82cdd44317defc590e37bdbf8ae143863bb76b7eb38bbf58e9c004c",
+    "action": "add",
+    "target": "hackd-3fb8b38153bc5909a53c"
+  },
+  {
+    "id": "hackd-b5f0adf38cd902b7cc1f",
+    "fingerprint": "050d0d5b815fa97b3346d6bb181542a7e88d529bd594c5805dbb01db85da6fe1",
+    "action": "link",
+    "target": "official-school-1032"
+  },
+  {
+    "id": "hackd-e65205034d16654e4f29",
+    "fingerprint": "d4cd58c9543c57a1549a18326f39f61876730c66600a97870223eeb823e07efb",
+    "action": "add",
+    "target": "hackd-e65205034d16654e4f29"
+  },
+  {
+    "id": "hackd-678ad9da79ca9f316c70",
+    "fingerprint": "778949f4a7b58ed774ff59d4ba36506bfef9b94cb83a010e4612060c066822b0",
+    "action": "exclude",
+    "target": null,
+    "note": "記載された流出対象は法人顧客の識別情報とメールアドレスで、個人への影響が示されていない。"
+  },
+  {
+    "id": "hackd-7ba1741c9447bbb9e73b",
+    "fingerprint": "54370f6e8397ecbaf82b36d15a48407a5e61809dc98846aea2ecebceb6ab17e8",
+    "action": "add",
+    "target": "hackd-7ba1741c9447bbb9e73b"
+  },
+  {
+    "id": "hackd-672464190e0efad7d8fb",
+    "fingerprint": "c1cb228dbdff050682173ff0794478cddf4f08b086053739221b96da5b81c97c",
+    "action": "exclude",
+    "target": null,
+    "note": "本文は子会社カインドオルの事故であり、親会社自身の個人情報への影響は示されていない。"
+  },
+  {
+    "id": "hackd-ea1ae80f441c422c6891",
+    "fingerprint": "5a9a7c2a069be5dcbf54d5cf2ccad3dd3e9e5539e6457b5faf63c6eaf1efd7ce",
+    "action": "exclude",
+    "target": null,
+    "note": "11月5日更新の第3報で顧客の個人情報漏洩は確認されておらず、対象情報も特定されていません。偽認証画面による端末被害の注意喚起として公表されています。",
+    "source": "https://www.spoonsports.jp/blog/?p=8274"
+  },
+  {
+    "id": "hackd-ff1ddc22d7e1d779b09b",
+    "fingerprint": "2064fee1570d60397afb1a307f3e22b0362327d4a83985aada26f93f45b659c9",
+    "action": "exclude",
+    "target": null,
+    "note": "侵害と不正プログラム設置のみで、個人情報への影響は具体的に示されていない。"
+  },
+  {
+    "id": "hackd-b46cd268c9e33aa7b0a5",
+    "fingerprint": "2427c4c91a892dee4d379f754530f3b4ab89fa13540fd9932748255fcef6cd19",
+    "action": "exclude",
+    "target": null,
+    "note": "サイト侵害はあるが、個人情報の流出は確認されていない。"
+  },
+  {
+    "id": "hackd-9c5028cfafdbe7a592df",
+    "fingerprint": "cc10ed5ff879370be7e0db46cb53553b94fafc699df6158e0911cde18ab8aab8",
+    "action": "add",
+    "target": "hackd-9c5028cfafdbe7a592df"
+  },
+  {
+    "id": "hackd-61e9202c0e87a9983ad9",
+    "fingerprint": "b648c4bf57625d450e2741d2eb75a8aeaab15ec6bdd30d3411729599a6dd3890",
+    "action": "add",
+    "target": "hackd-61e9202c0e87a9983ad9"
+  },
+  {
+    "id": "hackd-9030f8f5c504122a0a77",
+    "fingerprint": "5de1340cbaff9097b120009ff5c9db99b75cec8f6736cf7ab60a5a690e56bc7e",
+    "action": "add",
+    "target": "hackd-9030f8f5c504122a0a77"
+  },
+  {
+    "id": "hackd-ca738cba1f2d22acfd9d",
+    "fingerprint": "88d5715490adca464f6564f639d4dcdcdb73190cd8f1c637dfca723416f4593a",
+    "action": "add",
+    "target": "hackd-ca738cba1f2d22acfd9d"
+  },
+  {
+    "id": "hackd-f082b665b0eabbb6b68e",
+    "fingerprint": "5a8488b3629b6d5d0a5802e5a51c1b80de783b1df2f0946e217982d18564b203",
+    "action": "exclude",
+    "target": null,
+    "note": "資料にはシステム侵害などの記述がありますが、個人情報の流出または具体的な流出可能性は示されていません。"
+  },
+  {
+    "id": "hackd-6c0477b05e78ede44f6e",
+    "fingerprint": "32feaec86213a5bbe11c33b56735df221a2392a0eb1fa45070cdb98190185b9e",
+    "action": "add",
+    "target": "hackd-6c0477b05e78ede44f6e"
+  },
+  {
+    "id": "hackd-c2785bdee24ae4add49c",
+    "fingerprint": "51cbd1ce0fe4a5cc2ab1d5cc6570c69753013939da9fffe04d8fc3032a32654f",
+    "action": "add",
+    "target": "hackd-c2785bdee24ae4add49c"
+  },
+  {
+    "id": "hackd-746cace86e7238037dde",
+    "fingerprint": "7550e7c6ef5a4a8072550cdeb0b7cca059a39d220aecd8c1366c40f8eaa91f9a",
+    "action": "add",
+    "target": "hackd-746cace86e7238037dde"
+  },
+  {
+    "id": "hackd-22b069755ca49f8deffd",
+    "fingerprint": "f4cd37d39f6e001db8ac50f8cdde321e436e2ca857a60c86d0ef1ed6a44ff6eb",
+    "action": "add",
+    "target": "hackd-22b069755ca49f8deffd"
+  },
+  {
+    "id": "hackd-63e3a429a73a54a45e4d",
+    "fingerprint": "fff772e5ee978f6a9bd11933dac2c6a1754810b2641bda624542d00bbb0e615c",
+    "action": "add",
+    "target": "hackd-63e3a429a73a54a45e4d"
+  },
+  {
+    "id": "hackd-455a1e2daac683e56167",
+    "fingerprint": "03a5b0b674faecbaef1312382ea5d3946e04fc212438ade7aaee6a988285edfa",
+    "action": "add",
+    "target": "hackd-455a1e2daac683e56167",
+    "source": "https://www.fusodentsu.co.jp/news/news_cp_20260910/"
+  },
+  {
+    "id": "hackd-a0f366a9ac68703d8789",
+    "fingerprint": "3adb07035ba4edd1440da07a4da89177dfcce15342e3226c3c36b91f0d6f2278",
+    "action": "add",
+    "target": "hackd-a0f366a9ac68703d8789",
+    "source": "https://blog.b-son.net/2026/09/sec2026-604-loginet--FUSO-DENTSU.html"
+  },
+  {
+    "id": "hackd-c825120ed31706e6bc45",
+    "fingerprint": "01fac40c046889d31aa4c547d81844ea8f5a980399a197a6e6acc1104e0b57c4",
+    "action": "exclude",
+    "target": null,
+    "note": "資料にはシステム侵害などの記述がありますが、個人情報の流出または具体的な流出可能性は示されていません。"
+  },
+  {
+    "id": "hackd-2a8a70185cd870de3935",
+    "fingerprint": "b6f9dc95b4237ec92a484bb0875e4a7dc334d045a628a3e01e7e1db4fcfd5f9a",
+    "action": "exclude",
+    "target": null,
+    "note": "資料にはシステム侵害などの記述がありますが、個人情報の流出または具体的な流出可能性は示されていません。"
+  },
+  {
+    "id": "hackd-2f69fb7b33a89dcfdaf4",
+    "fingerprint": "be26efb3aaadd3880374689f7000f955bc21d729c03d7899c561a7032540027e",
+    "action": "exclude",
+    "target": null,
+    "note": "資料にはシステム侵害などの記述がありますが、個人情報の流出または具体的な流出可能性は示されていません。"
+  },
+  {
+    "id": "hackd-19fc2db18a336db2b326",
+    "fingerprint": "fc01ed8196b26e57dd2ff630b4a9559a90c94c36fb94438840d791dbd3755668",
+    "action": "exclude",
+    "target": null,
+    "note": "資料にはシステム侵害などの記述がありますが、個人情報の流出または具体的な流出可能性は示されていません。"
+  },
+  {
+    "id": "hackd-6cf5965760ea68554aac",
+    "fingerprint": "8d87395ca080bbed064b08dcef9629c4cf303ab37b6b2d9cb82b00d45f14d465",
+    "action": "add",
+    "target": "hackd-6cf5965760ea68554aac"
+  },
+  {
+    "id": "hackd-d6a71945187e96f423c3",
+    "fingerprint": "d14218927970643d2304074411ba742326beaea08a152835c03168e519e9cecc",
+    "action": "add",
+    "target": "hackd-d6a71945187e96f423c3"
+  },
+  {
+    "id": "hackd-33c5a820591661d50927",
+    "fingerprint": "fc1d45d2836543a69c438bb52bb1aebea619f74a6832453418b0621e26b9c2a2",
+    "action": "add",
+    "target": "hackd-33c5a820591661d50927"
+  },
+  {
+    "id": "hackd-89996f0372d827b1039b",
+    "fingerprint": "5782b0ade6b1c0feff2e3b20f2ce91cdb0e4ece30b9bd7a174f7d0168d375afc",
+    "action": "link",
+    "target": "school-review-2239"
+  },
+  {
+    "id": "hackd-017bf54cb4794cc547c4",
+    "fingerprint": "2aacd4b621a4e3304d4ee7418f1a49a4f4d27133537734c6b8bfb19cee9b2ce2",
+    "action": "add",
+    "target": "hackd-017bf54cb4794cc547c4"
+  },
+  {
+    "id": "hackd-a68ca1a630ff93751a68",
+    "fingerprint": "158dbf21387ae6c285768118e07c861e92f71c4f1b5b6f2e93a5f71799174b7b",
+    "action": "add",
+    "target": "hackd-a68ca1a630ff93751a68"
+  },
+  {
+    "id": "hackd-ae1ea30d011abbd4e100",
+    "fingerprint": "8705db1f8f66aef69742ba6cf9964089922664af9c9c3abce1391bb796da87b9",
+    "action": "add",
+    "target": "hackd-ae1ea30d011abbd4e100"
+  },
+  {
+    "id": "hackd-a5464db198822c5f5d40",
+    "fingerprint": "3b75fbda3560b68a2b4545f90a376e76c77ecd8840459f1b03d40046de0c5b44",
+    "action": "add",
+    "target": "hackd-a5464db198822c5f5d40"
+  },
+  {
+    "id": "hackd-dfc90df9a9f869f90532",
+    "fingerprint": "aa655ce8d92b2366cacb19a9154d9bb21cadb1cef49db513f53c41a02d3dee25",
+    "action": "add",
+    "target": "hackd-dfc90df9a9f869f90532"
+  },
+  {
+    "id": "hackd-fdd1c2aa24ac2d6396ca",
+    "fingerprint": "b6275600d0c52a9402dd751329c404c5c8326030883fff3800a7aac333170127",
+    "action": "add",
+    "target": "hackd-fdd1c2aa24ac2d6396ca"
+  },
+  {
+    "id": "hackd-c125574540d5f08440cd",
+    "fingerprint": "d335c15b07ced5358fe5b7deb8324562275cda3f403b70a4d8122310ecfde1bb",
+    "action": "exclude",
+    "target": null,
+    "note": "資料にはシステム侵害などの記述がありますが、個人情報の流出または具体的な流出可能性は示されていません。"
+  },
+  {
+    "id": "hackd-2952c3769e2fa9dcb3ea",
+    "fingerprint": "c38ea91461c3716b9f96c48bc3104f2e592f5a1d7d9aa1903664085b9952d51e",
+    "action": "exclude",
+    "target": null,
+    "note": "資料にはシステム侵害などの記述がありますが、個人情報の流出または具体的な流出可能性は示されていません。"
+  },
+  {
+    "id": "hackd-c65b890868f2cd605dd1",
+    "fingerprint": "2c9b622d91ab61f1d735eaa3d8acd5c75cb0fba717d2e4d7a4591cba9c3f541f",
+    "action": "add",
+    "target": "hackd-c65b890868f2cd605dd1"
+  },
+  {
+    "id": "hackd-43074b227ce2b301a038",
+    "fingerprint": "8b04b5492ca039de2856bd835f36945883877f45472624f8cdb8bb941b619c87",
+    "action": "add",
+    "target": "hackd-43074b227ce2b301a038",
+    "source": "https://www.broadleaf.co.jp/company/news/news_detail/?dispmid=1001&itemid=363"
+  },
+  {
+    "id": "hackd-2844a019e01abeaaf1c5",
+    "fingerprint": "74d950d21af32b823ffa015303cf8d2c07b08977d5498721ef02d28600618e89",
+    "action": "add",
+    "target": "hackd-2844a019e01abeaaf1c5",
+    "source": "https://www.city.tateyama.chiba.jp/kenkou/page100162.html"
+  },
+  {
+    "id": "hackd-fa1f6ec8e1ca29053566",
+    "fingerprint": "2db2c6e39ec817e2e5ae6226afdff27625566eed0bda14b2f52d6a020c2d2e20",
+    "action": "exclude",
+    "target": null,
+    "note": "提供元の事故を案内した発表であり、エンバーポイントの利用者や従業員の個人情報への影響は個別に示されていません。",
+    "source": "https://emberpoint.com/news/notice/release20260715.html"
+  },
+  {
+    "id": "hackd-6922fc58c0d84f198d8f",
+    "fingerprint": "ebe7009455ed4782963b5333910786d1c8cff71443b26b37438c7fda36d69fde",
+    "action": "exclude",
+    "target": null,
+    "note": "資料にはシステム侵害などの記述がありますが、個人情報の流出または具体的な流出可能性は示されていません。"
+  },
+  {
+    "id": "hackd-afd155e58def78454dd2",
+    "fingerprint": "4efff8e694ae744f1d4787d4f656f122bb0bbc988d140c210ee57eb8161ac75b",
+    "action": "add",
+    "target": "hackd-afd155e58def78454dd2"
+  },
+  {
+    "id": "hackd-33417dd8ecb944399012",
+    "fingerprint": "e99e6177d1399e7e343462e5993cecbde091ad7db42de6d3f188dcddfdceb212",
+    "action": "review",
+    "target": null,
+    "note": "ニチレイ全体の事故は確認できましたが、ヨシケイ開発の個人情報への影響を示す個別公表は検索で確認できませんでした。"
+  },
+  {
+    "id": "hackd-34275664344d86e3f2f3",
+    "fingerprint": "9727d96aff4359a08cbfeda06e2ba1130485b45a16a15a5aebd5f3f2eb245a13",
+    "action": "add",
+    "target": "hackd-34275664344d86e3f2f3"
+  },
+  {
+    "id": "hackd-30200dba491f798ccc0a",
+    "fingerprint": "f54d6190fa3339684fe2f1cf2f26bcea4d22aa979d723196ef37bb514b372247",
+    "action": "exclude",
+    "target": null,
+    "note": "資料にはシステム侵害などの記述がありますが、個人情報の流出または具体的な流出可能性は示されていません。"
+  },
+  {
+    "id": "hackd-fac59dfdb608827ffeb7",
+    "fingerprint": "f465b948a0d5d116a7d324343a229d635d63aad20f496e8602fe0d719f406d33",
+    "action": "add",
+    "target": "hackd-fac59dfdb608827ffeb7"
+  },
+  {
+    "id": "hackd-81409ba9a0ca6792c0fe",
+    "fingerprint": "4f86227a88ec314d631fd867d75682c1a07d2da01f54d595925d84b0b459367c",
+    "action": "exclude",
+    "target": null,
+    "note": "資料にはシステム侵害などの記述がありますが、個人情報の流出または具体的な流出可能性は示されていません。"
+  },
+  {
+    "id": "hackd-167e1cb49ba6949b3c99",
+    "fingerprint": "dc2448e6352ffd7252ffc2e3b1edd3749b735d304e30a7c8c91ee27f9ea6f99e",
+    "action": "add",
+    "target": "hackd-167e1cb49ba6949b3c99"
+  },
+  {
+    "id": "hackd-4e5d3252eadb700ef2f2",
+    "fingerprint": "e63650a11bb49a276a1e06bc8133176c632a0e46532a9fe6d5b1400f10683f46",
+    "action": "add",
+    "target": "hackd-4e5d3252eadb700ef2f2",
+    "source": "https://www.jiu.ac.jp/news/detail/id=21437"
+  },
+  {
+    "id": "hackd-abeb8cc9f25f8de70c7c",
+    "fingerprint": "de95ce45727c3e9aefb081126f84d6084be59b7018407a58692ba441ebfeb616",
+    "action": "add",
+    "target": "hackd-abeb8cc9f25f8de70c7c",
+    "source": "https://www.kyoto-art.ac.jp/student/post/news/260701-10748/"
+  },
+  {
+    "id": "hackd-d7f01fbcd1cf47bf54aa",
+    "fingerprint": "47878bdb1659c266971fd2a4a46115a9fa9362ec103cb9d5fa916887deb99618",
+    "action": "add",
+    "target": "hackd-d7f01fbcd1cf47bf54aa"
+  },
+  {
+    "id": "hackd-9adc84bb52137cfdb34e",
+    "fingerprint": "bde5420f7a00900729ff32cd620e192936599c6478017db37a1c8709e2ac87c3",
+    "action": "exclude",
+    "target": null,
+    "note": "資料にはシステム侵害などの記述がありますが、個人情報の流出または具体的な流出可能性は示されていません。"
+  },
+  {
+    "id": "hackd-7edfd832adcde7dff216",
+    "fingerprint": "5026a5a84b3994cba000506dd832a6e22950b77df8b4142dc0639c0c23a34592",
+    "action": "add",
+    "target": "hackd-7edfd832adcde7dff216"
+  },
+  {
+    "id": "hackd-e28c35c132e060f64699",
+    "fingerprint": "3334cc30412b3361bac11d9643e93957428909c1d0b70276d2c63236141755a4",
+    "action": "add",
+    "target": "hackd-e28c35c132e060f64699"
+  },
+  {
+    "id": "hackd-198ab51f7f88b9310fbc",
+    "fingerprint": "303f6114c972fba23d10a817b6d17696b8ac8a8c8c5ecb2f6b5b87bfbeaa119d",
+    "action": "add",
+    "target": "hackd-198ab51f7f88b9310fbc",
+    "source": "https://www.japanpt.or.jp/info/20260709_090.html"
+  },
+  {
+    "id": "hackd-f1861aad9de43aa05897",
+    "fingerprint": "84358d01fcccc5a191b7c1492efb6fe8d4c41813a8319dda7e8dac2e1ab588d8",
+    "action": "add",
+    "target": "hackd-f1861aad9de43aa05897"
+  },
+  {
+    "id": "hackd-86342259d1651bf86960",
+    "fingerprint": "392c654dcdcf780cc850df10c5c1779f88c72619da391c02483018a4c226a31e",
+    "action": "exclude",
+    "target": null,
+    "note": "資料にはシステム侵害などの記述がありますが、個人情報の流出または具体的な流出可能性は示されていません。"
+  },
+  {
+    "id": "hackd-34516ee2ce7a300ab2e6",
+    "fingerprint": "fefc69395941ab471989ec2015ad7e1131a9de68e25feefeba6ff0dfc2359a05",
+    "action": "add",
+    "target": "hackd-34516ee2ce7a300ab2e6"
+  },
+  {
+    "id": "hackd-221f616513200fa95ec3",
+    "fingerprint": "cea0bd3d6d3604e5921c789825dd287defd98aa1b1b1591ef0d0990b6fef131e",
+    "action": "exclude",
+    "target": null,
+    "note": "資料にはシステム侵害などの記述がありますが、個人情報の流出または具体的な流出可能性は示されていません。"
+  },
+  {
+    "id": "hackd-e879fa5d9c63696456ff",
+    "fingerprint": "58f41dbb9c3dd77322698422b2c4b866ffbcbe033d9a929d8d5c0d11a2cb4df9",
+    "action": "exclude",
+    "target": null,
+    "note": "資料にはシステム侵害などの記述がありますが、個人情報の流出または具体的な流出可能性は示されていません。"
+  },
+  {
+    "id": "hackd-c95079a75c18ab684328",
+    "fingerprint": "449ed434f2f3faedfc64ce7a8b250137927124eb9e197cfd0d4e5b1c1f12e8aa",
+    "action": "exclude",
+    "target": null,
+    "note": "資料にはシステム侵害などの記述がありますが、個人情報の流出または具体的な流出可能性は示されていません。"
+  },
+  {
+    "id": "hackd-999f0ccdb879cbb588c1",
+    "fingerprint": "596622386edae0bbb363dddcfb847fb6c8608341a78291cf804c048309091427",
+    "action": "add",
+    "target": "hackd-999f0ccdb879cbb588c1"
+  },
+  {
+    "id": "hackd-92119dd9f59b07fef474",
+    "fingerprint": "e4bb5130e5b9a9c766bba59eab78c59069ee188cef60ddae4a96a808057cc87d",
+    "action": "add",
+    "target": "hackd-92119dd9f59b07fef474"
+  },
+  {
+    "id": "hackd-7e2e216b29980cc9e560",
+    "fingerprint": "57fd34948bf5c0f31ec3033b6674385a9faec78b95d752d1579ac43e172467f2",
+    "action": "exclude",
+    "target": null,
+    "note": "東武動物公園の公式発表では、同園の顧客情報が漏えいした事実は確認されていないと説明されています。",
+    "source": "https://cdn.tobuzoo.com/news/13370.html"
+  },
+  {
+    "id": "hackd-3f6f1052ddc33dc98660",
+    "fingerprint": "0634a32e3dc73d1d3bbb64aae205cd9a87ffc56f75d5e9ff813af2cf6d8f5b3d",
+    "action": "add",
+    "target": "hackd-3f6f1052ddc33dc98660"
+  },
+  {
+    "id": "hackd-59caecff1167f4b037dd",
+    "fingerprint": "a65b6b3a81ce5576ed55780a1878935921ab9be543d9dcf00bb6e6c9795ec5fb",
+    "action": "add",
+    "target": "hackd-59caecff1167f4b037dd"
+  },
+  {
+    "id": "hackd-7d0c6beafbd81ca98aaa",
+    "fingerprint": "4ec4032bdfa23243e66f3d10f4da9e114b47a8f1a88c7c5ac2df43f1cc372362",
+    "action": "exclude",
+    "target": null,
+    "note": "提供資料には個人情報の流出や閲覧の可能性を示す記述がありません。"
+  },
+  {
+    "id": "hackd-0579928257de8fa4fb57",
+    "fingerprint": "b26bcf6831a4dfd5abbefd684b2492428e6ba305816124ecd337ff5fb6df6c4b",
+    "action": "exclude",
+    "target": null,
+    "note": "提供資料には個人情報の流出や閲覧の可能性を示す記述がありません。"
+  },
+  {
+    "id": "hackd-002260f032837ee3c6bc",
+    "fingerprint": "adeec273e361240eb6bbd3574baa3f4559e945f0b5c0fbff97ebb81a89684030",
+    "action": "exclude",
+    "target": null,
+    "note": "提供資料には個人情報の流出や閲覧の可能性を示す記述がありません。"
+  },
+  {
+    "id": "hackd-bab00b1ba96857d3b591",
+    "fingerprint": "7519786b6b90f458e2a8d8174000f566441d95128a65f241c04cc85f27d604cd",
+    "action": "exclude",
+    "target": null,
+    "note": "提供資料には個人情報の流出や閲覧の可能性を示す記述がありません。"
+  },
+  {
+    "id": "hackd-85b825cdaf058494a11e",
+    "fingerprint": "162f5758f5143ee210dd2ae6a00fb535f8f782630db00bfd6ca96ba47b001ec0",
+    "action": "link",
+    "target": "medical-reviewed-739"
+  },
+  {
+    "id": "hackd-74ca31165509613f132d",
+    "fingerprint": "e2b5938daad069278f54268259b7188fe858225e9e0787e80c86473f7c79284c",
+    "action": "add",
+    "target": "hackd-74ca31165509613f132d"
+  },
+  {
+    "id": "hackd-6548420bf7374f8bb40a",
+    "fingerprint": "64522252b4d0ce70f07b154c3b4e6c1cfb5bfe3027b985d9e94750251c0619bc",
+    "action": "exclude",
+    "target": null,
+    "note": "提供資料には個人情報の流出や閲覧の可能性を示す記述がありません。"
+  },
+  {
+    "id": "hackd-73d691b979054d9aa625",
+    "fingerprint": "fee5bee733c19ac2a41fedb4377b3ffc192bf3eb64a2e2aba2ff10307c0dcda6",
+    "action": "add",
+    "target": "hackd-73d691b979054d9aa625"
+  },
+  {
+    "id": "hackd-0dab7ba9fa94b871a6e9",
+    "fingerprint": "9ce6423d281cb37b40459bc56230aa652c025482a40129743b18e54083c3c82b",
+    "action": "add",
+    "target": "hackd-0dab7ba9fa94b871a6e9"
+  },
+  {
+    "id": "hackd-37c6fffd6d5a692951bf",
+    "fingerprint": "d1d7a654a62c990be8e0cce4f9bb69b1a06745a6a4018996b8925b3971bd5060",
+    "action": "exclude",
+    "target": null,
+    "note": "個人情報への侵害または流出が否定されています。"
+  },
+  {
+    "id": "hackd-44ce91a7ae08855efc89",
+    "fingerprint": "c511bb8744d908d1be4c581bdefbe392d341b69408254d2058a1b578694f4864",
+    "action": "exclude",
+    "target": null,
+    "note": "ホテルの入金口座の改ざんは確認されていますが、予約者の個人情報流出は記載されていません。"
+  },
+  {
+    "id": "hackd-e9417f86bc82de6801c4",
+    "fingerprint": "780cf45eb40745d4a41da2441e5e9c8a1fd3b6a78d67245d1ac12f5f3641a8e2",
+    "action": "exclude",
+    "target": null,
+    "note": "公表対象は海外子会社のメールアカウントであり、親会社固有の個人情報への影響は記載されていません。",
+    "source": "https://www.teikokucp.co.jp/news/notice/2026/post_60.html"
+  },
+  {
+    "id": "hackd-4c6c87a0fc701d2093ce",
+    "fingerprint": "09af616511ad67b061be5071edfc6ae0fdf6751e6cf0d8dce3dbe81281fb7d60",
+    "action": "review",
+    "target": null,
+    "note": "4月28日の公式発表で受信メールの閲覧可能性は確認できましたが、メールに含まれる個人情報の範囲は明記されていません。",
+    "source": "https://www.teikokucp.co.jp/news/notice/2026/post_60.html"
+  },
+  {
+    "id": "hackd-740cfd0ec09179c828a9",
+    "fingerprint": "689e987da63814462f41b61c1750b46677ae4b250d276a6e16f5323914ef9035",
+    "action": "exclude",
+    "target": null,
+    "note": "提供資料には個人情報の流出や閲覧の可能性を示す記述がありません。"
+  },
+  {
+    "id": "hackd-4fccafac0745b167a862",
+    "fingerprint": "7ba4689b0a94b2794a3ed9dc82e324e4e1bd28edeb6148695aa0882eb0c8c4d2",
+    "action": "add",
+    "target": "hackd-4fccafac0745b167a862",
+    "source": "https://sp.baystars.co.jp/news/2026/05/0522_07.php"
+  },
+  {
+    "id": "hackd-ba9bcd12acfac06b0c35",
+    "fingerprint": "71c7bcacd86c5b10a6b13ae40dc1e1828ddd95f1a1103dc8764fec3781aa28d7",
+    "action": "add",
+    "target": "hackd-ba9bcd12acfac06b0c35"
+  },
+  {
+    "id": "hackd-74d97d6ba6fc2e6fe26e",
+    "fingerprint": "c828b625b8e816ff2fca1068e48dd51ef70b5eb571076fcd538fb91165320587",
+    "action": "exclude",
+    "target": null,
+    "note": "提供資料には個人情報の流出や閲覧の可能性を示す記述がありません。"
+  },
+  {
+    "id": "hackd-535ca5944205f6769eea",
+    "fingerprint": "49f62e5ca9a9bec69688251acd7dbbab0668117756875fb38c75f528a1b093e6",
+    "action": "add",
+    "target": "hackd-535ca5944205f6769eea"
+  },
+  {
+    "id": "hackd-b3fa32fa2319d1a9bd8d",
+    "fingerprint": "aa74871b127069e1423d82663c014783b02680a79e37303594c1280af8b0e261",
+    "action": "exclude",
+    "target": null,
+    "note": "提供資料には個人情報の流出や閲覧の可能性を示す記述がありません。"
+  },
+  {
+    "id": "hackd-f4bb84512db14acf1c93",
+    "fingerprint": "2f9a6c4271c16e3230e5ddb0b57e2a81eb4ad4614d84e39ffb19dc19ee7710d2",
+    "action": "exclude",
+    "target": null,
+    "note": "提供資料には個人情報の流出や閲覧の可能性を示す記述がありません。"
+  },
+  {
+    "id": "hackd-139413498b02d386f090",
+    "fingerprint": "26fe9cd5b08e1d68aaee23856b2f1667cba2b76832b061b06ac349b413ef0019",
+    "action": "add",
+    "target": "hackd-139413498b02d386f090"
+  },
+  {
+    "id": "hackd-eb4f2963aa73bec96d8f",
+    "fingerprint": "66fc4838a95951f90b2f75942db8d4e9f90423fdf79bbb41d401559399ebefaa",
+    "action": "exclude",
+    "target": null,
+    "note": "提供資料には個人情報の流出や閲覧の可能性を示す記述がありません。"
+  },
+  {
+    "id": "hackd-fdeced2011ba72778f3b",
+    "fingerprint": "5dd2ca812f830facea4d1bababc2f21fd924d863d49ce118aaf64c85454f6194",
+    "action": "exclude",
+    "target": null,
+    "note": "個人情報への侵害または流出が否定されています。"
+  },
+  {
+    "id": "hackd-2a202584b91179e943be",
+    "fingerprint": "101b449a0ba9877b8a0f90cb1b2c7bb5d34dcc931acb5733e0ccab50f11da697",
+    "action": "add",
+    "target": "hackd-2a202584b91179e943be",
+    "source": "https://www.zojirushi.co.jp/important/info/20260513.pdf"
+  },
+  {
+    "id": "hackd-a5c4e923dd16604bdd80",
+    "fingerprint": "a5ec674b08c147e729bdd1e5e8c6ff211cc086120b5996c6c94e274f99cb6d82",
+    "action": "add",
+    "target": "hackd-a5c4e923dd16604bdd80"
+  },
+  {
+    "id": "hackd-d3a8c750fb6b2abc32c9",
+    "fingerprint": "1e2636224b292551cd05d24adaa58c12b102373bdbc8ca51a2b9c6f13398277c",
+    "action": "exclude",
+    "target": null,
+    "note": "提供資料には個人情報の流出や閲覧の可能性を示す記述がありません。"
+  },
+  {
+    "id": "hackd-a31b74fb11f38d3d952f",
+    "fingerprint": "b5e4afdf9e807447305a571a45cd2a5efcd2e2c116a7e03fce302994aa65ddb8",
+    "action": "add",
+    "target": "hackd-a31b74fb11f38d3d952f"
+  },
+  {
+    "id": "hackd-a7332d9a40abecc3fdd7",
+    "fingerprint": "d54e5cf6413506689fb0993dad3af9c41f0ef6eee5cb5c446f29040ef2e1d50d",
+    "action": "exclude",
+    "target": null,
+    "note": "提供資料には個人情報の流出や閲覧の可能性を示す記述がありません。"
+  },
+  {
+    "id": "hackd-3a411e5d3be303b59937",
+    "fingerprint": "f3e8c3e95d59c546ceeb74edf30d46abcfe45da61da3304868876775377a3637",
+    "action": "add",
+    "target": "hackd-3a411e5d3be303b59937",
+    "source": "https://www.ogb.go.jp/-/media/Files/OGB/Soumu/sintyaku/fuseiakusesu.pdf"
+  },
+  {
+    "id": "hackd-27cbd9fc61901061d4ac",
+    "fingerprint": "0fc0e9fbbf61b0c3a4d822a3437349df4ec163cf7f66b1a8f6fd70e21955134f",
+    "action": "add",
+    "target": "hackd-27cbd9fc61901061d4ac",
+    "source": "https://www.ogb.go.jp/-/media/Files/OGB/Soumu/sintyaku/fuseiakusesu.pdf"
+  },
+  {
+    "id": "hackd-7328123345084b261549",
+    "fingerprint": "ac84981031c5106ff38d2e58f3b219fd230fe3b1608f9ab12d0e3e95de451c1d",
+    "action": "review",
+    "target": null,
+    "note": "公式発表では海外拠点の社外関係者情報などの流出可能性を示していますが、個人情報を含むか具体的な項目を確認できませんでした。",
+    "source": "https://www.denso.com/jp/ja/newsroom/news/2026/20260430-01/"
+  },
+  {
+    "id": "hackd-0252be647171fa5ed392",
+    "fingerprint": "a9571c559854f67da82616a57e80d5e3fe568e51b7184f3e392618e4de26ead6",
+    "action": "add",
+    "target": "hackd-0252be647171fa5ed392"
+  },
+  {
+    "id": "hackd-13924b858d916d2f6706",
+    "fingerprint": "3bede7b527875266dbb04c3b4e8d8ccb864cac0b9fa9c23c01bdca8b7b81941a",
+    "action": "link",
+    "target": "edu2-tohoku-20260501"
+  },
+  {
+    "id": "hackd-fc47bc6486af8f700fec",
+    "fingerprint": "22d0e50df74504f7ab5448461fe2b244c4d9c8ee795548cef0f3a8f46cb876e4",
+    "action": "exclude",
+    "target": null,
+    "note": "提供資料には個人情報の流出や閲覧の可能性を示す記述がありません。"
+  },
+  {
+    "id": "hackd-9f4eafca509e5967e4c8",
+    "fingerprint": "eca4c452e04155783872452f347b6c7bda0184bb935b46eae157087bdaf31912",
+    "action": "exclude",
+    "target": null,
+    "note": "提供資料には個人情報の流出や閲覧の可能性を示す記述がありません。"
+  },
+  {
+    "id": "hackd-6dbd57136aa7f1fda606",
+    "fingerprint": "c6a64b1206911a8a4df0c9799ceba69a7c7ac52b6d2532ba69971b0bc422fcf2",
+    "action": "add",
+    "target": "hackd-6dbd57136aa7f1fda606"
+  },
+  {
+    "id": "hackd-06232875d582de378ee9",
+    "fingerprint": "c4e90267aa062637f6d80849f2d625dd55349f83c5623422351e6cd09f3b042c",
+    "action": "add",
+    "target": "hackd-06232875d582de378ee9"
+  },
+  {
+    "id": "hackd-866a5962a9c0040835a4",
+    "fingerprint": "86cf6242b215763de0be6d02b7ee89d25d19d11cde1874b6273fc3f5cd2a5f48",
+    "action": "add",
+    "target": "hackd-866a5962a9c0040835a4"
+  },
+  {
+    "id": "hackd-9fb9d5283e086dd004d7",
+    "fingerprint": "e6108f1af9dba4d1996d448ded43c6cedafdc48e930461f93e6ef1382044a37f",
+    "action": "exclude",
+    "target": null,
+    "note": "提供資料には個人情報の流出や閲覧の可能性を示す記述がありません。"
+  },
+  {
+    "id": "hackd-907772dcad23e701a224",
+    "fingerprint": "2b6c41a360abcad4954fd6ecd2329947e36fe615b913fc76a053ea9dedc4082b",
+    "action": "exclude",
+    "target": null,
+    "note": "提供資料には個人情報の流出や閲覧の可能性を示す記述がありません。"
+  },
+  {
+    "id": "hackd-51d30b62b81f5db16a41",
+    "fingerprint": "5b6d1ba53b4dd63e5bffa5d321311407a633c2b8607cb11f8ebbbae496d2ee78",
+    "action": "exclude",
+    "target": null,
+    "note": "提供資料には個人情報の流出や閲覧の可能性を示す記述がありません。"
+  },
+  {
+    "id": "hackd-7a6e0b10a8d0e8e7bac8",
+    "fingerprint": "c1a67bce75b4316a2cc9334213a522da96d0aa2c99bbb95a060e9d3e2fd5a948",
+    "action": "link",
+    "target": "school-review-2919"
+  },
+  {
+    "id": "hackd-1a21f5181c008c5532a5",
+    "fingerprint": "6f9e75a712c33670af1c2ab54e5b91c6c3a9f903c0c09d438db5cec5673aa83c",
+    "action": "add",
+    "target": "hackd-1a21f5181c008c5532a5"
+  },
+  {
+    "id": "hackd-f9f0e2d646f16072263f",
+    "fingerprint": "773852f364378d0cd647972586abe66675f3a682fc6e9a08a92a5cb238f4607f",
+    "action": "add",
+    "target": "hackd-f9f0e2d646f16072263f"
+  },
+  {
+    "id": "hackd-6851e87ee2426fc4e19c",
+    "fingerprint": "28f8ddfff77dcef8511fbb6dc032a11ed7c1c07ad78ca21e91069f2f90b1773c",
+    "action": "add",
+    "target": "hackd-6851e87ee2426fc4e19c",
+    "source": "https://ielove-group.jp/news/detail-1379"
+  },
+  {
+    "id": "hackd-89a14fdd50f2c91d8d0e",
+    "fingerprint": "b08eed6d7ebf5afe0c7e710e15d9d583be59bbf892daba984246efc667038a05",
+    "action": "add",
+    "target": "hackd-89a14fdd50f2c91d8d0e"
+  },
+  {
+    "id": "hackd-f0320e8fbf26cd2022c5",
+    "fingerprint": "6d0d1232aa59f1e33f8e3d4a844cc67f453778ae87aa9e12562ea1433e3ecb34",
+    "action": "exclude",
+    "target": null,
+    "note": "提供資料には個人情報の流出や閲覧の可能性を示す記述がありません。"
+  },
+  {
+    "id": "hackd-3124052471316b624e21",
+    "fingerprint": "4fee47648692ebe0606e0a3b3131544a7a2f69fa1ca9c2e33da3694ce34b8c35",
+    "action": "exclude",
+    "target": null,
+    "note": "提供資料には個人情報の流出や閲覧の可能性を示す記述がありません。"
+  },
+  {
+    "id": "hackd-534745965d5910649bac",
+    "fingerprint": "c0fc3be4651a397775024c1ddcdd2d02648a942668ec5df50adcaf1a8070f3ff",
+    "action": "exclude",
+    "target": null,
+    "note": "提供資料には個人情報の流出や閲覧の可能性を示す記述がありません。"
+  },
+  {
+    "id": "hackd-a95bd0fd15b72b87bb5c",
+    "fingerprint": "9fb5db95dc60e65086687b9f506be820ed18706594a9a11ce046f791b5e486b1",
+    "action": "add",
+    "target": "hackd-a95bd0fd15b72b87bb5c"
+  },
+  {
+    "id": "hackd-70da6745c99ac1d900e4",
+    "fingerprint": "25f9278c99834b3715b4ff2aafcd3adcd5326b6081930fa06da7eedfa022af47",
+    "action": "exclude",
+    "target": null,
+    "note": "提供資料には個人情報の流出や閲覧の可能性を示す記述がありません。"
+  },
+  {
+    "id": "hackd-33be5f01b23525a1b902",
+    "fingerprint": "61f7a37299e8f0f0645395d4d1d32d2b73469eba5b6c7322c9a5be1ba351e390",
+    "action": "exclude",
+    "target": null,
+    "note": "提供資料には個人情報の流出や閲覧の可能性を示す記述がありません。"
+  },
+  {
+    "id": "hackd-34f4d25bf3a2e0ad55a2",
+    "fingerprint": "14f6ef350e3b43268d6ea577d735041998cce2ed1ad39d6ecc67fdfe48fcc264",
+    "action": "add",
+    "target": "hackd-34f4d25bf3a2e0ad55a2",
+    "source": "https://internet.watch.impress.co.jp/docs/news/2102758.html"
+  },
+  {
+    "id": "hackd-34c857c32a43dab29346",
+    "fingerprint": "3473592ea3f40d8b109537895af3d77d3501224e2122513d9bc385335f08198c",
+    "action": "add",
+    "target": "hackd-34c857c32a43dab29346",
+    "source": "https://www.security-next.com/183008"
+  },
+  {
+    "id": "hackd-9af6d19fb17a17320e24",
+    "fingerprint": "ac1f2506c20788ac020945f2e75562ca5d369b317e8539bb1afa44d85176da9e",
+    "action": "link",
+    "target": "zetton-mail-20260327"
+  },
+  {
+    "id": "hackd-f042bf5e06fa5c83e184",
+    "fingerprint": "5631b93bfa9a957adfe5f6fd27863c773fd41d2aca68bbef3855a5ce9b304f55",
+    "action": "exclude",
+    "target": null,
+    "note": "提供資料には個人情報の流出や閲覧の可能性を示す記述がありません。"
+  },
+  {
+    "id": "hackd-3ece0b7e6beaf9308957",
+    "fingerprint": "006ed274dd93a27fb3614d8e27aea2b4ee284d69d0f2d969130bf33a684f7465",
+    "action": "add",
+    "target": "hackd-3ece0b7e6beaf9308957"
+  },
+  {
+    "id": "hackd-130093e40dd21fbbe851",
+    "fingerprint": "b629444879c2e13a4b08959d4887e946471bef6de9acbf2ddb7985e8a80c14db",
+    "action": "add",
+    "target": "hackd-130093e40dd21fbbe851"
+  },
+  {
+    "id": "hackd-06794d1751b22e915481",
+    "fingerprint": "89fd1bb8159c7063f6186a60f3471f43ca607d03b018b6ed5984e276637aa7a1",
+    "action": "add",
+    "target": "hackd-06794d1751b22e915481"
+  },
+  {
+    "id": "hackd-deac2c0839665e5ff61f",
+    "fingerprint": "9a2d2306ba65bd0c127ea428379cda61f4fc7231a189cb4171e02f65889eb7af",
+    "action": "exclude",
+    "target": null,
+    "note": "個人情報の流出や具体的な影響が資料で裏づけられていません。"
+  },
+  {
+    "id": "hackd-dd7f30cac90d89a8616a",
+    "fingerprint": "2b2328b3765a2c40b4030cd90ac864ac8ae481b26825328d894198dc1e3ab340",
+    "action": "add",
+    "target": "hackd-dd7f30cac90d89a8616a"
+  },
+  {
+    "id": "hackd-075d4c613374cc7d8c29",
+    "fingerprint": "8e73e7313349223b2b320730b9dc73fa23e561462d91c91873dfbfe0033bb405",
+    "action": "add",
+    "target": "hackd-075d4c613374cc7d8c29",
+    "source": "https://corporate.joyfull.co.jp/info/62/pdf/20260326kouhyo02.pdf"
+  },
+  {
+    "id": "hackd-1e9f2867a87e43bcb9a3",
+    "fingerprint": "ae85dccc314dfd64379956dfe914509e7837f733cfaea1ae82555dcf4359cca2",
+    "action": "add",
+    "target": "hackd-1e9f2867a87e43bcb9a3"
+  },
+  {
+    "id": "hackd-71efbcb60132c6687a2c",
+    "fingerprint": "e57e1b75ccda9d71858390a51401aaf7dbee463fd18e35946ccc40fbbfb3a0e5",
+    "action": "add",
+    "target": "hackd-71efbcb60132c6687a2c"
+  },
+  {
+    "id": "hackd-a7e965b8633aba858bea",
+    "fingerprint": "93146d45af250961be568fb127be32fb377ede3797c163b9be4c0f51f27b3f80",
+    "action": "add",
+    "target": "hackd-a7e965b8633aba858bea",
+    "source": "https://scan.netsecurity.ne.jp/article/2026/05/21/55320.html"
+  },
+  {
+    "id": "hackd-3c038ab336ae4052d8d4",
+    "fingerprint": "b409a0e8f8e111001e670191020ebc20bcd8fd377e7e4a63c64339d88cc33270",
+    "action": "add",
+    "target": "hackd-3c038ab336ae4052d8d4"
+  },
+  {
+    "id": "hackd-87a8996510eef773a95a",
+    "fingerprint": "6e759ca9f13d66103d16b812859656a0e5327f73283b03159842d8cbc0cd6ddd",
+    "action": "exclude",
+    "target": null,
+    "note": "個人情報の流出や具体的な影響が資料で裏づけられていません。"
+  },
+  {
+    "id": "hackd-aee1d3ac3c8d66383a60",
+    "fingerprint": "7ede8b2c3825f680d10d81378f31ad6424a0fb3296d5780d8080a20c4d4132b1",
+    "action": "exclude",
+    "target": null,
+    "note": "個人情報の流出や具体的な影響が資料で裏づけられていません。"
+  },
+  {
+    "id": "hackd-2374c4ed6a029681b0a7",
+    "fingerprint": "f1542705e69489f564dc94c2f848245cbf98a91c68ec495570efdba12125bba7",
+    "action": "exclude",
+    "target": null,
+    "note": "個人情報の流出や具体的な影響が資料で裏づけられていません。"
+  },
+  {
+    "id": "hackd-c95373976c275b65a0f7",
+    "fingerprint": "541379e77487c23cdf8204413b999c6225ee0526ee571c6a93f46fc4afe901fe",
+    "action": "exclude",
+    "target": null,
+    "note": "個人情報の流出や具体的な影響が資料で裏づけられていません。"
+  },
+  {
+    "id": "hackd-adfdede687a23a352fca",
+    "fingerprint": "22fc742efd1211a732a425ed42a71713bdbb534e93685455ce2e933475e2eb80",
+    "action": "add",
+    "target": "hackd-adfdede687a23a352fca"
+  },
+  {
+    "id": "hackd-606638cb27492da4b297",
+    "fingerprint": "c3a09f9c001ca950de4537132814e75bba18f2583abd380270b05ca93d37135e",
+    "action": "exclude",
+    "target": null,
+    "note": "個人情報の流出や具体的な影響が資料で裏づけられていません。"
+  },
+  {
+    "id": "hackd-d219efbbf1b84fc3b245",
+    "fingerprint": "48218ccd276d391bd6082d4a31badd51c7f06c8c315c1b74cd34feb7b3e914f3",
+    "action": "exclude",
+    "target": null,
+    "note": "個人情報の流出や具体的な影響が資料で裏づけられていません。"
+  },
+  {
+    "id": "hackd-651b7f6e9269a699743d",
+    "fingerprint": "a7c552a60d54c6d3cb74f9e5f5ba9d3d9d09e44c4fdd91942c5ed69878a85df5",
+    "action": "exclude",
+    "target": null,
+    "note": "個人情報の流出や具体的な影響が資料で裏づけられていません。"
+  },
+  {
+    "id": "hackd-2d3d5fc94aca52868be2",
+    "fingerprint": "3a572754042a4d0f736f6c6c3cd1c0cd2f2481f380b092f3e51ab8e68a3d6080",
+    "action": "exclude",
+    "target": null,
+    "note": "個人情報の流出や具体的な影響が資料で裏づけられていません。"
+  },
+  {
+    "id": "hackd-f0c14ecce7bcef9c0ed0",
+    "fingerprint": "2b39c1a09f468df1bf2c8519fd8d7d87909a4a2181d6539e0514bbf6008d3c29",
+    "action": "exclude",
+    "target": null,
+    "note": "6月4日の最終報告で、周辺サーバーを含む調査の結果、個人情報の漏えいは発生していないと判断されています。",
+    "source": "https://chs.nihon-u.ac.jp/information/2026/06/04/32385/"
+  },
+  {
+    "id": "hackd-5202d1cc6d789d6b36ae",
+    "fingerprint": "712ae26b11fffd8973ebeb2dcb1f304fa0c8af7346fe1e86b7cda2a3b1cc1f7f",
+    "action": "exclude",
+    "target": null,
+    "note": "個人情報の流出や具体的な影響が資料で裏づけられていません。"
+  },
+  {
+    "id": "hackd-cacb9050e6b9f5c6570d",
+    "fingerprint": "6d110b8b9a2e2f4a0b92c958753d424836e985a2a24edf9f8d637bd5731ca556",
+    "action": "exclude",
+    "target": null,
+    "note": "個人情報の流出や具体的な影響が資料で裏づけられていません。"
+  },
+  {
+    "id": "hackd-aadec7fe875460f4f481",
+    "fingerprint": "9d96d8ec16231c05d45b35ad981229d47310f88e9548b868e3fb12f2192061be",
+    "action": "exclude",
+    "target": null,
+    "note": "個人情報の流出や具体的な影響が資料で裏づけられていません。"
+  },
+  {
+    "id": "hackd-241ea4c3f1e5585bcb47",
+    "fingerprint": "e589d94f3c560ccf056385de09dbdd18ffccd2e65c156059c91dfda9312826e6",
+    "action": "exclude",
+    "target": null,
+    "note": "続報の出典で、預かった個人情報は流出していないとの調査結果が示されています。"
+  },
+  {
+    "id": "hackd-4804ec6fca024e5745c5",
+    "fingerprint": "fd9f0f31273ba058f824972d7438a973e464b7f6b013bb3b8bfcfd942db51aef",
+    "action": "exclude",
+    "target": null,
+    "note": "個人情報の流出や具体的な影響が資料で裏づけられていません。"
+  },
+  {
+    "id": "hackd-a60fdadbe16c20551dd7",
+    "fingerprint": "204f0a37faa59d95527eb01f11f6b2c22ef3f588843efbaec3f0c0754c9f95f8",
+    "action": "link",
+    "target": "ja-akitakita-life-20260220"
+  },
+  {
+    "id": "hackd-2424697c61eafa1f5a1f",
+    "fingerprint": "9f2cff9e2db792d772d322c73455f3ac02409de0b4b2751461f6697ac8d59ae8",
+    "action": "add",
+    "target": "hackd-2424697c61eafa1f5a1f"
+  },
+  {
+    "id": "hackd-95b412917a981518a0c2",
+    "fingerprint": "9bb126e53e19930f6e85d8c708b6f50ae5d8cc13fcafa979d6b3bfeb137437e2",
+    "action": "exclude",
+    "target": null,
+    "note": "個人情報の流出や具体的な影響が資料で裏づけられていません。"
+  },
+  {
+    "id": "hackd-0e3d3aba9e157c1cfa56",
+    "fingerprint": "480c4368f3f614fc45e640eb50df110bf5c8f1e243057dc447399a8c73d903d4",
+    "action": "add",
+    "target": "hackd-0e3d3aba9e157c1cfa56"
+  },
+  {
+    "id": "hackd-de60ff8f2070dc9d4006",
+    "fingerprint": "6fc0e72d8316959cdd0de5a6bb8e5552c54befed0fdafda578d4be85d4f30170",
+    "action": "exclude",
+    "target": null,
+    "note": "個人情報の流出や具体的な影響が資料で裏づけられていません。"
+  },
+  {
+    "id": "hackd-a31aba95438825f9cf3b",
+    "fingerprint": "1888f51d74cbdd20430ae70f2f69309c22912b7e542d5035fa8743f5750a22c3",
+    "action": "exclude",
+    "target": null,
+    "note": "個人情報の流出や具体的な影響が資料で裏づけられていません。"
+  },
+  {
+    "id": "hackd-a0a5a801140bac8c5caf",
+    "fingerprint": "40308f497c6411930ff85241928bdd1efb64b6aab3bcbe1ebf93bf6a38b4991e",
+    "action": "add",
+    "target": "hackd-a0a5a801140bac8c5caf"
+  },
+  {
+    "id": "hackd-a1cff5f2ff4c27641e1f",
+    "fingerprint": "921334af6697d4ff75895640ae791efd01de0dbd1d3b5b7d091ecba53487e7dd",
+    "action": "exclude",
+    "target": null,
+    "note": "個人情報の流出や具体的な影響が資料で裏づけられていません。"
+  },
+  {
+    "id": "hackd-61849a45d3dea953962e",
+    "fingerprint": "d11517a030e6dc0ddba04aadec03963214c9eac2b39dc8e58c647a02d3dabdc1",
+    "action": "exclude",
+    "target": null,
+    "note": "個人情報の流出や具体的な影響が資料で裏づけられていません。"
+  },
+  {
+    "id": "hackd-7dc6b19c00df9765cc5a",
+    "fingerprint": "9a9a75dff145828a7e3954b5ac1e475dbdc32e052e447638c1d4d8c0d3864e51",
+    "action": "add",
+    "target": "hackd-7dc6b19c00df9765cc5a"
+  },
+  {
+    "id": "hackd-f73d2c52789a68bf4561",
+    "fingerprint": "8ec97a87d2deb7debf31379b3959b989c2a7eb1ffb3fed7f9f6ac85ff9f91fed",
+    "action": "add",
+    "target": "hackd-f73d2c52789a68bf4561"
+  },
+  {
+    "id": "hackd-3f5fba5e137eea201c52",
+    "fingerprint": "cd552417e66ff7808fb9f10e8e29bd3ce50b667fabad2d34753ef9e5286b3931",
+    "action": "exclude",
+    "target": null,
+    "note": "個人情報の流出や具体的な影響が資料で裏づけられていません。"
+  },
+  {
+    "id": "hackd-a1b5edcc7a135f0dee96",
+    "fingerprint": "d1d44b17b8a522a564ce2d993e9cb858f48c207cee985b66c55e4bead4cc9a7c",
+    "action": "exclude",
+    "target": null,
+    "note": "個人情報の流出や具体的な影響が資料で裏づけられていません。"
+  },
+  {
+    "id": "hackd-8245b3455a601b075c49",
+    "fingerprint": "985d2d76e4f1ec7d34b49a2f578144e39ce6cfad2cecb55b1346339983a76f98",
+    "action": "exclude",
+    "target": null,
+    "note": "個人情報の流出や具体的な影響が資料で裏づけられていません。"
+  },
+  {
+    "id": "hackd-6562573aaf65fc5945d9",
+    "fingerprint": "2bd9954b5e111b82a990e6b97e78da0e3b400321223eaf60b88aab94fc948b3b",
+    "action": "exclude",
+    "target": null,
+    "note": "個人情報の流出や具体的な影響が資料で裏づけられていません。"
+  },
+  {
+    "id": "hackd-e9f346f10e046f5e56e9",
+    "fingerprint": "cc4a79d41ef099fadf6b18216e33a4fc713428995c5e04be6e8b486d857d73cb",
+    "action": "exclude",
+    "target": null,
+    "note": "個人情報の流出や具体的な影響が資料で裏づけられていません。"
+  },
+  {
+    "id": "hackd-a3c0efc9451f0f8385fc",
+    "fingerprint": "4179a60bf1f6ec1d366ed2dbac87d2295cabe8fd432a3e84be5e09e6effe081e",
+    "action": "add",
+    "target": "hackd-a3c0efc9451f0f8385fc"
+  },
+  {
+    "id": "hackd-095885e35fa0f60bc9e9",
+    "fingerprint": "782c39ae3f835489dfd0e8d71696df2ba28ea8479861bf689fd78f702d885029",
+    "action": "exclude",
+    "target": null,
+    "note": "個人情報の流出や具体的な影響が資料で裏づけられていません。"
+  },
+  {
+    "id": "hackd-adfa3a2cd7827581359f",
+    "fingerprint": "447fb811a63fa9e99f541240bec6688ebd2933f8fab5f3ae25c680713b21066e",
+    "action": "add",
+    "target": "hackd-adfa3a2cd7827581359f"
+  },
+  {
+    "id": "hackd-5b0b4c8c06c756f79045",
+    "fingerprint": "054572112bc3635e7cd4c3c0059180c1469ad79df65bfee44c7ddcddd1709718",
+    "action": "add",
+    "target": "hackd-5b0b4c8c06c756f79045"
+  },
+  {
+    "id": "hackd-c7663cf38493e1c85aa1",
+    "fingerprint": "857f88868b1548e4f5d7c77dc6b65e6c65c6597d148af3892e9493fda3c6f223",
+    "action": "exclude",
+    "target": null,
+    "note": "対象はJR九州本体を除くグループ会社であり、この組織自身の個人情報事故としては追加しません。"
+  },
+  {
+    "id": "hackd-55e44f7931c4f2db065b",
+    "fingerprint": "a00eb807aeaaef68c9847910fdd1762a6ede5b9e57aaf2e17af26e634844f533",
+    "action": "add",
+    "target": "hackd-55e44f7931c4f2db065b"
+  },
+  {
+    "id": "hackd-97a6ac5e35699c984d83",
+    "fingerprint": "ff0216bb3995e0f8a3c0d5d5a6ebad16f72ce88d4be886df2c2dc2baaf779c44",
+    "action": "exclude",
+    "target": null,
+    "note": "個人情報の流出や具体的な影響が資料で裏づけられていません。"
+  },
+  {
+    "id": "hackd-44c8e4e386867e7f43d4",
+    "fingerprint": "dd5244373b7953314ce42cd730491d18d96ef5f8ee58884639c70fc5521db8c2",
+    "action": "add",
+    "target": "hackd-44c8e4e386867e7f43d4"
+  },
+  {
+    "id": "hackd-078e90473804fd513151",
+    "fingerprint": "c7ca548078195a6a13d9ade947e7b00303b700d5433b2a4a9a6005652912618f",
+    "action": "add",
+    "target": "hackd-078e90473804fd513151"
+  },
+  {
+    "id": "hackd-866a5d79a9646e88c5b8",
+    "fingerprint": "9aa709dd3a717bb91a4adf37961fa4b41acf3abd965b432d904135fe897c4fc3",
+    "action": "add",
+    "target": "hackd-866a5d79a9646e88c5b8"
+  },
+  {
+    "id": "hackd-f421f2c8bce1195c59fb",
+    "fingerprint": "ffe6c8bc0f6ee0c3ca8665081df89f3a876646f8621f6dc39afaa26f9e21c3b3",
+    "action": "add",
+    "target": "hackd-f421f2c8bce1195c59fb"
+  },
+  {
+    "id": "hackd-70cbd5814cdaa3a0f99b",
+    "fingerprint": "2f38f2298b8d714a26c3671aa2ebc5a6d5a2505e5b551e87c75669d0a0a2cb52",
+    "action": "link",
+    "target": "auto-20261210-42fd3e"
+  },
+  {
+    "id": "hackd-40e807bb6dd3026f8cad",
+    "fingerprint": "c29283e135a058ba1c9738d17bb5e9b6df2d7d49bdabdb1d6128506de69c23c9",
+    "action": "link",
+    "target": "auto-20261222-ff66b7"
+  },
+  {
+    "id": "hackd-bff4023bf9bb1f93cbf3",
+    "fingerprint": "8acb02e1836a12d2e226b08c82301d5b51b0380f7c75afa0cc75edefa1a3c277",
+    "action": "link",
+    "target": "auto-20261224-f5a415"
+  },
+  {
+    "id": "hackd-98396bc2230c7f81f5b1",
+    "fingerprint": "b330ad339895dab0b8dd86e0a0797c446e50986f18390d60ee74514e67a499ef",
+    "action": "link",
+    "target": "auto-20261223-5a9084"
+  },
+  {
+    "id": "hackd-ada4183f554d83b26b5f",
+    "fingerprint": "e7463e3039b56392f1b37275e2a762492df1ffc791beea6a38997a257f0f520c",
+    "action": "link",
+    "target": "auto-20261223-610024"
+  },
+  {
+    "id": "hackd-fc4bb5cdb0736ee86abe",
+    "fingerprint": "d5a0eea1d90967758664bff5cf11ad7e6dfcb84420a743fac9cd65b207feb129",
+    "action": "link",
+    "target": "auto-20261021-ff9e4f"
+  },
+  {
+    "id": "hackd-c279a25d071702c9d8f8",
+    "fingerprint": "30bf77b6b064f125327bbb4306128904116f1f10f2ea5a99529a7331d303c31c",
+    "action": "link",
+    "target": "auto-20261223-7702b0"
+  },
+  {
+    "id": "hackd-e1afb6b3bf88e03dd63c",
+    "fingerprint": "01248beaf5a92be05bf9e7770d702f5b4c1b7586abd421464a6683dfaf4bb83c",
+    "action": "link",
+    "target": "auto-20261201-d5b12c"
+  },
+  {
+    "id": "hackd-0b59f06e217d8e4fe61e",
+    "fingerprint": "bdb7eb30909417baa81131a481c44e71dc9c2ef1d33261016b9047bed424f055",
+    "action": "link",
+    "target": "auto-20261218-217e27"
+  },
+  {
+    "id": "hackd-3090e893c45104056180",
+    "fingerprint": "28773edf1325778d30da3d04cf34b70970118634db42a8de925c051109702bc6",
+    "action": "link",
+    "target": "auto-20261223-8ef1e2"
+  },
+  {
+    "id": "hackd-2691f91aacfbe858ca9a",
+    "fingerprint": "19f4d52110b8adbf1447c5f12fba131b49445790f82916f0261c90610e0e4394",
+    "action": "link",
+    "target": "auto-20261223-b183d7"
+  },
+  {
+    "id": "hackd-d76e948240a8f13750bd",
+    "fingerprint": "cd0aee00c3ed84d984bf4f8b4da95724f851ab0ad80790bb6d6610462d86e30a",
+    "action": "link",
+    "target": "auto-20261222-4c17e9"
+  },
+  {
+    "id": "hackd-195a99cd58775815e9af",
+    "fingerprint": "39d478ae2c3860e32de585488f3d799e6e66411b20bafdf654c7d01419865295",
+    "action": "link",
+    "target": "auto-20261222-e38013"
+  },
+  {
+    "id": "hackd-844813abec4cadc6025b",
+    "fingerprint": "1cf46cb6518d15371becac2b699cd7b5af9227338f354d21b73c7f4ac575357d",
+    "action": "link",
+    "target": "auto-20261222-696fd4"
+  },
+  {
+    "id": "hackd-eb6ceeb282fe2f267235",
+    "fingerprint": "9001158d3d7217927d7d06d09d0f7252313db99f67a5bc74907e33c0c3bcfcc3",
+    "action": "link",
+    "target": "auto-20261215-994a98"
+  },
+  {
+    "id": "hackd-6cec56ea79cca76247d6",
+    "fingerprint": "0e4635b59370044125326baec31880a6163fd004cf832a75cf88b7f95e04c3e1",
+    "action": "link",
+    "target": "auto-20261221-ed3b88"
+  },
+  {
+    "id": "hackd-d7bacf7ed1af14868066",
+    "fingerprint": "5f236d52cb69e7eb9ba00e0665dd2c5b5f96fd4e1e4bef987a9816c9f052cd1b",
+    "action": "link",
+    "target": "auto-20261221-1edb19"
+  },
+  {
+    "id": "hackd-7fe7b375e30f3b62d1eb",
+    "fingerprint": "7ef8c963a5c6620dde09c87c34c92cbe1198d61551bb07f83fc31a976aa28e8f",
+    "action": "link",
+    "target": "auto-20261221-21e02f"
+  },
+  {
+    "id": "hackd-260aad937c4db947e82e",
+    "fingerprint": "705502117456f1c221e723ffe7e7495751f0e6d3a6dbd208231a4c7f7b00eeff",
+    "action": "link",
+    "target": "reviewed-20261218-257bda"
+  },
+  {
+    "id": "hackd-dd0fc5233d5087b2b3cf",
+    "fingerprint": "5315a8c7e9fff79f5ffec1ef4801d700d63003b298c0b4a2bb585c7e2de19f18",
+    "action": "link",
+    "target": "auto-20261218-57204e"
+  },
+  {
+    "id": "hackd-e568cc3f5d3ca099233c",
+    "fingerprint": "43beaff660d0645d89b29bb7400ffce11f7f792e2790ec16d43955f741da91fc",
+    "action": "link",
+    "target": "reviewed-20261218-9f2937"
+  },
+  {
+    "id": "hackd-19032669c1890bdffd4c",
+    "fingerprint": "bfa743a9d366b12da7c24e15a4beb6fb463fc576bbe5f574ad88c040604cae03",
+    "action": "link",
+    "target": "reviewed-20261209-806a49"
+  },
+  {
+    "id": "hackd-511dc5634a50d5fd1737",
+    "fingerprint": "d9eb60305027f31fa25eb4e2b2cc0073eb73b921eb26cb2aab70bb23eaa2afa1",
+    "action": "link",
+    "target": "auto-20261218-cafdb0"
+  },
+  {
+    "id": "hackd-66e06cab8f947bcf71ea",
+    "fingerprint": "96ac0d01ec5b8792c10db01598af5237b2a627044d2c461ce62b90ba1d1761d7",
+    "action": "link",
+    "target": "auto-20261218-450dc3"
+  },
+  {
+    "id": "hackd-c21bb220e8b53aecc919",
+    "fingerprint": "4437319de133b493e3c4bd2ec1b7ecdd69c22cb5c0dbfd16ab82b15aa6f044b2",
+    "action": "link",
+    "target": "auto-20261218-b06dab"
+  },
+  {
+    "id": "hackd-6a60a5cbd58779d91141",
+    "fingerprint": "2fb1b74549a0332cc448f0e697414c0927f680376db4ac0a4412cf31786fdb42",
+    "action": "link",
+    "target": "auto-20261218-9abde2"
+  },
+  {
+    "id": "hackd-b760320c57fb7405d457",
+    "fingerprint": "71f20529098176990ace5511b7302b84df2cd7ae06febdc9e98f3f0f4fb7f574",
+    "action": "link",
+    "target": "auto-20261218-8085dc"
+  },
+  {
+    "id": "hackd-be3988df07c1dc78f86f",
+    "fingerprint": "ad72db17ed415fdcd9502317e4e9779eb64fdc1c2e2587485044eb2876a1138c",
+    "action": "link",
+    "target": "auto-20261218-f0ae20"
+  },
+  {
+    "id": "hackd-fec979e60f227418ce58",
+    "fingerprint": "4cc2013fbd7acaba77d2b32dc60f91711d3a2c07fa9848381d31d52a2d491ca6",
+    "action": "link",
+    "target": "auto-20261218-7702b0"
+  },
+  {
+    "id": "hackd-a678fee9767568717d15",
+    "fingerprint": "24f74137a15c76f55fc6defc9449539c92f35dea6637488a58dfc527a4d1f0c5",
+    "action": "link",
+    "target": "auto-20261217-e51dbf"
+  },
+  {
+    "id": "hackd-6fc5c5f6ecb6a165bedf",
+    "fingerprint": "0d72e4fa6a3f89a87d6db17e32c2a6c8db95e0c8073bcc1662c954265c78411c",
+    "action": "link",
+    "target": "auto-20261217-7c2cba"
+  },
+  {
+    "id": "hackd-b4caa58cc343dbc508dc",
+    "fingerprint": "db53d0ef039b112cf0f781c9ae8c49947bca1213f1a95c3a4fc5db119bca531e",
+    "action": "link",
+    "target": "auto-20261202-bb271e"
+  },
+  {
+    "id": "hackd-fa83877333ffab8db70f",
+    "fingerprint": "0161081cdbd660f8d744f7b4bb82d798a991c37e91aa596f4c585625324af9cf",
+    "action": "link",
+    "target": "auto-20261217-ce76fe"
+  },
+  {
+    "id": "hackd-16cca18700f3dff39626",
+    "fingerprint": "e49bfdfa30327004f88b7b4f35ea7e80c68f1a85da751b627ff434dbe6f66cf6",
+    "action": "link",
+    "target": "auto-20261217-3d9606"
+  },
+  {
+    "id": "hackd-9ec27ef7e059d0cdc0b7",
+    "fingerprint": "efaf75eb6c548d163035283da41ed90af682af82a4cefc8a24d1493e14600a8b",
+    "action": "link",
+    "target": "auto-20261217-739f1b"
+  },
+  {
+    "id": "hackd-5c31bb92f01435b57f2e",
+    "fingerprint": "43555f71557478705200048720320e7d121e28d952a0979d0775b9b0367a93a4",
+    "action": "link",
+    "target": "auto-20261217-5c1f74"
+  },
+  {
+    "id": "hackd-d7b32acb772df761b9cc",
+    "fingerprint": "5da2b63183feb79069a2ed59c1ebaad08550e56ff42ac34dcdb507f954b6862c",
+    "action": "link",
+    "target": "auto-20261217-b6ee2f"
+  },
+  {
+    "id": "hackd-adcad8603b5095d55424",
+    "fingerprint": "c6d93eb6ee52ca7309115e78637feb57b46b6e66a89763efbbc7e5e6aefd44b8",
+    "action": "link",
+    "target": "auto-20261215-56db6c"
+  },
+  {
+    "id": "hackd-0c5effc8f25df1cf4e35",
+    "fingerprint": "79a5e6fba42d8a51a619dbf98f26dd99f41bafdced679095f6f01551bf299b32",
+    "action": "link",
+    "target": "reviewed-20261216-f178c8"
+  },
+  {
+    "id": "hackd-45f9b2390178100106db",
+    "fingerprint": "ec780cd5af23bd0d95c5d08d5fe7ae4d6efe68240e79083b4cd9769fa2272aab",
+    "action": "link",
+    "target": "auto-20261216-92c7f9"
+  },
+  {
+    "id": "hackd-c999922932a099b9a908",
+    "fingerprint": "de625c210e82fe95de6d119f52ac1f42ba9af95b654f0a9e86ad22d9733684f2",
+    "action": "link",
+    "target": "auto-20261216-47f22f"
+  },
+  {
+    "id": "hackd-bcf36561b4f617ae2536",
+    "fingerprint": "e684bf406d06c0c2d5ac96f61d740fa718d891f3fd620f7553b3cdd53f7eb7fe",
+    "action": "link",
+    "target": "auto-20261215-dfee1e"
+  },
+  {
+    "id": "hackd-f1809e0c1b85cd95b66b",
+    "fingerprint": "ed17383ba39933e05fe27b8705315a35bca003ca1e6d717b621a8fda745c9e38",
+    "action": "link",
+    "target": "auto-20261215-6eada5"
+  },
+  {
+    "id": "hackd-7b4cfe2afe5eb565bc3d",
+    "fingerprint": "ca6069521b7da3aa80ae4bdeed1cdad6e25f598124b1bb399676c96f56c0d109",
+    "action": "link",
+    "target": "auto-20261215-b02b89"
+  },
+  {
+    "id": "hackd-5feedb3e19d50808d56d",
+    "fingerprint": "01514af500c7c92f0de6e6290af5c1e1901158511ab2537b376c3711481d8ed6",
+    "action": "link",
+    "target": "auto-20261215-734d18"
+  },
+  {
+    "id": "hackd-35705463d0c839b21eaa",
+    "fingerprint": "c7554d4fd65885dbc6c9fe061b1931cea6747c87e23b0f454484df8177e22585",
+    "action": "link",
+    "target": "auto-20261216-7ab422"
+  },
+  {
+    "id": "hackd-123acd653da4214bafd3",
+    "fingerprint": "92a1ac5580f9747d23bd4ef32ceafee456942d0c83c9116fbddcfad74e3ad6ff",
+    "action": "link",
+    "target": "auto-20261215-fbffc3"
+  },
+  {
+    "id": "hackd-b69289da457bfb483206",
+    "fingerprint": "07942ee035f667114a7ea01cd373cc686d9b7eb35dbd21ca058ea74bebb9c8af",
+    "action": "link",
+    "target": "auto-20261029-39fa44"
+  },
+  {
+    "id": "hackd-4d153012503e2b501333",
+    "fingerprint": "1de8dd7e0e1a5948789f3471d25253a58cdcfeb0ce4f1982dbf86f20f4c497f7",
+    "action": "link",
+    "target": "auto-20261215-54910c"
+  },
+  {
+    "id": "hackd-e390152980f45c783185",
+    "fingerprint": "86cc2280a66208e738a03fca0c7584c3ee17549b5fd582a109da99e1d1caf236",
+    "action": "link",
+    "target": "auto-20261214-a22bc6"
+  },
+  {
+    "id": "hackd-77614292d65c4176f7d7",
+    "fingerprint": "735f9e5d3f485ca33a9fff299327b2a497204c5f7fd2f450faa2e9934571e316",
+    "action": "link",
+    "target": "auto-20261214-551a77"
+  },
+  {
+    "id": "hackd-8e01f65fbe3b214ebd57",
+    "fingerprint": "76303f66936b4dc0ddde9aff39e98e70650e43a3004cbbf99fbf84feefc133ec",
+    "action": "link",
+    "target": "auto-20261209-555cfd"
+  },
+  {
+    "id": "hackd-31aef782b871e48219b0",
+    "fingerprint": "48c2695b75f7bb03c5f74c8045b05c61aeb7788e76e24d3caeb6156e5de15aa1",
+    "action": "link",
+    "target": "auto-20261207-f24fc1"
+  },
+  {
+    "id": "hackd-e4e0ebf9a29659c3f59c",
+    "fingerprint": "515544826de595bcb6d79daaf841a10454460891126bb92d0d3131d728550483",
+    "action": "link",
+    "target": "auto-20261214-5b52fb"
+  },
+  {
+    "id": "hackd-c976566172e598ac8fbf",
+    "fingerprint": "7b8d143ec17b23c0995abd0a86ec4b512eb12f1dac79454e466ed2115784b623",
+    "action": "link",
+    "target": "auto-20261213-74451b"
+  },
+  {
+    "id": "hackd-8104f3185856c970f0c1",
+    "fingerprint": "6a87826415f0883bbc4d0aea04dde52699ccc1bb03ae6fb500c56ef3c23279d6",
+    "action": "link",
+    "target": "auto-20261214-e6f97b"
+  },
+  {
+    "id": "hackd-d77b124b4f280c8e607e",
+    "fingerprint": "60780bc81c6015d38cd97d6e38952e34fbe7ab237e05e000308af9d6da520187",
+    "action": "link",
+    "target": "reviewed-20261212-542da2"
+  },
+  {
+    "id": "hackd-af7d62831472244ca685",
+    "fingerprint": "a8b9513c0a50be5fdb6b1144024db20887f177ca79539fc995afa76ca35d842c",
+    "action": "link",
+    "target": "auto-20261211-1f7c8c"
+  },
+  {
+    "id": "hackd-46e2d0af4fa45abd91e6",
+    "fingerprint": "28e573de7edb57c60be657b01b969d9506da9bd6d00171b9250a228dec8836a1",
+    "action": "link",
+    "target": "auto-20261211-8698f0"
+  },
+  {
+    "id": "hackd-f70824256d070f99aaef",
+    "fingerprint": "41a9735011a234388a1bec65b0780e3ceae2d559ad056f316567a005ebdd09c7",
+    "action": "link",
+    "target": "arara-message-2026-10"
+  },
+  {
+    "id": "hackd-5c4e203b6fd03bd7dce7",
+    "fingerprint": "aca037fc30ee1d59d200b6d24fc182d260d4af236001aa357c97f7e2b1c5eb20",
+    "action": "link",
+    "target": "auto-20261211-4b11c4"
+  },
+  {
+    "id": "hackd-e426ab5d9547114ea6bc",
+    "fingerprint": "2ae6168aa10ace27c4ee4e1c364a356673db302376c578a4bdc74a5ce478c95b",
+    "action": "link",
+    "target": "auto-20261212-9817e5"
+  },
+  {
+    "id": "hackd-c06a70f271f02e32d73d",
+    "fingerprint": "a0cdc8f9268fe6ef706f31eba86375249a0d50a4b4ae5aaec2206ea9af1adf72",
+    "action": "link",
+    "target": "reviewed-20261212-542da2"
+  },
+  {
+    "id": "hackd-f1540939fc039b0cb94f",
+    "fingerprint": "0a91ccd788ccf0694a862d17ecb7721e82b23c8c8785013e64fe0879c061b83c",
+    "action": "link",
+    "target": "reviewed-20261212-542da2"
+  },
+  {
+    "id": "hackd-cbc9b5af73e8391155b7",
+    "fingerprint": "1a01019fb2563174111998674e35ff7a1e5adff44da83fd6f2047b2dd1cdcae9",
+    "action": "link",
+    "target": "reviewed-20261212-542da2"
+  },
+  {
+    "id": "hackd-6b3fcdb6fcd1cecafc7e",
+    "fingerprint": "e19d4ededf9e7924e503693454a2a57213f0f2122bf37feb30d02ab7c5144825",
+    "action": "link",
+    "target": "auto-20261211-8fa5cb"
+  },
+  {
+    "id": "hackd-f44df5c53d21d11ad8f2",
+    "fingerprint": "ca431041d328f3777800a100b15ef29dc868df91aa944894678c566b0ac00a43",
+    "action": "link",
+    "target": "auto-20261211-946827"
+  },
+  {
+    "id": "hackd-c49e278afb731b74ac5d",
+    "fingerprint": "b6c93496617230d0ffae2133df36b386e8f6c089ce5af9bb9040fb0a0b874416",
+    "action": "link",
+    "target": "auto-20261211-4cff51"
+  },
+  {
+    "id": "hackd-07088e327947f8f06863",
+    "fingerprint": "7b66e4483f03c8b32899a20b523dd1c1d6597432a6ae004eb909ccfea6beec40",
+    "action": "link",
+    "target": "reviewed-20261211-6e7806"
+  },
+  {
+    "id": "hackd-8ad7f4a4d69c11f84f86",
+    "fingerprint": "ada560774c22a308e74e5ade4702fcd54e871f95828d2c99ebfcbbc38a8450ee",
+    "action": "link",
+    "target": "reviewed-20261211-bec4ea"
+  },
+  {
+    "id": "hackd-b2ee867b7c0a233acb01",
+    "fingerprint": "8a34454b5bba1eef88cb37eec573a31afa73d4cd7b45490206922753f82d0268",
+    "action": "link",
+    "target": "sourcenext-2026-10"
+  },
+  {
+    "id": "hackd-8331ea1c209fac20b48a",
+    "fingerprint": "d11b49322fc81943d6d0cf9cf42c02b70ff95f1fa4cd98dfef01c4a6d25c06ec",
+    "action": "link",
+    "target": "auto-20261211-a6cfc4"
+  },
+  {
+    "id": "hackd-baa4fea787539acba16d",
+    "fingerprint": "26fd411c92315c88fa0119c80a5e902dfc3c613401dc4047d8f61c062a0d663f",
+    "action": "link",
+    "target": "reviewed-20261210-e3584a"
+  },
+  {
+    "id": "hackd-f142105d19266d176114",
+    "fingerprint": "684ad73cc2882790592a275ab05297b0320d7facd5dbdc3306e47478035e5a6c",
+    "action": "link",
+    "target": "auto-20261210-2399fb"
+  },
+  {
+    "id": "hackd-51d8f665d016a6663248",
+    "fingerprint": "fdb3b8bae559d39e3f1c14299e3c597ce331e4f77086acd07633be139beef5be",
+    "action": "link",
+    "target": "reviewed-20261218-e8367b"
+  },
+  {
+    "id": "hackd-7db240ea03ccf4283bf7",
+    "fingerprint": "8be96efe63cf1186968fbb95fed7c2864f83b910e261282d162993ce5aae6d6b",
+    "action": "link",
+    "target": "auto-20261210-51515f"
+  },
+  {
+    "id": "hackd-30b141a88ff803ac31e5",
+    "fingerprint": "e132cb3ed2b05ded8567c5f820b3c56d9e959ea922b8401cca8779f288973ff6",
+    "action": "link",
+    "target": "auto-20261210-51515f"
+  },
+  {
+    "id": "hackd-ca52e957bd898857997b",
+    "fingerprint": "62a0ae0f2d11d551f2919d17fd1be98b7559ca95f4c64289f0e8b0a4eae3e4d8",
+    "action": "link",
+    "target": "auto-20261210-51515f"
+  },
+  {
+    "id": "hackd-8d938ec48c6f107c3e3f",
+    "fingerprint": "f4ab9b43adb3ed6e9dd421ff4215f38460677dee4f094604530156b9b2100698",
+    "action": "link",
+    "target": "auto-20261210-51515f"
+  },
+  {
+    "id": "hackd-8dce05e8f335448b64e0",
+    "fingerprint": "f783c29df55ede78e442f464fc476444b00caa1754dc8d59d32a355802d38bd0",
+    "action": "link",
+    "target": "auto-20261210-51515f"
+  },
+  {
+    "id": "hackd-948955a0ea22513cc8db",
+    "fingerprint": "23c4b29f6926ee6cfa838dbaad914aff88853b7556c79ee20823c8776934bf35",
+    "action": "link",
+    "target": "coreca-20261210"
+  },
+  {
+    "id": "hackd-d9a0c3a12aeff4dbf987",
+    "fingerprint": "8797906b37695ec8941b5e80a3a644a0093fbe9589c95f5e2f9e6156129c2f60",
+    "action": "link",
+    "target": "auto-20261210-62f6ee"
+  },
+  {
+    "id": "hackd-2ec690def2bdf803967f",
+    "fingerprint": "b2412916460f945614b50769c3c9124b75b1186f7970de2e33dfdb9ddc60317b",
+    "action": "link",
+    "target": "auto-20261210-32b1f9"
+  },
+  {
+    "id": "hackd-ad5f0b14f7233874bee9",
+    "fingerprint": "701e1653a136a86102f3f59039007bc3d3b5324b162bdd3373f00520948ca4c0",
+    "action": "link",
+    "target": "auto-20261210-32b1f9"
+  },
+  {
+    "id": "hackd-b9a37a97d1afa9570b9d",
+    "fingerprint": "6c594ff8621e5801169bd3c8967fec9c891a602968c2d4ac1d4df6b5b5b0726e",
+    "action": "link",
+    "target": "auto-20261210-03967d"
+  },
+  {
+    "id": "hackd-2c88e24efae15b603cef",
+    "fingerprint": "d36a264ea345cca4ce71163a179d76471a4fe1d5ec2dd0c99359a8d39c2fea19",
+    "action": "link",
+    "target": "auto-20261210-880932"
+  },
+  {
+    "id": "hackd-9b26d494f14f8d9205d1",
+    "fingerprint": "24e7c25b67986b8a439c626cbcef9037b29b4f1873a2d96844bfeb4d47551b07",
+    "action": "link",
+    "target": "auto-20261110-c3c81b"
+  },
+  {
+    "id": "hackd-10ce8bbb4d097d4e7028",
+    "fingerprint": "ff939f5e415286945859c9cf5a884c2894cdb31d165e32fcb613057980f34c28",
+    "action": "link",
+    "target": "reviewed-20261211-c67a63"
+  },
+  {
+    "id": "hackd-e263e66a615956b16696",
+    "fingerprint": "29f89920e7bf327583a635ff4ae99cb49372ec42377fe4d3c8bd1ee7a5dc6b87",
+    "action": "link",
+    "target": "edu2-nagoya-20261211",
+    "source": "https://www.nagoya-u.ac.jp/info/normal/post_514.html"
+  },
+  {
+    "id": "hackd-ecf3817cb7ea4adacf15",
+    "fingerprint": "ab8b8bb85dcaec7a7a4a492afcb5b021abe091c0eaa9827f095c323e2f60adbc",
+    "action": "link",
+    "target": "auto-20261028-5efb5a"
+  },
+  {
+    "id": "hackd-ed745668035d81a4ad54",
+    "fingerprint": "5ae196b165d1294e024053c21d620d11505703cab474ce2a803a9da8dec76ab9",
+    "action": "link",
+    "target": "reviewed-20261208-afb52a"
+  },
+  {
+    "id": "hackd-3da76acb0fac74480e0a",
+    "fingerprint": "ddbeebd9df85e02b8545dc12cc17b06df08282781d87ba1489b69b58a30a57f1",
+    "action": "link",
+    "target": "reviewed-20261209-8bd80d"
+  },
+  {
+    "id": "hackd-927e9164cf842b3d6108",
+    "fingerprint": "b7133681c03a4bbe1335f589ba5441c0112bbf880f81de6e7a17646fed4eeb80",
+    "action": "link",
+    "target": "auto-20261210-86ec3d"
+  },
+  {
+    "id": "hackd-229c64546bc614464ac6",
+    "fingerprint": "e148ad2ed027ec601293fcf003bf2b89ca7c89660c87b9b80ffbdd60d481e88b",
+    "action": "link",
+    "target": "auto-20261208-decb99"
+  },
+  {
+    "id": "hackd-fa68d72779dc87b2976c",
+    "fingerprint": "d3cfab53e41440d962296f41e46bc4b3b45cecc25d862f070d4a35386752f9fd",
+    "action": "link",
+    "target": "auto-20261203-3aae7c"
+  },
+  {
+    "id": "hackd-718a5aea5be49b922044",
+    "fingerprint": "8b7d4423a711094994ae884cb41499577a282dcd46001e0b83667b8e672be074",
+    "action": "link",
+    "target": "auto-20261204-8a7bde"
+  },
+  {
+    "id": "hackd-629860d32b3c3294264c",
+    "fingerprint": "3a26832cb7126a7afbf2db8b1a98bb51fd97273519efba4ee0ea792289fa9fde",
+    "action": "link",
+    "target": "hackd-de057985d774de6cbbcc",
+    "source": "https://www.secom.co.jp/news/20261208.html"
+  },
+  {
+    "id": "hackd-6b7808f7911fbc402ac4",
+    "fingerprint": "76fe65761fa4692dc3051555ffb1c71c5a5d1ae2a93ef220ebefb5b8b8e9e65a",
+    "action": "link",
+    "target": "auto-20261207-6eb83d"
+  },
+  {
+    "id": "hackd-44e6f2694faec2d498e5",
+    "fingerprint": "24b7b9720dc21c0c3d49e9cec10283247d68ef4bfacf29461bcb845b90e2fdbe",
+    "action": "link",
+    "target": "auto-20261210-99047c"
+  },
+  {
+    "id": "hackd-5c13086df080010339ec",
+    "fingerprint": "1ec2f50cd235417100e933b3c46fd650063252546db2b0f9da5bd4a05e01d0e2",
+    "action": "link",
+    "target": "auto-20261208-dd0c22"
+  },
+  {
+    "id": "hackd-2f916368857188abdb6d",
+    "fingerprint": "a9045af979719d1a9fb3824c44e62d9bc94dcb991a3e8c7264c7901e17aa1c95",
+    "action": "link",
+    "target": "reviewed-20261207-7702b0"
+  },
+  {
+    "id": "hackd-84a281b87b797b7a5ac8",
+    "fingerprint": "a7b40a7b231a41df6943849b6f493314b0ea2a4900b34188978451d940261541",
+    "action": "link",
+    "target": "auto-20261208-a67213"
+  },
+  {
+    "id": "hackd-c733bd271ae76e71cf13",
+    "fingerprint": "ab8ef4ffa82d4bbd7ec37f697e00727921dfe9c45f66c0660a581d07e2397377",
+    "action": "link",
+    "target": "auto-20261208-2090d9"
+  },
+  {
+    "id": "hackd-2616cb4e3170b452f5d0",
+    "fingerprint": "5f0ebf81096c12511688358e980d767a8f82e0fc1866686fe506fb74d93a5af1",
+    "action": "link",
+    "target": "auto-20261209-cb7140"
+  },
+  {
+    "id": "hackd-a621fd43c9abbb15ecb3",
+    "fingerprint": "8f71bd48c0de2d6d265b144200e070924d0ec6dddf03e513e09664a7336472d8",
+    "action": "link",
+    "target": "auto-20261206-0ec7cb"
+  },
+  {
+    "id": "hackd-c166ac9d1cc739ee2575",
+    "fingerprint": "562d112fd3099bcbce64bba63483517d26b99620f56f79f676824ce6c03fada4",
+    "action": "link",
+    "target": "reviewed-20261207-46c79b"
+  },
+  {
+    "id": "hackd-c10aea1d9bcbbb256ee3",
+    "fingerprint": "25bae006dbebd77a518de7b8361a5bf97c8088410e3e0bd18ca40f1b10c5f5f1",
+    "action": "link",
+    "target": "auto-20261207-e24209"
+  },
+  {
+    "id": "hackd-54e5dccc3cc8fd6261ba",
+    "fingerprint": "3b2615ace0d19ac41a0ab4460be675f3e2bbbf87bbf0c6f0a688939c1b5c8735",
+    "action": "link",
+    "target": "auto-20261207-30d5f2"
+  },
+  {
+    "id": "hackd-4ab39ae31f05b33f11cc",
+    "fingerprint": "de1071245d3f7317681313973aae4d1cad97214e4c5a0fb5634a9ef779511fa1",
+    "action": "link",
+    "target": "auto-20261112-31746e"
+  },
+  {
+    "id": "hackd-e2b272739163731b32ea",
+    "fingerprint": "493cab5eea14ba3ec3adb929b427b6e5571ab23cbe9ab81a8ccf82245f77f949",
+    "action": "link",
+    "target": "auto-20261215-233c31",
+    "source": "https://leakindex.jp/incidents/3550"
+  },
+  {
+    "id": "hackd-ba46986cafe3bb48d1a1",
+    "fingerprint": "df70d7dd1d4015aade103b83b2513e34c89a74dc335b69a6f4070d7840e58643",
+    "action": "link",
+    "target": "auto-20261207-ae5e59"
+  },
+  {
+    "id": "hackd-1f8ea9f01ca4594dfe3d",
+    "fingerprint": "8a6de4a93e0b1d81ca98899262012a1f52e1048c04e437fbbc0ff77649d2d503",
+    "action": "link",
+    "target": "auto-20261207-67df3f"
+  },
+  {
+    "id": "hackd-d35bf3cf72687471ac2b",
+    "fingerprint": "237a35bd0c5df839ba0ca3ad022b54a065eefa3bca7b26f004f718315d50578b",
+    "action": "link",
+    "target": "auto-20261207-c7e37a"
+  },
+  {
+    "id": "hackd-6e5abe4d1a1d4961c9dc",
+    "fingerprint": "18f0d4ba43cf363e613dbc449654054bda81e56efa09bdd506fd51de41549aaf",
+    "action": "link",
+    "target": "auto-20261207-13e2ee"
+  },
+  {
+    "id": "hackd-31d9d34484f7df75886c",
+    "fingerprint": "ae10862055661000bd4be7983c59aefca8f7bac05c9f7047add2a11b43506ec8",
+    "action": "link",
+    "target": "auto-20261207-5a47b3"
+  },
+  {
+    "id": "hackd-58cf12c4b83b4a5ba034",
+    "fingerprint": "61f78003825f2b0cabb367eeecf6462c9636d811c72b3e62ddb6efe01509699b",
+    "action": "link",
+    "target": "auto-20261204-0a2b31"
+  },
+  {
+    "id": "hackd-2d3741d8e8aa3a6cd57e",
+    "fingerprint": "96688790bf8364b6d785d315d79c3cd2db628465092acb6edaa6303778289c4e",
+    "action": "link",
+    "target": "auto-20261204-0fab09"
+  },
+  {
+    "id": "hackd-0f7d7d16e09f38299a60",
+    "fingerprint": "fd7809e7c89af1945fa6e94590b01ded915daa35883fdbe55fc1fdfe0f36ac27",
+    "action": "link",
+    "target": "auto-20261215-dfee1e"
+  },
+  {
+    "id": "hackd-635e87a211e196a3b0af",
+    "fingerprint": "d148287b4723a2c9f2ed349bd433a22476e6d801c5b36f41848ed6e064f02e14",
+    "action": "link",
+    "target": "auto-20261204-bf8a03"
+  },
+  {
+    "id": "hackd-7fb0eb92958d4bf561a9",
+    "fingerprint": "d035cac8112b65b2c731d1a2661fff9e370c40b34666b318f0af3e205e903c36",
+    "action": "link",
+    "target": "auto-20261204-79fa73"
+  },
+  {
+    "id": "hackd-42bd93f645f5388d6479",
+    "fingerprint": "017583edd960b46554179278c2492489eb76be5090e2fbf27e007b29625a3aee",
+    "action": "link",
+    "target": "auto-20261117-ca7102"
+  },
+  {
+    "id": "hackd-0e59021e6205d2a43ddd",
+    "fingerprint": "4d6d528d935d8e4808197e6655d64666e6fe486b975a3976a34432d2fcd71cd7",
+    "action": "link",
+    "target": "auto-20261203-04b98e"
+  },
+  {
+    "id": "hackd-03c32969b1a44180714b",
+    "fingerprint": "bdfb87bc8b341e31473de92bbbd6921fc1f197ff7a4be2087087b2462fe1feda",
+    "action": "link",
+    "target": "auto-20261130-e1c95a"
+  },
+  {
+    "id": "hackd-f6b778e28134610540ac",
+    "fingerprint": "85ba4b1b934bb6e2bc66911cf0e5ee64b2d364d828f974f84e169717ed359d81",
+    "action": "link",
+    "target": "auto-20261202-d2b946"
+  },
+  {
+    "id": "hackd-d692a3d5cfca817dd47e",
+    "fingerprint": "ac0b0828c1484e57fa2cca9a100ae04e802a6ddadcd15fffa9c2b79621e223a9",
+    "action": "link",
+    "target": "auto-20261202-8aa5e3"
+  },
+  {
+    "id": "hackd-4f2910b39e86adf8a936",
+    "fingerprint": "907b119362a7b303cb256029019ab0132be03dfab183971f7f76e64b858d77c9",
+    "action": "link",
+    "target": "auto-20261202-1e5bad"
+  },
+  {
+    "id": "hackd-3cb17dd0921255992845",
+    "fingerprint": "cfff054b0851756cc40e4aaf9a3bb585536e58633d68028cf90655dec89c7c8b",
+    "action": "link",
+    "target": "auto-20261203-7b289b"
+  },
+  {
+    "id": "hackd-4a206b31e0be41edf3e1",
+    "fingerprint": "5f6f199e4245eb370e2cd60a02f85fe8937c972c98cff15fd4ea66dabc60d46f",
+    "action": "link",
+    "target": "auto-20261203-7702b0"
+  },
+  {
+    "id": "hackd-5014ea044a6f3d4727d7",
+    "fingerprint": "7323726aef4c2814829d4a0aee5eef4b95fe7399bd25bdb23a967f1303cc4a0d",
+    "action": "link",
+    "target": "prestige-core-2026-11"
+  },
+  {
+    "id": "hackd-4e761d502efa1e6a048f",
+    "fingerprint": "f4e184eb96c62c65fc827c094c54f839a31021d360314b7344c0c3602ef97a96",
+    "action": "link",
+    "target": "auto-20261201-4d0378"
+  },
+  {
+    "id": "hackd-4735133fde91db01f82c",
+    "fingerprint": "a80095c110af3901a0474df7c83d5e1acf7f3a4e9bcaae0a1c380530f88e8203",
+    "action": "link",
+    "target": "auto-20261202-6a765c"
+  },
+  {
+    "id": "hackd-c72cccc1bcf28839057f",
+    "fingerprint": "efcbd7a9cc8e4f14e96d7ebffadda5b762b8538d3ffab2e3b8ea9117140c8399",
+    "action": "link",
+    "target": "reviewed-20261202-2f9c0d"
+  },
+  {
+    "id": "hackd-fb1a5bdcc82b16c82cac",
+    "fingerprint": "44ba127172e7641f1bde3ed5f86c9b660e91fc483ceb58934f204096a2e88a8b",
+    "action": "link",
+    "target": "auto-20261202-5c9b12"
+  },
+  {
+    "id": "hackd-dd0487c950692ebb8c38",
+    "fingerprint": "04206ee14be65286e28cc2c0c9f1a9a05c6235ecf96ea34e13108a99180953db",
+    "action": "link",
+    "target": "auto-20261201-9a0798"
+  },
+  {
+    "id": "hackd-4257962726aec06edf29",
+    "fingerprint": "e6b257b1bf1cdb8f86faebae1b401bf60bca411aa9ca9ea476c35d1af8c5ac3e",
+    "action": "link",
+    "target": "auto-20261202-dac272"
+  },
+  {
+    "id": "hackd-9338c56c5b02d20a95ae",
+    "fingerprint": "fed63a6830dbb6432951a0d76b1bfded20a6356049ef6e4fe3728b585656c909",
+    "action": "link",
+    "target": "auto-20261202-0a1c4f"
+  },
+  {
+    "id": "hackd-6ec29e20b4013f10b50e",
+    "fingerprint": "c209dafb4f0aa68cb2e8e21a0d86c71f92077e4ceb0c6930ad0a9bbc5c7e91a0",
+    "action": "link",
+    "target": "auto-20261202-75229b"
+  },
+  {
+    "id": "hackd-d9a5cf8b88e5b7a93afe",
+    "fingerprint": "87150b406bb9512a3721a6ec7609457ac1d74564de21a938d3a07dd0c6c45d04",
+    "action": "link",
+    "target": "auto-20261107-bb48ad"
+  },
+  {
+    "id": "hackd-cceabf17c9e64e239ae2",
+    "fingerprint": "62e217a8425339b1636a886e47f9b3e7e06ec8e9a6c2b1e88886a05c0f9d7690",
+    "action": "link",
+    "target": "auto-20261102-db7d4d"
+  },
+  {
+    "id": "hackd-3db36324bf93630c05ed",
+    "fingerprint": "879d7153307cd36c7283c567a24b98109666d63aaaed5a1d9cf80a00d6e2aab1",
+    "action": "link",
+    "target": "auto-20261102-dd0c22"
+  },
+  {
+    "id": "hackd-38810c601b16434112fd",
+    "fingerprint": "c70fcb1a9c7a5fd7d0dc7bf9459cc27f40751bd3119b8fd531cf9d0e8b94b69a",
+    "action": "link",
+    "target": "auto-20261106-277cbf"
+  },
+  {
+    "id": "hackd-6cc9a022d0d36a778477",
+    "fingerprint": "01456849001bf0be516d4a9ae9bbbc60e3d5fb301c34cf3183fc4873850a867b",
+    "action": "link",
+    "target": "auto-20261201-ee322f"
+  },
+  {
+    "id": "hackd-ee12b1b4e32a6df942cd",
+    "fingerprint": "0de3cd9b05c482202fc6da4acf7845a34e9ab768a1ff64280e7e968cc9e8aa94",
+    "action": "link",
+    "target": "auto-20261201-8dfae5"
+  },
+  {
+    "id": "hackd-aa06aa6ea5c19f0b4aa4",
+    "fingerprint": "e809cba3901fd063d4a5b06034cd73b82176c55059f5a0d6a1f1cd1d5e9d9c76",
+    "action": "link",
+    "target": "auto-20261102-d8f37a"
+  },
+  {
+    "id": "hackd-cd0232954c0b55a72f7a",
+    "fingerprint": "92c02b407dd96c8262503d2547482d7b7068a3c9bc3b2c491db5aa0e891140a2",
+    "action": "link",
+    "target": "auto-20261127-57359f"
+  },
+  {
+    "id": "hackd-6324ee677853a2c1953f",
+    "fingerprint": "9754e389349817abfb6f1b0a342ed5ffe56804e3b20bc95ce35e49eec698b66c",
+    "action": "link",
+    "target": "auto-20261130-d9c693"
+  },
+  {
+    "id": "hackd-b464598f0c79e4badb6f",
+    "fingerprint": "96bb58e5ed904041c183d2ea8aa70f01e7a2af51621eab954510644c9f6d423f",
+    "action": "link",
+    "target": "auto-20261204-9dc89e"
+  },
+  {
+    "id": "hackd-bef9d3262c51ea100676",
+    "fingerprint": "7a7c5a8a73c93ca552dca699f1651069204c26b2bf3be222fbc0e5bc450b5fc4",
+    "action": "link",
+    "target": "auto-20261129-8dbee6"
+  },
+  {
+    "id": "hackd-29294f51bc7b43f698c3",
+    "fingerprint": "5f59e51f5677d105aa8917e732b31a1c3182771eb1bac4b2cdf9ceb074975d49",
+    "action": "link",
+    "target": "auto-20261127-399e6c"
+  },
+  {
+    "id": "hackd-a9c8557811ea68b58ce0",
+    "fingerprint": "e5b82303401ade3bca95a41e2b0882e59337899a88912b843dd1d3128fcd1c4f",
+    "action": "link",
+    "target": "auto-20261129-0736fa"
+  },
+  {
+    "id": "hackd-85da667f2c04c53ba204",
+    "fingerprint": "59d8785d6e2d09ea00dc5ccd03be0fcd5af9bd1132511faee9a76ac3975538e4",
+    "action": "link",
+    "target": "auto-20261127-7ddb27"
+  },
+  {
+    "id": "hackd-3508e8cbbfc3b8fea4fe",
+    "fingerprint": "5f1bd5d0a9cdcb2999a08700cc830ce48655f5ddcb77eef03d244509f4566dd8",
+    "action": "link",
+    "target": "auto-20261127-7ddb27"
+  },
+  {
+    "id": "hackd-30bf8cebc72f5103db05",
+    "fingerprint": "3e10df6544636daf5fe0d43f39d246373e6c285c234e64938455fe3935f8dd9b",
+    "action": "link",
+    "target": "auto-20261127-7ddb27"
+  },
+  {
+    "id": "hackd-a02f3fe550026a014e68",
+    "fingerprint": "a86559b3748dffcc38ab968ccb1f247acb85c7fe71f138fbf6b575d6414ae373",
+    "action": "link",
+    "target": "auto-20261127-4a7eab"
+  },
+  {
+    "id": "hackd-64a943386deb2429aea6",
+    "fingerprint": "cdaa4c660b4ef85daeac58f61c9dda0510b8747dcf0e58f489432269b73e3086",
+    "action": "link",
+    "target": "auto-20261127-a6a225"
+  },
+  {
+    "id": "hackd-0a5ae5912439bc7c29d3",
+    "fingerprint": "96713d0e884276cf3c9e10ddce8db1e39a23f16791f7ae45534b41605f6bb83b",
+    "action": "link",
+    "target": "auto-20261127-f63cd3"
+  },
+  {
+    "id": "hackd-a1ed6d7bfb03aac290ad",
+    "fingerprint": "9c786dbd90e0266afe665577b32314a92d8b753608ecccc8009b596864ee1087",
+    "action": "link",
+    "target": "auto-20261126-9bdcc3"
+  },
+  {
+    "id": "hackd-a4b10186996ae1a5ef6e",
+    "fingerprint": "7cca7362acbb2cf069e48dc54d6183728ee55544d9b50f1177df5fd1a7481223",
+    "action": "link",
+    "target": "auto-20261126-57731c"
+  },
+  {
+    "id": "hackd-81d849f38ca1335c7ef1",
+    "fingerprint": "2cd8e3f48371acb70796e1f1b76c3a379218fc263bf936341202752765c9e0b4",
+    "action": "link",
+    "target": "auto-20261121-907860"
+  },
+  {
+    "id": "hackd-371fbd272d50581b1160",
+    "fingerprint": "9e62981e032970330c23e87999071e50012c049d1f2efdd6d31a2d742db6dde0",
+    "action": "link",
+    "target": "auto-20261125-45d760"
+  },
+  {
+    "id": "hackd-0252fe8581b9eeb5a59c",
+    "fingerprint": "face4f53a39405eb5888275689b6f5a3db609ada372b51559dfee5008e29fa05",
+    "action": "link",
+    "target": "reviewed-20261125-cae799"
+  },
+  {
+    "id": "hackd-210b0b3152e748221eef",
+    "fingerprint": "0037bf255a5c14a779f3d97a1b443328bd7a8a9b326bef4bb6dac0a9a6759c67",
+    "action": "link",
+    "target": "auto-20261125-6d9974"
+  },
+  {
+    "id": "hackd-e096dd109d00e5d9e0dc",
+    "fingerprint": "c955f5868c77a8e9d69e84af81af7b8d6971e4542a0196b56ff2e03b5379dfcf",
+    "action": "link",
+    "target": "auto-20261125-312c61"
+  },
+  {
+    "id": "hackd-38dde2447ea44f21feaf",
+    "fingerprint": "f92126a88853cdf2838c81e869125eecd77469c0d4761609a263951a2c5c1e83",
+    "action": "link",
+    "target": "auto-20261125-13488d"
+  },
+  {
+    "id": "hackd-be0743a55a1068c535a8",
+    "fingerprint": "c1470180a4b9847b078f1ec9f7972ddb8fce29a60eb040867547abfa24094b82",
+    "action": "link",
+    "target": "auto-20261126-3efeb6"
+  },
+  {
+    "id": "hackd-3c82a96148e07a157e5d",
+    "fingerprint": "5c915f9114867abd536fffb7960a3b58bd0782fed93f96c1da437eda313d039d",
+    "action": "link",
+    "target": "auto-20261124-b08698"
+  },
+  {
+    "id": "hackd-a54d9742ae31432d3c8c",
+    "fingerprint": "439b2883deb55ec3d0ff792d1693d2879a18978f1afa457e735ac99e96622e5d",
+    "action": "link",
+    "target": "reviewed-20261124-bff72d"
+  },
+  {
+    "id": "hackd-c727ab5a3b821e924e34",
+    "fingerprint": "8f6df7b7ea95c32d810bba57882c57e0c17655d60b5201930bd4ae715bcc16ea",
+    "action": "link",
+    "target": "reviewed-20261124-bff72d",
+    "source": "https://www2.jpx.co.jp/disc/416A0/140120261124585268.pdf"
+  },
+  {
+    "id": "hackd-52a5975fe676f4ef8b8e",
+    "fingerprint": "27dd1e4a33941789ca142d1a5f5b5c0d6f9f01fd087155bcc73ab0f2ca13c2dd",
+    "action": "link",
+    "target": "reviewed-20261124-2a1739"
+  },
+  {
+    "id": "hackd-12241f3169b0266a135c",
+    "fingerprint": "4a6b6a4b7d914696fb1798c3fca750ba73c7d1a49031cc07cee0e5dbb191ae00",
+    "action": "link",
+    "target": "auto-20261124-28af11"
+  },
+  {
+    "id": "hackd-06b001a91f9cf0f15702",
+    "fingerprint": "bb5781014b4b9f971b38f7e96e7ce9ac6b590019fa494d34df8c253fb6f83020",
+    "action": "link",
+    "target": "auto-20261124-ade86b"
+  },
+  {
+    "id": "hackd-11626dd3b0185245386f",
+    "fingerprint": "9e9d87e1fb23d60378d176728fb692150c00787f56d9ba510b8f01577991b07c",
+    "action": "link",
+    "target": "auto-20261124-b780f0"
+  },
+  {
+    "id": "hackd-87ac5220de8761b73781",
+    "fingerprint": "94b0bdf3043d787d719d5bb58ee5a29ed6c1886c958bf3165ae5b7848957a4a6",
+    "action": "link",
+    "target": "auto-20261124-a89bf4"
+  },
+  {
+    "id": "hackd-ee18a63a226516a89bec",
+    "fingerprint": "fc8f936aa459d68072b144f55d76b57eca843339fa7dc447b0867d112895a8f4",
+    "action": "link",
+    "target": "auto-20261201-1ad6c7"
+  },
+  {
+    "id": "hackd-ad078f5ca0b539cced46",
+    "fingerprint": "732e8275cc834923a265a9e61ca124a978ced383de5d20ea9a653118003385d5",
+    "action": "link",
+    "target": "reviewed-20261122-9d23f9"
+  },
+  {
+    "id": "hackd-7f817a4d1c01b171c4fe",
+    "fingerprint": "fdd53b999eeb82b5c42041c614211bdf69be0808392ec0d352dee2a16151f113",
+    "action": "link",
+    "target": "auto-20261122-640fb6"
+  },
+  {
+    "id": "hackd-59b82b653c8aa50fdcb8",
+    "fingerprint": "6434765341e26b36b2718312610cd7da1de5ea8a4bfe83531c905b69ff9fa182",
+    "action": "link",
+    "target": "auto-20261121-6cbf85"
+  },
+  {
+    "id": "hackd-b19b739855e24014ef79",
+    "fingerprint": "c74154479172b1a4b43732173c0ab716d3468cab3c059658553330bb6f022525",
+    "action": "link",
+    "target": "auto-20261121-25a13c"
+  },
+  {
+    "id": "hackd-0adde57353e5a0c790b7",
+    "fingerprint": "aa49c2c257ea7ec06f085880b6c63a3bdbfad2f23038b93e9b2ed0411c0fe0cc",
+    "action": "link",
+    "target": "reviewed-20261120-ff66b7"
+  },
+  {
+    "id": "hackd-54801d51d08c48f9cf22",
+    "fingerprint": "f65928e791baec404aefa9e7ceece9bb3627ed8021e37267e1c1a92e1a6b9498",
+    "action": "link",
+    "target": "reviewed-20261120-bdf914"
+  },
+  {
+    "id": "hackd-d4e3c0879b5cdbf61126",
+    "fingerprint": "f8c31fbb80a2a9ffc860b3328e9921f0e2cfbe67d5351f1defd9737f9a9af432",
+    "action": "link",
+    "target": "auto-20261120-8ef115"
+  },
+  {
+    "id": "hackd-e3340aa5e331508bea81",
+    "fingerprint": "29ee2c90bfa0ef3546e89c114e50234c3d3671791bf5ef111518c6c777a01dbb",
+    "action": "link",
+    "target": "auto-20261124-96044d"
+  },
+  {
+    "id": "hackd-52873e5c9c3b5d9cdbb2",
+    "fingerprint": "9fe476a5772249fcd7b4d557961896f49d1acda73713eb6dc0b00eb565897631",
+    "action": "link",
+    "target": "auto-20261119-ee7028"
+  },
+  {
+    "id": "hackd-6fa3515d1668398685bf",
+    "fingerprint": "5ab51863bbae92029c8a5d1b23acbff8190eb03af1d312827360dfab64545c9d",
+    "action": "link",
+    "target": "auto-20261119-ee7028"
+  },
+  {
+    "id": "hackd-ad6b5405e12128581195",
+    "fingerprint": "7d9db33f2b0311328423013e4482e126afb7cb72205530b1c65f157d3b163f4b",
+    "action": "link",
+    "target": "auto-20261114-80a1a8"
+  },
+  {
+    "id": "hackd-845e92ac5e0c647a2191",
+    "fingerprint": "97a084199c6c619c1af1179b71d65d7b03685a11b9d36e29ce097c91c8e8eb88",
+    "action": "link",
+    "target": "auto-20261118-341d9f"
+  },
+  {
+    "id": "hackd-b4ba3ae07f2748414a03",
+    "fingerprint": "f98ff52f0cb86d493224ce55ce0137d2cd216ccddd328afb68b1b73c6d793c77",
+    "action": "link",
+    "target": "auto-20261118-5b2340"
+  },
+  {
+    "id": "hackd-a50df737da073360f18d",
+    "fingerprint": "f314d38f910068d8b8490cca410ea496a0cce67d77f13b3ab233170890b1aab8",
+    "action": "link",
+    "target": "reviewed-20261118-f597ad"
+  },
+  {
+    "id": "hackd-f9b73a49ed909c96903e",
+    "fingerprint": "e478857504bd748e41a0741dab2b394ad8fc74882319b27299ab46734fdad0ee",
+    "action": "link",
+    "target": "auto-20261118-cc6ebd"
+  },
+  {
+    "id": "hackd-f6ea3f3b83aea1727667",
+    "fingerprint": "1ecdb3b76111c95092e9a69b5022b002d3c133139f6cad6f553c3de8a56f9930",
+    "action": "link",
+    "target": "auto-20261118-09f570"
+  },
+  {
+    "id": "hackd-3ecde073131c971bd5cb",
+    "fingerprint": "64143a7c7cebd7615ddb13ed5e8c7ed8fb9f731c5dc392f68a6f0803220609a4",
+    "action": "link",
+    "target": "auto-20261118-6cdedd"
+  },
+  {
+    "id": "hackd-a1baee8d84f8dd56daf5",
+    "fingerprint": "b2be80e0837c7aa172581797da9b3de65ed9fa2eec12b5c12ca3b67bd805af3d",
+    "action": "link",
+    "target": "auto-20261118-9f41a0"
+  },
+  {
+    "id": "hackd-2616d46ca611a6ca4a38",
+    "fingerprint": "8c19a132e34b3a3ad6efdb69cbb2b9aeeb4d31e7052d19ef7f6c2509018f8339",
+    "action": "link",
+    "target": "auto-20261117-a7a79f"
+  },
+  {
+    "id": "hackd-054662f6dc1a600d66f6",
+    "fingerprint": "8dd98b6ddf1cd5546c0cb8de8a59b9c6039e900855d0b2186257f56498b57628",
+    "action": "link",
+    "target": "auto-20261125-b9fef1"
+  },
+  {
+    "id": "hackd-9b8127537ee3624da6ba",
+    "fingerprint": "e30c4f5ea6ae3fb6601e5177a61723c1bb78572f788e6ee371c9c7e375f2da4c",
+    "action": "link",
+    "target": "auto-20261118-2c6338"
+  },
+  {
+    "id": "hackd-fd5be6a805b4a49026ff",
+    "fingerprint": "727e3180c82538ab4dbe1a1abb7f14b98430dcb31fe7621d0ae4451ebb8ea8a6",
+    "action": "link",
+    "target": "auto-20261215-6ca8be"
+  },
+  {
+    "id": "hackd-471b88ce3f306f3c23a9",
+    "fingerprint": "74853d6ec5f6f2da4e2a75f196a073607c6ada5d0e2acc716795c33ec388896f",
+    "action": "link",
+    "target": "auto-20261117-ca7102"
+  },
+  {
+    "id": "hackd-bbc8cd44b38687e0bc3b",
+    "fingerprint": "e73f8a8f40dd167ee2c190aa9e5b012a0cf6ed19e7c18832bb29fe539e7fe84f",
+    "action": "link",
+    "target": "auto-20261116-d784f4"
+  },
+  {
+    "id": "hackd-26cd4a2f8a13c296d2e0",
+    "fingerprint": "c970467fdc1105d2ed4b9eb5b3271e9f489d9c732fd43775ce74d739d70de7a4",
+    "action": "link",
+    "target": "auto-20261106-7e1367"
+  },
+  {
+    "id": "hackd-d638c75cb1b2b69b9a3c",
+    "fingerprint": "af490720209714ef19b0ed1695ba84e283e3ec304c27b269d17e4afe16f46289",
+    "action": "link",
+    "target": "auto-20261116-692455"
+  },
+  {
+    "id": "hackd-f6b7ed0a29e304e0dae6",
+    "fingerprint": "58f547a1348afd460368847bb004244dbe22a3564b9f565f3502d62ce93ca931",
+    "action": "link",
+    "target": "auto-20261116-0602a8"
+  },
+  {
+    "id": "hackd-2cbf243d27e22617253a",
+    "fingerprint": "c397be2256a7eb4569df45a838f9160581b8c560d9d239015e957eca40d7f67f",
+    "action": "link",
+    "target": "auto-20261111-0ea9ca"
+  },
+  {
+    "id": "hackd-87bbe56f09dc695703bb",
+    "fingerprint": "5c0fd699273c0686a5f0809d473e70e7e06587d2a3c953816cc961c78f321b0f",
+    "action": "link",
+    "target": "auto-20261113-5f4ac1"
+  },
+  {
+    "id": "hackd-39ac4bcb27cb7f7a8d05",
+    "fingerprint": "a0a901ec9707861616a301c9c25be0b1551dd6c4a585bdd4de6b1e8caffa74a5",
+    "action": "link",
+    "target": "auto-20261113-148f81"
+  },
+  {
+    "id": "hackd-7aad989eadd2a8a73e7c",
+    "fingerprint": "f568e431c85d93c87fa2579fb9f164a2567d178667498c723269bb4fcffdc516",
+    "action": "link",
+    "target": "auto-20261113-3e4104"
+  },
+  {
+    "id": "hackd-368007fce0fb30c2c4e5",
+    "fingerprint": "c58c09f4af0e2599909dab98230b78e24bf207d6dca7fdaec0f7d9c2dd4a1012",
+    "action": "link",
+    "target": "auto-20261116-122797"
+  },
+  {
+    "id": "hackd-e3139000a2430c9ce0d0",
+    "fingerprint": "8c7c2f89f2707238a09e916cb11a906e028983b86f0e5d8bd8e9b2451b3df7e8",
+    "action": "link",
+    "target": "auto-20261116-aefcf4"
+  },
+  {
+    "id": "hackd-2642fa92b69bcef19817",
+    "fingerprint": "541d71fa450f9dee3d148bf4b09dd8afc68b018b5647c03cd714abb6f7f3665a",
+    "action": "link",
+    "target": "auto-20261116-4dd0e0"
+  },
+  {
+    "id": "hackd-b7d1c7d771d8e1155e45",
+    "fingerprint": "0548d59415047380a493fb91bbd400255c709c8b6eb52f7422d7b1b3583848a8",
+    "action": "link",
+    "target": "auto-20261117-bab9a7"
+  },
+  {
+    "id": "hackd-aceae7d00ea26cafde5b",
+    "fingerprint": "007623e0e3778b7da1d0d69e08076e6c81334d44f83a3ccb57d294c1b2ac6553",
+    "action": "link",
+    "target": "auto-20261117-919b93"
+  },
+  {
+    "id": "hackd-e7256973365f5ad77ac3",
+    "fingerprint": "3c17a113815870552a5bec2520e400bd351c34f4e596ae3921b2e6616ed51f2b",
+    "action": "link",
+    "target": "auto-20261117-070fe1",
+    "source": "https://www.ainj.co.jp/corporate/assets/upload/news/20261117newsrelease.pdf"
+  },
+  {
+    "id": "hackd-a44f4afd4898c54352a1",
+    "fingerprint": "d1f281118e0dbf8cdfa3772e758c54847c57810281dc3196328e40b38e8937fb",
+    "action": "link",
+    "target": "auto-20261117-6d9974"
+  },
+  {
+    "id": "hackd-72f768d1ea6b8dec1bb2",
+    "fingerprint": "177e8d0d2996109aa40d80aa97407949186050633f8bb3e7cfd73647b715e1c0",
+    "action": "link",
+    "target": "auto-20261117-075827"
+  },
+  {
+    "id": "hackd-e6e226f33d348ae849cb",
+    "fingerprint": "59ba6c28b9d4f19d0a39d161a750321d830c524ca00b7efdc7fb56c3da1e56ad",
+    "action": "link",
+    "target": "auto-20261117-81dba2"
+  },
+  {
+    "id": "hackd-7ebcef651ea475ecbf32",
+    "fingerprint": "ba3b64260e5d45f75709c56b166acdbd03e058871cb2e96c60bb070ce6d3ec87",
+    "action": "link",
+    "target": "auto-20261117-cdadc0"
+  },
+  {
+    "id": "hackd-879dfa69289e6cf8b29c",
+    "fingerprint": "9a6e7bd48632c45c8667f971089ac0f947c22464f48a39cbf58ba894ad65cd38",
+    "action": "link",
+    "target": "auto-20261117-0ff593"
+  },
+  {
+    "id": "hackd-85c0a51da09a9ea54457",
+    "fingerprint": "faa2b6a6fcf79cc903e0c6a97b315c10abed4a0a00b2b44277b8bfd690b87497",
+    "action": "link",
+    "target": "auto-20261117-92ab36",
+    "source": "https://offers.jp/notice_karte_incident"
+  },
+  {
+    "id": "hackd-10514fc2f25fe1ccc85d",
+    "fingerprint": "24a4e51da93e294158ea88c0df3f78d395899149185b5d474ec4249125c35bad",
+    "action": "link",
+    "target": "auto-20261116-ab4f5c"
+  },
+  {
+    "id": "hackd-257d54e258bb54856825",
+    "fingerprint": "b04d45a2f98a9914905a9a98a892096ef298065c18d3b4d29cfeb1496a4354d4",
+    "action": "link",
+    "target": "auto-20261117-f73086"
+  },
+  {
+    "id": "hackd-a1c766752338907fb101",
+    "fingerprint": "7f00233249bd70ced7b2b8bb98720c860421de3e27c221b0002b146228bd74a8",
+    "action": "link",
+    "target": "auto-20261117-de4bf6"
+  },
+  {
+    "id": "hackd-e6bfa75964139cc11158",
+    "fingerprint": "9a9434a82ed650f917571030a5215ae34bf36b4a0fc742c5a063563418a48909",
+    "action": "link",
+    "target": "auto-20261117-a401e9"
+  },
+  {
+    "id": "hackd-14dd03357d21b594967b",
+    "fingerprint": "e32078437ff595661e649d1ced52aa918e7b6ac0f36740d0c435750037c4d15a",
+    "action": "link",
+    "target": "auto-20261117-070fe1"
+  },
+  {
+    "id": "hackd-d621635862731aa65903",
+    "fingerprint": "86eda5223ee454cd85cb12b795dde8415310b413a61f356b5bcb20e30a37a74b",
+    "action": "link",
+    "target": "auto-20261117-070fe1"
+  },
+  {
+    "id": "hackd-3e5445fae497566b8f35",
+    "fingerprint": "8f42ccdfa4f47c4aa9ea6e3c91aa0a5bf5bf0b556b6b399590de76f3b2711408",
+    "action": "link",
+    "target": "auto-20261117-bfd064"
+  },
+  {
+    "id": "hackd-380d7e5898aef4d0da0d",
+    "fingerprint": "10923e66a27574f923578605dfc41b6814aa10eb7b0267f856ace401e4f5d75e",
+    "action": "link",
+    "target": "auto-20261117-fa51a8"
+  },
+  {
+    "id": "hackd-d68a8530977a8a75d526",
+    "fingerprint": "867318920a178e5a4ff7f7f9c6ebb511faa6f2a0846be2e1cc7b45cdee1e8d30",
+    "action": "link",
+    "target": "auto-20261117-bfd064"
+  },
+  {
+    "id": "hackd-2a9bc9d07791df1ca784",
+    "fingerprint": "1d18ba8a0331d24d3b475eaa6ce0dd384bc0f3a8ad8bbea39efd887fcfa7429e",
+    "action": "link",
+    "target": "auto-20261117-30d5f2"
+  },
+  {
+    "id": "hackd-45789f6f5bc1cbeb0fff",
+    "fingerprint": "9cea81bfe97116c992afee412df2aff485e0c518af5d19162fe4d503f1d133a4",
+    "action": "link",
+    "target": "auto-20261117-53687c"
+  },
+  {
+    "id": "hackd-0b7851493f3e9321011d",
+    "fingerprint": "776a1e09a5b5a666991390b89b42880775b04bed725b04db481ed1dd13f9419b",
+    "action": "link",
+    "target": "auto-20261119-03a400"
+  },
+  {
+    "id": "hackd-4d0a6d0eee1ec6d886f8",
+    "fingerprint": "2e618b892e7adac5c9781b43482ab3c1d6b194988ab3b51ad757a271efe06826",
+    "action": "link",
+    "target": "auto-20261118-2b4fcd"
+  },
+  {
+    "id": "hackd-449e3e95de6d590085f0",
+    "fingerprint": "360eb9cf0f567ef29c057448c7415ec33470a75e62ea59b2a28e9cea424a7e97",
+    "action": "link",
+    "target": "auto-20261119-9bf288"
+  },
+  {
+    "id": "hackd-76995cb63116b4e1e239",
+    "fingerprint": "56fb22ea703592726e01ffcfecacbbd229667726d0b643939080fd68b0c6dc8b",
+    "action": "link",
+    "target": "auto-20261117-a5d8c2"
+  },
+  {
+    "id": "hackd-e9b3002178ee6fde55d9",
+    "fingerprint": "bb2aac5f1bbc90b02154f45a7318d3c848ea8f18a3463de86bcf33449e4291f7",
+    "action": "link",
+    "target": "auto-20261119-f91902"
+  },
+  {
+    "id": "hackd-e1ec531af53a4d48edc8",
+    "fingerprint": "1081fe27fcf102febfe5349f492fe21be5152c6481c4de7380d5ace5935f321b",
+    "action": "link",
+    "target": "reviewed-20261118-52f9d8"
+  },
+  {
+    "id": "hackd-f58d303e2cdbcb552539",
+    "fingerprint": "783bbc5bf813b3bb357e8b5d3038f9f9904d807e63fc95da003ffc712a6189a3",
+    "action": "link",
+    "target": "auto-20261120-7edbb5"
+  },
+  {
+    "id": "hackd-187bf5c9c7221bfcc307",
+    "fingerprint": "6002c00fcec887eb7718a6052aecc87df34a5225ae0a964db3c33617a0def137",
+    "action": "link",
+    "target": "auto-20261120-9fa969"
+  },
+  {
+    "id": "hackd-04cc39aa69e288ccb185",
+    "fingerprint": "64b96336aea32425b196bb2f1898d590824bb6d77730752ce7b5574170e8c0c1",
+    "action": "link",
+    "target": "auto-20261119-4cd0e2"
+  },
+  {
+    "id": "hackd-077afa75515c3929e93a",
+    "fingerprint": "c757f0a41f7912d2b6fa61130a3bb48496283309fd845907dd0b0a940cc23008",
+    "action": "link",
+    "target": "auto-20261117-7b8935"
+  },
+  {
+    "id": "hackd-e6af50ecce2c109d9f81",
+    "fingerprint": "2bf1c4b4bef68091a28a5e09782cf466fcafcdeb01e3855c2e17ef495d996124",
+    "action": "link",
+    "target": "auto-20261120-1d993c"
+  },
+  {
+    "id": "hackd-6f91a9b26590fa494ca9",
+    "fingerprint": "497be98d0b1360a7f92b507f8f741e71738c39924e33a12c75b60e5adc84f02e",
+    "action": "link",
+    "target": "auto-20261118-430d64"
+  },
+  {
+    "id": "hackd-7d86ce93c031d7dbc892",
+    "fingerprint": "6a9f6207a76a58a38f8d30c3ca1bc3f2625a8e6b50ac78d2c6ebd2c5ad930605",
+    "action": "link",
+    "target": "auto-20261117-d153a4"
+  },
+  {
+    "id": "hackd-020442d8cbc6d4f61184",
+    "fingerprint": "adb0bbdb429df1d0ce59604bf65b4d9f05edf6445e21d6dacf1fcbd3b31f2ac4",
+    "action": "link",
+    "target": "reviewed-20261125-901f02"
+  },
+  {
+    "id": "hackd-8fa1ebfcb67214998073",
+    "fingerprint": "2d0ecc8505571ecece24eb819c5d4d0c9e340f6e00f7c1a005f7b8e911001988",
+    "action": "link",
+    "target": "auto-20261124-d42d7a"
+  },
+  {
+    "id": "hackd-0684ae65dcbd1d50b9aa",
+    "fingerprint": "cf3efaa3baa0d75227cc41a88964001dadacfa84a6a287eeab31e553047e87b6",
+    "action": "link",
+    "target": "reviewed-20261119-c3b71b"
+  },
+  {
+    "id": "hackd-807a2ed4779339a9c7f4",
+    "fingerprint": "d77e952bbb88f65b88835e8b81d59651212d132bc20a8a4b980ae85567318b3d",
+    "action": "link",
+    "target": "auto-20261126-e6d0c5"
+  },
+  {
+    "id": "hackd-25e8c073c54916643bcf",
+    "fingerprint": "ea7d3fa5b8fd627d138d62f8974ddc9ad471d0706d0f4433fa51d1e86ce03211",
+    "action": "link",
+    "target": "auto-20261126-939176"
+  },
+  {
+    "id": "hackd-27a939d3e3a2dd1b01b6",
+    "fingerprint": "df0635a901b7aad8cb2cfe34d81b922180ee9c18b9f2671282df86c4f506ef63",
+    "action": "link",
+    "target": "auto-20261118-1f7c8c"
+  },
+  {
+    "id": "hackd-94512e532110505e4ba0",
+    "fingerprint": "b9a0d6efda54f88564b5e1f087d7d1d7e11dfe04593cf5887a4d3e4ccc0b261b",
+    "action": "link",
+    "target": "auto-20261126-40bf66"
+  },
+  {
+    "id": "hackd-a60d1873a7836d7a789d",
+    "fingerprint": "1d8d8583e86baebc8acc353e8624b6b52d7e31753e522e7b52245d1af506e082",
+    "action": "link",
+    "target": "auto-20261125-911324"
+  },
+  {
+    "id": "hackd-ff7419dd236816dfd4f6",
+    "fingerprint": "6c178ad0d0cd899cd30bea7b584d17dbaf76a68baa8ff1ef2b9d0a38d516f754",
+    "action": "link",
+    "target": "auto-20261126-eed87f"
+  },
+  {
+    "id": "hackd-0ea1e74c639985dce24a",
+    "fingerprint": "3b881450abf27c4e2c737beda39c8bd8f966c6ad10c58f89542bd1ef7e5583bd",
+    "action": "link",
+    "target": "auto-20261126-801e0f"
+  },
+  {
+    "id": "hackd-70aae0139d709565fbe8",
+    "fingerprint": "f8a4eb0b8cc5cceb9da387309d716967f0fd856c59d6a02d51c6cdac9101b8be",
+    "action": "link",
+    "target": "auto-20261119-809e2c"
+  },
+  {
+    "id": "hackd-3f988c3c853a435557f8",
+    "fingerprint": "6e5f53030719bc54086fe3d9270dcf2036d0bca1c0e43d139cda4235021da31b",
+    "action": "link",
+    "target": "reviewed-20261126-fe9c74"
+  },
+  {
+    "id": "hackd-21c5c3b49afbfa657549",
+    "fingerprint": "93a4e12bdc4606051926e5f32f87adfc4b1cc0e9783721a20a788b3bd554e2fd",
+    "action": "link",
+    "target": "reviewed-20261118-a978db"
+  },
+  {
+    "id": "hackd-afa707b89002093872ee",
+    "fingerprint": "835d7e0a182833e2b0a0c3b6ba0c72508bca2b48c1421900f36f46c217586a36",
+    "action": "link",
+    "target": "auto-20261120-9fa969"
+  },
+  {
+    "id": "hackd-61dd767fa9014eb0b2e4",
+    "fingerprint": "4d39e59dfe083cf31e579a9f0e7cc3e155c27ff2f8d19e60f4adb1d539e1c97c",
+    "action": "link",
+    "target": "auto-20261120-9fa969"
+  },
+  {
+    "id": "hackd-9f89e571416db6a34497",
+    "fingerprint": "64528ce89a1dce19f6a3fde52cea251be2c28cd858539bcfe9d7f3e094d1fa56",
+    "action": "link",
+    "target": "reviewed-20261201-54d180"
+  },
+  {
+    "id": "hackd-e06640b9135d977953d3",
+    "fingerprint": "f8a169bb3295524a53c5524887d81a6becef0e9b174252eecba7032538c1ee4d",
+    "action": "link",
+    "target": "auto-20261124-e5a156"
+  },
+  {
+    "id": "hackd-8d96ba4f49d4b443f401",
+    "fingerprint": "87fa5c280892aee3e4f303b2bdb190a01b8ac8e38d7c01958c1d38d5c1e948a0",
+    "action": "link",
+    "target": "auto-20261113-8576e6"
+  },
+  {
+    "id": "hackd-76d4c47e992700556b0c",
+    "fingerprint": "2cb2a150039ddd2a4e1d0d16a47ddf91ffc1b484b977b890fb15261f130d5ed8",
+    "action": "link",
+    "target": "auto-20261113-b5b284"
+  },
+  {
+    "id": "hackd-9e9b516800b1785290ab",
+    "fingerprint": "e5b7bff867daac28b8b458a1a16603f7f82cf7ded6cc2317a7fa5fccaa3cec59",
+    "action": "link",
+    "target": "auto-20261113-8c4f6b"
+  },
+  {
+    "id": "hackd-8cb1d1e1f34952182d94",
+    "fingerprint": "798418e0df13407a4166cbf94f09d1a1f9eeca0dfdb0743f526d595719f6ae78",
+    "action": "link",
+    "target": "auto-20261112-7c61ca"
+  },
+  {
+    "id": "hackd-061d36f72abf73036f11",
+    "fingerprint": "decbb08fbee0795ca6d384f33e1ffb4abf78c2b6eb88c8cc771b3360e6d5d0eb",
+    "action": "link",
+    "target": "reviewed-20261112-c9c6c2"
+  },
+  {
+    "id": "hackd-79397ff017a796cd1869",
+    "fingerprint": "b42cd1415f57ec21c85a6c3541d858dc6a1a542dc1c172c67ad828426fd1d339",
+    "action": "link",
+    "target": "auto-20261112-1ed178"
+  },
+  {
+    "id": "hackd-9df3192b35eaa169c780",
+    "fingerprint": "1eeb2754df01150196052d4ddfb41111fe6c478b70197697062eab328a14eab3",
+    "action": "link",
+    "target": "auto-20261112-fd8665"
+  },
+  {
+    "id": "hackd-40268c6adc2bdd8ff958",
+    "fingerprint": "97758f83bb075fd3fb27153c3e8e252f785534351b4d0b5ebabe6b0e5d15b560",
+    "action": "link",
+    "target": "auto-20261125-a4670b"
+  },
+  {
+    "id": "hackd-d7cdf2b460d05e604f60",
+    "fingerprint": "b4fd28dbd0e93000510d66538463c59962a8dfe4a5ffc16964579ce76b27383f",
+    "action": "link",
+    "target": "auto-20261112-05522e"
+  },
+  {
+    "id": "hackd-59f97eed701254e1c43c",
+    "fingerprint": "e4de4d2a2408f193d259cb5b68ec1fef7076a6a2e4b3209b4c43e23b3d89da7c",
+    "action": "link",
+    "target": "auto-20261116-7ab422"
+  },
+  {
+    "id": "hackd-73916ce8bad905dd4402",
+    "fingerprint": "71f89dc79ca9115801500a9c8fb37ec18a26cf8c30d25693eb8fa3ef3fd54b43",
+    "action": "link",
+    "target": "auto-20261116-2e28e4"
+  },
+  {
+    "id": "hackd-8ceb68f8e9092e44de2e",
+    "fingerprint": "8695264598ed01de8c28a24638c05952e6acd3bbe502c603e4ddb8df5fec0180",
+    "action": "link",
+    "target": "auto-20261119-0a8aac"
+  },
+  {
+    "id": "hackd-ac5db1d55c26388d8522",
+    "fingerprint": "3b379e38261dc927251d128e2d3664cda255d07b1b2407f90789b929aba968e7",
+    "action": "link",
+    "target": "auto-20261116-4bc6be"
+  },
+  {
+    "id": "hackd-9e8638420c38e36adbca",
+    "fingerprint": "c60cb5263c423bfeb2302bb0eb070bc8d9a2266a0dd2e8c3d11af73e16a44e1a",
+    "action": "link",
+    "target": "auto-20261112-2c59a3"
+  },
+  {
+    "id": "hackd-dc9101982ab7707cd0d8",
+    "fingerprint": "91e58fff0a3cadd3231724840b751bb25f9f16305c2729f16a7aabe80540b1bd",
+    "action": "link",
+    "target": "auto-20261112-f084ad"
+  },
+  {
+    "id": "hackd-7d9977fef7cfa7350563",
+    "fingerprint": "01e55810ea004f0f021d9683334462e80068844b9c26be3687b04b3c06a2d6cf",
+    "action": "link",
+    "target": "auto-20261112-7da1f4"
+  },
+  {
+    "id": "hackd-d296d91263ff5511e11c",
+    "fingerprint": "0454b9bb9b858fb4e5ef87a16d405f9922bee265d37e91ebac00a4cb0126c70f",
+    "action": "link",
+    "target": "auto-20261112-bb8fe7"
+  },
+  {
+    "id": "hackd-0a91736758f46b0557c5",
+    "fingerprint": "1fb5fe3cb6f626193a5fdbdb52bb570f096005085c16b6590fa715706e845482",
+    "action": "link",
+    "target": "auto-20261111-235c11"
+  },
+  {
+    "id": "hackd-5472f3633b602b38ea22",
+    "fingerprint": "393b5f92f821c34e50eed94f32d16ea1c547a4327c8d1354309029517ec4de7e",
+    "action": "link",
+    "target": "auto-20261112-d21a7d"
+  },
+  {
+    "id": "hackd-ef2d068f73f4177e07f6",
+    "fingerprint": "e0e5ec22cbf7aee02db57fd848846ae33832adce7d55e1c4e996ae22e5f12762",
+    "action": "link",
+    "target": "auto-20261111-bbd79c"
+  },
+  {
+    "id": "hackd-97d1876c8ccaf66b986e",
+    "fingerprint": "73821e8b1fd696b7a338d179224e65846d465c9304c3f61259959ce7a3b803c5",
+    "action": "link",
+    "target": "auto-20261118-ef038a"
+  },
+  {
+    "id": "hackd-6eb79df6045c27ebb55b",
+    "fingerprint": "92ae7b544279591e55cfcd67b00882237f2ef17ba75effb55340067148901edd",
+    "action": "link",
+    "target": "auto-20261112-92b4bf"
+  },
+  {
+    "id": "hackd-225ca9c105ad2c656aa7",
+    "fingerprint": "57703d34558b30e3444749f81d401044e169a2ff0a72f8d6e43e88f44ab32fd6",
+    "action": "link",
+    "target": "auto-20261113-6787a0"
+  },
+  {
+    "id": "hackd-2ea449d54415b8590813",
+    "fingerprint": "447425a199db65463a6ef5b87484d42bab9d155647733ef1a53b86513fa249b0",
+    "action": "link",
+    "target": "auto-20261111-fed956"
+  },
+  {
+    "id": "hackd-b2c1e9e7735b463589a1",
+    "fingerprint": "8a1e35f7ef7cb4eecc92df768ea25b589d13389fbd6d60266d9722c6c5ae1b13",
+    "action": "link",
+    "target": "auto-20261113-32131d"
+  },
+  {
+    "id": "hackd-4ff80dca0104a041bd5e",
+    "fingerprint": "93f4ed25b1979fe48ae43c74704855d0264c6561f912f810b3a90a3a46f639b1",
+    "action": "link",
+    "target": "auto-20261120-8ee994"
+  },
+  {
+    "id": "hackd-efde084a571f1e1ee2e3",
+    "fingerprint": "de9f9a9d7319393aac874b4f2182d90be25568e6f2aa4d7d11aff74d9901aea3",
+    "action": "link",
+    "target": "auto-20261126-daa0c8"
+  },
+  {
+    "id": "hackd-c0fd20fcfc7125fef847",
+    "fingerprint": "32b7f525ca4d065abe7f3650befa5345a7f64ae6730be2ff434a22271d24ca34",
+    "action": "link",
+    "target": "auto-20261126-daa0c8"
+  },
+  {
+    "id": "hackd-6df85393a9ed48c5d2c8",
+    "fingerprint": "ba7c4d0794b80d51273eea929af8d6254c78889efb02f3af9aa9378e6c0f42c8",
+    "action": "link",
+    "target": "auto-20261120-c53f40"
+  },
+  {
+    "id": "hackd-8276afa2529a0953794e",
+    "fingerprint": "01759f531fd72e0b9f080ef060fa31ec94b9d147e130b92cbdb9fbd86c417fce",
+    "action": "link",
+    "target": "auto-20261113-ad7ac4"
+  },
+  {
+    "id": "hackd-d15952854593cd449f6e",
+    "fingerprint": "e4d869ffdd2db349bd17d129d543df813074a98e400764ea8876e9f49e49f5fe",
+    "action": "link",
+    "target": "hanacupid-2026-10"
+  },
+  {
+    "id": "hackd-1fff41597c8421778113",
+    "fingerprint": "32b18bddedd745083f365ff9dcbb4bcb66b9445ec68636a0de864ac3011bbc3c",
+    "action": "link",
+    "target": "auto-20261110-e10f18"
+  },
+  {
+    "id": "hackd-c25dc823f084d62895e4",
+    "fingerprint": "3477eb92af0a7a6322d8e353e9beafb591b63829531ed9fb00f53e3c6cb818c1",
+    "action": "link",
+    "target": "auto-20261110-e6b5c4"
+  },
+  {
+    "id": "hackd-9e7ef62ddd331b4cbe94",
+    "fingerprint": "2631dca4e253012bac1687ffa4fe6a8de1e86458af80ac7005806effefcd5f33",
+    "action": "link",
+    "target": "auto-20261119-d3d4ff"
+  },
+  {
+    "id": "hackd-c4924fccda3c1c4a0d69",
+    "fingerprint": "e7d10d8cdcc7d776276a00a6a6e06d725e6bf59cabac56c8626ed992f2fd8bbb",
+    "action": "link",
+    "target": "auto-20261121-0aba3f"
+  },
+  {
+    "id": "hackd-37314375b41c8ebd8a16",
+    "fingerprint": "1b6b4adf78d01f46403d374c04ee27353698f439047a912f9a0f15df8517e670",
+    "action": "link",
+    "target": "auto-20261117-bd821f"
+  },
+  {
+    "id": "hackd-1fef41dda7c22bdd6c74",
+    "fingerprint": "a8d096d7fcc72f201dd786875149101a124adb29bd9aae6e2d9e124eddae4b01",
+    "action": "link",
+    "target": "auto-20261109-6b0c00"
+  },
+  {
+    "id": "hackd-61aea5fc0dd250ad0126",
+    "fingerprint": "052acead7a7b5ae1a01743e797f666d9f168900a1a29cbbe4e3f43612a972b4d",
+    "action": "link",
+    "target": "auto-20261109-3adfa3"
+  },
+  {
+    "id": "hackd-1616f856086a9a4842b0",
+    "fingerprint": "9358642b85b0162cfa60c8e0a40505bad966f3b45d6846aa6e26dd795a648c67",
+    "action": "link",
+    "target": "auto-20261109-dac272"
+  },
+  {
+    "id": "hackd-ee7b80c230d1bd1cbd01",
+    "fingerprint": "88b70dfef8e19b9026de96e99ca2cef4461471e739b96c0bcb6409a8c25bb9cc",
+    "action": "link",
+    "target": "auto-20261109-c8a171"
+  },
+  {
+    "id": "hackd-63309fa397bb82b9779e",
+    "fingerprint": "9966f0560036fc7d2e50309623bc354c0a4e7ca4970f48faf0c0824f576a0104",
+    "action": "link",
+    "target": "auto-20261109-75229b"
+  },
+  {
+    "id": "hackd-5e7a7027ca9a7e01f4f4",
+    "fingerprint": "df01e7c5597c068c9f2e9a0a12bebbd7721ca6041edd1737e74d92bd5860298c",
+    "action": "link",
+    "target": "auto-20261109-b17881"
+  },
+  {
+    "id": "hackd-a0b643ea41bf01161145",
+    "fingerprint": "2d0b2742524f21f80588eb7453c7b2037cc1610f8b6ada93251d4a18dfb4bc86",
+    "action": "link",
+    "target": "auto-20261109-204ed8"
+  },
+  {
+    "id": "hackd-3b1f57ef7085f34b39c9",
+    "fingerprint": "d073508dac7f02048da37462ac3f4b7a5c3fac7927b992ebfd8672698df882f6",
+    "action": "link",
+    "target": "wills-netmile-2026-11"
+  },
+  {
+    "id": "hackd-61463cf676024ebc2e3b",
+    "fingerprint": "3623bfe428fa92060ec18406af9b5b17ac04cc92c6f3661c948af144a5019618",
+    "action": "link",
+    "target": "auto-20261108-117f2e"
+  },
+  {
+    "id": "hackd-5831d1b3530e07b78f36",
+    "fingerprint": "97af2b2b94952fea9cb5fd2392a22f6fd59370c8fd19424ae479fe8714e4fe9e",
+    "action": "link",
+    "target": "auto-20261118-47ed28"
+  },
+  {
+    "id": "hackd-d477e5eb09a399a32951",
+    "fingerprint": "ca32169ece28df5db334c2c8c191e0e2823f5ea1ea249bf14ec09f14d3b5c3a5",
+    "action": "link",
+    "target": "auto-20261107-715e4a"
+  },
+  {
+    "id": "hackd-cabb3c98638ef8478650",
+    "fingerprint": "73c758d7b01286f2a43ce21df57add3db25a00f285be8d0397239afb136f7048",
+    "action": "link",
+    "target": "arara-message-2026-10"
+  },
+  {
+    "id": "hackd-4b66cd70e1eab79e73fa",
+    "fingerprint": "38dabeaa5464fa304272e0fd7800a6947e11915729277eb07d85ccfa3f52c77c",
+    "action": "link",
+    "target": "auto-20261110-7657ae"
+  },
+  {
+    "id": "hackd-aefb664e11cc58c64ba7",
+    "fingerprint": "368abc74658fb0568cb4df6b62a44711a545bc727841d14dccba59442ebc1aff",
+    "action": "link",
+    "target": "auto-20261106-d0edad"
+  },
+  {
+    "id": "hackd-b9efcc7bdfe8c047af82",
+    "fingerprint": "a7861e21d5d3cdaaa06332cd57c24d867e4510315e1eefc8146fe8d43bf59e17",
+    "action": "link",
+    "target": "auto-20261106-576315"
+  },
+  {
+    "id": "hackd-d00948fe02e089d3d85d",
+    "fingerprint": "df47bf632ff58ae12448ea522156b2fbce085092af737745996732db66993912",
+    "action": "link",
+    "target": "auto-20261106-4a44b5"
+  },
+  {
+    "id": "hackd-d065b0e4991f839a2d9e",
+    "fingerprint": "69eaa303eca9ef4a3a94444455640ee5b179bc35762131a4317c4ce69b55c4b3",
+    "action": "link",
+    "target": "auto-20261106-53ac75"
+  },
+  {
+    "id": "hackd-ba9f28d56b7f450e34fd",
+    "fingerprint": "bfbbfceed2a98f296c11b8179c7c6c3c9306438d7d17dd96a6a9c93f253d53b0",
+    "action": "link",
+    "target": "reviewed-20261105-af308b"
+  },
+  {
+    "id": "hackd-1229af73b15a96ea53a2",
+    "fingerprint": "fb06a3e75bfcb4d424370e4043f816bd6a890bf04aa0c3bac3a00212a28cf62b",
+    "action": "link",
+    "target": "auto-20261105-69c7d6"
+  },
+  {
+    "id": "hackd-bf30de53b469c178d817",
+    "fingerprint": "d983549042a9252930ac14b92427a8152c8610414470e4a8ccd37263d41d0390",
+    "action": "link",
+    "target": "docomo-2026-11"
+  },
+  {
+    "id": "hackd-42fd5dc2850ae19ce37e",
+    "fingerprint": "cdc9fd684273396fad06313a21dd280d2929fe51449abcd05a79b2451e25a394",
+    "action": "link",
+    "target": "smbc-cf-2026-11"
+  },
+  {
+    "id": "hackd-9e2a2292042f9fa8ab74",
+    "fingerprint": "c85d16550c963ede1d223ab600b30291a45f490cdbc66e3bdd937798f55da01b",
+    "action": "link",
+    "target": "auto-20261106-7c38cd"
+  },
+  {
+    "id": "hackd-672867e83e294960f3cc",
+    "fingerprint": "f1baa2f795e3360fd6ce91a8c69a4f780bd16f44bc1c84d87ccd6670df68ac33",
+    "action": "link",
+    "target": "auto-20261105-aeb3da"
+  },
+  {
+    "id": "hackd-0c6a76a9ef3068c19e2a",
+    "fingerprint": "0f5701619cbbafc3fa6c34fdb526872fd7f3ef3589f61c815f6f0a69149abe58",
+    "action": "link",
+    "target": "arara-message-2026-10"
+  },
+  {
+    "id": "hackd-2a2c0e7d688947a394d7",
+    "fingerprint": "66872a38a1afdcd117c6f23bd3ea7c014e251c4e969572dfbdc975b564694148",
+    "action": "link",
+    "target": "auto-20261104-d9c693"
+  },
+  {
+    "id": "hackd-a8c02ea133ac9a70cd22",
+    "fingerprint": "79d6ac2b1bb7b695f5b1ae8450f534aa17fb83957393601276308966d810b744",
+    "action": "link",
+    "target": "club-tourism-2026-10"
+  },
+  {
+    "id": "hackd-11de1ba15297a8dbde43",
+    "fingerprint": "5e6de786e243b326589c0a9b21df4971155a171141c276c7716581ec057e1798",
+    "action": "link",
+    "target": "istyle-cosme-2026-11"
+  },
+  {
+    "id": "hackd-240bf8258f9856f88772",
+    "fingerprint": "e9a500c542e75ec1b7abd61acd1b9087ab055157cfb73d28391dc10c65932b23",
+    "action": "link",
+    "target": "auto-20261104-607fa3"
+  },
+  {
+    "id": "hackd-2bf66bb700facb00c726",
+    "fingerprint": "4c04f3e8611506563358da781ab7e8233acd8ce0c8231f669e7d9b3e9269f4e4",
+    "action": "link",
+    "target": "uchicomi-2026-11"
+  },
+  {
+    "id": "hackd-95ad1959678139cc53e1",
+    "fingerprint": "10455dc22fdfb94305a0675c8838051bc11e582204e4ffdc9bb8d855c903b97f",
+    "action": "link",
+    "target": "dennys-2026-11"
+  },
+  {
+    "id": "hackd-4debb5b53e3ceea40712",
+    "fingerprint": "d383bf332bb23e8c5c24912917a3234152e31d19258c4115d561f35319e97355",
+    "action": "link",
+    "target": "arara-message-2026-10"
+  },
+  {
+    "id": "hackd-95a3529838ba6f539709",
+    "fingerprint": "482a3156e789c8cc313ccc6493efc3d1d47372569bcf1ef7c718bae74e0df09f",
+    "action": "link",
+    "target": "zaif-2026-11"
+  },
+  {
+    "id": "hackd-72f68d8b6ad7a6ec21c7",
+    "fingerprint": "451899d6f9187f578182e10801467ef8c16c45cda226bd4e0de72b2219291d33",
+    "action": "link",
+    "target": "rakuten-sec-2026-11"
+  },
+  {
+    "id": "hackd-c2293db432dac66da3df",
+    "fingerprint": "10949d65697dd30c6204594138757449178c1aaf02ae80b505676c8afef27142",
+    "action": "link",
+    "target": "auto-20261105-2eb8c9"
+  },
+  {
+    "id": "hackd-290351c4cf665ca60180",
+    "fingerprint": "a6d239262bb8a7d07c1ec4ded3100c758f482bed2b1138b1dac951eafaf3cab6",
+    "action": "link",
+    "target": "auto-20261102-bd46c8"
+  },
+  {
+    "id": "hackd-1efe46bd15ff64be26dd",
+    "fingerprint": "cbfa2c8f145a1cf5561732d4d41e6ba85d899ac79aa3c2826781266d2c196b7a",
+    "action": "link",
+    "target": "goodsmile-2026-10"
+  },
+  {
+    "id": "hackd-d6f8c1d48e4cf62c0c89",
+    "fingerprint": "7ad34b18600ad23a5b7c4245741b787b0e0bd130459deef8aabffbf599068e29",
+    "action": "link",
+    "target": "auto-20261030-09a02b"
+  },
+  {
+    "id": "hackd-db06f5464bea12c39126",
+    "fingerprint": "25cad69d3f7fa312fbf713ed781451000427e324d80d16dfaf2e5bdfb47c55fd",
+    "action": "link",
+    "target": "nojima-2026-11"
+  },
+  {
+    "id": "hackd-049a46bb0db078037560",
+    "fingerprint": "bc8510fe2ccce56d707bcd249031f1bfb7dbbf90e600a5beb60400f3648dbade",
+    "action": "link",
+    "target": "prestige-core-2026-11"
+  },
+  {
+    "id": "hackd-2a311fd663d53aa46dff",
+    "fingerprint": "9a955810e5e6285a2391715f5864257d508506fa4e9c41d3f235a1b4c2a5d812",
+    "action": "link",
+    "target": "auto-20261106-24379f"
+  },
+  {
+    "id": "hackd-cfda70a7c20e11ec4b29",
+    "fingerprint": "54a1557fcb116aa36f50e03691e3c8b628a715f61c3e3608909d824e92916feb",
+    "action": "link",
+    "target": "suntory-2026-11"
+  },
+  {
+    "id": "hackd-e5b48627d59681218340",
+    "fingerprint": "71f39e6b516d9ac14bac71a0403fa5a3416a81747ec47736c0f298f4952c0c9a",
+    "action": "link",
+    "target": "auto-20261031-dac272"
+  },
+  {
+    "id": "hackd-a7c54bdf6b7360a44e4e",
+    "fingerprint": "8177bd804428be6431c359773bdb6288cce79aecd8a069e83f7d186314a258ec",
+    "action": "link",
+    "target": "auto-20261030-2b4fcd"
+  },
+  {
+    "id": "hackd-32e80bdb4525df08e2a4",
+    "fingerprint": "6e4030657e709e19fd7e2fb12a671f45803733a3dba06896e83bca7e571b42cb",
+    "action": "link",
+    "target": "auto-20261030-991ba3"
+  },
+  {
+    "id": "hackd-1ac791cd3c0594db4e85",
+    "fingerprint": "7b5603c21975266b9035476441aeb49d731d5f56c63913e3b90047f2d9240a6f",
+    "action": "link",
+    "target": "matsuyafoods-2026-10"
+  },
+  {
+    "id": "hackd-52963544215a2f0a0b5e",
+    "fingerprint": "ab97e0899a621ba99b537e4ce7e0c9d389d3c8525067659a3484d2654d8974f2",
+    "action": "link",
+    "target": "ryohin-keikaku-muji-2026-10"
+  },
+  {
+    "id": "hackd-16f947ab42edafa81d3a",
+    "fingerprint": "a30811d21da1a0586a382ccab1a6a75a8255bdcd5b03d7f518c9323500a572d8",
+    "action": "link",
+    "target": "auto-20261030-9866c2"
+  },
+  {
+    "id": "hackd-632fc64e99662d7972fb",
+    "fingerprint": "a9928c6c8cbcf4a1d621ac0a28bde0e2c68718248db63c5988c220178db64b1d",
+    "action": "link",
+    "target": "yakult-2026-10"
+  },
+  {
+    "id": "hackd-cde5c489cdcf4a7079db",
+    "fingerprint": "4c439d80cdc21d83376b18fce921c2fbb417a84afdbbaf8e95a2782fe8e6be97",
+    "action": "link",
+    "target": "arara-message-2026-10"
+  },
+  {
+    "id": "hackd-599c9f9b0bb7a6ddac88",
+    "fingerprint": "538c5ead8cb741f54481d3b72a2c834b997efe4ec10c005709f073de51ab96ff",
+    "action": "link",
+    "target": "asoview-2026-11"
+  },
+  {
+    "id": "hackd-c377e6da6dcc8c24d6e0",
+    "fingerprint": "0c3aed64c0dc3a86b4e1035447df6a866a192375bbe201280757e2c49832816f",
+    "action": "link",
+    "target": "auto-20261111-dd8aaf"
+  },
+  {
+    "id": "hackd-14a6736255077b2ad39c",
+    "fingerprint": "a38afc1f3c276eeeed7a0836e629d71055ceec667d72641d05e7812ad0b8cb98",
+    "action": "link",
+    "target": "auto-20261109-fdba9d"
+  },
+  {
+    "id": "hackd-fe1ca8e502979b0f0902",
+    "fingerprint": "89ce90d04cc3d87c0d99fed72890a9722da6ed95adaa40a5869c0ef7e3f0e90c",
+    "action": "link",
+    "target": "auto-20261118-6e4573"
+  },
+  {
+    "id": "hackd-da42c773afb8c514aaf1",
+    "fingerprint": "a0b5280cc34c5240965f179cc2c1b1ebf62f5646a9b22a1a7780a291e9eda062",
+    "action": "link",
+    "target": "auto-20261116-7af436"
+  },
+  {
+    "id": "hackd-70425b6b66a9e8f22eba",
+    "fingerprint": "35095822ef1efa3b6b71874383ed06e977a001a76fb2fe36c0343e8cf06d7764",
+    "action": "link",
+    "target": "auto-20261102-db7d4d"
+  },
+  {
+    "id": "hackd-3c7e4984ddc6a8fa9a5c",
+    "fingerprint": "68d0651587fbdc8e0c8d0fdd1b7c52de77ee48c835f4612a82ca3506e9a9e67e",
+    "action": "link",
+    "target": "axel-enter-2026-11"
+  },
+  {
+    "id": "hackd-a4ef73d6fd1cf21fddfd",
+    "fingerprint": "c7f663e9d2483d890d187bbdf2ceada25d8f22e206b2bddd60395ad516222dc1",
+    "action": "link",
+    "target": "biccamera-2026-11"
+  },
+  {
+    "id": "hackd-31c1a7787c108b0e5e2a",
+    "fingerprint": "a85783c6541b4f128b70b87f8bfcd7fcd56785fa4a5297474bbcbe911410eeab",
+    "action": "link",
+    "target": "biccamera-2026-11"
+  },
+  {
+    "id": "hackd-82fb1b53437c50201e49",
+    "fingerprint": "8e688e93d23a8375c5cbca9a586691746977f971d9ea672ccafeb272f895532c",
+    "action": "link",
+    "target": "biccamera-2026-11"
+  },
+  {
+    "id": "hackd-b3ff7d7b5b95d6a3fe3e",
+    "fingerprint": "b8c8b39fce4839a9b12cf6e580f132a4c6f6dbd9cfd33cefff244b7596979450",
+    "action": "link",
+    "target": "arara-message-2026-10"
+  },
+  {
+    "id": "hackd-b24228884caa794e3475",
+    "fingerprint": "b65f333c3917b363c4debe262e026b801c407178b6a229204338e922592cfc5b",
+    "action": "link",
+    "target": "auto-20261106-d1f404"
+  },
+  {
+    "id": "hackd-4cf2901c2640ea5ddbb3",
+    "fingerprint": "e790d3e4150f83c92ec682caf220adba400daf06719b0fae2a7a8988a901368a",
+    "action": "link",
+    "target": "rakuten-travel-2026-10"
+  },
+  {
+    "id": "hackd-9ef4e2ff606ddf033aa0",
+    "fingerprint": "a0b982f00cac52e40f0d7d65ffa0b561a228465d4c059d24975f99375f3727f9",
+    "action": "link",
+    "target": "auto-20261028-68a120"
+  },
+  {
+    "id": "hackd-71177d5022d164885edf",
+    "fingerprint": "9a4c394fd622928b649500062a78f39bdd5db1f9d1a8a2f29e94aea55f61e17e",
+    "action": "link",
+    "target": "auto-20261028-acae84"
+  },
+  {
+    "id": "hackd-28f848e3ff1d86e288e0",
+    "fingerprint": "d78299e57f007d38bea96e0bddcd6c861ff4f84d94525310923590b327cca2bd",
+    "action": "link",
+    "target": "sonet-plala-2026-10"
+  },
+  {
+    "id": "hackd-d9db3f8dfd5aa05838cb",
+    "fingerprint": "6ef396226ba08760320187dcb968b40f9f3db490e57828f1fbd035eb2029a5f2",
+    "action": "link",
+    "target": "auto-20261028-5efb5a"
+  },
+  {
+    "id": "hackd-b694b5639ab602ebf3d5",
+    "fingerprint": "625e20d3e38e3c87ee4fe373b21c018caeef63a9ff95aaddd357b0ef2f6ba82c",
+    "action": "link",
+    "target": "auto-20261026-5799f7"
+  },
+  {
+    "id": "hackd-30551225c1716ad88144",
+    "fingerprint": "d4d5aa0912f74ebb906ae712bf04fc2a46e2a65b5b92e28fa9b9b098124464ed",
+    "action": "link",
+    "target": "auto-20261027-1ea62d"
+  },
+  {
+    "id": "hackd-f2329a111c5a53ec7567",
+    "fingerprint": "6de8fbf021fcd9941c57c69dc6c6bfa3dbf04aa0df4de7984cf3c28d754d47a6",
+    "action": "link",
+    "target": "auto-20261027-cc1ab0"
+  },
+  {
+    "id": "hackd-4eeec21207b982594f03",
+    "fingerprint": "34f5dce07f1d453fc8c2c898799e493cd5007a0c965fdbba3ff8d68fdbbd99be",
+    "action": "link",
+    "target": "auto-20261027-880932"
+  },
+  {
+    "id": "hackd-ff62660f8147735c7889",
+    "fingerprint": "bd6673b06bf91d88b08e44bf43b4330e6cca5c5979cb6eab9817d50bd09f7db8",
+    "action": "link",
+    "target": "reviewed-20261027-d09f62"
+  },
+  {
+    "id": "hackd-a8c7cf62d81d366536f7",
+    "fingerprint": "9d445e528ec1442bb9bd87dddfcd6e31d294fd8093a0747bba03f529e6cad68f",
+    "action": "link",
+    "target": "auto-20261026-e417de"
+  },
+  {
+    "id": "hackd-ee98a9a849597bb9ce0c",
+    "fingerprint": "cfeebc8cbdbb8e3268c1838434bc5c21a3c8f7061ea7ff450f98790ebcefb64a",
+    "action": "link",
+    "target": "blastmail-2026-10"
+  },
+  {
+    "id": "hackd-55259852e5528f46524d",
+    "fingerprint": "88cca1e1ecab3572cacaec752218eb72b9c54d4ca81b307e33ea771fba2a4863",
+    "action": "link",
+    "target": "auto-20261023-a1b51d"
+  },
+  {
+    "id": "hackd-fe25dca5c88218f920ff",
+    "fingerprint": "6317b7894cc65d34dab32ba332d31a9d18222f9e69f1ea51fa3ec5a4a0df5497",
+    "action": "link",
+    "target": "capcom-id-2026-10"
+  },
+  {
+    "id": "hackd-1a2fb1ed152aa04c5c55",
+    "fingerprint": "3eb8ec8e12ba84fc7fd483af9dc931bc1e8d99a380b3d454ba8d5f1a1f8adf7e",
+    "action": "link",
+    "target": "treasure-factory-2026-10"
+  },
+  {
+    "id": "hackd-6e8dcc0bab0413d1bfea",
+    "fingerprint": "3d0424f28336c91b241b186fae290517f868a46e0061d4268cf79b75527be14d",
+    "action": "link",
+    "target": "recruit-carsensor-2026-10"
+  },
+  {
+    "id": "hackd-9bb49af868ca5af6fcef",
+    "fingerprint": "a6fa08ebfda994cc639e553faf0ed87c38990dd924a71683d796c47c6345325e",
+    "action": "link",
+    "target": "auto-20261021-ff9e4f"
+  },
+  {
+    "id": "hackd-0fae7ddce3d597d19daf",
+    "fingerprint": "c2308c000a5abaf085175370a9fe4f3dba6409a22cdad77bbbfdd78896540a7a",
+    "action": "link",
+    "target": "gmo-onamae-desktopcloud-2026-10"
+  },
+  {
+    "id": "hackd-625b136cf16340da21d1",
+    "fingerprint": "6112b487f01671d635412a2140593fbe0f69c121097b5c37babfd2f7e979444c",
+    "action": "link",
+    "target": "auto-20261016-1be92f"
+  },
+  {
+    "id": "hackd-8e8e3ee4f163667a52f9",
+    "fingerprint": "c926654e7ef4d4808063ef05dfa7f5000a95106e54b90fd78fdcef6ae0bf6774",
+    "action": "link",
+    "target": "yamato-atobarai-2026-10"
+  },
+  {
+    "id": "hackd-98dfb774f95735846e25",
+    "fingerprint": "e7ef9f414fab8b40ff45870765fee5b8041a47237b691a5f18e9c13ab1a92619",
+    "action": "link",
+    "target": "medley-atlink-2026-10"
+  },
+  {
+    "id": "hackd-695f10c8522971fc5f11",
+    "fingerprint": "77335eb4de8a7af430ce027005a7edae5fe647a179d5d56ac31c1a4483fa2297",
+    "action": "link",
+    "target": "auto-20261113-058d8f"
+  },
+  {
+    "id": "hackd-c9db0b5c3ced71c6c2c8",
+    "fingerprint": "a90bb3c9933c858300a58d935ca3cd230e00673d937cd466abcda0ba113acacc",
+    "action": "link",
+    "target": "auto-20261118-bf17e4"
+  },
+  {
+    "id": "hackd-edcfb16b8a40f4fa75bd",
+    "fingerprint": "f6a39bcb40ac42e99fffd2a14b4cb3411fd373a48840d4c3d3717464bb94d04c",
+    "action": "link",
+    "target": "auto-20261019-652495"
+  },
+  {
+    "id": "hackd-9a6b1458b9a6e59641d3",
+    "fingerprint": "3c0d46c7dd92583b99bd1231a589fd0d19ff25599d90d68fc638bd1d88706473",
+    "action": "link",
+    "target": "coconala-2026-10"
+  },
+  {
+    "id": "hackd-46a53e9233d90abc078c",
+    "fingerprint": "aebc735649d27757b8511cbca483044a48b2e43238dd3cad7a6194d164412972",
+    "action": "link",
+    "target": "auto-20261019-880932"
+  },
+  {
+    "id": "hackd-a05ceb7e4eb440cb8d0c",
+    "fingerprint": "2a9c576f68833008df51348be1fb74c0dbd557933fe6f5153d6037af4563f62b",
+    "action": "link",
+    "target": "nifty-2026-10"
+  },
+  {
+    "id": "hackd-954380e9878eef691bb9",
+    "fingerprint": "68a74450b6f2267e8cf84cfc024dfcc5529441b437cdf15ebd4a60214a90b695",
+    "action": "link",
+    "target": "nttsolmare-cmoa-2026-10"
+  },
+  {
+    "id": "hackd-15ca7891c7a6b495af1d",
+    "fingerprint": "71fbecdcb28074097847679b13ccba53f15e83d923d283222c59f314ce915d74",
+    "action": "link",
+    "target": "auto-20261019-3f51f1"
+  },
+  {
+    "id": "hackd-7d9e27422d612f81e128",
+    "fingerprint": "6f429a3f1e4a2b2421efc35f4cc9d50c430877e8edc6fecccf3fe91b3be429c6",
+    "action": "link",
+    "target": "ymirlink-cuenote-2026-10"
+  },
+  {
+    "id": "hackd-581198bc5eb9e6cb6534",
+    "fingerprint": "a0a02e10f755e3cb36a03d6d95ac49e32f1e45f92e5a685a9bc90cc35d21e16f",
+    "action": "link",
+    "target": "auto-20261027-11f142"
+  },
+  {
+    "id": "hackd-93b8114d0eddc80fad20",
+    "fingerprint": "9da8baab18f435ed9e25225128badd3fc02886dabe037e610d0a9b6a45fe2998",
+    "action": "link",
+    "target": "auto-20261120-e6d0c5"
+  },
+  {
+    "id": "hackd-6b0f7ac1643bcf7ef4a4",
+    "fingerprint": "760f20cf9af41d3be6bc919073cb1c2466780e3c11902577fba55d0d6e28c44c",
+    "action": "link",
+    "target": "auto-20261027-af5eaf"
+  },
+  {
+    "id": "hackd-7621062a1050036d8363",
+    "fingerprint": "bdb227560806da6be66f2014caca6b4082436a160a30c9e71fa95848be256a58",
+    "action": "link",
+    "target": "animate-2026-10"
+  },
+  {
+    "id": "hackd-83ae42184604667e19fb",
+    "fingerprint": "6d6a66dd95c631cd452d7e7b043e9438d212d590b42d389754718aea8fefd595",
+    "action": "link",
+    "target": "auto-20261018-128830"
+  },
+  {
+    "id": "hackd-8bd4bbc304cc77ecf00b",
+    "fingerprint": "625415d36f2f6c8ed7668957d0a34ce1fb9d83d8039a8daee88686055d2a9dd6",
+    "action": "link",
+    "target": "aena-2026-10"
+  },
+  {
+    "id": "hackd-6fe387a3a4149a6857b7",
+    "fingerprint": "0c251bfff9783c3a4ff14d8b69eb4f01cb08cb88957337ddefc09cbc28b35d9d",
+    "action": "link",
+    "target": "burgerking-jp-2026-10"
+  },
+  {
+    "id": "hackd-25d1d800f125b591bb0f",
+    "fingerprint": "3d2e15304459be76700e6f27659117d1040e49e133f77dd043c07682febbbdc8",
+    "action": "link",
+    "target": "auto-20261013-6d9974"
+  },
+  {
+    "id": "hackd-e59179930463691066ea",
+    "fingerprint": "7acf74ec71afe519aeb022bced383f07394c8ff8b9533a9b7f6b41cb7adbeb43",
+    "action": "link",
+    "target": "sourcenext-2026-10"
+  },
+  {
+    "id": "hackd-0d7269810e5cc05e0891",
+    "fingerprint": "1f6b4a9339fc8f7dab70ecfff02cb47952d57dcd1b09a814de32970810115f9e",
+    "action": "link",
+    "target": "studio-design-2026-10"
+  },
+  {
+    "id": "hackd-9587d5108c77248e228f",
+    "fingerprint": "af0a0b010ada8c0af7a6decbb68daabcce59b06d33fddad778c926bf37d4ce5e",
+    "action": "link",
+    "target": "auto-20261022-ff66b7"
+  },
+  {
+    "id": "hackd-246c12b61fdbd21cdcb7",
+    "fingerprint": "53559c379d3712f8dc8e3ef9a73a5d3b9bcb4c853a8a4e3ce89ad128e56288f5",
+    "action": "link",
+    "target": "auto-20261015-37a27c"
+  },
+  {
+    "id": "hackd-7079c65794d3b2f769b7",
+    "fingerprint": "79612139048aafe1420f7d0bc307a6151b21cb9643aa69ac69fada1256f91a52",
+    "action": "link",
+    "target": "auto-20261013-9efe6f"
+  },
+  {
+    "id": "hackd-0adaba6f7999d63015b6",
+    "fingerprint": "1371b5e197d05e9a28f37c28ed411ec10a24d6ee3364264eac228a93de29ac93",
+    "action": "link",
+    "target": "sourcenext-2026-10"
+  },
+  {
+    "id": "hackd-efcf5b085a60b8fb57f7",
+    "fingerprint": "1682c7070185b5186056f5e0252adbc6bdcb1332a4ab967ed4cbdfe7b46a9d9a",
+    "action": "link",
+    "target": "arcadia-raiden-2026-10"
+  },
+  {
+    "id": "hackd-9583a114b23c4a074b0a",
+    "fingerprint": "a03b4ab4e7b8f1591b8a114a43cf73b65556b5cacb81bfa79370c5c483988072",
+    "action": "link",
+    "target": "auto-20261015-952e76"
+  },
+  {
+    "id": "hackd-e45b3e2386b85979c6ad",
+    "fingerprint": "bee8d257a2108959c90b435862bd630280f479146834c64094513079db348afa",
+    "action": "link",
+    "target": "auto-20261014-4cb414"
+  },
+  {
+    "id": "hackd-ff8f049eeeac83ee091b",
+    "fingerprint": "e822134059add138aca56d62559694b7bcb8dd5a05f61f6b7e6e3f53d94a2262",
+    "action": "link",
+    "target": "auto-20261013-0eebc3"
+  },
+  {
+    "id": "hackd-adef143eae7c3381d909",
+    "fingerprint": "bc9ec60e31125d18d72a29fb6e1d06367d0c7f62c2cf75ca6786df96f6a152ff",
+    "action": "link",
+    "target": "auto-20261009-ded428"
+  },
+  {
+    "id": "hackd-34d023d1a89775a9ad9b",
+    "fingerprint": "86d7bfa91e46097a822f7ea9eccc72ba7e6d98d496a4665e725e8e6efd2bc34c",
+    "action": "link",
+    "target": "bookoff-2026-10"
+  },
+  {
+    "id": "hackd-6f3bbb9ea09bc3f9d1f5",
+    "fingerprint": "d138afd223b1d8de1a9e0a515dfdadbf12c726306aa8217aaf9e9dab24ab418d",
+    "action": "link",
+    "target": "dip-baitoru-2026-10"
+  },
+  {
+    "id": "hackd-40be949c3211508e1c43",
+    "fingerprint": "1c6a5c995178aa58bbb65d9e4b556d24d00b8e36eff9781bf0abf28c04e64929",
+    "action": "link",
+    "target": "auto-20261009-5779f2"
+  },
+  {
+    "id": "hackd-b9fb7866d52df6ad82ca",
+    "fingerprint": "e47678c1744b9a98d7fad0353bb8e851b6a5e6ca91bd774caa453cf06abfc6cc",
+    "action": "link",
+    "target": "lawson-id-2026-10"
+  },
+  {
+    "id": "hackd-89d9abc120be5a423246",
+    "fingerprint": "c8756b000d7c35497048ab5c3bd3e01b5b9d304a73330e7b3aa929eba1ac469e",
+    "action": "link",
+    "target": "reviewed-20261009-fcc691"
+  },
+  {
+    "id": "hackd-fcbef17cbc7dab7ac45c",
+    "fingerprint": "5ef066eb23e41c8cdc4707865f4b972f7b3d5ef4ccc8a8c40e3550b3e5f94809",
+    "action": "link",
+    "target": "asahikasei-pharmadigital-2026-10"
+  },
+  {
+    "id": "hackd-f71fbf864dd334652a93",
+    "fingerprint": "db97af4c82b5baa79bdf4f9f82d9d2159fe94f4549304496e5d01b3977685f07",
+    "action": "link",
+    "target": "newspicks-2026-10"
+  },
+  {
+    "id": "hackd-c80d3c3d7a6be318ada1",
+    "fingerprint": "438b0a2678a69b2c8be2913ae3bf6a665be6c643dcf740a5cfe8ac290e8063e7",
+    "action": "link",
+    "target": "mrmax-2026-10"
+  },
+  {
+    "id": "hackd-b68301ed6355f03b6fa0",
+    "fingerprint": "dd95d09e431c7c61ba12728426735d35f3ffb83e8073b48a37e99e499d7c384a",
+    "action": "link",
+    "target": "auto-20261007-1feabc"
+  },
+  {
+    "id": "hackd-f0fe94a97e19afe4fcd1",
+    "fingerprint": "5068297100f6630321fb5c3a7d81d7159650dc96573f6546f46808acad4b27e3",
+    "action": "link",
+    "target": "taiki-suisan-2026-10"
+  },
+  {
+    "id": "hackd-e649b32e9254d0a471a0",
+    "fingerprint": "e1a30c629cd4578123b8012b926fd48ed35507601a4e41645627ec1ca088a089",
+    "action": "link",
+    "target": "scala-iask-2026-10"
+  },
+  {
+    "id": "hackd-2468986619b5d8e6babc",
+    "fingerprint": "c395a007be146c120749af7e581b80df2eb5d4e08f2267588c5d0c77b88b25a9",
+    "action": "link",
+    "target": "gmo-research-infoq-2026-10"
+  },
+  {
+    "id": "hackd-ae127955f9f9dbc85fad",
+    "fingerprint": "ae7b20401a55ca3f1e881a378718f120332af95e02654ef3d34e7e10fa1e3238",
+    "action": "link",
+    "target": "yakinikuking-2026-10"
+  },
+  {
+    "id": "hackd-21df9e298f7434a4e0cc",
+    "fingerprint": "4f5d8266f5fa456d1264b17f5f6462cf6452ea17ea0680c89449a66b11d7b911",
+    "action": "link",
+    "target": "auto-20260928-eed87f"
+  },
+  {
+    "id": "hackd-a36b91644bc6cb0fadf8",
+    "fingerprint": "59706f5fa3d5b2ac30b677afc4a110eecb47222dc3504239a192cf7c15650aef",
+    "action": "link",
+    "target": "auto-20260904-2475f1"
+  },
+  {
+    "id": "hackd-c83b14f8627b676496d7",
+    "fingerprint": "8fa45f8c20aff6f51ddc2fce25c9b31cfbe4a20bf42c308e50cce992fda93ea2",
+    "action": "link",
+    "target": "nec-vendor-2026-10"
+  },
+  {
+    "id": "hackd-29e5a3a0bf26487f9039",
+    "fingerprint": "b5db53ba9a934fb71cbe256d8a1c1327859d51078aef82308121a95a5a18860d",
+    "action": "link",
+    "target": "auto-20261006-cb512e"
+  },
+  {
+    "id": "hackd-149677bd54f331c8b7d8",
+    "fingerprint": "6cb810d065bda4c74c5e9e63f5ae18cec87ff2da3851c722125c0d8d19927469",
+    "action": "link",
+    "target": "auto-20261021-15f854"
+  },
+  {
+    "id": "hackd-9b91da1371fc622a00a3",
+    "fingerprint": "d574a2648aa8fde5739ae4342bee926cbd927adcfc9e3d8a23ce82117c3573e8",
+    "action": "link",
+    "target": "sagawa-2026-10"
+  },
+  {
+    "id": "hackd-5aeb1f5951fd5a081f39",
+    "fingerprint": "3b5a75701f574dd2cc726f89f2d1e938409ccfd6a710f327b0f2bc9ddae96457",
+    "action": "link",
+    "target": "timescar-2026-09"
+  },
+  {
+    "id": "hackd-7f00edaad69c88b9261b",
+    "fingerprint": "aef7956d27557aa681f8b48862e55196290ba1ac22634eef3caf8ae2ec1f20c7",
+    "action": "link",
+    "target": "auto-20261001-636a46"
+  },
+  {
+    "id": "hackd-ee0ca089d17b29a38073",
+    "fingerprint": "d55b4575dd501221fde32195e0e8e7f1ca453c3151890f77102c76ea9110c07f",
+    "action": "link",
+    "target": "auto-20260929-041de0"
+  },
+  {
+    "id": "hackd-34c4add509eb3dfd1a9f",
+    "fingerprint": "77812a665531a11d6500b5cf44b230b5d0b7cc2283bc37e2a5bbdfcca83b5ab5",
+    "action": "link",
+    "target": "tokyometro-metpo-2026-09"
+  },
+  {
+    "id": "hackd-a04b75c362939c10f15b",
+    "fingerprint": "41baa679fb5205073b40db33ff3d83324cc9b189717a89642582c3ca1097c1ea",
+    "action": "link",
+    "target": "auto-20261030-e549f6"
+  },
+  {
+    "id": "hackd-e41509e369c5ffa375b1",
+    "fingerprint": "c635220ce1747648d192b964b0f25a1711cff9da75d0c4dd3c82af48102537f7",
+    "action": "link",
+    "target": "auto-20260926-6f89b2"
+  },
+  {
+    "id": "hackd-8b22a73b845ecb749872",
+    "fingerprint": "4bfaad12f5289fd07324ff5baa3f6e81d8c4d01f9c4429a16cf4d0670fc1a76e",
+    "action": "link",
+    "target": "auto-20260925-1edfc0"
+  },
+  {
+    "id": "hackd-d9ba648f0b752427f63d",
+    "fingerprint": "2ffc6009d21d610af1e60e2bf6f560053a7d2dd9c5011cb9f7d63a9f0aa132c0",
+    "action": "link",
+    "target": "digital-agency-gss-2026-09"
+  },
+  {
+    "id": "hackd-20d0d8ad632bf1e25300",
+    "fingerprint": "ec76b656f43906e9d225542f4bdfeffaa573c9820295fa067d83242401893933",
+    "action": "link",
+    "target": "auto-20260907-c7ced3"
+  },
+  {
+    "id": "hackd-f409700f398cd898809d",
+    "fingerprint": "ebf9d6d09feff0af0022baea5b3d86de79107b0d9c54e91e952fa4b14b85bf97",
+    "action": "link",
+    "target": "auto-20260911-78a204"
+  },
+  {
+    "id": "hackd-2fa523aa0b718e1de63c",
+    "fingerprint": "36165c79a27a22ac645f72537adb7251db888f8b4bb644903dca757b275898dc",
+    "action": "link",
+    "target": "auto-20260909-b5a4c1"
+  },
+  {
+    "id": "hackd-8d63fd84defd8ac62943",
+    "fingerprint": "8a7e6fbeb2cdf3a2ad5c2be134a25843f66e611b4f90c3dbc989f662410f12c5",
+    "action": "link",
+    "target": "auto-20260806-c28cb9"
+  },
+  {
+    "id": "hackd-a583ac7b54a620da6102",
+    "fingerprint": "31780ff3c89e0e925a8f927f65d0a3a0db6aac72d21b5de7ead5a54716d04af3",
+    "action": "link",
+    "target": "auto-20260818-9ce557"
+  },
+  {
+    "id": "hackd-89508564f55638ff3ef8",
+    "fingerprint": "acb6a6cbc81f56ef712f763ef37fb89501d636ec521cea3f4780f813e93e2631",
+    "action": "link",
+    "target": "auto-20260821-e68da5"
+  },
+  {
+    "id": "hackd-5c75d81b856e84859772",
+    "fingerprint": "2314a520974f52bb9bdc468e2322a1925d1e7e64490d2b05f834b84ed1f07f43",
+    "action": "link",
+    "target": "auto-20260828-f56581"
+  },
+  {
+    "id": "hackd-d4b846a7516234ebbc73",
+    "fingerprint": "cfee1c14f8c605506145926440b8d0b55ebcd7ad1817c2d2c0a663b9fc451137",
+    "action": "link",
+    "target": "auto-20260828-e88f7b"
+  },
+  {
+    "id": "hackd-fe9efbf13bec40d5da52",
+    "fingerprint": "7fb1d5afca34c659439ac1220d3105afc9a2cf41aed1d36c57808c1f1457f5e7",
+    "action": "link",
+    "target": "auto-20260828-81ffc2"
+  },
+  {
+    "id": "hackd-21cd8b10f91615dbd901",
+    "fingerprint": "a520b727ad84a352a32ad5677197afe6425e0a1669c742a00f54644c0fd1f80a",
+    "action": "link",
+    "target": "auto-20260824-53a013"
+  },
+  {
+    "id": "hackd-c3994f43ea5542813ced",
+    "fingerprint": "1f2d4c032509915cd00f17b8d27eff7c5eac9b04b712acf04a27140f2eddfb5e",
+    "action": "link",
+    "target": "auto-20260810-03c0ce"
+  },
+  {
+    "id": "hackd-0ce48547ed96cd65d5e6",
+    "fingerprint": "087ae934ef7eff04aff1b3a25f745be672ada5e1a025c9bee174044458da80d7",
+    "action": "link",
+    "target": "auto-20260818-0225ff"
+  },
+  {
+    "id": "hackd-f9b0fa05d116b43afc0d",
+    "fingerprint": "5020bf092513a226d74628be3565e89082fc915be9026fff5245b8155ebdd9aa",
+    "action": "link",
+    "target": "auto-20260806-7220ff"
+  },
+  {
+    "id": "hackd-243a437a0ad6a3694c4b",
+    "fingerprint": "9996993c444c206ca01e3e974d6ba3c49b323d2fbfdbd7a8052fdc1aa6a3547f",
+    "action": "link",
+    "target": "sakura-internet-2026-09"
+  },
+  {
+    "id": "hackd-1e838089070a088edf8d",
+    "fingerprint": "ea08048ecabff353fa789eb1442731b0dc710095a679f924c63b262ca24c3a31",
+    "action": "link",
+    "target": "whiteessence-2026-10"
+  },
+  {
+    "id": "hackd-fc78b9383de5b9ab9abf",
+    "fingerprint": "580c07e5639529734b50c3bf7de3a77a9224801ab6becba7c8c24417aed4c110",
+    "action": "link",
+    "target": "auto-20260804-b01b43"
+  },
+  {
+    "id": "hackd-45fe29167b5f5da4375a",
+    "fingerprint": "fbeb398dbf528c9cb02650e4cf2b053233ec324354767738c4dd9b9c3e5f4092",
+    "action": "link",
+    "target": "auto-20260729-d1364b"
+  },
+  {
+    "id": "hackd-dd01f42e389c5b705887",
+    "fingerprint": "1216cad8f4a55df3d34d9a1715eaa771a4c30acf861fa4633e8e4bef1f47d385",
+    "action": "link",
+    "target": "auto-20260714-6921af"
+  },
+  {
+    "id": "hackd-8b4118ae0261fe21ad1b",
+    "fingerprint": "c150392a6027c06b82b9bfe5c8c6dbb90917bdc04cba572ccb0b9a6fcc83edbe",
+    "action": "link",
+    "target": "auto-20260714-7d2ab6"
+  },
+  {
+    "id": "hackd-453094bb66ae29ac408d",
+    "fingerprint": "02ac125e548769027f8b610b546f728bf18a8aef7e1f3ad9a949efc3464cc839",
+    "action": "link",
+    "target": "auto-20260713-13e055"
+  },
+  {
+    "id": "hackd-ed863fc311d12ca5c70f",
+    "fingerprint": "e304d4f229f98f09bf648b0991c66610a4a7ba2449d913032bc912812f73faa0",
+    "action": "link",
+    "target": "auto-20260713-203c91"
+  },
+  {
+    "id": "hackd-5a1a99506796d5781f51",
+    "fingerprint": "4001765da53eb42af62a5c6fe06cccb6a8cfba882fa3f60758a52bd2b4aa3f46",
+    "action": "link",
+    "target": "auto-20260701-a76c5c"
+  },
+  {
+    "id": "hackd-35ccf10fdd27614a6232",
+    "fingerprint": "d9ea33d9cd3703449fd21922b5f1fbf5a09683e33cfcadec51ca5aec322722d2",
+    "action": "link",
+    "target": "auto-20260701-4ef6ed"
+  },
+  {
+    "id": "hackd-ca54419d5b22d853129b",
+    "fingerprint": "d237242cc1d9fb307f7fafa9c509f811f2956fc03599568eb99aea904159db0f",
+    "action": "link",
+    "target": "aflac-2026-08"
+  },
+  {
+    "id": "hackd-34a6b353375402c57ed6",
+    "fingerprint": "326237e41ae41a58c604ea27f8e1c838a53a48cd6c80fee9b197ff0730068c34",
+    "action": "link",
+    "target": "auto-20260625-bde043"
+  },
+  {
+    "id": "hackd-aff4c19939a56304feaf",
+    "fingerprint": "bc6e2246d1d449f475ae388dd96e474cbe8e31f4bdfbd1beea3ccea880672c58",
+    "action": "link",
+    "target": "auto-20260630-d261d4"
+  },
+  {
+    "id": "hackd-b1b47301f732b86a3e35",
+    "fingerprint": "78187b693f11ff2e5d3cfcca187d77868936fe6ebc5b8a2b9e017e28e7e54272",
+    "action": "link",
+    "target": "auto-20260623-1a0141"
+  },
+  {
+    "id": "hackd-0666edc4561227a3e868",
+    "fingerprint": "610928f0666ae20b15aafb969ec162380da106c59fbcb4c934aaf184a49ff1b9",
+    "action": "link",
+    "target": "kddi-isp-mail-2026-07"
+  },
+  {
+    "id": "hackd-57fcc776ad32f02d396d",
+    "fingerprint": "b16fea1955da64f2d5fde35739998321919f42a44201a056811c8c600eb8676e",
+    "action": "link",
+    "target": "auto-20260623-a4346c"
+  },
+  {
+    "id": "hackd-c7bb5c774632ea4dbb10",
+    "fingerprint": "8aaba6cded4fce566af80e0f2b418e0e4c171b3c0d4dfa3921b465c63239dbcd",
+    "action": "link",
+    "target": "auto-20260623-27abdd"
+  },
+  {
+    "id": "hackd-099a694439b4ebd82e3c",
+    "fingerprint": "c2ca1cfe6075fa296b00ee441aa2382ec85b063b83b6421aaf477afe6a333042",
+    "action": "link",
+    "target": "auto-20260615-9648f7"
+  },
+  {
+    "id": "hackd-020d23142aa220b32e3e",
+    "fingerprint": "68f18e424c21fae22e34d663374208a8926adb891f4817b03fbda8889c7528ea",
+    "action": "link",
+    "target": "auto-20260609-23d862"
+  },
+  {
+    "id": "hackd-9a765885cec556c32e7c",
+    "fingerprint": "c6cecc23ba1b5b9eff75c388e84609a97e7185b0226d3ccf1fee66f836f1d499",
+    "action": "link",
+    "target": "auto-20260604-b0d712"
+  },
+  {
+    "id": "hackd-fac550fc72e8132c4f0c",
+    "fingerprint": "edf84fadb3796b591a7e90dd946fed0c58ec5dc6c3438d09b7e176ffa46d785d",
+    "action": "link",
+    "target": "auto-20260403-fa51a8"
+  },
+  {
+    "id": "hackd-611e98671a69a4483194",
+    "fingerprint": "02f4a08e891c84e29ee72056ceb5150e7638d407a7eccd1a8a756bc60fbb7d96",
+    "action": "link",
+    "target": "hackd-2a202584b91179e943be",
+    "source": "https://www.zojirushi.co.jp/important/info/20260513.pdf"
+  },
+  {
+    "id": "hackd-aaa1ebaef902a9679cf9",
+    "fingerprint": "8f24c268f1dd8fbcd8ff2c7e59610673ec0d2860b23584ce6b806192d32defe9",
+    "action": "link",
+    "target": "hackd-2a202584b91179e943be",
+    "source": "https://www.zojirushi.co.jp/important/info/20260513.pdf"
+  },
+  {
+    "id": "hackd-c6bc2959eaca5fde1e74",
+    "fingerprint": "7b08b866a23e66b6d0849d8e8d0fa6eab5435918d389505daf0b271aaff412ac",
+    "action": "link",
+    "target": "auto-20260424-bc5f81"
+  },
+  {
+    "id": "hackd-2840cac9a6298c27cd01",
+    "fingerprint": "5023ef2fc6f66c54e1fb6415ddb7fada06df0cb0c6da15095c6c84c99f5bfa8e",
+    "action": "link",
+    "target": "auto-20260423-3d2a92"
+  },
+  {
+    "id": "hackd-c164a696c6a12db249f5",
+    "fingerprint": "41666bfa67291e6228290a28631fd4977f2df6b6c409df891c54c24b117302b9",
+    "action": "link",
+    "target": "auto-20260330-dac9d1"
+  },
+  {
+    "id": "hackd-8808bf963e33d70c77da",
+    "fingerprint": "067279d026c1f4e3d4aec4dcc20150174432ef66b9d33c6ee7e251af3149cc27",
+    "action": "link",
+    "target": "auto-20260326-5cd016"
+  },
+  {
+    "id": "hackd-0c68bfab48926c320628",
+    "fingerprint": "24dafb60fb61ced6863f2843ea2a6c415fd27f380121fe6a36b40f78d6928e1d",
+    "action": "link",
+    "target": "reviewed-20260406-e7827f"
+  },
+  {
+    "id": "hackd-ca6f9afb56eefcd8d0ee",
+    "fingerprint": "096ce6e1e2c38d5acab8c29b3c73022af24eb4f2ac468f4151c33da65f83b125",
+    "action": "link",
+    "target": "auto-20260403-d2c3be"
+  },
+  {
+    "id": "hackd-9592084c005bf07d0368",
+    "fingerprint": "d0d797f341c678d10e88711d69e13a7022c30d9333769aedbbff8f6a78447ceb",
+    "action": "link",
+    "target": "cynd-beautymerit-20260324"
+  },
+  {
+    "id": "hackd-40f33b9ea6f5fa64bef0",
+    "fingerprint": "6ba6fd031b2b516ad783c65e63eea7ef2b1f0458fa128c1f220b94d40eb50971",
+    "action": "link",
+    "target": "auto-20260320-c47116"
+  },
+  {
+    "id": "hackd-edd27be6beb0707c1a73",
+    "fingerprint": "cb9e091ee7dac6024ec23bf3dcd60a972704687eb8067bf7ea5fa7474eb35eae",
+    "action": "link",
+    "target": "auto-20260318-24fbdd"
+  },
+  {
+    "id": "hackd-8d59beb9e27237ee3435",
+    "fingerprint": "d6bf2a43531d64ef219702146f6d341b1d1a90311788f317ec9a74844a01ef3f",
+    "action": "link",
+    "target": "auto-20260317-2f6cd9"
+  },
+  {
+    "id": "hackd-616114f26ff052229d8e",
+    "fingerprint": "25154dc71a1eff830d1b30409b4235ef648b1f0b7e88d8d8261740871c554006",
+    "action": "link",
+    "target": "auto-20260303-0d6341"
+  },
+  {
+    "id": "hackd-ce4570eb827e120434b5",
+    "fingerprint": "d72a69a2df633178bb587366df8525c5f35f3824986712a5836e8965bb5976bd",
+    "action": "link",
+    "target": "auto-20260306-06f39d"
+  },
+  {
+    "id": "hackd-6deeeb4503f4fe3efc9f",
+    "fingerprint": "986280e000274546aaa8472fb78f90bccfd5112279d58aaa0e1ee1673580b07e",
+    "action": "link",
+    "target": "auto-20260218-a9f1d5"
+  },
+  {
+    "id": "hackd-e001fbeb71093692b756",
+    "fingerprint": "d719de46934d4545f844a1562ab95d7e79d1f9c50f981ad9932a6e25fd1e29f2",
+    "action": "link",
+    "target": "auto-20260213-506057"
+  },
+  {
+    "id": "hackd-2ac08fb56b25e07117b3",
+    "fingerprint": "5e05bb252529f2680a40a634680015c525d25b9da167cdc888853a851f0642c8",
+    "action": "link",
+    "target": "auto-20260213-c68772"
+  },
+  {
+    "id": "hackd-48f86a63d7dd98ea9e97",
+    "fingerprint": "5b6fd684134c28e9c1d29d509f27a458e1934b2e6023edc81d18a310b57c9665",
+    "action": "link",
+    "target": "auto-20260212-e6e8f7"
+  },
+  {
+    "id": "hackd-93a23e944a3fd6d6df2a",
+    "fingerprint": "d1521d8d9c691c9b2212d13c9b2bf70e750c5ce0a5a3db1e0e3c689dc7493dc9",
+    "action": "link",
+    "target": "auto-20260210-561517"
+  },
+  {
+    "id": "hackd-260c4c490474a55598b1",
+    "fingerprint": "c5eb85b6fd2fac89c49d9ce3ca13206d1dbf1b8c8d9bb7859780272d6c0abeb6",
+    "action": "link",
+    "target": "reviewed-20260212-e5a156"
+  },
+  {
+    "id": "hackd-151e96f83874173590c8",
+    "fingerprint": "742e06cc8f2b22ef7bfb4488c66dbdb5c0a5b74bb79b40c9795180eab18b7ce0",
+    "action": "link",
+    "target": "auto-20260209-dd84d3"
+  },
+  {
+    "id": "hackd-38a95d1192a0b69bcc17",
+    "fingerprint": "e603d99eab69c166f6d404642c61d16dc80e67019c5259eb459b12ff261cdac9",
+    "action": "link",
+    "target": "auto-20260206-edc3f8"
+  },
+  {
+    "id": "hackd-6326f263589c6bb5e635",
+    "fingerprint": "e77ce759014fb2bdf8fabb0e319bcc79927706a100c256b32497b329997b3857",
+    "action": "link",
+    "target": "auto-20260205-5f4ac1"
+  },
+  {
+    "id": "hackd-54340d1d7c168c875850",
+    "fingerprint": "e2c7c329ecf9128eb68a3fb5ae84b9f8fee000fa52c26588eedddceb5a84082b",
+    "action": "link",
+    "target": "auto-20260126-d70a07"
+  },
+  {
+    "id": "hackd-038946e512b7ea7bc3b9",
+    "fingerprint": "8dbefaf10d3ac7b10ca32c5a4b9943bfd59f9bd52a430a0cde44956a354386b7",
+    "action": "link",
+    "target": "auto-20260121-aaee71"
+  },
+  {
+    "id": "hackd-aea32efb15253495952b",
+    "fingerprint": "19f54a7791790bd81067b5f5c0a8d11f2e68b0f61af8e2c49935c094930b89ba",
+    "action": "link",
+    "target": "auto-20260120-a259a0"
+  },
+  {
+    "id": "hackd-4798fc06ad6c4cd95116",
+    "fingerprint": "11a31c67431461636f039641bd0e7f9fc1ae71d111813e2f8e44251940e8878a",
+    "action": "link",
+    "target": "auto-20260108-1edfc0"
+  }
+]

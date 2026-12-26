@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>漏洩データベース — 情報漏洩チェッカー2026</title>
-<meta name="description" content="2026年の国内情報漏洩事案の一覧。企業名・サービス名・公表件数・漏洩項目・原因・出典を検索できます。">
+<meta name="description" content="2026年の国内情報漏洩事案の一覧。組織名・サービス名・公表件数・漏洩項目・原因・出典を検索できます。">
 <meta name="color-scheme" content="dark light">
 <link rel="canonical" href="https://leakscan.matsunai.com/list">
 <meta name="robots" content="index, follow">
@@ -13,11 +13,11 @@
 <meta property="og:locale" content="ja_JP">
 <meta property="og:url" content="https://leakscan.matsunai.com/list">
 <meta property="og:title" content="漏洩データベース — 情報漏洩チェッカー2026">
-<meta property="og:description" content="2026年の国内情報漏洩事案の一覧。企業名・サービス名・公表件数・漏洩項目・原因・出典を検索できます。">
+<meta property="og:description" content="2026年の国内情報漏洩事案の一覧。組織名・サービス名・公表件数・漏洩項目・原因・出典を検索できます。">
 <meta property="og:image" content="https://leakscan.matsunai.com/assets/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="2026年に漏洩した個人情報 705,634,077件">
+<meta property="og:image:alt" content="2026年公表の個人情報漏えい・漏えいの可能性 1,315,959,238件">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="assets/style.css">
 <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
@@ -32,7 +32,7 @@
     </a>
     <nav class="nav">
       <a class="anchor-nav" href="./#data">漏洩データ</a>
-      <a class="nav-sub" href="list" aria-current="page">漏洩企業一覧</a>
+      <a class="nav-sub" href="list" aria-current="page">漏洩事案一覧</a>
       <a class="nav-sub2" href="install">自分でダウンロード</a>
       <a class="nav-cta" href="./#use"><span class="cta-pre">Chrome</span>拡張機能を入れる</a>
       <button class="theme-toggle" id="theme" type="button">☾ Dark</button>
@@ -43,7 +43,7 @@
 <section class="pt-40">
   <div class="wrap">
     <h2>国内情報漏洩データベース</h2>
-    <p class="sec-lead">2026年に公表された事案。各社の公表資料・報道をもとに編集した二次情報です。最終確認 <span id="checked">—</span>（データ更新 <span id="updated">—</span>）。</p>
+    <p class="sec-lead">2026年に国内で公表された事案を、各組織の発表や報道をもとに掲載しています。最終確認 <span id="checked">—</span>（データ更新 <span id="updated">—</span>）。</p>
 
     <details class="method">
       <summary>このデータの集め方と限界</summary>
@@ -53,28 +53,39 @@
           <dd>日本国内で公表された個人情報の漏洩事案です。公表主体・サービス名・公表日・件数・漏洩項目・原因を記録しています。特定の個人に関する情報は一切含みません。</dd>
 
           <dt>どこから集めているか</dt>
-          <dd>各社の公式発表と、それを集約している<a href="https://incidents.seory.co.jp/about/">事案データベース（セオリコ）</a>です。集約元は「被害を受けた組織自身の発表が1つ以上ある事案だけを載せる」方針で、項目はAIで抽出したうえで根拠の文が発表に実在するかを照合し、掲載前に人が確認しています。本データベースはそこから<b>区分値だけ</b>を取り込み、要約文は転載していません。<b>全<span class="m-total">—</span>件に出典URLを明記しています。</b>そのうち<b>公式発表を直接引いているのが<span class="m-official">—</span>件（<span class="m-official-pct">—</span>%）</b>、残りは報道・集計サイトを典拠としています。各事案に「公式発表あり」「報道による」を表示しているので、強度はそこで判断してください。</dd>
+          <dd>各組織の公式発表・報道に加え、<a href="https://incidents.seory.co.jp/about/">セキュリコの事案データベース</a>、<a href="https://hackd.jp/">HackD</a>、<a href="https://breachcheckjp.com/">個人情報漏えい事案チェッカー</a>の公開データを照合しています。自治体の公表ページと、<a href="https://security.qutori.jp/disclosures/">Qutoriの公表資料一覧</a>からたどれる発表元の資料も確認します。<b>全<span class="m-total">—</span>件に出典URLを明記しています。</b>そのうち、<b>公式発表を直接引いているのが<span class="m-official">—</span>件（<span class="m-official-pct">—</span>%）</b>です。各事案の出典で内容をご確認ください。</dd>
 
           <dt>確度をどう区別しているか</dt>
-          <dd><span class="m-status">—</span>。<b>「可能性」「調査中」は、流出が確定した事実ではありません。</b>件数も公表時点の値で、続報により変動します。確定した内容は各社の公式発表でご確認ください。</dd>
+          <dd><span class="m-status">—</span>。<b>「可能性」「調査中」は、流出が確定した事実ではありません。</b>件数も公表時点の値で、続報により変動します。合計は確定・可能性・調査中の公表値を足した延べ数です。被害者や組織間の重複を含み、実人数ではありません。確定した内容は各組織の公式発表でご確認ください。</dd>
 
           <dt>AIの関与について</dt>
-          <dd>「AIによる攻撃」と報じられることが多いですが、<b>国内の事案でAIの使用が公式に確認されたものは<span class="m-ai-confirmed">—</span>件です。</b>AI関連ソフトのサプライチェーン侵害が<span class="m-ai-supply">—</span>件、残り<span class="m-ai-unknown">—</span>件は「AIの関与は未確認」として扱っています。推測で企業を断定しない方針です。</dd>
+          <dd>「AIによる攻撃」と報じられることが多いですが、<b>国内の事案でAIの使用が公式に確認されたものは<span class="m-ai-confirmed">—</span>件です。</b>AI関連ソフトのサプライチェーン侵害が<span class="m-ai-supply">—</span>件、残り<span class="m-ai-unknown">—</span>件は「AIの関与は未確認」として扱っています。推測で組織の責任を断定しない方針です。</dd>
 
           <dt>どう更新しているか</dt>
-          <dd>毎朝8時、情報源を確認して未収録の事案を自動で追記しています（現在<span class="m-auto">—</span>件が自動追記分）。追記は<a href="https://github.com/M2AI-jp/leakscan/commits/main">GitHubのリポジトリ</a>に即時反映され、このサイトは配信物を更新したときに追随します。日付は二つ出しています。<b>最終確認</b>は最後に情報源を見にいった日で、新しい事案が無かった日も動きます。<b>データ更新</b>は収録内容が実際に変わった日です。二つが離れているときは、その間に公表された事案が無かったということです。件数・漏洩項目・原因は、情報源が公開している構造化データの区分値から対応表で機械的に変換したもので、人が公式発表を読んで精査した事案とは区別しています。<b>照合用ドメインは、公式発表が置かれているURLから機械的に取得したものだけを使います。</b>グループ会社・親会社・プレスリリース配信サイト・CDN・業界共用ドメイン（信用金庫の共用ドメインなど）・省庁ドメインは、無関係な組織の利用者まで巻き込むため除外しています。検証に失敗した追記は自動で破棄されます。</dd>
+          <dd>毎朝8時に収集処理が実行され、11時と15時にも再確認されます。個人情報の種類や出典を確認できる配信データから事案が追加され、重複や内容が不明な候補は確認用に保存されます。セキュリコからの自動追記分は<span class="m-auto">—</span>件です。確認済みの配信内容が変わると、再確認の対象になります。変更は<a href="https://github.com/M2AI-jp/leakscan/commits/main">GitHubの履歴</a>で確認できます。<b>最終確認</b>は収集処理の実行日、<b>データ更新</b>は掲載内容が変わった日です。取得に失敗した情報源や未確認の候補があるため、日付だけで国内の全件を確認できたとは判断できません。</dd>
+
+          <dt>組織や事故の種類について</dt>
+          <dd>企業、行政機関、学校、病院、団体を対象に、マイナンバーを含む個人情報の漏洩を収録します。書類の紛失や誤交付、メールの誤送信も含みます。一括公表は個々の事故に分け、個別発表との重複を確認します。同じ委託先の事故でも被害組織別に掲載する場合があるため、掲載件数は攻撃の回数や被害者の実人数を示しません。</dd>
+
+          <dt>Gmailとの照合について</dt>
+          <dd><b><span class="m-listing">—</span>件は一覧への掲載だけで、Gmailとの照合対象に含まれません。</b>組織名やドメインで無関係なメールまで一致する事案などが該当します。自治体の書類事故などは、Gmailの結果に出なくてもこの一覧で検索できます。</dd>
 
           <dt>誤りがあった場合</dt>
-          <dd>掲載企業からのご指摘を最優先で対応します。<a href="https://github.com/M2AI-jp/leakscan/issues">GitHub Issues</a> へご連絡ください。公式発表と食い違う記載、既に訂正済みの内容、対象範囲の誤りは、確認でき次第修正し、変更履歴も公開します。<b>本データベースは注意喚起を目的としたもので、掲載企業を非難する意図はありません。</b></dd>
+          <dd>掲載組織からのご指摘を最優先で対応します。<a href="https://github.com/M2AI-jp/leakscan/issues">GitHub Issues</a> へご連絡ください。公式発表と食い違う記載、既に訂正済みの内容、対象範囲の誤りは、確認でき次第修正し、変更履歴も公開します。<b>本データベースは注意喚起を目的としたもので、掲載組織を非難する意図はありません。</b></dd>
         </dl>
       </div>
     </details>
 
+    <p class="filter-hint">サービス名や説明に書かれた言葉と、漏洩した情報の種類は区別されます。個人番号が対象の事案は、情報項目で「マイナンバー」を選んでください。</p>
     <div class="toolbar">
       <label class="sr-only" for="q">検索</label>
-      <input type="search" id="q" placeholder="企業名・サービス名・ドメインで検索（例: ローソン, muji.com, カード）">
+      <input type="search" id="q" placeholder="組織名・サービス名・ドメインで検索">
       <label class="sr-only" for="sector">業種</label>
-      <select id="sector"><option value="">すべての業種</option></select>
+      <select id="sector"><option value="">すべての分野</option></select>
+      <label class="sr-only" for="category">対象となった情報の種類</label>
+      <select id="category"><option value="">すべての情報項目</option></select>
+      <label class="sr-only" for="status">公表された漏洩の状況</label>
+      <select id="status"><option value="">すべての状況</option></select>
       <label class="sr-only" for="sev">危険度</label>
       <select id="sev">
         <option value="">危険度すべて</option>
@@ -97,9 +108,10 @@
 
 <footer>
   <div class="wrap">
-    <div>件数・漏洩項目は公表時点のものです。「漏洩の可能性」「調査中」段階の事案を含みます。確定した事実は各社の公式発表をご確認ください。</div>
+    <div>件数・漏洩項目は公表時点のものです。「漏洩の可能性」「調査中」段階の事案を含みます。確定した事実は各組織の公式発表をご確認ください。</div>
     <div><a href="./">LeakScanとは</a> ・ <a href="privacy">プライバシーポリシー</a> ・ <a href="data/breaches.json">breaches.json</a> ・ <a href="https://github.com/M2AI-jp/leakscan">GitHub</a> ・ <a href="https://x.com/m2ai_jp" rel="noopener">X @m2ai_jp</a></div>
     <div class="mt-14">毎朝 8:00 に情報源をチェック ・ データ: CC BY 4.0</div>
+    <div class="mt-14">公開データの一部は、<a href="https://hackd.jp/">HackD｜日本のサイバー被害記録</a>と<a href="https://breachcheckjp.com/">個人情報漏えい事案チェッカー（breachcheckjp.com）</a>を加工して作成しています（<a href="https://creativecommons.org/licenses/by/4.0/deed.ja">CC BY 4.0</a>）。</div>
     <div class="copyright">© 2024 マツナイ合同会社</div>
   </div>
 </footer>

@@ -1,0 +1,13 @@
+[
+  {
+    "name": "熊本市",
+    "url": "https://www.city.kumamoto.jp/list04254.html",
+    "format": "html",
+    "follow": "monthly"
+  },
+  {
+    "name": "愛知県",
+    "url": "https://www.pref.aichi.jp/rss/10/list7.xml",
+    "format": "rss"
+  }
+]

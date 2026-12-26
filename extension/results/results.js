@@ -115,17 +115,18 @@
     const high = matched.filter((m) => A.severity(m.entry.categories) === 3).length;
 
     $('#headline').innerHTML = n
-      ? `あなたが使っている<br><em>${n}件</em>のサービスで漏洩が公表されています`
-      : `<span class="safe">照合した範囲では<br><em class="safe">該当なし</em>でした</span>`;
+      ? `差出人が公表事案<br><em>${n}件</em>と一致しました`
+      : report.incomplete || !report.scanned ? '照合が完了していません' : `<span class="safe">照合した範囲では<br><em class="safe">該当なし</em>でした</span>`;
     $('#meta').textContent =
       `${fmtTime(report.generatedAt)} 実行 ／ ${report.scanned}件の事案を照合（Gmail検索 ${report.queries} 回） ／ ` +
       `危険度「高」${high}件 ／ DB ${report.dbVersion || '—'}（${report.dbSource === 'remote' ? '最新取得' : '同梱版'}） ／ ` +
       `アカウント u/${report.accountIndex}`;
 
+    if (report.incomplete) $('#meta').textContent += ` ／ ${report.incomplete}件は検索結果が多すぎるか、時間切れのため確認できませんでした。`;
     const acts = aggregate(matched);
     if (!acts.length) {
       $('#action-list').innerHTML =
-        '<div class="action"><span class="u u1">参考</span><div><b>いまは個別の対応は不要です</b>' +
+        '<div class="action"><span class="u u1">参考</span><div><b>利用しているサービスの発表を確認してください</b>' +
         '<p>ただし検出できる範囲には限りがあります。使っているサービスからの「漏洩のお知らせ」メールは、リンクを踏まずに公式サイトから確認する習慣をつけてください。</p></div></div>';
     } else {
       $('#action-list').innerHTML = acts.map((a) => `
@@ -143,14 +144,15 @@
 
     /* ── シェア：件数と危険度だけ。サービス名は絶対に含めない ── */
     (function () {
+      if (report.incomplete || !report.scanned) { $('#share').hidden = true; return; }
       const SITE = 'https://leakscan.matsunai.com';
       let text;
       if (n === 0) {
-        text = `情報漏洩チェッカー2026でGmailを調べたら、使っているサービスの漏洩は0件でした。`
+        text = `情報漏洩チェッカー2026でGmailを調べたら、差出人が一致した事案はありませんでした。`
              + `（${report.scanned}件の公表事案と照合）`;
       } else {
         const hi = high ? `うち危険度「高」が${high}件。` : '';
-        text = `情報漏洩チェッカー2026でGmailを調べたら、使っているサービスのうち${n}件で情報漏洩が公表されていました。${hi}`
+        text = `情報漏洩チェッカー2026でGmailを調べたら、差出人が${n}件の公表事案と一致しました。${hi}`
              + `（${report.scanned}件の公表事案と照合）`;
       }
       const full = `${text}\n${SITE}`;

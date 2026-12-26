@@ -1,0 +1,2892 @@
+[
+  {
+    "id": "20261106-3fde67",
+    "action": "link",
+    "target": "lifecorp-2026-11",
+    "revision": "60499964d433b5f09122b13511fd55a1d79c36ae3b695cd816c123ec7a904352",
+    "note": "既存事案に含まれるネットスーパーメール配信133,330件と一致しますが、既存事案はアプリ事故も合算しているため同期時に分割が必要です。"
+  },
+  {
+    "id": "20261105-bb6477",
+    "action": "link",
+    "target": "docomo-2026-11",
+    "revision": "a4e22b84c1059c2410bc2ac21ed7b4271e6b3e1d662c9e046e0217516569160b",
+    "note": "同日のMy docomoとオンラインショップの停止・侵入調査と一致します。"
+  },
+  {
+    "id": "20261105-9cea54",
+    "action": "link",
+    "target": "japanpost-2026-11",
+    "revision": "72403fde464cec428c84235abedc4260e711f02bd52f042d7562d26698c0988b",
+    "note": "公表日と氏名3,763件が既存の配送委託先事故と一致します。"
+  },
+  {
+    "id": "20261105-97a921",
+    "action": "link",
+    "target": "smbc-cf-2026-11",
+    "revision": "da1b8db39d1dd32004c98602b7d46046fa5ae3c3d5eff9fc446abb88297c88e5",
+    "note": "保証業務システムと最大320,118人という対象が一致します。"
+  },
+  {
+    "id": "20261105-7edbb5",
+    "action": "link",
+    "target": "smbc-bank-2026-11",
+    "revision": "186bee6d4833fd319a9af0cf4d8b8769cf0717e01dce939ba03ba157e94c01a9",
+    "note": "アララ経由のメールアドレス227,216件という対象が一致します。"
+  },
+  {
+    "id": "20261105-7281cf",
+    "action": "link",
+    "target": "asahi-life-2026-11",
+    "revision": "bb1f235b117a9aa241972e096a87ee189b9faba29d37824c0baf8abc23dcbaac",
+    "note": "メール配信委託先の事故と約19,000件という対象が一致します。"
+  },
+  {
+    "id": "20261105-5e0bbd",
+    "action": "link",
+    "target": "samantha-2026-11",
+    "revision": "93a1d612b12c167225900c19efbb0d2926904a81ff20418eb9201004e046dff8",
+    "note": "repica経由の434,414件という対象が一致します。"
+  },
+  {
+    "id": "20261105-5954df",
+    "action": "link",
+    "target": "mitsui-fudosan-2026-11",
+    "revision": "ac3c3f1a6561eb7fb37e614991bbbec358e66b1976390cf05b68a2109904e487",
+    "note": "&BIZのメール配信133,323件という対象が一致します。"
+  },
+  {
+    "id": "20261105-5862a5",
+    "action": "link",
+    "target": "matsui-sec-2026-11",
+    "revision": "df59df4d6cba0c3e239a548f43ecd42cfcff062098377a26bacc329bfa51d6d6",
+    "note": "アララ経由のメール配信最大83万件という対象が一致します。"
+  },
+  {
+    "id": "20261105-299424",
+    "action": "link",
+    "target": "kakaku-2026-11",
+    "revision": "042c774d45bf6e5775f250f0393a99638ffd65e8ef1e6ec07100885154c23e6e",
+    "note": "アララ経由の各サービスのメール配信約570万件という対象が一致します。"
+  },
+  {
+    "id": "20261104-ff3273",
+    "action": "link",
+    "target": "kracie-2026-11",
+    "revision": "77fa5e88e60016e3381a92f4d3061fdbe16aeca16c13557f67535e2521072103",
+    "note": "Kampoful Lifeのrepica配信59,428件という対象が一致します。"
+  },
+  {
+    "id": "20261104-fe46d2",
+    "action": "link",
+    "target": "axel-enter-2026-11",
+    "revision": "3465cd8a46a7f2df3683c6059255a681d720cd0ed68caa1abd04cb557a9912b3",
+    "note": "アララ経由のメール配信1,086,098件という対象が一致します。"
+  },
+  {
+    "id": "20261104-ef9b09",
+    "action": "link",
+    "target": "uchicomi-2026-11",
+    "revision": "890590f3300b62d86396f21f88b3cd4c0c7743d7ee0a0e39f523b0c68e679c3b",
+    "note": "ウチコミのランサムウェアと142,591アカウントという対象が一致します。"
+  },
+  {
+    "id": "20261104-950a0d",
+    "action": "link",
+    "target": "hottomotto-2026-11",
+    "revision": "1deda6d878ccbeea2f23da92f14db75e454649706c9accf42fb8a1b380ac499e",
+    "note": "ほっともっとの委託先メール配信最大700万件が一致し、公表日の差は1日です。"
+  },
+  {
+    "id": "20261104-9336dc",
+    "action": "link",
+    "target": "sumitomo-rd-2026-11",
+    "revision": "a049f4dd059fdc458a4c057e0d7933447e29683be3e9f3b48d62d65f418c48d3",
+    "note": "分譲住宅問い合わせ者の205,208件とメール配信事故が一致します。"
+  },
+  {
+    "id": "20261104-91614c",
+    "action": "link",
+    "target": "workman-2026-11",
+    "revision": "81fd6d5ba0f839ae5934d11862e4824f4bf9940c3f1027eb90c7729ce4a6e4b9",
+    "note": "アララのメール配信と最大約145万件という対象が一致します。"
+  },
+  {
+    "id": "20261104-800197",
+    "action": "link",
+    "target": "monteroza-2026-11",
+    "revision": "a82f6b4858ca2e07f9489184974cee31658231ac6c0c3d21329b4501030d09cc",
+    "note": "アララの625,429件と任意登録情報31,333件という対象が一致します。"
+  },
+  {
+    "id": "20261104-562cd3",
+    "action": "link",
+    "target": "duskin-2026-11",
+    "revision": "754580768067005c4603924cc23ffd97b950aa057decf221f71fcda9c2f47e39",
+    "note": "DDuetのrepica配信657,886件という対象が一致します。"
+  },
+  {
+    "id": "20261104-436fd1",
+    "action": "link",
+    "target": "saison-mujicard-2026-11",
+    "revision": "25fba17a9813c8991ccf42754c4121e5731848a3a31578791881c2121aaed06b",
+    "note": "良品計画経由のMUJI Card約109万件という対象が一致します。"
+  },
+  {
+    "id": "20261104-3eaf86",
+    "action": "link",
+    "target": "navac-2026-11",
+    "revision": "a548ab2e061590a86b72d04f5a1bcf5397fa78a74a0d42de79bfac9727670cf1",
+    "note": "宿泊予約RESERVE GATEαの最大約35万件という対象が一致します。"
+  },
+  {
+    "id": "20261104-2685cf",
+    "action": "link",
+    "target": "chobirich-2026-11",
+    "revision": "a2b2baf40b87223756133221da7c2deb5ab7e1101521ff856a2d67044b1aace2",
+    "note": "ちょびリッチのアララ配信1,348,525件という対象が一致します。"
+  },
+  {
+    "id": "20261104-2643a9",
+    "action": "link",
+    "target": "solaseed-2026-11",
+    "revision": "d24de91f60730b3ebc82fa980ff14bb8a6e402268b0ac3fa49aab4b84de59142",
+    "note": "メール配信サーバーの約49万件という対象が一致します。"
+  },
+  {
+    "id": "20261103-e9886c",
+    "action": "link",
+    "target": "hange-2026-11",
+    "revision": "7c86fb42f41f19df9b6f1f25951d17baead9c3972425182df56a1e70a40543a6",
+    "note": "11月3日公表のハンゲへの侵入の続報なので、既存の調査中情報を更新する対象です。"
+  },
+  {
+    "id": "20261103-cbf999",
+    "action": "link",
+    "target": "ekitan-2026-11",
+    "revision": "e02726b7cea6fe3411b688b28e6385811fa0fdc93f2a2ee3316f1f99b23191c3",
+    "note": "11月3日公表の駅探のアララ事故の続報で、未公表だった件数が示されています。"
+  },
+  {
+    "id": "20261103-97f2fb",
+    "action": "link",
+    "target": "dennys-2026-11",
+    "revision": "5dfaa6bffa5948a4a5d3683b04563c70aaca75aafdc93a57344a28225b1f7cd8",
+    "note": "11月3日公表のデニーズアプリの事故の続報で、既存の未公表件数を更新する対象です。"
+  },
+  {
+    "id": "20261103-841744",
+    "action": "link",
+    "target": "seven-7now-2026-11",
+    "revision": "df3a5dcf215f7e76ca40c009e6dd7fd5722e1b3fb323b3dd29f488415f51cf91",
+    "note": "CBcloud経由の7NOW注文者169,151件という対象が一致します。"
+  },
+  {
+    "id": "20261103-645d39",
+    "action": "link",
+    "target": "stcousair-2026-11",
+    "revision": "7294f37c7a2521058fc5db921a52e58f3e6e790a3366827c31186209dc0ff497",
+    "note": "アララ経由の878,343件が一致し、続報で漏えい項目が確定しています。"
+  },
+  {
+    "id": "20261103-48fea3",
+    "action": "link",
+    "target": "seijoishii-2026-11",
+    "revision": "28d118d563823ba5a74bcac9e46614013ddb12751b0f2eecc329c0abcac51050",
+    "note": "成城石井のメール配信委託先事故の続報で、件数が173,590件に更新されています。"
+  },
+  {
+    "id": "20261103-3e3610",
+    "action": "link",
+    "target": "demaecan-2026-11",
+    "revision": "6d8f0ade89996e4cad5601f4191013f21a9a6d773e2680bc39e54c8c5ee038c4",
+    "note": "CBcloud経由の出前館利用者の氏名799件と住所794件が一致します。"
+  },
+  {
+    "id": "20261103-31129c",
+    "action": "link",
+    "target": "kaldi-2026-11",
+    "revision": "4c3d072d3ec80e4b6a36f5d4f255619ea0f8c5848434c24984ede7bb5cdc1d1b",
+    "note": "カルディのアララ配信820,420件という対象が一致します。"
+  },
+  {
+    "id": "20261103-1c0267",
+    "action": "link",
+    "target": "asoview-2026-11",
+    "revision": "133714a2d0dd82ea4a01e439761b3117dd64155dbede6cf12faf673b9a4c4b01",
+    "note": "アソビューのアララ配信15,821,184件という対象が一致します。"
+  },
+  {
+    "id": "20261102-f92a26",
+    "action": "link",
+    "target": "fancrew-2026-11",
+    "revision": "c04e3f03978480f0ab18cb4a70c486fa50f0165d259c77860348fafaac26584c",
+    "note": "ファンくるの会員情報API事故の続報で、直接会員1,030,741件に連携会員分が加わっています。"
+  },
+  {
+    "id": "20261102-f2b0e7",
+    "action": "link",
+    "target": "subway-jp-2026-11",
+    "revision": "beadd34c4ef988365105a2caa1cf3c15a222906307d06156b6cf5579c049046d",
+    "note": "サブウェイのアララ配信と最大1,107,494件という対象が一致します。"
+  },
+  {
+    "id": "20261102-ec1ef5",
+    "action": "link",
+    "target": "wills-netmile-2026-11",
+    "revision": "f7ab13ffd1e6100d812f0bc71b4eb065188ef4ea1a50167c342023792620923b",
+    "note": "ネットマイルとすぐたまの最大約549万人という対象が一致します。"
+  },
+  {
+    "id": "20261102-ebcd3f",
+    "action": "link",
+    "target": "kobe-np-2026-11",
+    "revision": "e2d697b53272590c15d70ddb3962586cfdb5d71a1ebe99d45fef0a72e90101f7",
+    "note": "神戸新聞NEXTのアララ配信約4万件という対象が一致します。"
+  },
+  {
+    "id": "20261102-d658b1",
+    "action": "link",
+    "target": "zaif-2026-11",
+    "revision": "4f06e513145714e2fc0785e7e479ba310278cf172500f2ce0ab1f9e64b0adff2",
+    "note": "Zaifのアララ配信380,536件という対象が一致します。"
+  },
+  {
+    "id": "20261102-cae799",
+    "action": "link",
+    "target": "eneos-2026-11",
+    "revision": "a45bf6462406237e0b16fea970174f8bbacccc5edf1e2182ac04c6e3a01a0da5",
+    "note": "プレステージ・コアソリューション経由のカーリースとCharge Plusの事故が一致します。"
+  },
+  {
+    "id": "20261102-9fa969",
+    "action": "link",
+    "target": "marui-2026-11",
+    "revision": "97733feafe712a6c168b80af82cad461a973b00ead5691c742f13fb801230fc1",
+    "note": "Securitize Japan経由のデジタル社債応募者9,086人という対象が一致します。"
+  },
+  {
+    "id": "20261102-9abde2",
+    "action": "link",
+    "target": "nojima-2026-11",
+    "revision": "66703941b8271859a02dcb08cb3d4b55ed32b865c0c0348bcfa2e3b5a0c256cd",
+    "note": "11月2日公表のノジマオンライン事故の続報で、対象サイトと件数が追加されています。"
+  },
+  {
+    "id": "20261102-8ef1e2",
+    "action": "link",
+    "target": "suntory-2026-11",
+    "revision": "0a1c9bbcd0ee12e1fce52f60340e857a51e6323ab3a976b561bee8c6db74b508",
+    "note": "11月2日公表のサントリーの外部クラウド事故の調査結果で、確定件数が更新されています。"
+  },
+  {
+    "id": "20261102-7ddb27",
+    "action": "link",
+    "target": "biccamera-2026-11",
+    "revision": "05a05c02bcde6151342b0ec1818293b5ce3ab14d9fcba10982cf520de4b57816",
+    "note": "11月2日公表のビックカメラ等のアララ事故の続報で、件数と個別通知日が更新されています。"
+  },
+  {
+    "id": "20261102-79fa73",
+    "action": "link",
+    "target": "osakagas-fitdish-2026-11",
+    "revision": "fdb410f4507e5b9d69cd9217ad49dff62bb57fde7169608badf9739f47d8d0f7",
+    "note": "FitDishのアララ配信34,489件という対象が一致します。"
+  },
+  {
+    "id": "20261102-476b73",
+    "action": "link",
+    "target": "ryugin-2026-11",
+    "revision": "2dad9cf557789b837710ea57244d4579e55bcdeaddd40e8f0847efddcf055491",
+    "note": "琉球銀行のrepica配信96,477件という対象が一致します。"
+  },
+  {
+    "id": "20261102-3fde67",
+    "action": "add",
+    "target": "auto-20261102-3fde67",
+    "revision": "dfe18e7648c2ce418310f1fbef15f5e8b3b05fafc06852261e852b71faddd6be",
+    "note": "アプリに対する不正ログインとネットスーパーのメール配信事故を分割しました。"
+  },
+  {
+    "id": "20261102-3b077e",
+    "action": "link",
+    "target": "odakyu-travel-2026-11",
+    "revision": "c625e6c58f427f83e7e4a6ca8ae1d0f31187b41dd2edf6c5f7b4bbdc6340a25f",
+    "note": "小田急トラベルのアララ配信63,006件という対象が一致します。"
+  },
+  {
+    "id": "20261102-38b001",
+    "action": "link",
+    "target": "beluna-notice-2026-11",
+    "revision": "9ff21c47bb2bd2ffc16836b667b112906b9dbe1d40a1c908c9ebffb67e7931e6",
+    "note": "ベルーナノーティスの申込サイトと最大46,497人という対象が一致します。"
+  },
+  {
+    "id": "20261102-2fa595",
+    "action": "link",
+    "target": "ucoop-2026-11",
+    "revision": "157b98e89efd0847ddf88eac5c510eb50df66760e27f8aa51f61299d3826db15",
+    "note": "ユーコープのrepica配信210,495件という対象が一致します。"
+  },
+  {
+    "id": "20261102-26bf4f",
+    "action": "link",
+    "target": "istyle-cosme-2026-11",
+    "revision": "9a2e2e175d34d241fb26badc2d49d71620e7c9553791e9c33b210cbe1d026df9",
+    "note": "10月28日の@cosme共通IDへの侵入と約300万人という対象が一致します。"
+  },
+  {
+    "id": "20261102-1c432d",
+    "action": "link",
+    "target": "netdreamers-2026-11",
+    "revision": "a6555a5587e0f408c029fdaa113a17395efee10830a66f67ab0800b2080e8275",
+    "note": "デイリー馬三郎の4月から7月の侵入と最大約152,500件という対象が一致します。"
+  },
+  {
+    "id": "20261102-1b4abf",
+    "action": "link",
+    "target": "miyako-hotels-2026-11",
+    "revision": "f40fd0701b359e7c92da85b0a830f8602ba0765abf8a1959bc3ffdbee8666a6d",
+    "note": "都プラスのアララ配信129,153件という対象が一致します。"
+  },
+  {
+    "id": "20261102-195349",
+    "action": "link",
+    "target": "rikuden-2026-11",
+    "revision": "1d05a9660212ebff63fd0c4fdade7e8962d079ed5c59fb4a57be97af4745ed1e",
+    "note": "ほくリンクのメール配信約55万件という対象が一致します。"
+  },
+  {
+    "id": "20261102-03f80d",
+    "action": "link",
+    "target": "prestige-core-2026-11",
+    "revision": "3b69fd60cedf7038ea07923e11c330de9ff6c16762b02fe8827d7c956530a840",
+    "note": "プレステージ・コアソリューションの業務システムと最大約550万件という対象が一致します。"
+  },
+  {
+    "id": "20261101-9be901",
+    "action": "link",
+    "target": "smartnews-2026-11",
+    "revision": "3f5f3c91dc795b16b53cf7121224ca13a152f1a2515e30c47c810f4a76a3d731",
+    "note": "10月31日のスマートニュースのポイントシステム事故の続報で、漏えい項目が更新されています。"
+  },
+  {
+    "id": "20261031-cdadc0",
+    "action": "link",
+    "target": "club-tourism-2026-10",
+    "revision": "fcfc6b4f9ce8e8015b5231120154ae5056fc5d4b3aeacff94a14ceffdabe6107",
+    "note": "クラブツーリズムの10月31日のサーバー侵入と約432万件という対象が一致します。"
+  },
+  {
+    "id": "20261030-ccedbd",
+    "action": "link",
+    "target": "matsuyafoods-2026-10",
+    "revision": "bb625bad8f1d601178be31b06db0a5ac11ca844633d0b11b2d6c3f9311181c9e",
+    "note": "既存の「松屋フーズ公式アプリ / オンラインサービス」と対象サービス、侵害の概要、公表時期が一致し、続報を同じ事案に反映できます。"
+  },
+  {
+    "id": "20261030-a465dc",
+    "action": "link",
+    "target": "world-ragtag-2026-10",
+    "revision": "38f2b99021c246068d64a605f77c4940bea22b52457bb349468598109b0e0d63",
+    "note": "既存の「RAGTAG / Tin Pan Alley」と対象サービス、侵害の概要、公表時期が一致し、続報を同じ事案に反映できます。"
+  },
+  {
+    "id": "20261030-a35baf",
+    "action": "link",
+    "target": "japanticket-2026-10",
+    "revision": "f2075398839f4aafe6a12433b58235c9b6c1560792c456bbf4b908784313dd97",
+    "note": "既存の「Japanticket」と対象サービス、侵害の概要、公表時期が一致し、続報を同じ事案に反映できます。"
+  },
+  {
+    "id": "20261030-8f8f02",
+    "action": "link",
+    "target": "ryohin-keikaku-muji-2026-10",
+    "revision": "cbd8d17c33e8002460f27f2fa57215fd5eb2b6ea30033a2e525834b763021620",
+    "note": "既存の「MUJI passport / 無印良品ネットストア」と対象サービス、侵害の概要、公表時期が一致し、続報を同じ事案に反映できます。"
+  },
+  {
+    "id": "20261030-8d3669",
+    "action": "link",
+    "target": "auto-20261030-f2f64f",
+    "revision": "2e02560791eb18a934952171286b1685edae770a61bdd4018954be737c1e82a3",
+    "note": "県民の森の公式発表は同じなっぷ・ブラストメール経由の事故を扱っており、中城公園も対象に含めて既存事案を更新できます。"
+  },
+  {
+    "id": "20261030-05b2ef",
+    "action": "link",
+    "target": "yakult-2026-10",
+    "revision": "f95422f44c8443e2186757d1278fb1e119e85a14a27732e9196c99814e78711d",
+    "note": "既存の「ヤクルト 問い合わせ窓口」と対象サービス、侵害の概要、公表時期が一致し、続報を同じ事案に反映できます。"
+  },
+  {
+    "id": "20261029-7625de",
+    "action": "link",
+    "target": "arara-message-2026-10",
+    "revision": "6a939422b6bc80096d1435c5223a57d74bef2910ae6337f33e0e81cb867628ec",
+    "note": "既存の「アララ メッセージ（メール配信基盤）」と対象サービス、侵害の概要、公表時期が一致し、続報を同じ事案に反映できます。"
+  },
+  {
+    "id": "20261029-12995e",
+    "action": "link",
+    "target": "irisohyama-2026-11",
+    "revision": "390f9e474057d30b855663287673af183b26b07c8966a79ff2ff5b53515b172a",
+    "note": "同じ通販サイトへの侵入で、件数の違いは続報として更新する対象です。"
+  },
+  {
+    "id": "20261028-f9009b",
+    "action": "link",
+    "target": "hanacupid-2026-10",
+    "revision": "dbaa63e5ff9b8ffa894cc19215bcd063aededc5fe3b6967b41b27a63e305db8b",
+    "note": "既存の「花キューピット」と対象サービス、侵害の概要、公表時期が一致し、続報を同じ事案に反映できます。"
+  },
+  {
+    "id": "20261028-a8b7dd",
+    "action": "link",
+    "target": "lifecard-2026-10",
+    "revision": "e8ef736badebcbabde84bb748546c63c94cda791b7a4285f3d9342f93e63ec0b",
+    "note": "既存の「ライフカード（Cuenote FC経由）」と対象サービス、侵害の概要、公表時期が一致し、続報を同じ事案に反映できます。"
+  },
+  {
+    "id": "20261028-42fd3e",
+    "action": "link",
+    "target": "animate-2026-10",
+    "revision": "6648f49d9792a50fa7b0036f59e5ff13cc3ae9dd7ad10ebeeb0c14e581ef6253",
+    "note": "既存の「アニメイト（Cuenote FC経由）」と対象サービス、侵害の概要、公表時期が一致し、続報を同じ事案に反映できます。"
+  },
+  {
+    "id": "20261027-dc9664",
+    "action": "link",
+    "target": "sonet-plala-2026-10",
+    "revision": "0a8b92ba42524a512f3dc9c13769fd4ee688001632a222fb5991a5731e21a043",
+    "note": "既存の「So-net / plala」と対象サービス、侵害の概要、公表時期が一致し、続報を同じ事案に反映できます。"
+  },
+  {
+    "id": "20261026-9239d3",
+    "action": "link",
+    "target": "rakuten-travel-2026-10",
+    "revision": "e69404c071f7a5bee5b6e3604f3c9e21f7231a3b9ebf044ebbc3257180d1b83b",
+    "note": "既存の「楽天トラベル（海外ホテル・多言語サイト）」と対象サービス、侵害の概要、公表時期が一致し、続報を同じ事案に反映できます。"
+  },
+  {
+    "id": "20261023-e27b0b",
+    "action": "link",
+    "target": "goodsmile-2026-10",
+    "revision": "5560e2a0d66cb928948973d0070d70977efdaf41822d1570fc56a60e9cd46f12",
+    "note": "公式の第4報が10月23日に判明したショップ侵入を扱っており、既存のサービス名・漏えい項目と一致しますが既存の公表日は訂正が必要です。"
+  },
+  {
+    "id": "20261023-c57a37",
+    "action": "link",
+    "target": "lindt-jp-2026-10",
+    "revision": "8cfafc7d667ec9095f8124213aafdbca305621ba79c4387763b2a3d2f741628b",
+    "note": "既存の「リンツ オンラインショップ」と対象サービス、侵害の概要、公表時期が一致し、続報を同じ事案に反映できます。"
+  },
+  {
+    "id": "20261023-c2fcd8",
+    "action": "link",
+    "target": "treasure-factory-2026-10",
+    "revision": "ab05a4d7f68ff74da4d33911ec1ffe990741dfa8a2823a6c1e2ce02bc64b7d41",
+    "note": "既存の「トレファク 会員・オンラインストア」と対象サービス、侵害の概要、公表時期が一致し、続報を同じ事案に反映できます。"
+  },
+  {
+    "id": "20261023-2c576d",
+    "action": "link",
+    "target": "pizzahut-jp-2026-10",
+    "revision": "c3911cbf2a282df8968704c7c795a71eea26aded1dd781064922c809ba275f9d",
+    "note": "既存の「ピザハットオンライン」と対象サービス、侵害の概要、公表時期が一致し、続報を同じ事案に反映できます。"
+  },
+  {
+    "id": "20261022-e5d43d",
+    "action": "link",
+    "target": "capcom-id-2026-10",
+    "revision": "481fa2288218490e97351526c445124c33f0992663e2d0947ba9ba5701f56140",
+    "note": "既存の「CAPCOM ID」と対象サービス、侵害の概要、公表時期が一致し、続報を同じ事案に反映できます。"
+  },
+  {
+    "id": "20261022-9ac9fc",
+    "action": "link",
+    "target": "komoju-2026-10",
+    "revision": "90832edcd55802116afe89c50324ca63ac81011614940382f1cf47001d6fce33",
+    "note": "既存の「KOMOJU」と対象サービス、侵害の概要、公表時期が一致し、続報を同じ事案に反映できます。"
+  },
+  {
+    "id": "20261022-74d692",
+    "action": "link",
+    "target": "np-atobarai-2026-10",
+    "revision": "b562bd0c6d3ff796111602913c832440a82ac6c93865581dd6adc943b7e8abd7",
+    "note": "既存の「NP後払い（請求書再発行システム）」と対象サービス、侵害の概要、公表時期が一致し、続報を同じ事案に反映できます。"
+  },
+  {
+    "id": "20261021-ded966",
+    "action": "link",
+    "target": "monitas-qzoo-2026-10",
+    "revision": "66a377d8d14b7511a20c723c721da10282eb7003ac6d0db418a1cade871da8ba",
+    "note": "既存の「Qzoo（アンケートモニター）」と対象サービス、侵害の概要、公表時期が一致し、続報を同じ事案に反映できます。"
+  },
+  {
+    "id": "20261021-b7c26b",
+    "action": "link",
+    "target": "recruit-carsensor-2026-10",
+    "revision": "a3c60a746541a6b7abeb45ade858d445e154a751d7d247250b887c4497ce9ebc",
+    "note": "既存の「カーセンサーnet / C-MATCH」と対象サービス、侵害の概要、公表時期が一致し、続報を同じ事案に反映できます。"
+  },
+  {
+    "id": "20261021-8c42f0",
+    "action": "link",
+    "target": "gmo-onamae-desktopcloud-2026-10",
+    "revision": "2a7cc9a6844ec5712fdad5641aa51963020110c86eb46288204466bf8e50afde",
+    "note": "既存の「お名前.com デスクトップクラウド」と対象サービス、侵害の概要、公表時期が一致し、続報を同じ事案に反映できます。"
+  },
+  {
+    "id": "20261021-413046",
+    "action": "link",
+    "target": "blastmail-2026-10",
+    "revision": "c165cf25fada3c233323de2a3dcd7237217571bdcc518ca74ca42ba89556bf52",
+    "note": "既存の「ブラストメール（BlastMail）」と対象サービス、侵害の概要、公表時期が一致し、続報を同じ事案に反映できます。"
+  },
+  {
+    "id": "20261019-b55abb",
+    "action": "link",
+    "target": "joshin-2026-10",
+    "revision": "c517f7094aa0f433429054aa551a74d03c6be3db1072e2fc985f437a1ae1a685",
+    "note": "同じ会員・通販のネットワーク侵入で、確報の対象システムと件数を既存事案に反映する対象です。"
+  },
+  {
+    "id": "20261019-a4346c",
+    "action": "link",
+    "target": "nifty-2026-10",
+    "revision": "8e2e1160e226d5dc54e086615f1a549279c8e70d46dbd0826761a0b39d57181b",
+    "note": "既存の「＠nifty 回線申込・受付システム」と対象サービス、侵害の概要、公表時期が一致し、続報を同じ事案に反映できます。"
+  },
+  {
+    "id": "20261019-a02771",
+    "action": "link",
+    "target": "kripton-sonicwire-2026-10",
+    "revision": "9180e103c31381a8523196ef92638efd2dad626a556f40edd5ba43fbf2a30799",
+    "note": "既存の「SONICWIRE / D2R」と対象サービス、侵害の概要、公表時期が一致し、続報を同じ事案に反映できます。"
+  },
+  {
+    "id": "20261019-48a5f3",
+    "action": "link",
+    "target": "hankyu-hanshin-dept-2026-10",
+    "revision": "69e224f1327c58a684dcd6ed3cb656e0d1daeb26132f967238c2222b97a9f37e",
+    "note": "既存の「H2O ID / 阪急百貨店・阪神百貨店 会員」と対象サービス、侵害の概要、公表時期が一致し、続報を同じ事案に反映できます。"
+  },
+  {
+    "id": "20261019-42fdcd",
+    "action": "link",
+    "target": "ymirlink-cuenote-2026-10",
+    "revision": "8b29c01314d45e8adf94d9a83af6eec6d713d0a885b54f6deead7c9375ef55de",
+    "note": "既存の「Cuenote FC（メール配信基盤）」と対象サービス、侵害の概要、公表時期が一致し、続報を同じ事案に反映できます。"
+  },
+  {
+    "id": "20261016-de4bf6",
+    "action": "link",
+    "target": "nikkei-devcloud-2026-10",
+    "revision": "9e46424e87e603174a1100d8f539f9ee993d1830d6d980c85c6c78e8f982c780",
+    "note": "既存の「日経ID 関連（開発用クラウド）」と対象サービス、侵害の概要、公表時期が一致し、続報を同じ事案に反映できます。"
+  },
+  {
+    "id": "20261016-da0daa",
+    "action": "link",
+    "target": "studio-design-2026-10",
+    "revision": "84d18dcfd0887c90401fc08628a3322b1ee1b9b9f56416e75e22b1ea1cb4e0ce",
+    "note": "既存の「STUDIO（ノーコードCMS・フォーム）」と対象サービス、侵害の概要、公表時期が一致し、続報を同じ事案に反映できます。"
+  },
+  {
+    "id": "20261016-430d64",
+    "action": "link",
+    "target": "nttsolmare-cmoa-2026-10",
+    "revision": "9c39d28282888e9d60fb640867d7fc7376e55dda1d3033a2f367b76a1741295d",
+    "note": "既存の「コミックシーモア」と対象サービス、侵害の概要、公表時期が一致し、続報を同じ事案に反映できます。"
+  },
+  {
+    "id": "20261015-d3c8c4",
+    "action": "link",
+    "target": "burgerking-jp-2026-10",
+    "revision": "76e2eea19154aeacd42975e1578ae1883051b557e1d2bf12a05f867db326291c",
+    "note": "既存の「バーガーキング公式アプリ」と対象サービス、侵害の概要、公表時期が一致し、続報を同じ事案に反映できます。"
+  },
+  {
+    "id": "20261015-af5eaf",
+    "action": "link",
+    "target": "sourcenext-2026-10",
+    "revision": "0998a55500c2bbb9d6818da4be6313a0d4a55bcdd075034a747591e0df9b9308",
+    "note": "既存の「会員情報（ソースネクスト・eSIM等）」と対象サービス、侵害の概要、公表時期が一致し、続報を同じ事案に反映できます。"
+  },
+  {
+    "id": "20261014-449527",
+    "action": "link",
+    "target": "aena-2026-10",
+    "revision": "aaa0da1c594f9321983557d4a268c1a9f25550223639d353fb5846893634d284",
+    "note": "既存の「アエナ オンラインショップ」と対象サービス、侵害の概要、公表時期が一致し、続報を同じ事案に反映できます。"
+  },
+  {
+    "id": "20261013-a51312",
+    "action": "link",
+    "target": "arcadia-raiden-2026-10",
+    "revision": "b2c5bf3ce33d425cd108f7c2a515fe73e32bb91f0231771700a5a7a158641be8",
+    "note": "既存の「SpeeCAN RAIDEN（自治体の防災・防犯メール配信）」と対象サービス、侵害の概要、公表時期が一致し、続報を同じ事案に反映できます。"
+  },
+  {
+    "id": "20261009-da347f",
+    "action": "link",
+    "target": "skyticket-2026-10",
+    "revision": "21c62ed86852948de863839e2f70d5f01f1621d412a868ba8312c6cca30e8ef3",
+    "note": "既存の「skyticket（スカイチケット）」と対象サービス、侵害の概要、公表時期が一致し、続報を同じ事案に反映できます。"
+  },
+  {
+    "id": "20261009-62441d",
+    "action": "link",
+    "target": "dip-baitoru-2026-10",
+    "revision": "479861e941faae297bb38034d051f369ddce14def0d065441d426fa8896b610a",
+    "note": "既存の「バイトル / バイトルNEXT」と対象サービス、侵害の概要、公表時期が一致し、続報を同じ事案に反映できます。"
+  },
+  {
+    "id": "20261009-35bda2",
+    "action": "link",
+    "target": "commune-2026-10",
+    "revision": "9effabb8a70c49cecf844458c5f55a5e6f71fdcbde173edc87530434f0333d74",
+    "note": "既存の「commune / commune for work（企業コミュニティ）」と対象サービス、侵害の概要、公表時期が一致し、続報を同じ事案に反映できます。"
+  },
+  {
+    "id": "20261008-eb189f",
+    "action": "link",
+    "target": "lawson-id-2026-10",
+    "revision": "9d9033e8b7829ce0c064bf47880420221269577eb71cd855a29f7468f642c278",
+    "note": "既存の「ローソンID / ローソンアプリ」と対象サービス、侵害の概要、公表時期が一致し、続報を同じ事案に反映できます。"
+  },
+  {
+    "id": "20261008-65d02f",
+    "action": "link",
+    "target": "newspicks-2026-10",
+    "revision": "aff31ceb9bb90de820387ca2db38680ef1d861bd0b99d72576713945c25e232f",
+    "note": "既存の「NewsPicks」と対象サービス、侵害の概要、公表時期が一致し、続報を同じ事案に反映できます。"
+  },
+  {
+    "id": "20261007-a2305b",
+    "action": "link",
+    "target": "idc-frontier-2026-10",
+    "revision": "58b6405744aa00c01398f9d2d326ea05f44a23468bdad666bc2d968c1346ec7f",
+    "note": "既存の「IDCFクラウド（東日本リージョン1）」と対象サービス、侵害の概要、公表時期が一致し、続報を同じ事案に反映できます。"
+  },
+  {
+    "id": "20261006-ba0ebc",
+    "action": "link",
+    "target": "asahikasei-pharmadigital-2026-10",
+    "revision": "0897cbf06e6a23b5aeeb118877d94c9b4d05f4b5eb536c782292fa2bed5def8d",
+    "note": "既存の「Pharma DIGITAL（医療従事者向け）」と対象サービス、侵害の概要、公表時期が一致し、続報を同じ事案に反映できます。"
+  },
+  {
+    "id": "20261006-911324",
+    "action": "link",
+    "target": "mrmax-2026-10",
+    "revision": "a16db76cd8d93f28350a08f1f31f6ebaf1c261c6b713a619dbd8e0b3eecec14e",
+    "note": "既存の「ミスターマックス 会員・アプリ」と対象サービス、侵害の概要、公表時期が一致し、続報を同じ事案に反映できます。"
+  },
+  {
+    "id": "20261006-2090d9",
+    "action": "link",
+    "target": "scala-iask-2026-10",
+    "revision": "671159f2f83d09b3d0fc3d7a82b32dd50283b709af992ed8581a73b2a0fcc399",
+    "note": "既存の「i-ask（企業向け問い合わせフォーム基盤）」と対象サービス、侵害の概要、公表時期が一致し、続報を同じ事案に反映できます。"
+  },
+  {
+    "id": "20261005-7f8636",
+    "action": "link",
+    "target": "taiki-suisan-2026-10",
+    "revision": "4a3691ac01f15667017848b2687cf4914befbd1290d6b536b657154ce16ef79a",
+    "note": "既存の「大起水産 公式アプリ」と対象サービス、侵害の概要、公表時期が一致し、続報を同じ事案に反映できます。"
+  },
+  {
+    "id": "20261005-57731c",
+    "action": "link",
+    "target": "yakinikuking-2026-10",
+    "revision": "bea5a51494238ca77cd00585e85f1181844cf4c0c20482b8a12de131adb764f1",
+    "note": "既存の「焼肉きんぐ公式アプリ」と対象サービス、侵害の概要、公表時期が一致し、続報を同じ事案に反映できます。"
+  },
+  {
+    "id": "20261005-53179f",
+    "action": "link",
+    "target": "gmo-research-infoq-2026-10",
+    "revision": "b37c9f8a3f56d766428b0f529b444716edd5e8ecf019fee3b9efc997efcdcc56",
+    "note": "既存の「infoQ（アンケートモニター）」と対象サービス、侵害の概要、公表時期が一致し、続報を同じ事案に反映できます。"
+  },
+  {
+    "id": "20261002-771c8f",
+    "action": "link",
+    "target": "dai-ichi-life-2026-10",
+    "revision": "2cdc93034f89f4c60e87fae2dcd47026df7caae60edbb44c5c593821579d3cb9",
+    "note": "既存の「人事システム（従業員・関係者情報）」と対象サービス、侵害の概要、公表時期が一致し、続報を同じ事案に反映できます。"
+  },
+  {
+    "id": "20260930-a639dd",
+    "action": "link",
+    "target": "sagawa-2026-10",
+    "revision": "d3b280bac8940f7204cb2c5978c408002b8ba3dec2ffdfbc935c7f18a1053add",
+    "note": "既存の「お荷物問い合わせサービス」と対象サービス、侵害の概要、公表時期が一致し、続報を同じ事案に反映できます。"
+  },
+  {
+    "id": "20260929-bcde05",
+    "action": "link",
+    "target": "yamato-atobarai-2026-10",
+    "revision": "124988ba1b9ff33dc334eb645946e8f9951a4f51f227840361f8df8ad7ecf077",
+    "note": "既存の「クロネコあと払い」と対象サービス、侵害の概要、公表時期が一致し、続報を同じ事案に反映できます。"
+  },
+  {
+    "id": "20260927-9ba0e7",
+    "action": "link",
+    "target": "ozmall-2026-09",
+    "revision": "6723ae3d962a6fef0c8d4dbda3e8c18cdfcb959077d08287664465919ff19a8e",
+    "note": "既存の「OZmall（オズモール）」と対象サービス、侵害の概要、公表時期が一致し、続報を同じ事案に反映できます。"
+  },
+  {
+    "id": "20260925-b416ed",
+    "action": "link",
+    "target": "timescar-2026-09",
+    "revision": "7bf3cc5133f7efac2b98fa1079cd934ddd92b1c20f2f7481b7a0cae23ed19838",
+    "note": "既存の「タイムズカー / タイムズカーシェア」と対象サービス、侵害の概要、公表時期が一致し、続報を同じ事案に反映できます。"
+  },
+  {
+    "id": "20260916-03967d",
+    "action": "link",
+    "target": "gmo-trustlogin-2026-10",
+    "revision": "690f3e8abf967f16380c15fe40f88eb29c217519883f69ce96582eb80376ce54",
+    "note": "既存の「トラスト・ログイン」と対象サービス、侵害の概要、公表時期が一致し、続報を同じ事案に反映できます。"
+  },
+  {
+    "id": "20260911-ff66b7",
+    "action": "link",
+    "target": "digital-agency-gss-2026-09",
+    "revision": "f6204d2e264ca0de1606b88d18466fbf4a26ebb7591641a5d0fcf89e5e01f2b9",
+    "note": "既存の「GSS（政府共通システム）」と対象サービス、侵害の概要、公表時期が一致し、続報を同じ事案に反映できます。"
+  },
+  {
+    "id": "20260817-5162b2",
+    "action": "link",
+    "target": "sakura-internet-2026-09",
+    "revision": "2e1915dffa968602b4a4a0495b596abc6ae78e83418a8f997a28afca59325e61",
+    "note": "8月17日の発表から販売管理システムへの影響調査が続いており、9月10日の第3報と同じ事故です。"
+  },
+  {
+    "id": "20260630-8281f0",
+    "action": "link",
+    "target": "aflac-2026-08",
+    "revision": "e85ea05267938d96e8f1906ccca0b0ddb0f5c657138f423158769ccf600cc980",
+    "note": "契約者情報と保険料口座情報の対象規模が一致する同じ事故で、既存の公表日は出典を確認して訂正する必要があります。"
+  },
+  {
+    "id": "20260623-991ba3",
+    "action": "link",
+    "target": "kddi-isp-mail-2026-07",
+    "revision": "dc2d6acad495360591299e93497617542fd6451466419dda93bcb4a54bde3098",
+    "note": "既存の「ISPメールシステム（au one net 等）」と対象サービス、侵害の概要、公表時期が一致し、続報を同じ事案に反映できます。"
+  },
+  {
+    "id": "20261225-80a769",
+    "action": "exclude",
+    "target": null,
+    "revision": "f980f1acfc880c8f7de6d5d1832ae3be3c34a1dde527766e543669767ef78869",
+    "note": "サイトへの攻撃と情報流出の可能性は公表されていますが、個人に関する情報が対象かは明示されていません。"
+  },
+  {
+    "id": "20261224-a7c1af",
+    "action": "exclude",
+    "target": null,
+    "revision": "a5b0e53ec27bf6cc21943af79d66ad2e110d61aff6d2b8cc2323e1e9e9229229",
+    "note": "サービスへの不正アクセスと影響調査が公表されていますが、個人情報への影響についての記載はありません。"
+  },
+  {
+    "id": "20261224-a6c3f5",
+    "action": "add",
+    "target": "reviewed-20261224-a6c3f5",
+    "revision": "0fffb23ccd82b289f689b900e9d4e71a8aaaefd1310838aab5b59c6a5101f57b",
+    "note": "研修サイトの受講者情報が第三者に取得されたおそれがあり、最大7,238人が対象と報告されています。"
+  },
+  {
+    "id": "20261224-954186",
+    "action": "add",
+    "target": "reviewed-20261224-954186",
+    "revision": "4cca99ab10a09e19136911b077e0b5ffadae2739b3833b0fc30ea7f615310e0f",
+    "note": "医療機関向けサービスの利用者情報に漏えいのおそれがあり、情報の項目と人数の調査が続いています。"
+  },
+  {
+    "id": "20261224-718e49",
+    "action": "add",
+    "target": "reviewed-20261224-718e49",
+    "revision": "0cf4864427068076170fe4d23997d534e67cde6f8a711e949c80ca86f13b7079",
+    "note": "フラワーネットのシステムへの侵入が確認され、顧客の個人情報に漏えいのおそれがあると公表されました。"
+  },
+  {
+    "id": "20261224-58a161",
+    "action": "add",
+    "target": "reviewed-20261224-58a161",
+    "revision": "0881e30ecaf97e756e08b4c47fca18b955298b266ff0cb77976703c37bd328ba",
+    "note": "競輪の車両情報システムが侵入を受け、投票サービスの顧客情報が漏れた可能性が公表されました。"
+  },
+  {
+    "id": "20261224-29c2fa",
+    "action": "add",
+    "target": "reviewed-20261224-29c2fa",
+    "revision": "d4bacf1348458bc46e6c047bcd7fee36b3c799098df789587909ab16fcbdd317",
+    "note": "提供先の研修サイトで受講者情報が漏れた可能性があり、最大7,238人への影響が報告されました。"
+  },
+  {
+    "id": "20261224-25027d",
+    "action": "add",
+    "target": "reviewed-20261224-25027d",
+    "revision": "f6a6967d6f503cdcb756f0e0f06b65f4c30e628d52e5729b904fb8d7ece160f1",
+    "note": "契約企業の担当者と、その企業がサービス内で扱った顧客の個人情報の流出が確認されました。"
+  },
+  {
+    "id": "20261224-170790",
+    "action": "exclude",
+    "target": null,
+    "revision": "278be6f2d44fce07e080904d989ab97c4bba9bd2b9acd9bebdfd03b2c25bc198",
+    "note": "不正なアクセスを受けたサービスの停止は公表されていますが、個人情報への影響は示されていません。"
+  },
+  {
+    "id": "20261223-8a61bd",
+    "action": "add",
+    "target": "reviewed-20261223-8a61bd",
+    "revision": "484d7001a10dfeb885842323b821ff70ae2eab35ed59f933df7eca1af768d617",
+    "note": "学務システムへの侵入が確認され、個人情報が外部に漏れた可能性について調査が続いています。"
+  },
+  {
+    "id": "20261223-821f19",
+    "action": "add",
+    "target": "reviewed-20261223-821f19",
+    "revision": "9e88b499e87e1266484799ed06cf81fbaf5061aca7bcfe44269794e301e5cfb5",
+    "note": "開発環境への侵入により、最大約50万アカウントの識別番号や購入履歴などの流出が公表されました。"
+  },
+  {
+    "id": "20261223-7657ae",
+    "action": "add",
+    "target": "reviewed-20261223-7657ae",
+    "revision": "61e1f54480a6ca62c4301c0ae32b326189bbae366d3118fab1c4ed9d6698dee9",
+    "note": "ごみ収集申込者の氏名や住所、電話番号などが、受付システムへの侵入で外部に持ち出されたおそれがあります。"
+  },
+  {
+    "id": "20261222-e2f50e",
+    "action": "add",
+    "target": "reviewed-20261222-e2f50e",
+    "revision": "bd8e2a2385c63164beb2f3e8787263fa10e425c1c6f5b7914ecf7b5cc3b302d8",
+    "note": "銀行アプリの委託先システムへの侵入を受け、顧客情報の漏えいの有無について調査が続いています。"
+  },
+  {
+    "id": "20261222-d7ac1d",
+    "action": "add",
+    "target": "reviewed-20261222-d7ac1d",
+    "revision": "0a68fde10578f04aaf19272087abaac7a8cb76c541a69026b810b5fa83796e6c",
+    "note": "サーバーへの侵入により、ユーザーIDと端末識別情報などが外部に流出したと公表されました。"
+  },
+  {
+    "id": "20261222-718e49",
+    "action": "add",
+    "target": "reviewed-20261222-718e49",
+    "revision": "77ad8c10cb6960bb69057681b32b46aa1b2ed0f397b3b29d907fc7439a0f02a3",
+    "note": "顧客の管理コード3人分の漏えいが確認され、さらに61,276人分に漏えいのおそれがあると公表されました。"
+  },
+  {
+    "id": "20261222-53e498",
+    "action": "add",
+    "target": "reviewed-20261222-53e498",
+    "revision": "3b71f17700e7b3b9ffdb8adbde776729576bf085cb5a8add8a767d937e22b40b",
+    "note": "ローン受付システムへの侵入の痕跡を受け、個人情報や取引情報の持ち出しの有無について調査が続いています。"
+  },
+  {
+    "id": "20261222-17d693",
+    "action": "add",
+    "target": "reviewed-20261222-17d693",
+    "revision": "ac2512234d5170ccceef434467c9d554fcdf343c792df34950ef0aabeadd1588",
+    "note": "会員の内部IDと取引日時、店舗、金額を含む精算明細約11,000件が流出したと公表されました。"
+  },
+  {
+    "id": "20261223-8e0860",
+    "action": "exclude",
+    "target": null,
+    "revision": "1df60dbcf3987314b7c96e3eb028d243f2ac32a75fbbfb6b8a1d6a15dc2cb15e",
+    "note": "ファイルの流出は確認されていますが、公表内容は取引先の機密情報であり、個人に関する情報の有無は明示されていません。"
+  },
+  {
+    "id": "20261221-902e0d",
+    "action": "exclude",
+    "target": null,
+    "revision": "6b3fa7838e2d7e79670a01d4f740f0d9e1576d18a432283971b7e070918f3416",
+    "note": "受発注システムからの情報漏えいは確認されていますが、対象の個人情報は明示されていません。"
+  },
+  {
+    "id": "20261221-36fa60",
+    "action": "add",
+    "target": "reviewed-20261221-36fa60",
+    "revision": "254a4ee3738fdd91e11731fc395f14f6613eb11989be2979b28c6e5da8cfbbbb",
+    "note": "委託先のメールアカウントが不正利用され、個人情報の流出の有無について調査が続いています。"
+  },
+  {
+    "id": "20261219-a7c1af",
+    "action": "add",
+    "target": "reviewed-20261219-a7c1af",
+    "revision": "a73ef31119f3b9d568c2cc259c3226fb2bcaa736866425ced49fb4b4dc220b85",
+    "note": "入居者・オーナー向けサービスへの不正アクセスを受け、個人情報を含む情報漏えいの範囲について調査が続いています。"
+  },
+  {
+    "id": "20261219-77887e",
+    "action": "add",
+    "target": "reviewed-20261219-77887e",
+    "revision": "b1a85c6974954c9b780470f00b48fea566606729b460ab554d31cb2351a09383",
+    "note": "過去のキャンペーンやセミナーの申込者情報を含む可能性があるファイルに、外部取得のおそれがあると公表されました。"
+  },
+  {
+    "id": "20261218-f8c5b1",
+    "action": "exclude",
+    "target": null,
+    "revision": "4717e024082342ac7e04daa3723ed89b91173226c1eb15e0b2c19f24c269f33e",
+    "note": "対象のシステムには個人情報を保存しておらず、個人情報の流出はないと公表されています。"
+  },
+  {
+    "id": "20261218-ebb379",
+    "action": "add",
+    "target": "reviewed-20261218-ebb379",
+    "revision": "b77328c117d7511231cd70d5d7714280ca7c131e4ae4b850238a5ab0c055453f",
+    "note": "会員情報などの個人情報を保存するサーバーへの侵入が確認され、影響範囲について調査が続いています。"
+  },
+  {
+    "id": "20261218-e8367b",
+    "action": "add",
+    "target": "reviewed-20261218-e8367b",
+    "revision": "6c508ac9b5ec6053a5c67b0bf3e1a2d70ca07b2de9e22aab4b60744d894136e3",
+    "note": "英会話の予約・レッスン用システムへの侵入により、登録顧客の個人情報の外部流出が確認されました。"
+  },
+  {
+    "id": "20261218-d521e0",
+    "action": "exclude",
+    "target": null,
+    "revision": "b9602c39d4af97908aba2787307a11fe3cc79bc12d832e452aa6b5cdc4baa22a",
+    "note": "介護事業者のIDによる不正アクセスと口座変更申請は報告されていますが、個人情報の流出は明示されていません。"
+  },
+  {
+    "id": "20261218-c6f8fc",
+    "action": "add",
+    "target": "reviewed-20261218-c6f8fc",
+    "revision": "e2082b83652d99c529f84705733fab9feff515e47b745433c7541377e434a466",
+    "note": "サーバーへの侵入を受け、個人情報の外部流出の有無について調査が続いています。"
+  },
+  {
+    "id": "20261218-c2f289",
+    "action": "add",
+    "target": "reviewed-20261218-c2f289",
+    "revision": "907a941ebaf017b2cc873f84edbec1a20d6b6895e75dcbc6f9bd44e6fbac15b9",
+    "note": "サービスの設定情報の窃取が確認され、取引先の顧客の個人情報への影響について調査が続いています。"
+  },
+  {
+    "id": "20261218-9f2937",
+    "action": "add",
+    "target": "reviewed-20261218-9f2937",
+    "revision": "c280fca96aeccece72381c5a6378ec6f0e95b711bc9e4893f6fbcae5d068925f",
+    "note": "印刷番号と文書の縮小画像365,303件に外部流出のおそれがあり、画像に個人情報が含まれていた場合の注意が呼びかけられました。",
+    "source": "https://www.family.co.jp/info/info_20261218.html"
+  },
+  {
+    "id": "20261218-854a33",
+    "action": "add",
+    "target": "reviewed-20261218-854a33",
+    "revision": "125e5852a039834ad7417f84cd30315e7e2da5ec5214dc5fdd25fad6bbecc740",
+    "note": "オンラインショップの注文入力情報が、不正に埋め込まれたコードによって外部に漏れた可能性が公表されました。"
+  },
+  {
+    "id": "20261218-6eb83d",
+    "action": "exclude",
+    "target": null,
+    "revision": "c91781146ce81f9d370a092bf2159b69ed21e960de8c1a13a8aa3426ae50e430",
+    "note": "流出した金券コードの不正利用は公表されていますが、個人情報の閲覧や漏えいは確認されていないとされています。"
+  },
+  {
+    "id": "20261218-5b96b3",
+    "action": "add",
+    "target": "reviewed-20261218-5b96b3",
+    "revision": "317ea0068d2c0716ccceea406666bf236406d071300ed5aa2416f97522ab881e",
+    "note": "運営委託先への侵入により顧客情報が外部に流出した可能性があり、会員向けサービスが停止されました。"
+  },
+  {
+    "id": "20261218-5b1db7",
+    "action": "exclude",
+    "target": null,
+    "revision": "d7f228dc50c39b757fc7c5abca7b4afc12773e154c4c2716ded2bdd2d4952ce3",
+    "note": "メール配信サーバーの侵害と情報流出の調査は公表されていますが、対象の個人情報は明示されていません。"
+  },
+  {
+    "id": "20261218-5aea39",
+    "action": "exclude",
+    "target": null,
+    "revision": "d01c8749470160fe9872dcae485ea4efe54e14f8026df70c8282625052a3811b",
+    "note": "不正アクセスによる障害は公表されていますが、顧客の個人情報や残高情報への影響は確認されていないとされています。"
+  },
+  {
+    "id": "20261218-3555b4",
+    "action": "add",
+    "target": "reviewed-20261218-3555b4",
+    "revision": "b0cafe5709d74ff6d0a2223d347adeb7ef41ea092d5677da665d500bfad83ea6",
+    "note": "委託先が利用する申込システムへの侵入により、令和6〜8年度の受講者情報が漏れた可能性が公表されました。"
+  },
+  {
+    "id": "20261218-26bf4f",
+    "action": "add",
+    "target": "reviewed-20261218-26bf4f",
+    "revision": "953080cb5bf1f1b4dee0e6edbd4dcaa1dc08da370a8342bcb337b1a04bb4800d",
+    "note": "広告サービス上の設定により、利用者607人のユーザーIDや広告利用履歴などが外部に漏えいしました。"
+  },
+  {
+    "id": "20261218-257bda",
+    "action": "add",
+    "target": "reviewed-20261218-257bda",
+    "revision": "17bde0a6311283bed96c6b30b6df20fe5ec421d32f670e96cc22dfb40a93b721",
+    "note": "管理システムへの侵入で、顧客2,161人のお客様番号と購入済み金券コードが流出しました。"
+  },
+  {
+    "id": "20261218-24113a",
+    "action": "exclude",
+    "target": null,
+    "revision": "9b32d437235dd412c17c8ab0d8b22ba25fec2a4fd684097080516d3e5b190dfe",
+    "note": "注文システムへの侵入と情報漏えいの調査は公表されていますが、個人情報への影響は明示されていません。"
+  },
+  {
+    "id": "20261218-0b9d94",
+    "action": "add",
+    "target": "reviewed-20261218-0b9d94",
+    "revision": "4ac45b6ccc80da8b881c6f849cc2096242889d5adf7079856201134d9f03effb",
+    "note": "個人情報を保存した利用先サイトのデータベースに外部からアクセスされた痕跡があり、漏えいの有無について調査が続いています。"
+  },
+  {
+    "id": "20261217-f70a0a",
+    "action": "exclude",
+    "target": null,
+    "revision": "de65203e4fd5675bb8a0b7f95dde03c3ebcf6c6e96058f6f4a52bff82d144dea",
+    "note": "サービスへの不正アクセスは公表されていますが、個人情報への影響は明示されていません。"
+  },
+  {
+    "id": "20261217-a30e61",
+    "action": "exclude",
+    "target": null,
+    "revision": "d5b564d6e87077cdf156c8cbd7ed6a9965a202820efeba5b4678a17b67d96064",
+    "note": "侵入されたサーバーに個人情報は保管されていないと公表されています。"
+  },
+  {
+    "id": "20261217-4da6df",
+    "action": "exclude",
+    "target": null,
+    "revision": "1ee7079497e3acc2b02735052d3ed0167d9cb206b8cc7ecd2452302160a79bfa",
+    "note": "サイト用サーバーへの侵入の可能性は公表されていますが、個人情報への影響は明示されていません。"
+  },
+  {
+    "id": "20261216-f178c8",
+    "action": "add",
+    "target": "reviewed-20261216-f178c8",
+    "revision": "4ede3a42e548f7c6f840650d7e54d043465b52dddcb7e14bbc9b3278b21fed8e",
+    "note": "サービスで保持していた認証情報の流出が確認され、過去の利用者や試用者の情報にも流出のおそれがあると公表されました。"
+  },
+  {
+    "id": "20261216-a88c40",
+    "action": "exclude",
+    "target": null,
+    "revision": "700d858ea70cdb0de4296e479fa68a452bfa405360dc2cf361822ab46e1637b5",
+    "note": "企業2社のクラウド上のデータが利用不能となっていますが、対象の個人情報は明示されていません。"
+  },
+  {
+    "id": "20261216-8cc62d",
+    "action": "add",
+    "target": "reviewed-20261216-8cc62d",
+    "revision": "bd34f7e8edcc80301ec1dca92f566093da28690f89f37ef17ffb8ab409fd7fb6",
+    "note": "道路情報システムへの侵入を受け、個人情報の漏えいを含む影響について調査が続いています。"
+  },
+  {
+    "id": "20261216-4c3b32",
+    "action": "add",
+    "target": "reviewed-20261216-4c3b32",
+    "revision": "16314f0c65279ab17d85ade4d4a4091c319a760cdf00753d5699d36641bd8a6f",
+    "note": "受注用サーバーへの侵入によって顧客の個人情報が閲覧・取得されたおそれがあり、対象範囲の調査が続いています。"
+  },
+  {
+    "id": "20261216-1f41d2",
+    "action": "exclude",
+    "target": null,
+    "revision": "7899bca403ebca9cf92c54684054c8294964868603977537da36d51373f0ab35",
+    "note": "不正アクセスは公表されていますが、続報では情報の閲覧や持ち出しの痕跡は確認されていないとされています。"
+  },
+  {
+    "id": "20261216-1d6e6d",
+    "action": "add",
+    "target": "reviewed-20261216-1d6e6d",
+    "revision": "258b1b694e943000947805cbf96f02544b7e03531a685d13c8de028baf0d05e7",
+    "note": "予約管理サーバー5台への侵入が確認され、宿泊予約者の個人情報への影響について調査が進められています。"
+  },
+  {
+    "id": "20261216-12fdf8",
+    "action": "exclude",
+    "target": null,
+    "revision": "061dc3a47800402f232f091717367da0b1ad6627448daf86bf49dc684bbba5ed",
+    "note": "旧システムの侵害と情報流出の調査は公表されていますが、個人情報を対象とする記述がありません。"
+  },
+  {
+    "id": "20261215-7f66ff",
+    "action": "exclude",
+    "target": null,
+    "revision": "6060db42da10ee13f0c53777d1b649863bdaa495aa19736c47e42d19801db6fe",
+    "note": "不正アクセスの調査中ですが、現時点の公表内容では個人情報の漏えいや対象項目が示されていません。"
+  },
+  {
+    "id": "20261215-718e49",
+    "action": "add",
+    "target": "reviewed-20261215-718e49",
+    "revision": "a485adbdda831bded463d9c12eaf95b10f89b14e604af6f738db74cedfa0faf9",
+    "note": "委託先の設定不備により、顧客の識別子やサイトの閲覧記録が第三者から取得できる状態でした。"
+  },
+  {
+    "id": "20261215-3d7a55",
+    "action": "add",
+    "target": "reviewed-20261215-3d7a55",
+    "revision": "fa52f65629b008a3c6b0017aab4f6dd2beca3b3030476fc8923d66ce4cca7529",
+    "note": "取引先とファイルを共有するシステムの設定に不備があり、LINE利用者の識別番号を含む情報を認証なしで取得できる状態でした。"
+  },
+  {
+    "id": "20261214-8fc56d",
+    "action": "add",
+    "target": "reviewed-20261214-8fc56d",
+    "revision": "8310b61d25256271ac778e602c963708b9a7fb6794aa6875368a7ae43173347c",
+    "note": "第三者によってシステムとファイル保管先に侵入され、顧客や取引先の個人情報を含むデータが取得されました。"
+  },
+  {
+    "id": "20261214-8c42f0",
+    "action": "exclude",
+    "target": null,
+    "revision": "04efc96a0e3cecc0e044742476636b5ebbde4ffec8e98be60c53d3ace600535f",
+    "note": "顧客サーバーのデータ閲覧のおそれは示されていますが、個人情報を含むかは示されていません。"
+  },
+  {
+    "id": "20261214-79e9a0",
+    "action": "add",
+    "target": "reviewed-20261214-79e9a0",
+    "revision": "fe011aa6827d03cafb5e7a2a123fa523b4a33cc5d90d8d35f1bca05f6b17fa3b",
+    "note": "広告配信サービスの保管データが第三者に取得され、アプリ利用者の識別番号や広告利用履歴などが漏れました。"
+  },
+  {
+    "id": "20261214-516a09",
+    "action": "add",
+    "target": "reviewed-20261214-516a09",
+    "revision": "27f22e14c3eb358500ebe70be8d5c67a2c9218ffb11db9bf23ae1e2093647486",
+    "note": "サービスのサーバーへの不正アクセスが確認され、個人情報を含むデータへの影響を調べています。"
+  },
+  {
+    "id": "20261214-49339e",
+    "action": "exclude",
+    "target": null,
+    "revision": "931d9a86a9aa1cc3fd6b3a33ed7fe2f08b1c2fb3910ebbab3d70dbda8fe4a71d",
+    "note": "現時点で情報流出は確認されておらず、個人情報への影響も明示されていません。"
+  },
+  {
+    "id": "20261214-174102",
+    "action": "exclude",
+    "target": null,
+    "revision": "9ce429ffffbf08e2a80be3b00014846e728f8571a40e873505ffb1f80de26494",
+    "note": "侵害と情報流出の調査は公表されていますが、個人情報の保管や流出可能性は明示されていません。"
+  },
+  {
+    "id": "20261214-171a41",
+    "action": "exclude",
+    "target": null,
+    "revision": "e110fff7c3da888036b8caa52995d578227c88c217b0e0ca12fbc850ac4d589a",
+    "note": "個人情報の漏えいは確認されていないと公表されています。"
+  },
+  {
+    "id": "20261214-00a8e0",
+    "action": "add",
+    "target": "reviewed-20261214-00a8e0",
+    "revision": "8e8c4f51a4497c4d8881cd4d90c0d2b354f366adefd35d8d76aa0ea6710d1a13",
+    "note": "適性診断システムへの不正アクセスに伴い、個人情報への影響を調べています。公表時点では漏えいは確認されていません。"
+  },
+  {
+    "id": "20261212-542da2",
+    "action": "add",
+    "target": "reviewed-20261212-542da2",
+    "revision": "dc8d5189d169935188f282acdff247670be2bf92a70f8e4013261a889d9a0746",
+    "note": "予約管理に利用していたeventosへの不正アクセスにより、申込者の個人情報が漏れた可能性があります。"
+  },
+  {
+    "id": "20261211-fcce1d",
+    "action": "exclude",
+    "target": null,
+    "revision": "04e4af7f53b54b58b866d4fcfc24084712c329a8688c8911ade10145a5629e03",
+    "note": "サーバーへの侵入と影響調査は公表されていますが、個人情報への言及がありません。"
+  },
+  {
+    "id": "20261211-e0c1cb",
+    "action": "exclude",
+    "target": null,
+    "revision": "cf713acf7b25b582a21e28e460ded5e500833ab14af70fecc106f8cc6c6b218c",
+    "note": "個人情報の漏えいにつながる操作は確認されていないと公表されています。"
+  },
+  {
+    "id": "20261211-c67a63",
+    "action": "add",
+    "target": "reviewed-20261211-c67a63",
+    "revision": "4e65333c98b14df22790915fbb5f9e8a74a160f9ad55c382e9ded48116cde274",
+    "note": "大学が発行する在学証明書や成績証明書などのファイルが、サービスへの不正アクセスによって外部へ漏れました。",
+    "source": "https://www.ntt-west.co.jp/newscms/news/15636/3_20261223.pdf"
+  },
+  {
+    "id": "20261211-bec4ea",
+    "action": "add",
+    "target": "reviewed-20261211-bec4ea",
+    "revision": "458b153a321ba5a45b27a3a6e44ffcd951c2d14aa3fa46f39fbf38e14f0b0045",
+    "note": "ランサムウェアとみられる被害を受けたサーバーから、個人情報が流出した可能性があります。"
+  },
+  {
+    "id": "20261211-8e7eb8",
+    "action": "exclude",
+    "target": null,
+    "revision": "62684fad2ca1449bfd0f80de774fd82e3584917cb16c0628ab35522151944237",
+    "note": "顧客情報の漏えいが確認されていないと公表されています。"
+  },
+  {
+    "id": "20261211-6e7806",
+    "action": "add",
+    "target": "reviewed-20261211-6e7806",
+    "revision": "11fecc3f1a7b6fbb6b0c12389c88e476e4b475b47c4cf0d1a123a998d23b558e",
+    "note": "開発者向けアカウントへの侵入に伴い、顧客情報を含むファイルが持ち出されたか、その可能性があると公表されています。"
+  },
+  {
+    "id": "20261211-5a9084",
+    "action": "exclude",
+    "target": null,
+    "revision": "3386ebc6baeb19ee57d082ede8c6f83fcbdcb119da5396f6821128a116375f04",
+    "note": "サービス停止と調査は公表されていますが、個人情報の漏えいやその可能性への言及がありません。"
+  },
+  {
+    "id": "20261211-176043",
+    "action": "add",
+    "target": "reviewed-20261211-176043",
+    "revision": "515f29d38ec319a9eff464af0de6869ba14814530258c2b08cbdf803600fcb96",
+    "note": "会員サイトの侵害を経由して、研修受講者や講師、役員などに関する情報が流出しました。"
+  },
+  {
+    "id": "20261210-e3584a",
+    "action": "add",
+    "target": "reviewed-20261210-e3584a",
+    "revision": "c57ff4a54a4a3f9fa03fe3ef048578f0bc022721085ca223ef4cfb2afdab6f48",
+    "note": "社内システムの不正アクセス被害に伴い、個人情報を含むデータが外部に漏れたおそれがあります。"
+  },
+  {
+    "id": "20261210-79a424",
+    "action": "exclude",
+    "target": null,
+    "revision": "781722e34f9ba23148b9bfcb2d1230597aea644035191eb6a351735c18a8a663",
+    "note": "ゲーム利用に関するデータの漏えいは示されていますが、個人情報への影響は否定されており、個人識別子の有無も不明です。"
+  },
+  {
+    "id": "20261210-652495",
+    "action": "add",
+    "target": "reviewed-20261210-652495",
+    "revision": "12952b51c966b3211179f46f7b0cca5325df0f2c7a3309126c8a22795b1be4a2",
+    "note": "メディア関係者との連絡管理に利用するKASIKAの提供元が不正アクセスを受け、保管情報が持ち出されたおそれがあります。"
+  },
+  {
+    "id": "20261210-41475b",
+    "action": "add",
+    "target": "reviewed-20261210-41475b",
+    "revision": "ff4823a473eb943b1a1d3f8486302b3481cc9ca3b3efdf8379255e5f153aad16",
+    "note": "システムのアップロード機能を通じた侵害により、会員などの情報が外部に持ち出されました。"
+  },
+  {
+    "id": "20261210-3aae7c",
+    "action": "exclude",
+    "target": null,
+    "revision": "901c38aba39efcf88b32c2ada6aecd6bad18788bb5929feca5b67074a2a6a969",
+    "note": "顧客コンテンツや契約情報の流出は確認されていないと公表されています。"
+  },
+  {
+    "id": "20261209-be34a8",
+    "action": "add",
+    "target": "reviewed-20261209-be34a8",
+    "revision": "e4e56b68a5db347cddb67b6caff58b4c794e4cf427ad9ba016a5f4fe16b99080",
+    "note": "大学のメールアカウントへの不正アクセスにより、学生などの個人情報を含むメールが閲覧された可能性があります。"
+  },
+  {
+    "id": "20261209-a0daf7",
+    "action": "exclude",
+    "target": null,
+    "revision": "ba3619dac2a8ebc99e46311814c6bac61edf7ec66d51dfe10504e68401865601",
+    "note": "閲覧された問い合わせには個人情報が含まれず、顧客情報の流出も確認されていないとされています。"
+  },
+  {
+    "id": "20261209-8bd80d",
+    "action": "add",
+    "target": "reviewed-20261209-8bd80d",
+    "revision": "0dabc01ab9b08c1b0183c7a5b9a28b191a83b4bfcad0e6184777d32d6cc07699",
+    "note": "kencomから会員IDに結び付いたギフトコードが取得された事案について、県の利用者への影響を確認しています。"
+  },
+  {
+    "id": "20261209-806a49",
+    "action": "add",
+    "target": "reviewed-20261209-806a49",
+    "revision": "015c4952d388e4f35e8647f29b4dded391761de71223ec8815a02a3f32f3fa86",
+    "note": "申込者の本人確認書類が不正アクセスによって流出しました。続報で、重複を除いた対象者数が333人に訂正されています。",
+    "source": "https://www.rikuden.co.jp/nw_press/attach/26122301.pdf"
+  },
+  {
+    "id": "20261209-7bce45",
+    "action": "add",
+    "target": "reviewed-20261209-7bce45",
+    "revision": "3ad62d84259b12d8d982b9a9d4080bcf38f0635f66f797a581abcb866258c3e1",
+    "note": "大学のアカウントへの侵入により、メールや添付ファイルが閲覧・取得された可能性があり、個人情報への影響を調べています。"
+  },
+  {
+    "id": "20261209-1d0446",
+    "action": "exclude",
+    "target": null,
+    "revision": "67a5ad36834d477a66997e8df3a85ae88bc28904df1b09c5ad8eb5b0fc446186",
+    "note": "個人情報の漏えいは確認されていないと公表されています。"
+  },
+  {
+    "id": "20261208-ce76fe",
+    "action": "add",
+    "target": "reviewed-20261208-ce76fe",
+    "revision": "5e1c0ed369e925069b3182c40162811890d3c02cd910d57b12522adb3c5e1d65",
+    "note": "チケット販売を委託したteketから、スポーツ教室やイベントの申込者情報の漏えいが報告されました。"
+  },
+  {
+    "id": "20261208-c4b6e3",
+    "action": "exclude",
+    "target": null,
+    "revision": "d7f006216daf426facc06b39da055c55e6180ed055e0ba82c20dbac6ab36801e",
+    "note": "続報で顧客の個人情報の漏えいは確認されていないと公表されています。"
+  },
+  {
+    "id": "20261208-afb52a",
+    "action": "add",
+    "target": "reviewed-20261208-afb52a",
+    "revision": "af9e2e26cb488a25451958359da73de3e37289656aa9a79885e8c56ce00b3da1",
+    "note": "会員IDと結び付いたギフトコードが第三者に取得されました。調査では氏名や健診結果などの取得は確認されていません。"
+  },
+  {
+    "id": "20261208-80c961",
+    "action": "exclude",
+    "target": null,
+    "revision": "e63a49d05bb146ff016fa04da1f297061952c44942e9b62641561f5b9d5711bf",
+    "note": "新聞製作システムの被害は示されていますが、個人情報への言及がありません。"
+  },
+  {
+    "id": "20261207-c731a7",
+    "action": "exclude",
+    "target": null,
+    "revision": "6fa7fa3f0d765f193b79a38a47ff64ab1e569d74d2ec8f327d5ae0b40920fc52",
+    "note": "管理サーバーから顧客データの持ち出しは示されていますが、提供された記録だけでは個人情報を含むか確認できません。"
+  },
+  {
+    "id": "20261207-819047",
+    "action": "add",
+    "target": "reviewed-20261207-819047",
+    "revision": "033716dda5754b1f4e41933a6832bb82ebc363686f1d5fd374c456a37b9d67a0",
+    "note": "所員のメールアカウントに不正アクセスがあり、メールの閲覧による情報流出の可能性が公表されました。9月の公表事案とは侵入方法が異なります。"
+  },
+  {
+    "id": "20261207-7702b0",
+    "action": "add",
+    "target": "reviewed-20261207-7702b0",
+    "revision": "b61a2bf4949006b6179221ce890fbd13b3050cd82045a239ba03cc2ab2b82b8a",
+    "note": "不正アクセスにより、委員の略歴などの個人情報が載った非公開のPDFが取得されたおそれがあります。"
+  },
+  {
+    "id": "20261207-652495",
+    "action": "add",
+    "target": "reviewed-20261207-652495",
+    "revision": "26739bd22c7892178c392505abbcaba15e7ab51468292a4f1ecb6024ee103384",
+    "note": "委託先が利用するデータ分析システムの侵害により、寄附者のアカウントIDとIPアドレスが流出したおそれがあります。"
+  },
+  {
+    "id": "20261207-4f9830",
+    "action": "add",
+    "target": "reviewed-20261207-4f9830",
+    "revision": "afd26c17ddcdbcd600108862a293a61f273726ce80f7e0b7803bbee1e4ed3b85",
+    "note": "委託先の業務用チャットに第三者がアクセスできる状態となり、寄附者などの情報が含まれるか調査しています。"
+  },
+  {
+    "id": "20261207-46c79b",
+    "action": "add",
+    "target": "reviewed-20261207-46c79b",
+    "revision": "19b351951f365f21764a7377c3bbc948d5e0abed89c3d0e8ebc293a577d0b248",
+    "note": "委託先の申込みフォームが不正アクセスを受け、審査書類などを通じて取得した個人情報の持ち出しが確認されました。"
+  },
+  {
+    "id": "20261207-40b283",
+    "action": "exclude",
+    "target": null,
+    "revision": "005721d1e30f028b18bf8353770cf9e7bafd9f1f46a0399d124304824c763cce",
+    "note": "AI機能のチャット記録への影響は示されていますが、個人情報を含むか確認できません。"
+  },
+  {
+    "id": "20261204-ad0c64",
+    "action": "add",
+    "target": "reviewed-20261204-ad0c64",
+    "revision": "5d2d2d9887a17fbed8c5ce6f7f847c50c6867f85b0fb922643d208880776b472",
+    "note": "利用していたKARTEへの不正アクセスにより、顧客を区別する社内管理用の番号が流出しました。"
+  },
+  {
+    "id": "20261204-a0986e",
+    "action": "add",
+    "target": "reviewed-20261204-a0986e",
+    "revision": "7d8d271d8e30270aa480d7641f202a0a7e74aa6b082164ddf0534ab12fda20f7",
+    "note": "サイトで利用するKARTEが侵害され、閲覧した顧客のお客さま番号が漏れた可能性があります。"
+  },
+  {
+    "id": "20261204-8e7eb8",
+    "action": "add",
+    "target": "reviewed-20261204-8e7eb8",
+    "revision": "12881451bc33802ddc201a526bb62da7819c64a04bb73eba04e074d25488a314",
+    "note": "コミュニティの提供元から調査結果の訂正があり、会員の表示名やアカウント名が取得された可能性が公表されました。"
+  },
+  {
+    "id": "20261204-7b8dc6",
+    "action": "add",
+    "target": "reviewed-20261204-7b8dc6",
+    "revision": "f487f6214a2d1743af905502688d950c58c36aed244d803352c08c9b1d3c7663",
+    "note": "サイトで利用していたKARTEへの不正アクセスにより、保管していたお客さま番号が漏れた可能性があります。"
+  },
+  {
+    "id": "20261204-0be48d",
+    "action": "exclude",
+    "target": null,
+    "revision": "e75dac502c8bdd17769d5d6102cf873384ac3567c45b72c080aea4f509522504",
+    "note": "企業が登録した外部アプリ連携用のアクセスキーの被害であり、従業員のIDやパスワードの窃取は否定されています。"
+  },
+  {
+    "id": "20261203-e9de3e",
+    "action": "add",
+    "target": "reviewed-20261203-e9de3e",
+    "revision": "c985d0ad76c701d6dd4fd771cb08adef122b7d80a744e398252fb0cd67b2005c",
+    "note": "会員のIDやニックネーム、ポイント残高などが取得された可能性があり、対象は約95,000人と推定されています。"
+  },
+  {
+    "id": "20261203-ddddee",
+    "action": "exclude",
+    "target": null,
+    "revision": "bbc120c7366f34efb87cf2a16134d34850b37c8e417766674d14b6fc736f53a7",
+    "note": "ウェブサイトへの侵入と閉鎖は公表されていますが、個人情報の漏えいやそのおそれへの言及はありません。"
+  },
+  {
+    "id": "20261203-a3d643",
+    "action": "exclude",
+    "target": null,
+    "revision": "26ec8424d8bc5623d905acf4b91c18a344d3eb9d0adec72229b586af9388bf6f",
+    "note": "顧客4社の業務データの暗号化と漏洩調査が公表されていますが、個人情報を含むことは確認できません。"
+  },
+  {
+    "id": "20261203-17b538",
+    "action": "add",
+    "target": "reviewed-20261203-17b538",
+    "revision": "c5f58157292ea696fce5beb07a90a25e3c3a2a843d2020e3d5df3ff5821931d0",
+    "note": "委託先のKARTEへの侵入で、顧客管理番号753件が外部に漏れました。"
+  },
+  {
+    "id": "20261202-cffbf7",
+    "action": "exclude",
+    "target": null,
+    "revision": "f4fe9986511ab59984240102398cadcd37fbd1dcf3990e067f10b49c3e76921c",
+    "note": "ウェブページの表示障害が起きましたが、個人情報の漏えいは確認されていません。"
+  },
+  {
+    "id": "20261202-c684a2",
+    "action": "add",
+    "target": "reviewed-20261202-c684a2",
+    "revision": "309e3bc0bf74b13534ef66173bf62794b9aac45388cb70e6056caf0bcf47a11b",
+    "note": "KARTEへの侵入により、通販と求人の各サービスの利用者IDが漏れたか、そのおそれがあります。"
+  },
+  {
+    "id": "20261202-b868ba",
+    "action": "add",
+    "target": "reviewed-20261202-b868ba",
+    "revision": "2f9ba657cde88978a0c0886bb4350b0d952f607139b48769d559b57cd757ec26",
+    "note": "運営事業者への侵入により、市への寄附者と生産者の個人情報が漏れたとの報告を市が受けました。"
+  },
+  {
+    "id": "20261202-711303",
+    "action": "add",
+    "target": "reviewed-20261202-711303",
+    "revision": "e0f5c36a7981722f6405ea451657ef94c879d5361d27899c05f65adc3a8d3574",
+    "note": "第三者が取得したBOTの登録ファイルに個人情報が含まれていたことが、12月21日の続報で確認されました。",
+    "source": "https://news.neoscorp.jp/information-261221/"
+  },
+  {
+    "id": "20261202-57273c",
+    "action": "add",
+    "target": "reviewed-20261202-57273c",
+    "revision": "2a59a58da0554c5682b6c17a9adcb5eced19e25a1d44d443a320f015f2829395",
+    "note": "KARTEへの侵入で、利用者の内部ID415,960件と性別が漏れたことが確認されました。"
+  },
+  {
+    "id": "20261202-2f9c0d",
+    "action": "add",
+    "target": "reviewed-20261202-2f9c0d",
+    "revision": "55762dcbe69cc8413a5b21249bdc0d2ee8d7ccbf1095c95051b608da9d831372",
+    "note": "受験者の認証情報が改ざんされ、ニュース時事能力検定ではマイページが第三者に閲覧されたことも確認されました。"
+  },
+  {
+    "id": "20261202-0cb1f7",
+    "action": "add",
+    "target": "reviewed-20261202-0cb1f7",
+    "revision": "a568d98ced8b22a7d243178db9a8fed28c333be07e5986ba35ca678abb8c8a9c",
+    "note": "KARTEとの連携に用いる利用者の内部識別子が、最大50件漏れたおそれがあります。"
+  },
+  {
+    "id": "20261201-f09236",
+    "action": "add",
+    "target": "reviewed-20261201-f09236",
+    "revision": "2f4d28dcfce3417401a04e057db0ce696948034332df2cc1ec71877885b0761f",
+    "note": "チャットサービスの委託先への侵入により、利用者IDやIPアドレス、利用履歴などが漏えいの対象となった可能性があります。"
+  },
+  {
+    "id": "20261201-eaa951",
+    "action": "add",
+    "target": "reviewed-20261201-eaa951",
+    "revision": "12804d0b382a7bff9cb65ffcabe754e9a72f9272b996f22da7809e681a7c55b8",
+    "note": "寄附受付に利用する食べチョクで情報漏えいが発生したとの連絡を県が受け、寄附受付を停止しました。"
+  },
+  {
+    "id": "20261201-e5ec71",
+    "action": "add",
+    "target": "reviewed-20261201-e5ec71",
+    "revision": "6a2bf1490f26cfc33e916a9c6f6ce1caa648b9af1eb37158d1d346bf0022ed6d",
+    "note": "参加者約1,300人の個人情報を保存するサーバで侵入の痕跡が見つかり、漏えいの有無が調査されています。"
+  },
+  {
+    "id": "20261201-ae1ec8",
+    "action": "add",
+    "target": "reviewed-20261201-ae1ec8",
+    "revision": "73e1ccee05e30eca7b26d476a3445290839b08d4f6e4450c040b00d2c3d83b06",
+    "note": "外部サービスの委託先への侵入で、顧客や取引先の個人情報を含む可能性があるAIへの入力と回答が漏れたおそれがあります。"
+  },
+  {
+    "id": "20261201-ac4d73",
+    "action": "add",
+    "target": "reviewed-20261201-ac4d73",
+    "revision": "cce00c0417e93528f370b38a0935386d6f56611b7d8aa18ae63bbbeec6d27a4e",
+    "note": "KARTEへの侵入で、利用者の内部IDや大学名、閲覧ページなどが最大138,768件流出した可能性があります。"
+  },
+  {
+    "id": "20261201-a6fd63",
+    "action": "exclude",
+    "target": null,
+    "revision": "11f34bc04016e776f6cb80af06863e4288b3126693c2fd7146e1158b92345aaf",
+    "note": "漏えいした対象は団体の会場情報で、受検者の個人情報の漏えいは確認されていません。"
+  },
+  {
+    "id": "20261201-7c92aa",
+    "action": "exclude",
+    "target": null,
+    "revision": "bdd544082115ca71f81249b429be2dcd03cf31a19d046c738239563bd62b1fb9",
+    "note": "委託先データセンターへの侵入と暗号化により、受講生211人の顔写真データが復元できなくなり、外部流出は確認されていません。"
+  },
+  {
+    "id": "20261201-6eb83d",
+    "action": "add",
+    "target": "reviewed-20261201-6eb83d",
+    "revision": "2074e6e91527e3f41f0427af9f07c00d14e37d076aa108011b49acf950463ec5",
+    "note": "参加申込に用いるRUNNETで会員情報の漏えいが発生しましたが、大会参加者が対象かは確認されていません。"
+  },
+  {
+    "id": "20261201-54d180",
+    "action": "add",
+    "target": "reviewed-20261201-54d180",
+    "revision": "e84a5097f3f580b34cdf677d772a176c4c9296c05c3a1874ace15475ee8b8894",
+    "note": "契約終了後も委託先に残っていた顧客番号と年齢のデータ6万件が漏れました。"
+  },
+  {
+    "id": "20261201-4fdffd",
+    "action": "add",
+    "target": "reviewed-20261201-4fdffd",
+    "revision": "5eff34add12674d60caa538030b777424c411942bef48a764c60b517c692ebe4",
+    "note": "チケット販売の委託先で個人情報の流出が公表され、区が利用者に注意を呼びかけました。"
+  },
+  {
+    "id": "20261130-cae799",
+    "action": "add",
+    "target": "reviewed-20261130-cae799",
+    "revision": "c94314bdb304e0376952896e452d85e3b1f12fbe4c1e15ae65af64034bf6cbdc",
+    "note": "グループのサーバから情報が持ち出され、個人情報を含む可能性があるため内容と件数が調査されています。"
+  },
+  {
+    "id": "20261130-bfa80e",
+    "action": "add",
+    "target": "reviewed-20261130-bfa80e",
+    "revision": "a282a54ae73b91ea1a3b802fedbb47dbb2209d8f51bf38ba1cfcdf58dd24b508",
+    "note": "KARTEに連携したショップIDと副管理者IDの33件の流出が確認され、最大293件が対象となる可能性があります。"
+  },
+  {
+    "id": "20261130-b66269",
+    "action": "add",
+    "target": "reviewed-20261130-b66269",
+    "revision": "66312632e12f46777ee984088d6f7ba3bc75878d53ad2ce41370c6581eb443e4",
+    "note": "車検サービスへの侵入で利用者の個人情報が漏れたことが確認され、対象者と情報の詳細が調査されています。"
+  },
+  {
+    "id": "20261130-6eb83d",
+    "action": "add",
+    "target": "reviewed-20261130-6eb83d",
+    "revision": "4a5a07942e14c2d5e8a545ce711d912d2ca86c4ef80cb1cde7c06d236371dd2b",
+    "note": "区立保育園6園の職員識別子とシステム利用状況が、委託先への侵入によって漏れたか、そのおそれがあります。"
+  },
+  {
+    "id": "20261130-590b96",
+    "action": "exclude",
+    "target": null,
+    "revision": "2080f18f1ffe680e1cbcc3fa01f5fdc373558336356d7481bf4ac534e00d90b9",
+    "note": "不正アクセスを受けて機能が停止されましたが、システム侵入や個人情報漏えいは確認されていません。"
+  },
+  {
+    "id": "20261130-3efeb6",
+    "action": "add",
+    "target": "reviewed-20261130-3efeb6",
+    "revision": "760b172e34131fe4021dbd553907193a9a397e057f430f12cd525995c5cde9ec",
+    "note": "AI文章生成機能への不正アクセスにより、職務経歴等の組み合わせから本人を推測されるおそれがある1,754人が対象とされました。"
+  },
+  {
+    "id": "20261130-22fb21",
+    "action": "add",
+    "target": "reviewed-20261130-22fb21",
+    "revision": "f32ce3b3a42b31f66485565a7427bf3e277915ca2cd33fcef6c3f39cf0b8821b",
+    "note": "委託先の食べチョクへの侵入を受け、県の委託業務で取得した個人情報への影響が調査されています。"
+  },
+  {
+    "id": "20261127-ed3b88",
+    "action": "add",
+    "target": "reviewed-20261127-ed3b88",
+    "revision": "c516ba86f6a14f76b02878551dd713b13da2c01d0073968a128d5d73420415e2",
+    "note": "委託先のデータベースから、利用者の識別子と問診・肌測定のデータ148,393件が漏れました。"
+  },
+  {
+    "id": "20261127-a05243",
+    "action": "add",
+    "target": "reviewed-20261127-a05243",
+    "revision": "4c5c35bb3a3b45c195c7ced409587492a6c08b8a85e4d3095292d0a575bc5bf5",
+    "note": "KARTEへの侵入により、家計簿アプリのIDと閲覧履歴等1,823件が漏れたとの報告がありました。"
+  },
+  {
+    "id": "20261127-7a7dd1",
+    "action": "add",
+    "target": "reviewed-20261127-7a7dd1",
+    "revision": "1cc7a86907a800256e0415b10b22378e1470059e4aa6588682932e3ba616145d",
+    "note": "KARTEへの侵入で、利用者の内部ID291件が漏れた可能性があります。"
+  },
+  {
+    "id": "20261127-778070",
+    "action": "add",
+    "target": "reviewed-20261127-778070",
+    "revision": "d52cd2e7af1b3b9a5b6a58f80095e3f693fee59560a502ee769af3ee5d4ed070",
+    "note": "KARTEへの侵入により、顧客の内部識別IDが最大2,472件漏れました。"
+  },
+  {
+    "id": "20261127-5f823c",
+    "action": "exclude",
+    "target": null,
+    "revision": "8e0cd5f364194e68cefffa64673df76ffb0db0604b79658507f80acd5cb80248",
+    "note": "サービス基盤への侵入で一時停止しましたが、利用者や加盟店の個人情報漏えいは確認されていません。"
+  },
+  {
+    "id": "20261127-43fd83",
+    "action": "exclude",
+    "target": null,
+    "revision": "57d917b826bf1f2e78f0e0921cc660241504182be958507d9f0f775feed0062b",
+    "note": "ネットワークへの侵入の痕跡が見つかりましたが、公表時点では顧客情報の閲覧や持ち出しは確認されていません。"
+  },
+  {
+    "id": "20261127-245607",
+    "action": "add",
+    "target": "reviewed-20261127-245607",
+    "revision": "fe492ca92b5f90b46835df8146f4d830f41230c7d18e3e870b0bab3293315e8b",
+    "note": "会員アカウントへの侵入と本人が承認していない注文が発生し、情報への影響範囲が調査されています。"
+  },
+  {
+    "id": "20261127-1766d1",
+    "action": "add",
+    "target": "reviewed-20261127-1766d1",
+    "revision": "2067cb2a6b1c2b20593429051eae10d70e2df7cfd03a1aa43f6667168bfda406",
+    "note": "KARTEへの侵入で、職員1,473アカウントの識別子と利用状況が漏れたか、そのおそれがあります。"
+  },
+  {
+    "id": "20261126-fe9c74",
+    "action": "add",
+    "target": "reviewed-20261126-fe9c74",
+    "revision": "65d175dab8b64f1f99ab83bb8b6e4e11a92e73411991fa24ddffd3efc179ad7c",
+    "note": "委託先への侵入により、顧客管理番号の最大33,224件の漏えいが確認され、番号が無効化されました。"
+  },
+  {
+    "id": "20261126-daed88",
+    "action": "exclude",
+    "target": null,
+    "revision": "632162c18ba9ece4cf50c270720cc4fba044032d1116e12c6914df0cd6838c41",
+    "note": "サイトの改ざんが公表されていますが、個人情報の流出やそのおそれは確認できません。"
+  },
+  {
+    "id": "20261126-d6386c",
+    "action": "add",
+    "target": "reviewed-20261126-d6386c",
+    "revision": "9e5e815339971690fcda533860605e4797b8887a3e8a013c9c67821dca69e69b",
+    "note": "KARTEへの侵入で、利用者の識別子と年齢・性別が最大195,365件漏れた可能性があります。"
+  },
+  {
+    "id": "20261126-78f244",
+    "action": "exclude",
+    "target": null,
+    "revision": "d6ae8efdea3d74b79e84a5ca59dc4d7673fa72d9534b3643c0f4acccc6af569e",
+    "note": "侵入されたサーバからフィッシングメールが送信されましたが、個人情報漏えいへの言及はありません。"
+  },
+  {
+    "id": "20261126-6912f5",
+    "action": "add",
+    "target": "reviewed-20261126-6912f5",
+    "revision": "c2da820ced07994bba1ffc5e0eeb2b39fbe0430f91b4a7b4795af138d0d0e761",
+    "note": "KARTEとの連携に用いる顧客ごとの識別コードが、第三者に読み取られた可能性があります。"
+  },
+  {
+    "id": "20261126-5a3739",
+    "action": "add",
+    "target": "reviewed-20261126-5a3739",
+    "revision": "9406bb5673da87252a5b6b13aa3cbea17cfbb273ae82410e9715ee2417a1bc6b",
+    "note": "サイト制作に用いるStudioへの侵入で、資料請求や問い合わせの入力情報の一部が漏れた可能性があります。"
+  },
+  {
+    "id": "20261126-090e9f",
+    "action": "add",
+    "target": "reviewed-20261126-090e9f",
+    "revision": "3345c33e3ecfa5f05a0451530094ec686fdd7353c57bd22e9c0d51e269966918",
+    "note": "KARTEへの侵入で利用者の識別子20件の漏えいが確認され、最大29,864件が対象となる可能性があります。"
+  },
+  {
+    "id": "20261125-f9ae6b",
+    "action": "add",
+    "target": "reviewed-20261125-f9ae6b",
+    "revision": "3cc65030d29231c12b79ee8f02cd4e27c3e425620a8fb6e7daef70cfa04690a4",
+    "note": "KARTEへの侵入により、組合員番号や配達事業所、誕生月、性別等のデータ1,997,972件が漏れました。"
+  },
+  {
+    "id": "20261125-cae799",
+    "action": "add",
+    "target": "reviewed-20261125-cae799",
+    "revision": "f772feb2b50f268ebc03f34bfd9094b0a873c68a76d094f1864334974e2dcce6",
+    "note": "アプリのシステムへの不正アクセスを受け、顧客情報の漏えいの有無が調査されています。"
+  },
+  {
+    "id": "20261125-a9dba5",
+    "action": "add",
+    "target": "reviewed-20261125-a9dba5",
+    "revision": "92aef1a9f4550359b7e8983d660dd0ac52da0dcf48218e5b854404f93e6db910",
+    "note": "KARTEへの侵入により、暗号化されたユーザー識別子と行動ログが最大40件程度漏れた可能性があります。"
+  },
+  {
+    "id": "20261125-901f02",
+    "action": "add",
+    "target": "reviewed-20261125-901f02",
+    "revision": "4738444225f16ae9885acff84c7dbe19f0a79c9b62e8fa664e35e8cf70b9fe38",
+    "note": "KARTEへの侵入で、顧客への案内に用いる管理コードが最大約15万件漏れました。"
+  },
+  {
+    "id": "20261125-6ff15a",
+    "action": "add",
+    "target": "reviewed-20261125-6ff15a",
+    "revision": "ffc9727cc4eb93fab3b028731a04e98f0aa249a217ed2389cf5dbcc6a4288f5d",
+    "note": "KARTEへの侵入により、顧客ごとの内部管理番号が最大約6万件漏れました。"
+  },
+  {
+    "id": "20261125-51d52f",
+    "action": "add",
+    "target": "reviewed-20261125-51d52f",
+    "revision": "9ada056af69b639229d4f45b55216c73d1e38bc24ee2d4af5e9dbb7c53e12acd",
+    "note": "顧客への案内を識別するJCBの管理コードが、KARTEへの不正アクセスで漏れた可能性があります。"
+  },
+  {
+    "id": "20261125-337cc9",
+    "action": "exclude",
+    "target": null,
+    "revision": "f7f2592aa7e6bc66446161098fc96e57e87fbc6fca53ca5e64cf338f651a45ca",
+    "note": "米国子会社の業務障害の公表で、個人情報への影響は確認されていません。"
+  },
+  {
+    "id": "20261125-05e36c",
+    "action": "add",
+    "target": "reviewed-20261125-05e36c",
+    "revision": "f66d9f14c38413d32ce27cead54f1354712ba6186e07d35c688f9ea751719bc5",
+    "note": "KARTEへの不正アクセスで、チャットのメッセージと会員の内部管理IDが外部に漏れました。"
+  },
+  {
+    "id": "20261124-ce5532",
+    "action": "exclude",
+    "target": null,
+    "revision": "03ad9d3bcd8a3ee8af90fa49f9b0453315353d05d71a9e8f6403a4f4b13463d3",
+    "note": "約28万アカウントへの不正ログインが確認されましたが、予約情報の閲覧や変更の形跡は確認されていません。"
+  },
+  {
+    "id": "20261124-bff72d",
+    "action": "add",
+    "target": "reviewed-20261124-bff72d",
+    "revision": "5dbe406f6e22047f1c76fb9e2282512ee57c5a25177a40388cc5efcb699322ab",
+    "note": "サーバーへの不正アクセスで、個人情報を含むデータの一部が漏れたことが判明しました。"
+  },
+  {
+    "id": "20261124-7adf02",
+    "action": "add",
+    "target": "reviewed-20261124-7adf02",
+    "revision": "bcc91e97dbbfaf148a06cee55a586feb6efde725b3e06835f4f859f6b620e566",
+    "note": "KARTEへの不正アクセスで、会員IDとアンケート回答が漏れた疑いがあります。"
+  },
+  {
+    "id": "20261124-2a1739",
+    "action": "add",
+    "target": "reviewed-20261124-2a1739",
+    "revision": "6656cbcf0562b8c5a23a3df255cb03767cbbe896705ad73866bb8da35bb2147f",
+    "note": "ランサムウェア攻撃を受けたサーバーから、個人情報を含む可能性のある契約者情報が流出したおそれがあります。"
+  },
+  {
+    "id": "20261123-4dbcb5",
+    "action": "exclude",
+    "target": null,
+    "revision": "237133d1c2129e0d29c69a663d21d05d4642eaa30e63240a058a31e59ae037d7",
+    "note": "再設定機能の不備を悪用され、13人のパスワードや登録メールアドレスが不正に変更されましたが、情報の外部流出は要約に明記されていません。"
+  },
+  {
+    "id": "20261122-9d23f9",
+    "action": "add",
+    "target": "reviewed-20261122-9d23f9",
+    "revision": "ab5250dd59394e5ff0f52c0008782db7e1d866139a79574bc2c7ce465180a35e",
+    "note": "開発・検証環境への不正アクセスで、担当者情報やテスト用の会員・注文情報、API認証情報の一部が取得されました。"
+  },
+  {
+    "id": "20261120-ff66b7",
+    "action": "add",
+    "target": "reviewed-20261120-ff66b7",
+    "revision": "2d6df161f1e574ad5a34b56dd15cf8c751c421ce5cb11ce30c9547bd6ba761a4",
+    "note": "GSSのファイル共有で、共有相手以外からアクセスがあり、個人情報を含む可能性のあるファイルが漏れたおそれがあります。"
+  },
+  {
+    "id": "20261120-e8227e",
+    "action": "add",
+    "target": "reviewed-20261120-e8227e",
+    "revision": "91fef4454672b9aaa5ee3670759b0678b991a0f2029614fadc05d2ef9113af5d",
+    "note": "Notion AIの委託先で会話記録が漏れたおそれがあり、顧客や取引先の情報が含まれるか調査されています。",
+    "source": "https://www.technology-doctor.com/news/notion-ai"
+  },
+  {
+    "id": "20261120-bf7225",
+    "action": "add",
+    "target": "reviewed-20261120-bf7225",
+    "revision": "6478771c738fd4afc4d1980be706cdb75432a9e1241149505759e03f970ffe21",
+    "note": "大学のポータルを公開するサーバーへの不正アクセスで、保存されていた個人情報が漏れた可能性が高いと公表されました。"
+  },
+  {
+    "id": "20261120-bdf914",
+    "action": "add",
+    "target": "reviewed-20261120-bdf914",
+    "revision": "7bdbed89141921c76974c1864eba4ec3197e08cb39c83f239efb15f475775ded",
+    "note": "アプリの購入履歴や管理用ID、IPアドレス、端末の位置情報に対する不正アクセスが確認されました。"
+  },
+  {
+    "id": "20261120-46c79b",
+    "action": "add",
+    "target": "reviewed-20261120-46c79b",
+    "revision": "7099f12b0f2104d2ffb51d854c3538318e4d52887213ff7fc7d105c4dc6dffdb",
+    "note": "委託先のWallet Stationで個人情報の漏えいが発生し、両決済サービスの利用者が含まれるか調査されています。"
+  },
+  {
+    "id": "20261120-40e91d",
+    "action": "add",
+    "target": "reviewed-20261120-40e91d",
+    "revision": "455bb660974a880376d2df302d43584d492abde0a891eadf623653afafcf396d",
+    "note": "公開システムへの不正アクセスで個人情報の漏えいが発生し、情報の範囲が調査されています。"
+  },
+  {
+    "id": "20261120-3ffef1",
+    "action": "add",
+    "target": "reviewed-20261120-3ffef1",
+    "revision": "f011ba6aac7a8597384108fc7879552e91b5d8044a7b1930c9e69580d25f85e5",
+    "note": "KARTEへの不正アクセスで東京ガスの顧客情報の流出が確認され、情報の種類や件数が調査されています。"
+  },
+  {
+    "id": "20261120-352706",
+    "action": "exclude",
+    "target": null,
+    "revision": "20fa0eedada62ea44da3c36bbbbd3ea49b08ccbfe6e2893b70d38be220857bd8",
+    "note": "デジタルコードの不正取得が公表されていますが、同事案の東京都の続報で個人情報の漏えいは確認されていません。"
+  },
+  {
+    "id": "20261120-2e28e4",
+    "action": "add",
+    "target": "reviewed-20261120-2e28e4",
+    "revision": "14f54ee64198cda88436bc6be046a69ebeca37d49f1c040f828ef3500aee4086",
+    "note": "偽アカウントからの不正アクセスで、会員IDや購入日、保証書・レシート画像などが閲覧・取得されました。"
+  },
+  {
+    "id": "20261119-ce8dec",
+    "action": "add",
+    "target": "reviewed-20261119-ce8dec",
+    "revision": "73b0e824f62dabb23e8c31d816a3a3434e09b343f87b41e2e6c31419554b89e2",
+    "note": "KARTEへの不正アクセスで、バクラクの利用者を識別するための番号が漏れました。"
+  },
+  {
+    "id": "20261119-ce76fe",
+    "action": "exclude",
+    "target": null,
+    "revision": "2489a7481bb1bc1acd750d409d21f81a2aa969721c041ec74bff27c7f8f3466f",
+    "note": "デジタルコードの不正取得の続報で、個人情報の不正閲覧や漏えいは確認されていないと公表されています。"
+  },
+  {
+    "id": "20261119-c3b71b",
+    "action": "add",
+    "target": "reviewed-20261119-c3b71b",
+    "revision": "5cb8307eb33e2f79b571790f69933fd3752b4d6d7a3fe9d7a19d075180d64b65",
+    "note": "KARTEへの不正アクセスで、ニックネームや性別、年齢、購入商品名などが漏れました。"
+  },
+  {
+    "id": "20261119-b6f639",
+    "action": "add",
+    "target": "reviewed-20261119-b6f639",
+    "revision": "a3782fe61f09a56e162dfc7c6e01c1ffb4514f4fa637ffed453fb1ddb89d00b4",
+    "note": "KARTEへの不正アクセスで、利用者250件の登録カードの区分情報が漏れましたが、カード番号や氏名は含まれていません。"
+  },
+  {
+    "id": "20261119-84dcb7",
+    "action": "add",
+    "target": "reviewed-20261119-84dcb7",
+    "revision": "55915af07c873c93c9e76692b2f8c383e9b4092001748f4491901439541b73df",
+    "note": "KARTEへの不正アクセスで、通販サイトの会員番号やLINEユーザーIDなどが漏れました。"
+  },
+  {
+    "id": "20261119-6f5f72",
+    "action": "add",
+    "target": "reviewed-20261119-6f5f72",
+    "revision": "92901997f89d90861fbae92daf34fa9e8cca3cf9a50b4d26ae473b316fb57c58",
+    "note": "Notion AIの委託先への不正アクセスで、取引先の連絡先などを含む可能性がある会話記録が漏れたおそれがあります。"
+  },
+  {
+    "id": "20261119-59c260",
+    "action": "add",
+    "target": "reviewed-20261119-59c260",
+    "revision": "d98be28dd0adcccbccc2c63da184106d870a06878cf15c4a5abd62be2e7fdbef",
+    "note": "KARTEへの不正アクセスで、契約番号や圃場数、日誌数などが流出したおそれがあります。"
+  },
+  {
+    "id": "20261119-04273d",
+    "action": "add",
+    "target": "reviewed-20261119-04273d",
+    "revision": "40866b52285c3f82425b92c63b978773e6a875f61d1de20ac8e8d5b56a2f13ee",
+    "note": "社内ツールへの不正アクセスで、顧客識別用IDや決済・利用記録を含む資料が取得された可能性があります。"
+  },
+  {
+    "id": "20261118-f597ad",
+    "action": "add",
+    "target": "reviewed-20261118-f597ad",
+    "revision": "0f340911bc368d5eba12ed044a514dffc8f72fa1b348aa09c2f8a54d2156ce66",
+    "note": "ポータルの不備を悪用され、外国人相談者13人の相談時に提供された書類やデータが取得されました。"
+  },
+  {
+    "id": "20261118-f04973",
+    "action": "add",
+    "target": "reviewed-20261118-f04973",
+    "revision": "498176ca3a8336a841e30b75c1dadc53e6da96311a7595230af4888c9c26a8c6",
+    "note": "KARTEへの不正アクセスで、会員番号から作られた識別子や性別などが漏れました。"
+  },
+  {
+    "id": "20261118-cb9509",
+    "action": "add",
+    "target": "reviewed-20261118-cb9509",
+    "revision": "9b69d48d0f36caac0a7e12f7007fcf7af92dff6438712f31987666f4a3c20704",
+    "note": "KARTEへの不正アクセスで、顧客の識別コードや生年・月、居住都道府県が漏れました。"
+  },
+  {
+    "id": "20261118-a978db",
+    "action": "add",
+    "target": "reviewed-20261118-a978db",
+    "revision": "dd10922ab3b2c53c4f512e36a96bc7188849e7b0904faaecf3873b225b10c200",
+    "note": "KARTEへの不正アクセスで、証券口座番号や年齢が漏れ、続報で対象範囲が拡大しました。"
+  },
+  {
+    "id": "20261118-77df34",
+    "action": "add",
+    "target": "reviewed-20261118-77df34",
+    "revision": "0e0978115b1c984cf563f8a45dcc51d501f86785090b2ef2d12d9d83af54cfb0",
+    "note": "委託事業者が利用するKARTEへの不正アクセスで、参加者を含む利用者の内部管理番号が漏れました。"
+  },
+  {
+    "id": "20261118-5b0322",
+    "action": "exclude",
+    "target": null,
+    "revision": "168fa1a5d02d333c8bbc5a7c7a84c5620889bf09c546e83ad9531cca68eb60cb",
+    "note": "サイト改ざんの発表で、利用者の個人情報の流出は確認されていません。"
+  },
+  {
+    "id": "20261118-54b3f4",
+    "action": "add",
+    "target": "reviewed-20261118-54b3f4",
+    "revision": "defd1da9e00bb46db0282a9fe1d71c90064e2d890013bb67bae6e720c02b9143",
+    "note": "KARTEへの不正アクセスで、ユーザーIDや取引に使われた都道府県、メールマガジンの受信設定が漏れました。"
+  },
+  {
+    "id": "20261118-52f9d8",
+    "action": "add",
+    "target": "reviewed-20261118-52f9d8",
+    "revision": "dec4d5a6a33a41725c674414705104a3efafc56d2cfde58bf57d40a6c8eaf827",
+    "note": "KARTEへの不正アクセスで顧客の性別や年齢、居住地域が漏れ、管理番号を変換した識別子にも漏えいのおそれがあります。"
+  },
+  {
+    "id": "20261118-454f96",
+    "action": "add",
+    "target": "reviewed-20261118-454f96",
+    "revision": "21c1ad0c75a27087e74da27ae44e87d77aee04489a6b81e67fa9e05474dfbe71",
+    "note": "再委託先の機器がマルウェアに感染し、保存されていた固定資産税の土地・家屋情報が漏れた可能性があります。",
+    "source": "https://www.city.iwamizawa.hokkaido.jp/material/files/group/1/kojinnjyouhouroueinokanouseinituite.pdf"
+  },
+  {
+    "id": "20261118-24d5a7",
+    "action": "add",
+    "target": "reviewed-20261118-24d5a7",
+    "revision": "c1da9077b12b953d05f19c909edb7b3c4665515856bd1d9a1488571d264b40d2",
+    "note": "KARTEへの不正アクセスで、社内管理用のお客様番号が漏れた可能性があります。"
+  },
+  {
+    "id": "20261118-1a6584",
+    "action": "add",
+    "target": "reviewed-20261118-1a6584",
+    "revision": "92ed068b29fcb2ba9ddbe6643ab95f323a9722b7a2486027d481e5705eb5b8ac",
+    "note": "委託先の協力会社への不正アクセスで、住民基本台帳と避難行動要支援者のデータが漏れた可能性があります。"
+  },
+  {
+    "id": "20261118-0a2b31",
+    "action": "add",
+    "target": "reviewed-20261118-0a2b31",
+    "revision": "a7709b5d076b6a1c69ef1b08793b8d141077262c158a3c1709daf065250539a6",
+    "note": "KARTEへの不正アクセスで、会員番号とIPアドレスが漏れました。"
+  },
+  {
+    "id": "20261117-df50f2",
+    "action": "add",
+    "target": "reviewed-20261117-df50f2",
+    "revision": "447f7a2ab1331eeefa97b5f12e4f6f93f645e304c068fcb46a903ca05ffecec2",
+    "note": "KARTEへの不正アクセスで、公式サイトから問合せや来店予約をした顧客の個人情報が漏れました。"
+  },
+  {
+    "id": "20261117-559820",
+    "action": "add",
+    "target": "reviewed-20261117-559820",
+    "revision": "440d4171c040d159549170b3c7afdb2882dab27c291abb04145f01ef5990e105",
+    "note": "KARTEへの不正アクセスで、会員番号や年代、都道府県、性別の流出が確認されました。"
+  },
+  {
+    "id": "20261117-170790",
+    "action": "add",
+    "target": "reviewed-20261117-170790",
+    "revision": "ba1c061d214ba6aaf40b611f3aa9ab3ce822da9407d52b0bb3986800dade7080",
+    "note": "KARTEへの不正アクセスで、7サービスから連携された顧客情報が漏れ、項目と件数が調査されています。"
+  },
+  {
+    "id": "20261117-15079b",
+    "action": "add",
+    "target": "reviewed-20261117-15079b",
+    "revision": "4679af851f69a70034a4db695da50caf015a3c4f070127e5e03ead69b7808286",
+    "note": "KARTEへの不正アクセスで、利用者を識別するための番号が外部から読み出されました。"
+  },
+  {
+    "id": "20261117-025263",
+    "action": "add",
+    "target": "reviewed-20261117-025263",
+    "revision": "e1c3d97995485089acca4e5dcea7718895f4e70b5a16c2e91bee1ddb8119bb07",
+    "note": "KARTEへの不正アクセスで顧客情報が漏れた可能性があり、影響範囲が調査されています。"
+  },
+  {
+    "id": "20261116-e99fd6",
+    "action": "exclude",
+    "target": null,
+    "revision": "15c7f24fb853c94e61a548099ee7c596f5e66ed140c359682f7d7c961551517b",
+    "note": "外部決済システムへの不正アクセスに伴う停止の発表で、利用者情報の流出は確認されていません。"
+  },
+  {
+    "id": "20261116-99d5da",
+    "action": "add",
+    "target": "reviewed-20261116-99d5da",
+    "revision": "fadf186623aec4823464889b82b8e8cb95fcbf66d6db23cfcdc42ea57bef5e84",
+    "note": "会員26人の応募画像に不審なアクセスがあり、認証なしで閲覧できる状態だったことから流出の有無が調査されています。"
+  },
+  {
+    "id": "20261116-8ef1e2",
+    "action": "exclude",
+    "target": null,
+    "revision": "08c612dcb924fbebc8955dda5bfce906ff3237b2a28dfb6bad63347663f494a3",
+    "note": "委託先への不正アクセスでキャンペーンが停止しましたが、個人情報の漏えいは確認されていません。"
+  },
+  {
+    "id": "20261116-8ee994",
+    "action": "add",
+    "target": "reviewed-20261116-8ee994",
+    "revision": "c082a563081fa675832fe41aff0b4d21d96d16d02ffa0ded37ab8e27ef505669",
+    "note": "Notion AIの委託先への不正アクセスで、取引先の個人情報などを含む可能性がある会話記録が漏れたおそれがあります。"
+  },
+  {
+    "id": "20261116-74e29a",
+    "action": "add",
+    "target": "reviewed-20261116-74e29a",
+    "revision": "d8c1634f9f0013818831a792ade1403d7dc94bbd8d2f5e26e7eb01d5c4f1a4d6",
+    "note": "委託先の管理画面のアカウントが不正に使われ、アプリ利用者の登録情報が閲覧された可能性があります。"
+  },
+  {
+    "id": "20261116-5257e7",
+    "action": "exclude",
+    "target": null,
+    "revision": "4c74ef804e461cfcf4d2ac9f7db6fbeb8f3ca5b303643b1130da797c091ee613",
+    "note": "公式発表とニュース一覧を再確認しましたが、流出した登録情報が個人情報を含むかは公表されていません。",
+    "source": "https://www.clomo.com/news/20261116"
+  },
+  {
+    "id": "20261114-de2c38",
+    "action": "exclude",
+    "target": null,
+    "revision": "c72f80411a015289496f1f5d059f3c3c593f897d4a48e463ade0c45cf1fcd0ee",
+    "note": "決済・認証基盤の侵害とサービス停止の発表で、個人情報への影響は示されていません。"
+  },
+  {
+    "id": "20261114-b1e8f4",
+    "action": "exclude",
+    "target": null,
+    "revision": "7fa84da77d2c73af9eef6173b04b73e361882fccfba08dddbb300b3b72004518",
+    "note": "流出した可能性があるのはシステム情報で、調査完了時点で利用者情報の流出は確認されていません。"
+  },
+  {
+    "id": "20261113-e042ad",
+    "action": "add",
+    "target": "reviewed-20261113-e042ad",
+    "revision": "8569cf9db2b43789d6848612234f9b195fc74da516c9ef69d76eeaf886f16d14",
+    "note": "Notion AIの委託先への不正アクセスで、利用者などの個人情報を含む従業員のチャット記録が流出した可能性があり、最大約1,900件が対象です。"
+  },
+  {
+    "id": "20261113-d09f62",
+    "action": "add",
+    "target": "reviewed-20261113-d09f62",
+    "revision": "f7e2fbd308ce71b316fbb55a973b98203507cd99033e00991b9a1cb453477f37",
+    "note": "OWNLYの不正アクセス調査で別の閲覧経路が見つかり、応募者最大479件のLINE表示名などが閲覧された可能性があります。"
+  },
+  {
+    "id": "20261113-b4d0c4",
+    "action": "exclude",
+    "target": null,
+    "revision": "077c57963fb89a6cf1ef28ac0d69366a728877c1dc22d58431bc19e32f6de738",
+    "note": "公式の第2報で保有情報の公開は確認されていますが、個人情報を含むかは公表されていません。",
+    "source": "https://www.eicoh.com/news/detail/129"
+  },
+  {
+    "id": "20261113-8b3c1a",
+    "action": "exclude",
+    "target": null,
+    "revision": "6395ad6ee7bd38bc1e53a891a2a4654c53926ce91de354afe3be8dbeefe2be86",
+    "note": "顧客環境の侵害の発表で、個人情報の流出や閲覧は明示されていません。"
+  },
+  {
+    "id": "20261113-7930bf",
+    "action": "exclude",
+    "target": null,
+    "revision": "4c91696457ad9f4a5bb65413ad70ac2b08d506268f55eb3be2d3d5456e27021f",
+    "note": "社内サーバーの侵害の発表で、個人情報の流出や閲覧は明示されていません。"
+  },
+  {
+    "id": "20261113-70fd49",
+    "action": "exclude",
+    "target": null,
+    "revision": "7cbe20b96c49497ebfc4e16e0b5d76fca71cebcc9a9fbe57c38608a1b4e0b9ba",
+    "note": "公式発表でAIとの対話記録の漏えいのおそれは確認できますが、個人情報の含有は公表されていません。",
+    "source": "https://www.lightblue-tech.com/news/notion-ai-incident-2026-11/"
+  },
+  {
+    "id": "20261113-5f823c",
+    "action": "exclude",
+    "target": null,
+    "revision": "8c0640faa2f94a32d2d6bc97fd3086bcc35b20d28ed8e6c36b022fa5ec9eed1e",
+    "note": "教育・民生のシステム基盤に関する情報の閲覧のおそれで、個人情報の流出は明示されていません。"
+  },
+  {
+    "id": "20261113-1801b2",
+    "action": "add",
+    "target": "reviewed-20261113-1801b2",
+    "revision": "6cce01a4b77c3a0243c63ce928c777f62c8ad84f4081e2f27233f347f7633004",
+    "note": "Notion AIの委託先への不正アクセスで、業務上の個人情報を含むやり取りが流出し、対象範囲が調査されています。"
+  },
+  {
+    "id": "20261113-05bb86",
+    "action": "exclude",
+    "target": null,
+    "revision": "e34875314690e14892bc112ca2cf263860b90c3325bb1b17ac233d5c1abb0c04",
+    "note": "Notionの利用環境への影響通知の段階で、個人情報の流出は明示されていません。"
+  },
+  {
+    "id": "20261112-c9c6c2",
+    "action": "add",
+    "target": "reviewed-20261112-c9c6c2",
+    "revision": "d326ebfead3e8ed72849904c022718c90f1c30417f762de5320590caff64296f",
+    "note": "6,127人のアカウントで不正ログインが認められ、会員ページが閲覧された可能性があります。"
+  },
+  {
+    "id": "20261112-aceda0",
+    "action": "exclude",
+    "target": null,
+    "revision": "d6c187dad830b30d823a6358dcee025080506c9ccb4497657e9fdb7c09e6f76f",
+    "note": "サーバー侵害の発表で、個人情報の流出は明示されていません。"
+  },
+  {
+    "id": "20261112-325f33",
+    "action": "exclude",
+    "target": null,
+    "revision": "b87dfd74d792c8d4307cdb958935e82ec1da085c06112c77d3756b580b3a555a",
+    "note": "個人情報を保有しておらず流出もないと公表されています。"
+  },
+  {
+    "id": "20261111-72b23b",
+    "action": "add",
+    "target": "reviewed-20261111-72b23b",
+    "revision": "3e54f52b56ac6afb0835e76b91d9a5e1945a22f28e1424b0b61a4549a6cca922",
+    "note": "在留カード提出サイトへの不正アクセスで、最大約150件の在留カードの情報が流出した可能性があります。"
+  },
+  {
+    "id": "20261111-2c4809",
+    "action": "exclude",
+    "target": null,
+    "revision": "4707c81d90a5d3ee66b7f5a30344e1e19f8b09796eaaea4912deb01df4bbc4db",
+    "note": "個人データの持ち出しは確認されておらず、サーバー侵害の可能性が調査されています。"
+  },
+  {
+    "id": "20261111-1a0141",
+    "action": "add",
+    "target": "reviewed-20261111-1a0141",
+    "revision": "558c0027cf9e3315cc1627c5764d95d8afefd52d8e2db1ed7faae8d3b97621d5",
+    "note": "ロードサービスの委託先への不正アクセスで、利用者情報が漏えいした可能性があり、情報の項目が調査されています。"
+  },
+  {
+    "id": "20261110-b66269",
+    "action": "add",
+    "target": "reviewed-20261110-b66269",
+    "revision": "a4ac486b2adfdfdf902812b8612be3a11ba1173b0dee05aa1e76793f42341b3c",
+    "note": "予約サービスへの不正アクセスにより利用者の個人情報が流出した可能性があり、対象範囲が調査されています。"
+  },
+  {
+    "id": "20261110-113221",
+    "action": "add",
+    "target": "reviewed-20261110-113221",
+    "revision": "bfc1331b712dfff0c0fb8b5091223d752c8b82dc4ac4b4bca1167a0a12ae690d",
+    "note": "管理用アクセスキーの不正利用で、氏名やイニシャルを含む貿易書類130件が漏えいしました。",
+    "source": "https://www.tradewaltz.com/news/13816/"
+  },
+  {
+    "id": "20261110-032ba9",
+    "action": "exclude",
+    "target": null,
+    "revision": "328a53093a2dc696261643771337c07339bda8ff6d19a60c93e5ef439b2f0225",
+    "note": "ウェブサービスの侵害の痕跡があり、個人情報の流出は明示されていません。"
+  },
+  {
+    "id": "20261109-f7d790",
+    "action": "add",
+    "target": "reviewed-20261109-f7d790",
+    "revision": "94f0e044aea08462b5e363d52c0f1ac38ab998c6faf5530305be6b5392882141",
+    "note": "利用する通関向けサービスで顧客情報や書類が取得され、宇徳のデータへの影響が調査されています。"
+  },
+  {
+    "id": "20261109-b32f93",
+    "action": "exclude",
+    "target": null,
+    "revision": "51f5b5188567f064279b166567a91a942b272503c2b778c2fd9f1e557346f067",
+    "note": "チケット予約サービス停止の発表で、個人情報の影響は示されていません。"
+  },
+  {
+    "id": "20261109-816116",
+    "action": "exclude",
+    "target": null,
+    "revision": "97cfa29a48f09775c80fb9170d0c712e2d6eff31ee93d36ff5ac650d09f800d7",
+    "note": "運行情報の改ざんの発表で、個人情報の流出は確認されていません。"
+  },
+  {
+    "id": "20261106-cd61f0",
+    "action": "exclude",
+    "target": null,
+    "revision": "3bdc6466b33e466707f71248d0ca479de15f07e08e9cec4ba8cd3f738b23ac60",
+    "note": "侵害された領域に個人情報は保存されておらず、漏えいは確認されていません。"
+  },
+  {
+    "id": "20261106-b83e2c",
+    "action": "exclude",
+    "target": null,
+    "revision": "7594e07e82db5ed262ad747df037069fb2a26b6fd8dd57f3a4d90e3f03cd6121",
+    "note": "漏えいしたのはプリペイド番号で、個人情報の漏えいはないと公表されています。"
+  },
+  {
+    "id": "20261106-6629c3",
+    "action": "add",
+    "target": "reviewed-20261106-6629c3",
+    "revision": "c46540dd5ddb7ca76ca1c2a80869ca2e01dc24512200ec432563c97213e03ad2",
+    "note": "ロードサービスの委託先から漏えいした個人情報に、チューリッヒ保険の委託案件の情報が含まれていたと公表されました。"
+  },
+  {
+    "id": "20261106-4b44c3",
+    "action": "add",
+    "target": "reviewed-20261106-4b44c3",
+    "revision": "5f11f0fd7569eddf589b993eb23bef523e537409c2661247c1e53ce947a4bdd3",
+    "note": "会員アカウントへの不正ログインでパスワードが変更され、会員情報が閲覧された可能性があります。"
+  },
+  {
+    "id": "20261106-3233cf",
+    "action": "exclude",
+    "target": null,
+    "revision": "b65acf8904efaac05fe486e007050bf44acf6d22dc7b4d82ebb0eb1f052667e9",
+    "note": "詳細な調査とサービス再開の発表で、個人情報の漏えいは確認されていません。"
+  },
+  {
+    "id": "20261105-f0ee86",
+    "action": "exclude",
+    "target": null,
+    "revision": "a6419e3ebde91224ab943555c0aa26ac0d5180ab70844d1d0901fc04b899e6a7",
+    "note": "ウェブサイトの改ざんの発表で、個人情報の流出は確認されていません。"
+  },
+  {
+    "id": "20261105-ee7385",
+    "action": "add",
+    "target": "reviewed-20261105-ee7385",
+    "revision": "fcd19294cec283692ab2b05fafed8304f21b61fc1937bba29fb40df87f7d1a1a",
+    "note": "委託先の業務システムへの不正アクセスで、顧客情報が持ち出された可能性があり、対象人数が確認されています。"
+  },
+  {
+    "id": "20261105-ed922b",
+    "action": "add",
+    "target": "reviewed-20261105-ed922b",
+    "revision": "b8deb8baafc56c7a0c1bcaae7f6d906af7ce9d3426dbc74be1e1219527798d7c",
+    "note": "メール配信の委託先が利用するアララのシステムへの不正アクセスで、連携していた顧客情報が漏えいしました。"
+  },
+  {
+    "id": "20261105-daadf7",
+    "action": "exclude",
+    "target": null,
+    "revision": "a723d0a6c0fa623287f9b507b9b3909d30e4ce5a1a0460f90d81ca1f3da98ce5",
+    "note": "関係会社のウェブサイトへの侵害の発表で、個人情報の漏えいは確認されていません。"
+  },
+  {
+    "id": "20261105-af308b",
+    "action": "add",
+    "target": "reviewed-20261105-af308b",
+    "revision": "8057734d16afda012acf7392830fe48c662cc3e9a16b9f9f79ca8571b58a4af0",
+    "note": "通販サイトへの不正アクセスで会員情報が漏えいし、退会処理の不備により退会者の情報も一部含まれていました。"
+  },
+  {
+    "id": "20261105-69481f",
+    "action": "add",
+    "target": "reviewed-20261105-69481f",
+    "revision": "6fa5784b9e7c1be514611c1de7eeaae668f9428a7057ab135d8bdd4a0905a592",
+    "note": "配送業務の委託先が利用する佐川急便のサービスへの不正アクセスで、届け先の個人情報が流出した可能性があります。"
+  },
+  {
+    "id": "20261105-51d52f",
+    "action": "add",
+    "target": "reviewed-20261105-51d52f",
+    "revision": "70827f840d67c4e091b15008af71d4459fb961a1485e482c04420276efa0716b",
+    "note": "保証業務の提携先のシステムへの不正アクセスで、福井銀行の顧客1人の個人情報が漏えいしました。"
+  },
+  {
+    "id": "20261105-2f40e7",
+    "action": "add",
+    "target": "reviewed-20261105-2f40e7",
+    "revision": "e9264b4235a41a9b00883bf73d697c9edc2cac83a969026427b11c6504882d25",
+    "note": "従業員向けサイトの管理画面への不正ログインで、退職者を含む従業員番号1,117件が流出しました。"
+  },
+  {
+    "id": "20261105-18c9a6",
+    "action": "exclude",
+    "target": null,
+    "revision": "b160cde496444717dd9d5bf7abb56914bee6716a6f51d74e8fc5a1c4aa4388cc",
+    "note": "関係者のアカウントへの侵害は確認されていますが、個人情報の流出・閲覧は明示されていません。"
+  },
+  {
+    "id": "20261104-6e6c77",
+    "action": "add",
+    "target": "reviewed-20261104-6e6c77",
+    "revision": "c1aae947736d07191b518e07ed2a22bf21380c227414a9958a2d4ad5b94936fd",
+    "note": "端末管理サービスに保管された顧客のファイルが不正に取得され、利用自治体でも生徒や地域協力者の個人情報の漏えいが公表されています。",
+    "source": "https://www.yourinventit.com/news/20261209/"
+  },
+  {
+    "id": "20261104-1d924e",
+    "action": "add",
+    "target": "reviewed-20261104-1d924e",
+    "revision": "c34ac0ae88dc1bc1e30c630d16e442f502fcc071ad2f8b77071a91a311c682df",
+    "note": "開発・検証環境への不正アクセスで個人情報が漏えいした可能性があり、情報の項目と対象範囲が調査されています。"
+  },
+  {
+    "id": "20261102-28e1e1",
+    "action": "link",
+    "target": "segafave-2026-11",
+    "revision": "b1525eea1b7cfb88c99b71d41d379b9585dd0fd1b3b59035820314e4ea98ae8b",
+    "note": "ALL.NetとAimeの停止に至った同一のサーバー侵害が既存事案に掲載されています。"
+  },
+  {
+    "id": "20261031-ca7102",
+    "action": "add",
+    "target": "reviewed-20261031-ca7102",
+    "revision": "af839a24b096f0097fa85e197e967a2d44a4002373eb81fc19a8cd9a2df21d38",
+    "note": "特典申込に使う外部サービスの委託先への不正アクセスで、対象社債を購入した顧客の情報延べ362件が漏えいした可能性があります。"
+  },
+  {
+    "id": "20261028-8fbb27",
+    "action": "add",
+    "target": "reviewed-20261028-8fbb27",
+    "revision": "a00fcd3da06fc013f9d0e564920bb6fcddd7951badd132290791b4a065b58565",
+    "note": "ふるさと納税サービスのメール配信先への不正アクセスを受け、佐賀県の事業に関係する個人情報の流出範囲が調査されています。"
+  },
+  {
+    "id": "20261028-4663ba",
+    "action": "exclude",
+    "target": null,
+    "revision": "1827139080b12c148f5d9a7d92c41f3a42885a67d7467c29acffd3cf362abde9",
+    "note": "組織情報の外部掲載と攻撃を調査しており、個人情報の流出は明示されていません。"
+  },
+  {
+    "id": "20261027-d09f62",
+    "action": "add",
+    "target": "reviewed-20261027-d09f62",
+    "revision": "0641fb61225a856136c0b74dbaab175c7a76e94bea29b3eafa0f652fa523201b",
+    "note": "ファイルアップロード機能の不備を通じた不正アクセスで、キャンペーン参加者14,034件のSNSユーザー名などが取得されました。"
+  },
+  {
+    "id": "20261027-b868ba",
+    "action": "add",
+    "target": "reviewed-20261027-b868ba",
+    "revision": "7644ed7b4cd5eac6053601a20d9528ff3ea52b84cb1757d12772ed5f691282e9",
+    "note": "ふるさと納税サービスのメール配信先から利用者情報が漏えいし、船橋市の寄付者への影響が確認されています。"
+  },
+  {
+    "id": "20261027-a342fc",
+    "action": "add",
+    "target": "reviewed-20261027-a342fc",
+    "revision": "6e50732ea332098e8227ac16da64720fb753021c2db3832d5e0135246568d0f8",
+    "note": "キャンペーンに使う外部ツールへの不正アクセスで、参加者14,034件のSNSユーザー名などが漏えいしました。"
+  },
+  {
+    "id": "20261027-7134b4",
+    "action": "exclude",
+    "target": null,
+    "revision": "7b58dcd492cafcc8b721f31d505aaaa68f3e5415e129416a3ee85f5b77503b5f",
+    "note": "学校用メールアカウントの不正利用後の調査で、個人情報の漏えいは認められていません。"
+  },
+  {
+    "id": "20261027-6cf89c",
+    "action": "add",
+    "target": "reviewed-20261027-6cf89c",
+    "revision": "88cf235ef464fd2fbba61074085ce36d700c58114a0247ea35d2ed7005801986",
+    "note": "資さんの従業員と退職者の個人情報が、勤怠管理システムの設定不備で外部からアクセスできた可能性があります。"
+  },
+  {
+    "id": "20261026-f0c7fa",
+    "action": "exclude",
+    "target": null,
+    "revision": "4bdee3a021c9f958951fd99e8383e7162412fe75da64ab71d5e91deecc557ac8",
+    "note": "不正なギフト発行の被害で、個人情報の漏えいは確認されていません。"
+  },
+  {
+    "id": "20261023-b5b284",
+    "action": "exclude",
+    "target": null,
+    "revision": "0fe01472e9c624659ae82987f35f19480c79c40b11444c5583985be95ccad643",
+    "note": "続報で対象サーバーに個人情報を保管しておらず、個人情報の流出や改ざんはなかったと公表されています。"
+  },
+  {
+    "id": "20261023-9b444d",
+    "action": "add",
+    "target": "reviewed-20261023-9b444d",
+    "revision": "0ab2df38c16b6d2e8d6da8b1e6199962a62ca9339a0f2e252c4d1cbbf27a09e7",
+    "note": "メール配信の委託先でリストの流出が確認され、宮崎県中小企業団体中央会の配信先が含まれるか確認されています。"
+  },
+  {
+    "id": "20261023-8d27f2",
+    "action": "link",
+    "target": "paycloud-valuecard-2026-10",
+    "revision": "42e9ba05d5f863121039656e9052a140b9b0290107a43d9dd68d036e774049d8",
+    "note": "既存のValue CardのID・PIN・残高流出と同じ事案です。"
+  },
+  {
+    "id": "20261023-2c74b7",
+    "action": "add",
+    "target": "reviewed-20261023-2c74b7",
+    "revision": "ccb399719bbdfbd639f49511083a8fd5e704a418a969f2cf0e0e51414add458f",
+    "note": "事業の委託先が利用するStudioへの不正アクセスで、参加者に関する個人情報が漏れた可能性があります。"
+  },
+  {
+    "id": "20261023-1efd83",
+    "action": "add",
+    "target": "reviewed-20261023-1efd83",
+    "revision": "0eb9e7bd151767065f61a4d6ace0ccf4028ce96b01a6fa756d0b1f818d9ab40e",
+    "note": "メールマガジンの配信先リスト全件が委託先から流出したと報告され、情報の項目は確認中です。"
+  },
+  {
+    "id": "20261022-b868ba",
+    "action": "add",
+    "target": "reviewed-20261022-b868ba",
+    "revision": "57201a4a4b1966f5b975839cc5608d0b5e09856704de24b05c320e7520d66971",
+    "note": "ふるさとチョイスで寄附者情報の外部流出が公表され、船橋市も同サービス利用者への案内を更新しました。"
+  },
+  {
+    "id": "20261022-9be901",
+    "action": "exclude",
+    "target": null,
+    "revision": "0e272ff2481e46d5775eea105c3c4bfb5a0f94376ed74d447a58abf1e6774529",
+    "note": "サーバーへの侵害に伴う停止で、個人情報の流出は確認されていません。"
+  },
+  {
+    "id": "20261022-22fb21",
+    "action": "add",
+    "target": "reviewed-20261022-22fb21",
+    "revision": "153dbe0b2c07701bff45bac193ed06fca68b0f6be100fe373026f219f4da7c3d",
+    "note": "保育士向けサイトのメール配信を担う委託先から、約3,000人分の配信先リストが流出した可能性があります。"
+  },
+  {
+    "id": "20261022-075440",
+    "action": "add",
+    "target": "reviewed-20261022-075440",
+    "revision": "b7a1d30748561da2ad19a968338450f5e2b58021711db6b4b84e30cae441c069",
+    "note": "お問い合わせフォームの提供元Studioへの不正アクセスで個人情報が漏れた可能性があり、利用者が対象に含まれるか確認されています。"
+  },
+  {
+    "id": "20261021-f6a1cb",
+    "action": "add",
+    "target": "reviewed-20261021-f6a1cb",
+    "revision": "d1b6b81fb59a3d5e8047a060e66dd15d26a239c1d22e0f679aec57adda9ddeac",
+    "note": "健康づくり応援サイトが改ざんされ、サーバーに保存されていた店舗の代表者や担当者の氏名などが流出した可能性を調査しています。",
+    "source": "https://www.pref.mie.lg.jp/TOPICS/m0015100352.htm"
+  },
+  {
+    "id": "20261021-e499fa",
+    "action": "add",
+    "target": "reviewed-20261021-e499fa",
+    "revision": "33069e78867482de0fa7c1b36b7149030a111927fb84f34c85299f75820695ff",
+    "note": "墨田区への寄付受付に使うふるさとチョイスへの不正アクセスで、寄付した人の個人情報が漏れた可能性があります。"
+  },
+  {
+    "id": "20261021-8b3772",
+    "action": "add",
+    "target": "reviewed-20261021-8b3772",
+    "revision": "e23dd69c34562659813c3285d52f0e95a531bdc76289ced40f2a18e6793fd13b",
+    "note": "イベントの委託先が利用するStudioへの不正アクセスで、参加申込者の個人情報206件が流出した可能性があります。"
+  },
+  {
+    "id": "20261021-68659d",
+    "action": "exclude",
+    "target": null,
+    "revision": "fa90d04478bb22e2a537beef3e11798e9c29daa5526ff9b3db670dcba2b88e65",
+    "note": "10月21日の関連サービス侵害は、10月23日公表の会員情報漏えいと別で、公式説明では漏えいが確認されていません。",
+    "source": "https://www.future-shop.jp/news/2026/10/25.html"
+  },
+  {
+    "id": "20261020-944e04",
+    "action": "link",
+    "target": "nec-vendor-2026-10",
+    "revision": "3c81c46478de4b46894b00d3ac99e8bef789829b874299060ed0ce40af3e190e",
+    "note": "既存のNEC委託先事案と同じ攻撃で、共有していた顧客の個人情報を含むファイルの漏えいが公表されています。"
+  },
+  {
+    "id": "20261020-80a769",
+    "action": "add",
+    "target": "reviewed-20261020-80a769",
+    "revision": "3ae14042318a345f539c28e7a90603f114f0581ffd42077b659cfcac516ea98f",
+    "note": "社内ネットワークへの不正アクセスが確認され、個人情報への影響が調査されています。"
+  },
+  {
+    "id": "20261019-c81107",
+    "action": "add",
+    "target": "reviewed-20261019-c81107",
+    "revision": "2b12e1ba0139d763884edb0ef765847ee89b0ed43837b9efaa05e85d0dd1e720",
+    "note": "サイト運用に使うStudioへの不正アクセスで、お問い合わせフォームから取得した個人情報1,890件が漏れた可能性があります。"
+  },
+  {
+    "id": "20261019-49c0b5",
+    "action": "add",
+    "target": "reviewed-20261019-49c0b5",
+    "revision": "d036b48f8906826ce34941bd2b753e2a1cf4c6aa078a2fe1aa227cf938a4696d",
+    "note": "企業サイトと採用サイトで取得した個人情報1,024件が、Studioへの不正アクセスで漏れた可能性があります。"
+  },
+  {
+    "id": "20261018-fbffc3",
+    "action": "add",
+    "target": "reviewed-20261018-fbffc3",
+    "revision": "5031b55054eb3247df9f712483fdca7d5403ff4415957d84e877a3ee10e04239",
+    "note": "日本経済新聞社のシステムから漏れた情報に、日経HRのサービス利用者の情報が含まれる可能性があります。"
+  },
+  {
+    "id": "20261016-bebeaa",
+    "action": "add",
+    "target": "reviewed-20261016-bebeaa",
+    "revision": "c30c88f6e8b68c7336cf0ab3bdb2e864897b4fed5278f03c0f7c43d6a1b1d356",
+    "note": "企業サイトのお問い合わせで取得した個人情報7,663件が、Studioへの不正アクセスで漏れた可能性があります。"
+  },
+  {
+    "id": "20261016-ab4f5c",
+    "action": "add",
+    "target": "reviewed-20261016-ab4f5c",
+    "revision": "1ce2dffb2169a03f254a6934dc069f0f9ead273329693ccb344ca2e533a16ea7",
+    "note": "日本経済新聞社のシステムから漏れた情報に、テレビ東京とBSテレビ東京のサービス利用者の情報が含まれる可能性があります。"
+  },
+  {
+    "id": "20261016-283980",
+    "action": "add",
+    "target": "reviewed-20261016-283980",
+    "revision": "eb2cbcecbf5dd524504a0552ec8a1a765d5bea57462f969d1bcca0bcfc459da4",
+    "note": "受注・在庫管理システムから注文情報などが流出し、管理者パスワードを使った不正ログインでメールアカウントの情報も取得されました。"
+  },
+  {
+    "id": "20261016-22fb21",
+    "action": "add",
+    "target": "reviewed-20261016-22fb21",
+    "revision": "714a2cbea240256bee8cf539ea1650581a88006d5ac733df47477aa9ff152dc1",
+    "note": "博物館のイベント申込や問い合わせで取得した個人情報162件が、Studioへの不正アクセスで漏れた可能性があります。"
+  },
+  {
+    "id": "20261015-7b3e7f",
+    "action": "link",
+    "target": "medley-atlink-2026-10",
+    "revision": "d4ff94c16603aac936af7e1449f228ac5825e2b74abfc1f84e9d7d05e2ee9b00",
+    "note": "既存の@linkへの不正アクセスと同じ事案で、患者などの個人情報の漏えいの可能性が公表されています。"
+  },
+  {
+    "id": "20261014-b3a73b",
+    "action": "add",
+    "target": "reviewed-20261014-b3a73b",
+    "revision": "7b79342bb8e1894fad6c59c1df5c860b481767f83af4d0a5d448c87ff6ab4014",
+    "note": "災害情報や学校連絡の配信に使うアルカディアのサービスへの不正アクセスで、個人情報が漏れた可能性があります。"
+  },
+  {
+    "id": "20261009-fcc691",
+    "action": "add",
+    "target": "reviewed-20261009-fcc691",
+    "revision": "b03e5981d5354f10279333b8bb10c116efb98b726c84cd0eea5272a214ea7a40",
+    "note": "リゾートトラストのグループ会員とホテル予約者の情報が、同社管理サイトへの不正アクセスで漏れました。"
+  },
+  {
+    "id": "20261009-72d08e",
+    "action": "link",
+    "target": "coconala-2026-10",
+    "revision": "386f7df02d7085a0eedb3d3270836c63be9a38da161e1f066279bb81fd6f12cc",
+    "note": "既存のココナラの事案と同じ不正アクセスで、履歴書と職務経歴書関連書類の持ち出しが確認されています。"
+  },
+  {
+    "id": "20261007-f22442",
+    "action": "exclude",
+    "target": null,
+    "revision": "51ad8a30bfff6d046c287da76385c36049e1ef058f97852f73fb7dde9200c289",
+    "note": "入出荷業務に障害が出ましたが、被害サーバーにグループの個人情報や顧客情報は含まれていません。"
+  },
+  {
+    "id": "20260925-cf71dc",
+    "action": "add",
+    "target": "reviewed-20260925-cf71dc",
+    "revision": "e1da63f831acb7e26b9b2dd84e283c5df1ef5127dff49cd3f2c5803ca41a1ff7",
+    "note": "採用面接の委託先ApplyNowへの不正アクセスで、井筒まい泉の応募者の個人情報が漏れたことが確認されました。"
+  },
+  {
+    "id": "20260924-b857d2",
+    "action": "add",
+    "target": "reviewed-20260924-b857d2",
+    "revision": "df64e305e8628ddea0a332090bac716d0d66ee59d32cfc24d4a3d9cbb1c5e43b",
+    "note": "ランサムウェア被害の調査で、顧客・取引先と従業員の個人情報が外部に持ち出された可能性が公表されました。"
+  },
+  {
+    "id": "20260914-545464",
+    "action": "add",
+    "target": "reviewed-20260914-545464",
+    "revision": "5a052f940f1b9720d4b832a92ae6abefa6956555e3ddebb6afea21f79c6bb3a5",
+    "note": "教員5人のメール認証情報が取得され、アカウントから多数の不審メールが送信されました。"
+  },
+  {
+    "id": "20260911-5f8b81",
+    "action": "exclude",
+    "target": null,
+    "revision": "690545cd38564a163e9e167e8025bd2a919abc44066a347db667f5e37edc7377",
+    "note": "不正アクセスによる業務停止は公表されていますが、個人情報や顧客データの流出は確認されていません。"
+  },
+  {
+    "id": "20260911-50d1f2",
+    "action": "add",
+    "target": "reviewed-20260911-50d1f2",
+    "revision": "6281b611f3650c3ef11f78d14558f1bf31d25e2b211cbae1b9e15f52f31fbf35",
+    "note": "社員1人の認証情報が窃取されてサイト管理画面にアクセスされましたが、顧客情報へのアクセスはログで確認されていません。"
+  },
+  {
+    "id": "20260820-f1fba5",
+    "action": "add",
+    "target": "reviewed-20260820-f1fba5",
+    "revision": "e55bbdb104b4b598437c44aca1b63cc93a495fe4a799cdfa22a3d725b06fe715",
+    "note": "入居申込者とのメールを保管したクラウドのアクセス制限に不備があり、個人情報を含む文書の流出の有無が調査されています。"
+  },
+  {
+    "id": "20260803-1b58e0",
+    "action": "exclude",
+    "target": null,
+    "revision": "0943ff1e8911dcb72ff01e5163002322c3e791ba53526474875a1cc571825052",
+    "note": "マルウェア感染後にデータ流出の有無を調査していますが、個人情報に関する影響は公表内容から確認できません。"
+  },
+  {
+    "id": "20260728-d5e9b8",
+    "action": "exclude",
+    "target": null,
+    "revision": "1dffc2d7b61c05f0a4f2d5a711331569cfda13d9fef24e0cf402a845e477330f",
+    "note": "メール送信のアクセスキーが不正利用されましたが、顧客データベースの侵害や個人情報の漏えいは確認されていません。"
+  },
+  {
+    "id": "20260706-545464",
+    "action": "add",
+    "target": "reviewed-20260706-545464",
+    "revision": "071ba6c2a581394f2426be8c78595263701c426c210460d73b57e883b759fbd7",
+    "note": "在学生と卒業生9人のアカウントが不正利用され、個人情報が閲覧された可能性を否定できないと公表されました。"
+  },
+  {
+    "id": "20260706-0c6dd2",
+    "action": "add",
+    "target": "reviewed-20260706-0c6dd2",
+    "revision": "a4a0fe07f08811abfff28bca5258d435a12d4de075876561058fcfa93903baaa",
+    "note": "会員など544件の個人情報が、退任した幹事や共有リンクを知る人から閲覧できる状態でした。"
+  },
+  {
+    "id": "20260630-355c02",
+    "action": "add",
+    "target": "reviewed-20260630-355c02",
+    "revision": "cf2733b53904eb07f3f8c25417589a53067e2999e996ff659fea99dfdfc6af4e",
+    "note": "チェックインサービスのクラウド設定に不備があり、顔写真や署名、本人確認書類の画像に外部からアクセスできる状態でした。"
+  },
+  {
+    "id": "20260605-e51dbf",
+    "action": "add",
+    "target": "reviewed-20260605-e51dbf",
+    "revision": "e275057bb4466bbf113a79c86068b57618d685c41167287722267253d765284a",
+    "note": "不正に取得されたとみられる認証情報によるログインがあり、会員情報のページを閲覧された可能性があります。"
+  },
+  {
+    "id": "20260521-76c2d5",
+    "action": "exclude",
+    "target": null,
+    "revision": "24eab9882c419d22e8932fb63dbfea237f9ba465acea689004bf70099695a7b2",
+    "note": "不正利用された計算資源のアカウントは個人情報や機密情報を扱うサービスにアクセスできず、それらの漏えいは確認されていません。"
+  },
+  {
+    "id": "20260424-652495",
+    "action": "add",
+    "target": "reviewed-20260424-652495",
+    "revision": "a2a4c5365effc3de20b698ecaae3a6cec3d12ac7f8fe17c8638818ea8ccf3c9d",
+    "note": "2,688アカウントへの不正ログインが確認され、マイページにある会員情報が閲覧された可能性があります。"
+  },
+  {
+    "id": "20260410-665469",
+    "action": "exclude",
+    "target": null,
+    "revision": "c066bb3d505bff2b04f3ec821262ce950d1608a3c97e70083f9dbac611a79fb7",
+    "note": "流出した疑いのある情報が見つかりましたが、個人情報を含むかは公表内容から確認できません。"
+  },
+  {
+    "id": "20260406-e7827f",
+    "action": "add",
+    "target": "reviewed-20260406-e7827f",
+    "revision": "87a155c0d770f51d5f46e2b87f1b39a6ea7c82c806e0e164f0345cc24ba1ade7",
+    "note": "クリニックのクラウドサーバーへの不正アクセスで、患者369人の個人情報が取得されたことが確認されました。"
+  },
+  {
+    "id": "20260219-5a31d6",
+    "action": "add",
+    "target": "reviewed-20260219-5a31d6",
+    "revision": "9942ed147edd8ba643864d57e41d48495403332d096565e61b4e13a5a1501158",
+    "note": "商品詳細ページで特定の条件がそろうと別の顧客の情報が表示される設定不備がありました。"
+  },
+  {
+    "id": "20260213-63b097",
+    "action": "add",
+    "target": "reviewed-20260213-63b097",
+    "revision": "75fc7bcacbcdc96fbd79db50731872d32afc700c912ba7133d7783798f91acc3",
+    "note": "米国子会社へのランサムウェア攻撃で、退職者を含む従業員14人の個人情報が流出した可能性があります。"
+  },
+  {
+    "id": "20260212-e5a156",
+    "action": "add",
+    "target": "reviewed-20260212-e5a156",
+    "revision": "b32055da7ebb10e90271792bf6b39468deeb17412b3a2f66f5fdebd725bcf9cb",
+    "note": "利用するクラウドサービスへの不正アクセスで、利用者と取引先担当者の個人情報が流出した可能性があります。"
+  },
+  {
+    "id": "20261103-e812dc",
+    "action": "link",
+    "target": "auto-20261103-e812dc",
+    "revision": "30c277b43b2ebc98ee65aa43c8961db2bee4233397107d63901b58d2e31d31dc",
+    "note": "市の終報で対象件数と漏えいを確認しました。"
+  },
+  {
+    "id": "20261211-c01cd8",
+    "target": "auto-20261211-c01cd8",
+    "action": "link",
+    "note": "杉並区の続報で対象人数が訂正されました。",
+    "revision": "16da16a855165a8d52529e2a612ae9d64b43ce6b8eb42ac8a604e7c939eb6665"
+  },
+  {
+    "id": "20260203-ae6bda",
+    "action": "link",
+    "note": "最終報の漏えい可能性207773件と既存の確定7237件が一致せず、確定分と可能性分の区別を明記する必要があります。",
+    "revision": "9663210f256cd520b41af782e2d5eec30b2f9fae62577e4206786cb6785f07ef",
+    "target": "auto-20260203-ae6bda"
+  },
+  {
+    "id": "20260918-9eb793",
+    "action": "link",
+    "note": "確報で取得された45194名と確定しており、可能性表示と対象項目を修正する必要があります。",
+    "revision": "01fa4fc525ab82fa0ffaec6b4ee2a1a9736931956796adc3efc31e4e82190617",
+    "target": "auto-20260918-9eb793"
+  },
+  {
+    "id": "20260623-1ff441",
+    "action": "link",
+    "note": "メール情報の漏えいは継続して確定していますが、パスワードは一部プランのハッシュ値に限られます。",
+    "revision": "a4f72545eaf59a9d9106a90ab096bfb13fe8cba443d1e91a1f3c3bd40313e022",
+    "target": "auto-20260623-1ff441"
+  },
+  {
+    "id": "20260714-7d2ab6",
+    "action": "link",
+    "note": "ファイルの外部流出は確認されていますが、22928件は個人情報に該当し得るレコード数であり人数ではありません。",
+    "revision": "0447809c3b68d69e27928d0992144018d5ca1d221266f90c7d9a6b8b910d6957",
+    "target": "auto-20260714-7d2ab6"
+  },
+  {
+    "id": "20261023-e8a85e",
+    "action": "exclude",
+    "note": "最終報で個人情報の持ち出しが否定され、持ち出された番号でも個人を特定できないため個人情報事故から除外する必要があります。",
+    "revision": "61b55373ede0e90d3c0b8cd99c07e318ca6213ec52251a822ddac454da0ef47e",
+    "target": null
+  },
+  {
+    "id": "20260928-885998",
+    "action": "link",
+    "note": "最終報の対象は管理者3名の情報の漏えい可能性であり、既存の確定表示を修正する必要があります。",
+    "revision": "64661355e697e0aca3468cf4109db039d2ef7b0e2ce7ce007416f5e048b95255",
+    "target": "auto-20260928-885998"
+  },
+  {
+    "id": "20260303-0d6341",
+    "action": "link",
+    "note": "病院の続報で被害対象と流出が確認されました。",
+    "revision": "207304f368122583e94122cc568561227282604c67239cf7668a47c1d713f8a6",
+    "target": "auto-20260303-0d6341"
+  },
+  {
+    "id": "20261211-5805b8",
+    "action": "link",
+    "target": "auto-20261211-5805b8",
+    "revision": "8df963cf79bfce74bce9d84d0d05537b71813c3638883451a071bb48ed1ba37a",
+    "note": "運営会社の公式発表を確認しました。"
+  },
+  {
+    "id": "20261113-69b6b3",
+    "action": "link",
+    "target": "auto-20261113-69b6b3",
+    "revision": "22d9811b2f4bf0379b8e9d6b3f72e942f29e8f249242b1d5aa0bbbc100d7c73d",
+    "note": "運営会社の公式発表を確認しました。"
+  }
+]

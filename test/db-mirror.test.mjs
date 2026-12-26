@@ -128,6 +128,14 @@ check('更新日が同じときは配信物を優先する', () => {
   assert.equal(r3.origin, SITE);
 });
 
+const sameDay = await refresh(Object.assign({}, siteOld, {
+  [GH + 'meta.json']: { updated: '2026-11-01', dataRevision: 2 },
+  [GH + 'breaches.json']: dataset('github')
+}));
+check('同じ日に追加されたデータも配信される', () => {
+  assert.equal(sameDay.origin, GH);
+});
+
 const r4 = await refresh(Object.assign({}, ghNew, {
   [SITE + 'meta.json']: null,
   [SITE + 'breaches.json']: null

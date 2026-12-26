@@ -7,7 +7,7 @@
 /** 自社発表ではないホスト（報道・集計・配信・SNS） */
 const NOT_OFFICIAL = [
   // 集計サイト（本データベースの主な情報源）
-  'seory.co.jp',
+  'seory.co.jp', 'breachcheckjp.com', 'blog.b-son.net', 'security.qutori.jp', 'hackd.jp', 'leakindex.jp', 'atsoho.com', 'kumanichi.com', 'news.tv-asahi.co.jp', 'newsdig.tbs.co.jp', 'security-next.com', '47news.jp', 'kyodo.co.jp', 'traicy.com', 'securityonline.info',
   // プレスリリース配信
   'prtimes.jp', 'atpress.ne.jp', 'value-press.com', 'dreamnews.jp', 'kyodonewsprwire.jp',
   // 報道
@@ -35,5 +35,5 @@ export function isOfficialSource(url) {
 
 /** 事案に公式発表の出典が1つ以上あるか */
 export function hasOfficialSource(entry) {
-  return (entry.sources || []).some((s) => isOfficialSource(s.url));
+  return (entry.sources || []).some((s) => s.title !== '参考報道' && s.title !== '報道' && isOfficialSource(s.url));
 }

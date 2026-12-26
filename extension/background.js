@@ -12,7 +12,7 @@
  * ・出典のURLは http/https のみ。javascript: や data: を弾く
  * ・文字列は長さで切る。件数にも上限を置く（描画やGmail照会が終わらなくなるのを防ぐ）
  * 捨てた件数は meta に残して、設定画面から見えるようにしている。 */
-const MAX_ENTRIES = 5000;
+const MAX_ENTRIES = 50000;
 const MAX_PER_FIELD = 40;
 const MAX_TEXT = 200;
 
@@ -25,7 +25,7 @@ const textList = (v, n) =>
 const DOMAIN_OK = /^[a-z0-9]([a-z0-9-]*[a-z0-9])?(\.[a-z0-9]([a-z0-9-]*[a-z0-9])?)+$/;
 /** 画面のリンクに入れてよいのは http/https だけ。 */
 function safeUrl(u) {
-  if (typeof u !== 'string' || u.length > 500) return '';
+  if (typeof u !== 'string' || u.length > 2048) return '';
   try {
     const x = new URL(u);
     return (x.protocol === 'http:' || x.protocol === 'https:') ? x.href : '';
@@ -41,7 +41,8 @@ function sanitizeEntries(raw) {
     const id = text(e.id, 80);
     const service = text(e.service, 120);
     if (!id || !service) { dropped++; continue; }
-    const domains = textList(e.domains, 253).map((d) => d.toLowerCase()).filter((d) => DOMAIN_OK.test(d));
+    const patterns = e.match && typeof e.match === 'object' ? e.match : e;
+    const domains = textList(patterns.domains, 253).map((d) => d.toLowerCase()).filter((d) => DOMAIN_OK.test(d));
     const sources = (Array.isArray(e.sources) ? e.sources : []).slice(0, MAX_PER_FIELD)
       .map((x) => ({ url: safeUrl(x && x.url), title: text(x && x.title, 200) }))
       .filter((x) => x.url);
@@ -49,7 +50,7 @@ function sanitizeEntries(raw) {
       id, service,
       company: text(e.company, 120),
       domains,
-      names: textList(e.names, 120),
+      names: textList(patterns.names, 120),
       categories: textList(e.categories, 40),
       status: text(e.status, 40),
       cause: text(e.cause, 40),
@@ -80,6 +81,7 @@ function sanitizeMeta(m) {
     return out;
   };
   return {
+    dataRevision: Number.isSafeInteger(m.dataRevision) && m.dataRevision >= 0 ? m.dataRevision : 0,
     schema: typeof m.schema === 'number' ? m.schema : 1,
     name: text(m.name, 120), version: text(m.version, 40), updated: text(m.updated, 20),
     license: text(m.license, 40), homepage: safeUrl(m.homepage),
@@ -173,7 +175,7 @@ async function loadBundled() {
 
 async function loadDb(force) {
   const { db } = await chrome.storage.local.get('db');
-  if (!force && db && Date.now() - db.fetchedAt < DB_TTL_MS && db.entries && db.entries.length) {
+  if (!force && db && db.patternsVersion === 1 && Date.now() - db.fetchedAt < DB_TTL_MS && db.entries && db.entries.length) {
     return db;
   }
   const { dbBase } = await getOptions();
@@ -195,7 +197,8 @@ async function loadDb(force) {
   );
   const ranked = probes
     .filter(Boolean)
-    .sort((a, b) => String(b.meta.updated || '').localeCompare(String(a.meta.updated || '')));
+    .sort((a, b) => String(b.meta.updated || '').localeCompare(String(a.meta.updated || '')) ||
+      sanitizeMeta(b.meta).dataRevision - sanitizeMeta(a.meta).dataRevision);
 
   let fresh = null;
   for (const cand of ranked) {
@@ -211,12 +214,13 @@ async function loadDb(force) {
   }
   if (!fresh) {
     /* Offline, or every mirror unreachable: the shipped copy still works. */
-    if (db && db.entries && db.entries.length) {
+    if (db && db.entries && db.entries.length && db.entries.some(e => e.names?.length || e.domains?.length)) {
       return Object.assign({}, db, { stale: true, lastError: String((err && err.message) || err) });
     }
     fresh = await loadBundled();
     fresh.lastError = String((err && err.message) || err);
   }
+  fresh.patternsVersion = 1;
   await chrome.storage.local.set({ db: fresh });
   return fresh;
 }
@@ -226,12 +230,12 @@ let scanTabId = null;
 
 function serviceList(entries) {
   return entries
-    .filter((e) => e.match && ((e.match.domains || []).length || (e.match.names || []).length))
+    .filter(e => (e.domains?.length || e.names?.length))
     .map((e) => ({
       id: e.id,
       label: e.service,
-      domains: e.match.domains || [],
-      names: e.match.names || []
+      domains: e.domains || [],
+      names: e.names || []
     }));
 }
 
@@ -269,6 +273,7 @@ async function startScan() {
   const opts = await getOptions();
   const db = await loadDb(false);
   const services = serviceList(db.entries);
+  if (!services.length) return setState({ status: 'error', error: '照合条件を読み込めませんでした。データを更新してからもう一度お試しください。' });
 
   await setState({
     status: 'running',
@@ -325,6 +330,7 @@ async function startScan() {
     accountIndex: Number(opts.accountIndex) || 0,
     includeSpamTrash: !!opts.includeSpamTrash,
     scanned: res.scanned,
+    incomplete: res.incomplete || 0,
     queries: res.queries,
     matches: res.matches || []
   };

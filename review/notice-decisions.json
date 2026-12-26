@@ -1,0 +1,1381 @@
+[
+  {
+    "url": "https://www.city.osaka.lg.jp/hodoshiryo/abeno/0000691524.html",
+    "action": "link",
+    "target": "auto-20261112-e812dc",
+    "note": "対象サービスと公表された事故が既存事案と一致します。",
+    "title": "「令和8年度阿倍野区小学生英語等支援事業」における個人情報の漏えいについて（阿倍野区）"
+  },
+  {
+    "url": "https://www.city.osaka.lg.jp/hodoshiryo/chuo/0000671421.html",
+    "action": "exclude",
+    "target": null,
+    "note": "乗車券の種類の誤りであり個人情報漏えいの公表ではありません。",
+    "title": "中央区役所におけるOsaka Metro及び大阪シティバスの乗車料金割引証の誤交付について（中央区）"
+  },
+  {
+    "url": "https://www.city.osaka.lg.jp/hodoshiryo/chuo/0000672068.html",
+    "action": "exclude",
+    "target": null,
+    "note": "投票用紙の交付資格の誤りであり個人情報漏えいの公表ではありません。",
+    "title": "第51回衆議院議員総選挙、大阪府知事選挙及び大阪市長選挙における期日前投票所での投票用紙の誤交付について（中央区）"
+  },
+  {
+    "url": "https://www.city.osaka.lg.jp/hodoshiryo/fukushi/0000693951.html",
+    "action": "add",
+    "target": "osaka-0000693951",
+    "note": "公式本文で個人情報の漏えい又は紛失を確認し、対象部局・日付・経緯が既存事案と異なります。",
+    "title": "福祉局における情報公開請求にかかる個人情報等の漏えいについて（福祉局）"
+  },
+  {
+    "url": "https://www.city.osaka.lg.jp/hodoshiryo/gyouseiiinkai/0000687493.html",
+    "action": "add",
+    "target": "osaka-0000687493",
+    "note": "公式本文で個人情報の漏えい又は紛失を確認し、対象部局・日付・経緯が既存事案と異なります。",
+    "title": "採用試験録画面接システム事業者における個人情報の漏えいの可能性について（行政委員会事務局）"
+  },
+  {
+    "url": "https://www.city.osaka.lg.jp/hodoshiryo/gyouseiiinkai/0000688062.html",
+    "action": "link",
+    "target": "osaka-0000687493",
+    "note": "初報に対する調査結果の続報です。",
+    "title": "採用試験録画面接システム事業者における個人情報の漏えいについて（行政委員会事務局）"
+  },
+  {
+    "url": "https://www.city.osaka.lg.jp/hodoshiryo/higashinari/0000672952.html",
+    "action": "exclude",
+    "target": null,
+    "note": "投票用紙の交付資格の誤りであり個人情報漏えいの公表ではありません。",
+    "title": "第51回衆議院議員総選挙、第27回最高裁判所裁判官国民審査、 大阪府知事選挙及び大阪市長選挙における投票用紙の誤交付について（東成区）"
+  },
+  {
+    "url": "https://www.city.osaka.lg.jp/hodoshiryo/higashinari/0000676247.html",
+    "action": "add",
+    "target": "osaka-0000676247",
+    "note": "公式本文で個人情報の漏えい又は紛失を確認し、対象部局・日付・経緯が既存事案と異なります。",
+    "title": "東成区役所保健福祉課における介護用品支給事業の公文書の紛失について（東成区）"
+  },
+  {
+    "url": "https://www.city.osaka.lg.jp/hodoshiryo/higashiyodogawa/0000676256.html",
+    "action": "add",
+    "target": "osaka-0000676256",
+    "note": "公式本文で個人情報の漏えい又は紛失を確認し、対象部局・日付・経緯が既存事案と異なります。",
+    "title": "東淀川区役所における選挙関係文書の紛失について（東淀川区）"
+  },
+  {
+    "url": "https://www.city.osaka.lg.jp/hodoshiryo/ictsenryakushitsu/0000690751.html",
+    "action": "link",
+    "target": "auto-20261103-e812dc",
+    "note": "対象サービスと公表された事故が既存事案と一致します。",
+    "title": "大阪市行政オンラインシステムにおいて利用するメール配信サービスでの情報漏えいの可能性について（第2報）（デジタル統括室）"
+  },
+  {
+    "url": "https://www.city.osaka.lg.jp/hodoshiryo/ictsenryakushitsu/0000691472.html",
+    "action": "link",
+    "target": "auto-20261103-e812dc",
+    "note": "対象サービスと公表された事故が既存事案と一致します。",
+    "title": "大阪市行政オンラインシステムにおいて利用するメール配信サービスでの情報漏えいについて（終報）（デジタル統括室）"
+  },
+  {
+    "url": "https://www.city.osaka.lg.jp/hodoshiryo/keizaisenryaku/0000675916.html",
+    "action": "add",
+    "target": "osaka-0000675916",
+    "note": "公式本文で個人情報の漏えい又は紛失を確認し、対象部局・日付・経緯が既存事案と異なります。",
+    "title": "大阪マラソン2026における個人情報の漏えいについて（経済戦略局）"
+  },
+  {
+    "url": "https://www.city.osaka.lg.jp/hodoshiryo/keizaisenryaku/0000685813.html",
+    "action": "add",
+    "target": "osaka-0000685813",
+    "note": "公式本文で個人情報の漏えい又は紛失を確認し、対象部局・日付・経緯が既存事案と異なります。",
+    "title": "大阪市立美術館におけるメール誤送信による個人情報の漏えいについて（経済戦略局）"
+  },
+  {
+    "url": "https://www.city.osaka.lg.jp/hodoshiryo/keizaisenryaku/0000689168.html",
+    "action": "add",
+    "target": "osaka-0000689168",
+    "note": "公式本文で個人情報の漏えい又は紛失を確認し、対象部局・日付・経緯が既存事案と異なります。",
+    "title": "咲くやこの花賞受賞者等支援事業企画運営業務委託事業者による個人情報の漏えいについて（経済戦略局）"
+  },
+  {
+    "url": "https://www.city.osaka.lg.jp/hodoshiryo/keizaisenryaku/0000691115.html",
+    "action": "add",
+    "target": "osaka-0000691115",
+    "note": "公式本文で個人情報の漏えい又は紛失を確認し、対象部局・日付・経緯が既存事案と異なります。",
+    "title": "大阪市プレミアム付商品券2026事業において利用するメール配信サービスでの情報漏えいの可能性について（第1報）（経済戦略局）"
+  },
+  {
+    "url": "https://www.city.osaka.lg.jp/hodoshiryo/keizaisenryaku/0000691211.html",
+    "action": "add",
+    "target": "osaka-0000691211",
+    "note": "公式本文で個人情報の漏えい又は紛失を確認し、対象部局・日付・経緯が既存事案と異なります。",
+    "title": "大阪歴史博物館において利用する電子チケット販売・管理サービスでの情報漏えいの可能性について（第1報）（経済戦略局）"
+  },
+  {
+    "url": "https://www.city.osaka.lg.jp/hodoshiryo/keizaisenryaku/0000691292.html",
+    "action": "link",
+    "target": "osaka-0000691115",
+    "note": "初報に対する調査結果の続報です。",
+    "title": "大阪市プレミアム付商品券2026事業において利用するメール配信サービスでの情報漏えいについて（終報）（経済戦略局）"
+  },
+  {
+    "url": "https://www.city.osaka.lg.jp/hodoshiryo/keizaisenryaku/0000693634.html",
+    "action": "link",
+    "target": "osaka-0000691211",
+    "note": "初報に対する調査結果の続報です。",
+    "title": "大阪歴史博物館において利用する電子チケット販売・管理サービスでの情報漏えいについて（終報）（経済戦略局）"
+  },
+  {
+    "url": "https://www.city.osaka.lg.jp/hodoshiryo/keizaisenryaku/0000695312.html",
+    "action": "add",
+    "target": "osaka-0000695312",
+    "note": "公式本文で個人情報の漏えい又は紛失を確認し、対象部局・日付・経緯が既存事案と異なります。",
+    "title": "大阪市立自然史博物館における個人情報の漏えいについて（経済戦略局）"
+  },
+  {
+    "url": "https://www.city.osaka.lg.jp/hodoshiryo/kenko/0000688977.html",
+    "action": "add",
+    "target": "osaka-0000688977",
+    "note": "公式本文で個人情報の漏えい又は紛失を確認し、対象部局・日付・経緯が既存事案と異なります。",
+    "title": "大阪市保健所における個人情報を含む書類の紛失について（健康局）"
+  },
+  {
+    "url": "https://www.city.osaka.lg.jp/hodoshiryo/kita/0000672943.html",
+    "action": "exclude",
+    "target": null,
+    "note": "投票用紙の交付資格の誤りであり個人情報漏えいの公表ではありません。",
+    "title": "第51回衆議院議員総選挙、第27回最高裁判所裁判官国民審査、大阪府知事選挙及び大阪市長選挙における投票用紙の誤交付について（北区）"
+  },
+  {
+    "url": "https://www.city.osaka.lg.jp/hodoshiryo/kodomo/0000674351.html",
+    "action": "add",
+    "target": "osaka-0000674351",
+    "note": "公式本文で個人情報の漏えい又は紛失を確認し、対象部局・日付・経緯が既存事案と異なります。",
+    "title": "こども青少年局におけるメール誤送信による個人情報の漏えいについて（こども青少年局）"
+  },
+  {
+    "url": "https://www.city.osaka.lg.jp/hodoshiryo/kodomo/0000682244.html",
+    "action": "add",
+    "target": "osaka-0000682244",
+    "note": "公式本文で個人情報の漏えい又は紛失を確認し、対象部局・日付・経緯が既存事案と異なります。",
+    "title": "こども青少年局におけるクラウドサービスの閲覧権限設定誤りによる個人情報等の漏えいについて（こども青少年局）"
+  },
+  {
+    "url": "https://www.city.osaka.lg.jp/hodoshiryo/kodomo/0000682486.html",
+    "action": "add",
+    "target": "osaka-0000682486",
+    "note": "公式本文で個人情報の漏えい又は紛失を確認し、対象部局・日付・経緯が既存事案と異なります。",
+    "title": "こども青少年局におけるメール誤送信による個人情報の漏えいについて（こども青少年局）"
+  },
+  {
+    "url": "https://www.city.osaka.lg.jp/hodoshiryo/kodomo/0000685766.html",
+    "action": "add",
+    "target": "osaka-0000685766",
+    "note": "公式本文で個人情報の漏えい又は紛失を確認し、対象部局・日付・経緯が既存事案と異なります。",
+    "title": "こども青少年局におけるクラウドサービス上の添付資料誤りによる個人情報等の漏えいについて（こども青少年局）"
+  },
+  {
+    "url": "https://www.city.osaka.lg.jp/hodoshiryo/kodomo/0000688056.html",
+    "action": "add",
+    "target": "osaka-0000688056",
+    "note": "公式本文で個人情報の漏えい又は紛失を確認し、対象部局・日付・経緯が既存事案と異なります。",
+    "title": "児童いきいき放課後事業運営・管理事業者における個人情報の漏えいの可能性について（こども青少年局）"
+  },
+  {
+    "url": "https://www.city.osaka.lg.jp/hodoshiryo/kodomo/0000690861.html",
+    "action": "add",
+    "target": "osaka-0000690861",
+    "note": "公式本文で個人情報の漏えい又は紛失を確認し、対象部局・日付・経緯が既存事案と異なります。",
+    "title": "児童いきいき放課後事業運営・管理事業者における個人情報の漏えいの可能性について（第2報）（こども青少年局）"
+  },
+  {
+    "url": "https://www.city.osaka.lg.jp/hodoshiryo/kodomo/0000691734.html",
+    "action": "add",
+    "target": "osaka-0000691734",
+    "note": "公式本文で個人情報の漏えい又は紛失を確認し、対象部局・日付・経緯が既存事案と異なります。",
+    "title": "大阪市立こども文化センターにおいて利用する電子チケット販売・管理サービスでの情報漏えいの可能性について（第1報）（こども青少年局）"
+  },
+  {
+    "url": "https://www.city.osaka.lg.jp/hodoshiryo/kodomo/0000693867.html",
+    "action": "link",
+    "target": "osaka-0000691734",
+    "note": "初報に対する調査結果の続報です。",
+    "title": "大阪市立こども文化センターにおいて利用する電子チケット販売・管理サービスでの情報漏えいの可能性について（終報）（こども青少年局）"
+  },
+  {
+    "url": "https://www.city.osaka.lg.jp/hodoshiryo/kodomo/0000694164.html",
+    "action": "add",
+    "target": "osaka-0000694164",
+    "note": "公式本文で個人情報の漏えい又は紛失を確認し、対象部局・日付・経緯が既存事案と異なります。",
+    "title": "大阪市子育て応援ヘルパー派遣事業利用者における個人情報の漏えいについて（こども青少年局）"
+  },
+  {
+    "url": "https://www.city.osaka.lg.jp/hodoshiryo/kyoiku/0000673052.html",
+    "action": "exclude",
+    "target": null,
+    "note": "公印の誤廃棄で個人情報漏えいの公表ではありません。",
+    "title": "大阪市立小学校における公印（分任出納員印）の誤廃棄について（教育委員会）"
+  },
+  {
+    "url": "https://www.city.osaka.lg.jp/hodoshiryo/kyoiku/0000674229.html",
+    "action": "exclude",
+    "target": null,
+    "note": "解答用紙はシュレッダーで破棄されており、外部への漏えいの公表ではありません。",
+    "title": "大阪市立中学校におけるテストの解答用紙の誤廃棄について（教育委員会）"
+  },
+  {
+    "url": "https://www.city.osaka.lg.jp/hodoshiryo/kyoiku/0000675331.html",
+    "action": "add",
+    "target": "osaka-0000675331",
+    "note": "公式本文で個人情報の漏えい又は紛失を確認し、対象部局・日付・経緯が既存事案と異なります。",
+    "title": "大阪市立中学校における個人情報を含む文書の一時紛失について（教育委員会）"
+  },
+  {
+    "url": "https://www.city.osaka.lg.jp/hodoshiryo/kyoiku/0000675429.html",
+    "action": "add",
+    "target": "osaka-0000675429",
+    "note": "公式本文で個人情報の漏えい又は紛失を確認し、対象部局・日付・経緯が既存事案と異なります。",
+    "title": "大阪市立小学校における個人情報を含む文書の誤配付について（教育委員会）"
+  },
+  {
+    "url": "https://www.city.osaka.lg.jp/hodoshiryo/kyoiku/0000678874.html",
+    "action": "add",
+    "target": "osaka-0000678874",
+    "note": "公式本文で個人情報の漏えい又は紛失を確認し、対象部局・日付・経緯が既存事案と異なります。",
+    "title": "大阪市立小学校における個人情報を含む文書の紛失について（教育委員会）"
+  },
+  {
+    "url": "https://www.city.osaka.lg.jp/hodoshiryo/kyoiku/0000681757.html",
+    "action": "add",
+    "target": "osaka-0000681757",
+    "note": "公式本文で個人情報の漏えい又は紛失を確認し、対象部局・日付・経緯が既存事案と異なります。",
+    "title": "大阪市立小学校における個人情報を含む児童の絵画作品の紛失について（教育委員会）"
+  },
+  {
+    "url": "https://www.city.osaka.lg.jp/hodoshiryo/kyoiku/0000681837.html",
+    "action": "add",
+    "target": "osaka-0000681837",
+    "note": "公式本文で個人情報の漏えい又は紛失を確認し、対象部局・日付・経緯が既存事案と異なります。",
+    "title": "大阪市立小学校におけるミマモルメ誤配信による個人情報等の漏えいについて（教育委員会）"
+  },
+  {
+    "url": "https://www.city.osaka.lg.jp/hodoshiryo/kyoiku/0000683607.html",
+    "action": "add",
+    "target": "osaka-0000683607",
+    "note": "公式本文で個人情報の漏えい又は紛失を確認し、対象部局・日付・経緯が既存事案と異なります。",
+    "title": "大阪市立中学校における個人情報を含む文書の誤配付について（教育委員会）"
+  },
+  {
+    "url": "https://www.city.osaka.lg.jp/hodoshiryo/kyoiku/0000683842.html",
+    "action": "add",
+    "target": "osaka-0000683842",
+    "note": "公式本文で個人情報の漏えい又は紛失を確認し、対象部局・日付・経緯が既存事案と異なります。",
+    "title": "大阪市立小学校における個人情報を含む文書の誤配付について（教育委員会）"
+  },
+  {
+    "url": "https://www.city.osaka.lg.jp/hodoshiryo/kyoiku/0000687217.html",
+    "action": "add",
+    "target": "osaka-0000687217",
+    "note": "公式本文で個人情報の漏えい又は紛失を確認し、対象部局・日付・経緯が既存事案と異なります。",
+    "title": "大阪市立小学校における個人情報を含む文書の誤配付について（教育委員会）"
+  },
+  {
+    "url": "https://www.city.osaka.lg.jp/hodoshiryo/kyoiku/0000694049.html",
+    "action": "exclude",
+    "target": null,
+    "note": "公印の紛失で個人情報漏えいの公表ではありません。",
+    "title": "大阪市立小学校における公印（学校長職務代理者印）の紛失について（教育委員会）"
+  },
+  {
+    "url": "https://www.city.osaka.lg.jp/hodoshiryo/kyoiku/0000695596.html",
+    "action": "add",
+    "target": "osaka-0000695596",
+    "note": "公式本文で個人情報の漏えい又は紛失を確認し、対象部局・日付・経緯が既存事案と異なります。",
+    "title": "大阪市立小学校における個人情報を含む文書の誤配付について（教育委員会）"
+  },
+  {
+    "url": "https://www.city.osaka.lg.jp/hodoshiryo/naniwa/0000691595.html",
+    "action": "add",
+    "target": "osaka-0000691595",
+    "note": "公式本文で個人情報の漏えい又は紛失を確認し、対象部局・日付・経緯が既存事案と異なります。",
+    "title": "「令和8年度浪速区中学生の学力向上支援事業」における個人情報の漏えいについて（浪速区）"
+  },
+  {
+    "url": "https://www.city.osaka.lg.jp/hodoshiryo/nishi/0000684366.html",
+    "action": "add",
+    "target": "osaka-0000684366",
+    "note": "公式本文で個人情報の漏えい又は紛失を確認し、対象部局・日付・経緯が既存事案と異なります。",
+    "title": "西区役所広報紙配付委託業者における個人情報漏えいについて（西区）"
+  },
+  {
+    "url": "https://www.city.osaka.lg.jp/hodoshiryo/nishi/0000689349.html",
+    "action": "add",
+    "target": "osaka-0000689349",
+    "note": "公式本文で個人情報の漏えい又は紛失を確認し、対象部局・日付・経緯が既存事案と異なります。",
+    "title": "西区役所における民間事業者を活用した課外学習支援事業に係る個人情報等漏えいについて（西区）"
+  },
+  {
+    "url": "https://www.city.osaka.lg.jp/hodoshiryo/nishinari/0000670431.html",
+    "action": "add",
+    "target": "osaka-0000670431",
+    "note": "公式本文で個人情報の漏えい又は紛失を確認し、対象部局・日付・経緯が既存事案と異なります。",
+    "title": "西成区役所における結核健診の受診票の紛失について（西成区）"
+  },
+  {
+    "url": "https://www.city.osaka.lg.jp/hodoshiryo/nishiyodogawa/0000689857.html",
+    "action": "add",
+    "target": "osaka-0000689857",
+    "note": "公式本文で個人情報の漏えい又は紛失を確認し、対象部局・日付・経緯が既存事案と異なります。",
+    "title": "西淀川区役所における民間事業者を活用した課外学習支援事業に係る個人情報等漏えいについて（西淀川区）"
+  },
+  {
+    "url": "https://www.city.osaka.lg.jp/hodoshiryo/shobo/0000692983.html",
+    "action": "add",
+    "target": "osaka-0000692983",
+    "note": "公式本文で個人情報の漏えい又は紛失を確認し、対象部局・日付・経緯が既存事案と異なります。",
+    "title": "消防局の消防情報システムの運用保守業務における個人情報を含むSSDの紛失について（消防局）"
+  },
+  {
+    "url": "https://www.city.osaka.lg.jp/hodoshiryo/suminoe/0000672499.html",
+    "action": "add",
+    "target": "osaka-0000672499",
+    "note": "公式本文で個人情報の漏えい又は紛失を確認し、対象部局・日付・経緯が既存事案と異なります。",
+    "title": "住之江区役所における選挙関係文書の誤送付による個人情報の漏えいについて（住之江区）"
+  },
+  {
+    "url": "https://www.city.osaka.lg.jp/hodoshiryo/suminoe/0000689080.html",
+    "action": "add",
+    "target": "osaka-0000689080",
+    "note": "公式本文で個人情報の漏えい又は紛失を確認し、対象部局・日付・経緯が既存事案と異なります。",
+    "title": "住之江区役所における民間事業者を活用した課外学習支援事業に係る個人情報等漏えいについて（住之江区）"
+  },
+  {
+    "url": "https://www.city.osaka.lg.jp/hodoshiryo/yodogawa/0000672454.html",
+    "action": "exclude",
+    "target": null,
+    "note": "投票用紙の交付資格の誤りであり個人情報漏えいの公表ではありません。",
+    "title": "第51回衆議院議員総選挙、第27回最高裁判所裁判官国民審査、 大阪府知事選挙及び大阪市長選挙における期日前投票所での投票用紙の誤交付について（淀川区）"
+  },
+  {
+    "url": "https://www.city.osaka.lg.jp/hodoshiryo/zaisei/0000681675.html",
+    "action": "add",
+    "target": "osaka-0000681675",
+    "note": "公式本文で個人情報の漏えい又は紛失を確認し、対象部局・日付・経緯が既存事案と異なります。",
+    "title": "あべの市税事務所における固定資産税・都市計画税（家屋）の課税誤り及び個人情報の漏えいについて（財政局）"
+  },
+  {
+    "url": "https://www.city.osaka.lg.jp/hodoshiryo/zaisei/0000681685.html",
+    "action": "add",
+    "target": "osaka-0000681685",
+    "note": "公式本文で個人情報の漏えい又は紛失を確認し、対象部局・日付・経緯が既存事案と異なります。",
+    "title": "あべの市税事務所における固定資産税・都市計画税（土地）の課税誤り及び個人情報の漏えいについて（財政局）"
+  },
+  {
+    "url": "https://www.city.osaka.lg.jp/hodoshiryo/zaisei/0000695537.html",
+    "action": "add",
+    "target": "osaka-0000695537",
+    "note": "公式本文で個人情報の漏えい又は紛失を確認し、対象部局・日付・経緯が既存事案と異なります。",
+    "title": "弁天町市税事務所における固定資産税・都市計画税（家屋）の課税誤り及び個人情報の漏えいについて（財政局）"
+  },
+  {
+    "url": "https://www.security-next.com/194060",
+    "action": "link",
+    "target": "auto-20261210-42fd3e",
+    "note": "対象サービスと発生時期が一致し、既存の配信事案に関する報道です。",
+    "title": "通販システムで個人情報が流出 - アニメイト"
+  },
+  {
+    "url": "https://www.security-next.com/194269",
+    "action": "link",
+    "target": "auto-20261215-734d18",
+    "note": "対象サービスと発生時期が一致し、既存の配信事案に関する報道です。",
+    "title": "顧客向けウェブから個人情報流出の可能性 - 名鉄観光サービス"
+  },
+  {
+    "url": "https://www.security-next.com/194539",
+    "action": "link",
+    "target": "auto-20261221-ed3b88",
+    "note": "対象サービスと発生時期が一致し、既存の配信事案に関する報道です。",
+    "title": "ファンケルの通販サイト、個人情報が流出"
+  },
+  {
+    "url": "https://www.security-next.com/194597",
+    "action": "link",
+    "target": "auto-20261222-4c17e9",
+    "note": "対象サービスと発生時期が一致し、既存の配信事案に関する報道です。",
+    "title": "テイクアウトサイトの一時保管ファイルから情報流出か - ココス"
+  },
+  {
+    "url": "https://www.security-next.com/194602",
+    "action": "link",
+    "target": "auto-20261218-217e27",
+    "note": "対象サービスと発生時期が一致し、既存の配信事案に関する報道です。",
+    "title": "電子マネー「majica」関連サーバに不正アクセス - ドンキ親会社"
+  },
+  {
+    "url": "https://www.security-next.com/194651",
+    "action": "link",
+    "target": "auto-20261223-5a9084",
+    "note": "対象サービスと発生時期が一致し、既存の配信事案に関する報道です。",
+    "title": "通販サイトで個人情報流出の可能性、調査を実施 - シヤチハタ"
+  },
+  {
+    "url": "https://www.security-next.com/194653",
+    "action": "link",
+    "target": "auto-20261223-610024",
+    "note": "対象サービスと発生時期が一致し、既存の配信事案に関する報道です。",
+    "title": "PCショップの顧客情報が流出した可能性 - サードウェーブ"
+  },
+  {
+    "url": "https://www.security-next.com/194656",
+    "action": "link",
+    "target": "auto-20261223-8ef1e2",
+    "note": "対象サービスと発生時期が一致し、既存の配信事案に関する報道です。",
+    "title": "サントリーでシステム侵害 - 個人情報が流出、出荷にも一時影響"
+  },
+  {
+    "url": "https://www.security-next.com/194699",
+    "action": "link",
+    "target": "auto-20261210-32b1f9",
+    "note": "対象サービスと発生時期が一致し、既存の配信事案に関する報道です。",
+    "title": "グループ共通のIDサービスに不正アクセス - 学研HD"
+  },
+  {
+    "url": "https://www.security-next.com/194719",
+    "action": "link",
+    "target": "auto-20261224-f5a415",
+    "note": "対象サービスと発生時期が一致し、既存の配信事案に関する報道です。",
+    "title": "業務システムから取引先の個人情報が流出 - B.LEAGUE"
+  },
+  {
+    "url": "https://www.mie-u.ac.jp/news/topics/2026/08/post-4238.html",
+    "action": "add",
+    "target": "mie-u-list-20260824",
+    "note": "対象と事故内容を既存事案と照合し、未掲載の別件と確認しました。",
+    "title": "2026.08.24その他 保有個人情報を含む名簿の紛失について（お詫び）"
+  },
+  {
+    "url": "https://www.security-next.com/194287",
+    "action": "add",
+    "target": "shunan-usb-20261118",
+    "note": "対象と事故内容を既存事案と照合し、未掲載の別件と確認しました。",
+    "title": "生徒の個人情報含む私物USBメモリを紛失 - 周南市"
+  },
+  {
+    "url": "https://www.security-next.com/194724",
+    "action": "add",
+    "target": "tsukuba-disclosure-20261126",
+    "note": "対象と事故内容を既存事案と照合し、未掲載の別件と確認しました。",
+    "title": "開示文書の墨塗り処理で不備、異なる手順で発生 - つくば市"
+  },
+  {
+    "url": "https://www.security-next.com/194711",
+    "action": "add",
+    "target": "jka-vis-20261225",
+    "note": "対象と事故内容を既存事案と照合し、未掲載の別件と確認しました。",
+    "title": "競輪基幹システムで侵害 - 開催や決済に影響、情報流出のおそれも"
+  },
+  {
+    "url": "https://www.city.chiba.jp/shimin/shimin/chiikianzen/chiba-an_oshirase1.html",
+    "action": "add",
+    "target": "notice-0-0",
+    "note": "公式発表で個人情報の漏えい可能性を確認でき、同じ自治体・サービスの事故は既存データにない。",
+    "title": "不正アクセスにより個人情報が漏えいした可能性のある事案について"
+  },
+  {
+    "url": "https://www.city.chiba.jp/zaiseikyoku/zaisei/shikin/furusatokifu/furusatochoisuhusei.html",
+    "action": "exclude",
+    "target": null,
+    "note": "現行ページはふるさとチョイスの寄附受付再開案内であり、千葉市の寄附者情報漏えいは確認できない。",
+    "title": "ふるさと納税ポータルサイト「ふるさとチョイス」における第三者からの不正アクセス検知について"
+  },
+  {
+    "url": "https://www.city.edogawa.tokyo.jp/e004/kuseijoho/kohokocho/press/2026/12/1216-2.html",
+    "action": "exclude",
+    "target": null,
+    "note": "遺留金の紛失であり、個人情報の漏えい事故ではない。",
+    "title": "2026年12月16日 生活保護業務における遺留金の紛失"
+  },
+  {
+    "url": "https://www.city.edogawa.tokyo.jp/e038/kurashi/mynumber/johoroei.html",
+    "action": "link",
+    "target": "auto-20261105-2eb8c9",
+    "note": "公式発表の対象サービスとfeedの事故内容が一致する。",
+    "title": "不正アクセスに伴う区の委託事業における個人情報（メールアドレス）の漏えい"
+  },
+  {
+    "url": "https://www.city.hamamatsu.shizuoka.jp/privacy/index.html",
+    "action": "exclude",
+    "target": null,
+    "note": "ウェブサイトの個人情報取扱方針であり、事故発表ではない。",
+    "title": "個人情報の取り扱い・情報公開制度"
+  },
+  {
+    "url": "https://www.city.hiroshima.lg.jp/living/1035962/1021171/1055525.html",
+    "action": "exclude",
+    "target": null,
+    "note": "情報漏えいに伴う犯罪への一般的な注意喚起である。",
+    "title": "情報漏えいによる二次的犯罪に注意！"
+  },
+  {
+    "url": "https://www.city.hiroshima.lg.jp/living/1035962/1021171/1055809.html",
+    "action": "exclude",
+    "target": null,
+    "note": "犯罪予防の一般的な注意喚起であり、特定の漏えい事故の発表ではない。",
+    "title": "情報漏えい×犯罪下見活動"
+  },
+  {
+    "url": "https://www.city.kawasaki.jp/templates/prs/300/0000192230.html",
+    "action": "add",
+    "target": "notice-0-7",
+    "note": "公式発表で個人情報の漏えい可能性を確認でき、同じ自治体・サービスの事故は既存データにない。",
+    "title": "ごみ収集車のドライブレコーダー用SDカードの紛失について 環境局"
+  },
+  {
+    "url": "https://www.city.kobe.lg.jp/a32541/893242339895.html",
+    "action": "link",
+    "target": "auto-20261110-7657ae",
+    "note": "公式発表の対象サービスとfeedの事故内容が一致する。",
+    "title": "電子申請システム「e-KOBE」のメール配信サービスにおける情報漏えい"
+  },
+  {
+    "url": "https://www.city.kobe.lg.jp/a53715/140995057409.html",
+    "action": "link",
+    "target": "auto-20261110-7657ae",
+    "note": "公式発表の対象サービスとfeedの事故内容が一致する。",
+    "title": "窓口予約・管理システムが利用するメール送信サービスにおける情報漏えい"
+  },
+  {
+    "url": "https://www.city.kyoto.lg.jp/bunshi/page/0000360662.html",
+    "action": "link",
+    "target": "auto-20261202-4cb414",
+    "note": "公式発表の対象サービスとfeedの事故内容が一致する。",
+    "title": "京都市文化芸術企画課が所管する施設で利用している チケット販売サービス「カンフェティ」への 不正アクセスによる個人情報流出（文化市民局）"
+  },
+  {
+    "url": "https://www.city.kyoto.lg.jp/bunshi/page/0000360693.html",
+    "action": "link",
+    "target": "auto-20261202-107dee",
+    "note": "公式発表の対象サービスとfeedの事故内容が一致する。",
+    "title": "ミズノ株式会社（京都市スポーツ施設の指定管理者）が運営する施設運営管理システムに対する不正アクセスによる個人情報の漏えい（文化市民局）"
+  },
+  {
+    "url": "https://www.city.kyoto.lg.jp/bunshi/page/0000360969.html",
+    "action": "link",
+    "target": "auto-20261211-a15689",
+    "note": "公式発表の対象サービスとfeedの事故内容が一致する。",
+    "title": "「京都マラソンアプリ」の提供事業者への不正アクセスによる個人情報漏洩の可能性（文化市民局）"
+  },
+  {
+    "url": "https://www.city.kyoto.lg.jp/bunshi/page/0000361222.html",
+    "action": "link",
+    "target": "auto-20261223-4cb414",
+    "note": "公式発表の対象サービスとfeedの事故内容が一致する。",
+    "title": "不正アクセスによる京都ポイントの現物支給品の配送等に係る個人情報漏えいの可能性（文化市民局）"
+  },
+  {
+    "url": "https://www.city.kyoto.lg.jp/gyozai/page/0000360744.html",
+    "action": "link",
+    "target": "auto-20261014-4cb414",
+    "note": "既存の災害時一斉情報配信サービス事案の続報で、調査では個人情報の漏えいは確認されなかったと報告されている。",
+    "title": "災害時一斉情報配信サービスの運営事業者への不正アクセスによる個人情報漏洩の可能性（第二報）（行財政局）"
+  },
+  {
+    "url": "https://www.city.kyoto.lg.jp/sankan/page/0000361212.html",
+    "action": "link",
+    "target": "auto-20261222-4cb414",
+    "note": "公式発表の対象サービスとfeedの事故内容が一致する。",
+    "title": "不正アクセスによるあじわい館「アンケート事業」の 個人情報漏洩の可能性（産業観光局）"
+  },
+  {
+    "url": "https://www.city.niigata.lg.jp/shisei/koho/houdou/202612.files/261203_3.pdf",
+    "action": "link",
+    "target": "auto-20261014-3eb2ff",
+    "note": "にいがた防災メール等の登録情報54,417件の最終報であり、既存記事の要約と一致する。",
+    "title": "不正アクセスに伴うにいがた防災メール等登録者の個人情報漏えいの可能性について（最終報）（PDF：170KB）"
+  },
+  {
+    "url": "https://www.city.niigata.lg.jp/shisei/koho/houdou/202612.files/261208_2.pdf",
+    "action": "add",
+    "target": "notice-16-17",
+    "note": "全校遠足用の公開型グループチャットが削除されず、11月21日に第三者がアクセスし、児童4名と職員32名の氏名が漏えいした。",
+    "title": "個人情報漏えいについて（PDF：102KB）"
+  },
+  {
+    "url": "https://www.city.niigata.lg.jp/shisei/koho/houdou/202612.files/261223_5.pdf",
+    "action": "add",
+    "target": "notice-16-18",
+    "note": "10月18日の薬剤の誤交付で1人、11月3日の調剤シールの取り違えで2人の個人情報が漏えいした。公表資料は具体的な情報項目を明示していない。",
+    "title": "新潟市急患診療センターにおける個人情報の漏えいについて（PDF：103KB）"
+  },
+  {
+    "url": "https://www.city.niigata.lg.jp/shisei/koho/houdou/202612.files/261225-1.pdf",
+    "action": "add",
+    "target": "notice-16-19",
+    "note": "委託先が受講申込に利用するWeb予約システム「リザエン」への不正アクセスで、申込者名、住所・所在地、メールアドレス、電話番号、役職等2件が漏えいし、影響範囲を調査している。",
+    "title": "不正アクセスに伴う個人情報等漏えいについて（PDF：121KB）"
+  },
+  {
+    "url": "https://www.city.osaka.lg.jp/hodoshiryo/somu/0000693389.html",
+    "action": "add",
+    "target": "notice-16-20",
+    "note": "12月一括公表の項番2（既掲載）と16（誤廃棄）を除く15件を個別に追加し、項番1・9の訂正後人数を反映した。",
+    "title": "大阪市における個人情報に係る事務処理誤り等の状況について（令和8年12月一括公表分）（総務局）"
+  },
+  {
+    "url": "https://www.city.osaka.lg.jp/hodoshiryo/somu/0000694014.html",
+    "action": "link",
+    "target": "notice-16-20",
+    "note": "12月一括公表の項番1・9を各2人から各1人へ訂正した発表であり、新規事故ではない。",
+    "title": "報道発表資料の一部訂正について「大阪市における個人情報に係る事務処理誤り等の状況について（令和8年12月一括公表分）」（総務局）"
+  },
+  {
+    "url": "https://www.city.sakai.lg.jp/kurashi/sports/oshirase/baraikeoshirase.html",
+    "action": "link",
+    "target": "auto-20261203-199c18",
+    "note": "原池公園体育館等のBIZ MANAGER利用者22名の事故で既存要約と一致する。",
+    "title": "堺市原池公園体育館等の施設運営管理システムへの不正アクセスにおける情報漏えいについて"
+  },
+  {
+    "url": "https://www.city.shibuya.tokyo.jp/kusei/hodo/hodo-2026/hodo_20261110.html",
+    "action": "link",
+    "target": "auto-20261028-5f823c",
+    "note": "施設予約システムの218アカウントの漏えいで既存要約と一致する。",
+    "title": "2026年11月10日【報道発表】本区施設予約システムからの個人情報の漏えい事案について区政情報"
+  },
+  {
+    "url": "https://www.city.shibuya.tokyo.jp/kusei/hodo/hodo-2026/hodo_20261125.html",
+    "action": "link",
+    "target": "auto-20261125-5f823c",
+    "note": "ハチコウ大学・健康はつらつ事業のメールアドレス3,745件の漏えいで既存要約と一致する。",
+    "title": "2026年11月25日【報道発表】区事業で利用するメール配信サービスからのメールアドレスの漏えいについて区政情報"
+  },
+  {
+    "url": "https://www.city.shibuya.tokyo.jp/kusei/hodo/hodo-2026/hodo_20261215.html",
+    "action": "link",
+    "target": "auto-20261215-5f823c",
+    "note": "ベアーズへの不正アクセスによる産前産後家事サポーター派遣事業54名の事故で既存要約と一致する。",
+    "title": "2026年12月15日区事業の委託先のシステムへの不正アクセスによる個人情報の漏えいについて区政情報"
+  },
+  {
+    "url": "https://www.city.shibuya.tokyo.jp/kusei/hodo/hodo-2026/hodo_20261216.html",
+    "action": "add",
+    "target": "notice-16-26",
+    "note": "健康診査を実施した医療機関で氏名・住所等を記載した2人分の受診券を紛失し、捜索しても発見できなかった。誤返却または院内誤廃棄の可能性が高いとされ、二次被害は確認されていない。",
+    "title": "2026年12月16日後期高齢者健康診査受診券の医療機関における紛失について区政情報"
+  },
+  {
+    "url": "https://www.city.shibuya.tokyo.jp/kusei/koho/shibuya-portal/unauthorized_access_202611.html",
+    "action": "exclude",
+    "target": null,
+    "note": "教育・民生ICT基盤情報の閲覧可能性の発表で、個人情報が対象との記載を確認できない。",
+    "title": "2026年11月13日Webフィルタリングサービスに対する不正アクセスの検知について区政情報"
+  },
+  {
+    "url": "https://www.city.shibuya.tokyo.jp/kusei/koho/shibuya-portal/unauthorized_access_20261125.html",
+    "action": "link",
+    "target": "auto-20261125-5f823c",
+    "note": "候補24と同じ2事業のメールアドレス3,745件の漏えいを説明するページ。",
+    "title": "2026年11月25日区事業におけるメール配信サービスへの不正アクセスについて区政情報"
+  },
+  {
+    "url": "https://www.city.shinagawa.tokyo.jp/kusei/press_release/1008314/1008321.html",
+    "action": "add",
+    "target": "notice-29-29",
+    "note": "2026-03-16の公式発表で会計年度任用職員の採用手続きの事故を確認し、既存データと配信データに該当する事故がないため追加する。",
+    "title": "通知の誤送付について［2026年3月16日］"
+  },
+  {
+    "url": "https://www.city.shinagawa.tokyo.jp/kusei/press_release/1008314/1008326.html",
+    "action": "add",
+    "target": "notice-29-30",
+    "note": "2026-02-06の公式発表で就学通知の事故を確認し、既存データと配信データに該当する事故がないため追加する。",
+    "title": "通知の誤送付について［2026年2月6日］"
+  },
+  {
+    "url": "https://www.city.shinagawa.tokyo.jp/kusei/press_release/1008314/1009324.html",
+    "action": "add",
+    "target": "notice-29-31",
+    "note": "2026-06-01の公式発表で豊葉の杜学園の校外学習の事故を確認し、既存データと配信データに該当する事故がないため追加する。",
+    "title": "委託事業者による書類の紛失について［2026年6月1日］"
+  },
+  {
+    "url": "https://www.city.shinagawa.tokyo.jp/kusei/press_release/1008314/1011935.html",
+    "action": "add",
+    "target": "notice-29-32",
+    "note": "2026-10-29の公式発表でしながわ電気・ガス料金緊急支援事業の事故を確認し、既存データと配信データに該当する事故がないため追加する。",
+    "title": "通知の誤送付について ［2026年10月29日］"
+  },
+  {
+    "url": "https://www.city.shinagawa.tokyo.jp/kusei/press_release/1008334/1008338.html",
+    "action": "exclude",
+    "target": null,
+    "note": "公式ページの発表日は2025年であり、ページ更新日は2026年だが2026年公表の事故には該当しない。",
+    "title": "通知の誤送付［2025年11月26日］［2025年11月26日］"
+  },
+  {
+    "url": "https://www.city.shinagawa.tokyo.jp/kusei/press_release/1008334/1008350.html",
+    "action": "exclude",
+    "target": null,
+    "note": "公式ページの発表日は2025年であり、ページ更新日は2026年だが2026年公表の事故には該当しない。",
+    "title": "通知の誤送付［2025年10月22日］"
+  },
+  {
+    "url": "https://www.city.shinagawa.tokyo.jp/kusei/press_release/1008334/1008359.html",
+    "action": "exclude",
+    "target": null,
+    "note": "公式ページの発表日は2025年であり、ページ更新日は2026年だが2026年公表の事故には該当しない。",
+    "title": "受託事業者による通知の誤送付［2025年9月5日］"
+  },
+  {
+    "url": "https://www.city.shinagawa.tokyo.jp/kusei/press_release/1008334/1008364.html",
+    "action": "exclude",
+    "target": null,
+    "note": "公式ページの発表日は2025年であり、ページ更新日は2026年だが2026年公表の事故には該当しない。",
+    "title": "通知の誤送付［2025年8月21日］"
+  },
+  {
+    "url": "https://www.city.shinagawa.tokyo.jp/kusei/press_release/1008334/1008374.html",
+    "action": "exclude",
+    "target": null,
+    "note": "公式ページの発表日は2025年であり、ページ更新日は2026年だが2026年公表の事故には該当しない。",
+    "title": "ファクスの誤送信［2025年7月24日］"
+  },
+  {
+    "url": "https://www.city.shinagawa.tokyo.jp/kusei/press_release/1008334/1008382.html",
+    "action": "exclude",
+    "target": null,
+    "note": "公式ページの発表日は2025年であり、ページ更新日は2026年だが2026年公表の事故には該当しない。",
+    "title": "メールの誤送信［2025年7月1日］"
+  },
+  {
+    "url": "https://www.city.shinagawa.tokyo.jp/kusei/press_release/1008334/1008385.html",
+    "action": "exclude",
+    "target": null,
+    "note": "公式ページの発表日は2025年であり、ページ更新日は2026年だが2026年公表の事故には該当しない。",
+    "title": "メールの誤送信［2025年6月20日］"
+  },
+  {
+    "url": "https://www.city.shinagawa.tokyo.jp/kusei/press_release/1008334/1008394.html",
+    "action": "exclude",
+    "target": null,
+    "note": "公式ページの発表日は2025年であり、ページ更新日は2026年だが2026年公表の事故には該当しない。",
+    "title": "メールの誤送信［2025年5月26日］"
+  },
+  {
+    "url": "https://www.city.shinagawa.tokyo.jp/kusei/press_release/1008334/1008399.html",
+    "action": "exclude",
+    "target": null,
+    "note": "公式ページの発表日は2025年であり、ページ更新日は2026年だが2026年公表の事故には該当しない。",
+    "title": "通知の誤送付［2025年5月13日］"
+  },
+  {
+    "url": "https://www.city.shinagawa.tokyo.jp/kusei/press_release/1008334/1008404.html",
+    "action": "exclude",
+    "target": null,
+    "note": "公式ページの発表日は2025年であり、ページ更新日は2026年だが2026年公表の事故には該当しない。",
+    "title": "指定管理者による誤配［2025年4月28日］"
+  },
+  {
+    "url": "https://www.city.shinagawa.tokyo.jp/kusei/press_release/1008334/1008409.html",
+    "action": "exclude",
+    "target": null,
+    "note": "公式ページの発表日は2025年であり、ページ更新日は2026年だが2026年公表の事故には該当しない。",
+    "title": "通知の誤送付［2025年4月23日］"
+  },
+  {
+    "url": "https://www.city.shinagawa.tokyo.jp/kusei/press_release/1008334/1008411.html",
+    "action": "exclude",
+    "target": null,
+    "note": "公式ページの発表日は2025年であり、ページ更新日は2026年だが2026年公表の事故には該当しない。",
+    "title": "通知の誤送付［2025年4月17日］"
+  },
+  {
+    "url": "https://www.city.shinagawa.tokyo.jp/kusei/press_release/1008334/1008412.html",
+    "action": "exclude",
+    "target": null,
+    "note": "公式ページの発表日は2025年であり、ページ更新日は2026年だが2026年公表の事故には該当しない。",
+    "title": "メールの誤送信［2025年4月10日］"
+  },
+  {
+    "url": "https://www.city.shinagawa.tokyo.jp/kusei/press_release/1008334/1008419.html",
+    "action": "exclude",
+    "target": null,
+    "note": "公式ページの発表日は2025年であり、ページ更新日は2026年だが2026年公表の事故には該当しない。",
+    "title": "事業者宛メールの誤送信［2025年3月26日］"
+  },
+  {
+    "url": "https://www.city.shinagawa.tokyo.jp/kusei/press_release/1008334/1008420.html",
+    "action": "exclude",
+    "target": null,
+    "note": "公式ページの発表日は2025年であり、ページ更新日は2026年だが2026年公表の事故には該当しない。",
+    "title": "通知の誤送付［2025年3月19日］"
+  },
+  {
+    "url": "https://www.city.shinagawa.tokyo.jp/kusei/press_release/1008334/1008423.html",
+    "action": "exclude",
+    "target": null,
+    "note": "公式ページの発表日は2025年であり、ページ更新日は2026年だが2026年公表の事故には該当しない。",
+    "title": "受託事業者による誤配［2025年3月3日］"
+  },
+  {
+    "url": "https://www.city.shinagawa.tokyo.jp/kusei/press_release/1008334/1008426.html",
+    "action": "exclude",
+    "target": null,
+    "note": "公式ページの発表日は2025年であり、ページ更新日は2026年だが2026年公表の事故には該当しない。",
+    "title": "メールの誤送信［2025年2月25日］"
+  },
+  {
+    "url": "https://www.city.shinagawa.tokyo.jp/kusei/press_release/1008334/1008428.html",
+    "action": "exclude",
+    "target": null,
+    "note": "公式ページの発表日は2025年であり、ページ更新日は2026年だが2026年公表の事故には該当しない。",
+    "title": "視覚検査問診票の紛失［2025年2月17日］"
+  },
+  {
+    "url": "https://www.city.shinagawa.tokyo.jp/kusei/press_release/1008468/1008481.html",
+    "action": "exclude",
+    "target": null,
+    "note": "公式ページの発表日は2024年であり、ページ更新日は2026年だが2026年公表の事故には該当しない。",
+    "title": "メールの誤送信について［2024年11月7日］"
+  },
+  {
+    "url": "https://www.city.shinagawa.tokyo.jp/kusei/press_release/1008468/1008488.html",
+    "action": "exclude",
+    "target": null,
+    "note": "公式ページの発表日は2024年であり、ページ更新日は2026年だが2026年公表の事故には該当しない。",
+    "title": "がん検診受診券の紛失［2024年10月18日］"
+  },
+  {
+    "url": "https://www.city.shinagawa.tokyo.jp/kusei/press_release/1008468/1008493.html",
+    "action": "exclude",
+    "target": null,
+    "note": "公式ページの発表日は2024年であり、ページ更新日は2026年だが2026年公表の事故には該当しない。",
+    "title": "委託業者に対するサイバー攻撃被害の可能性［2024年10月3日］"
+  },
+  {
+    "url": "https://www.city.shinagawa.tokyo.jp/kusei/press_release/1008468/1008494.html",
+    "action": "exclude",
+    "target": null,
+    "note": "公式ページの発表日は2024年であり、ページ更新日は2026年だが2026年公表の事故には該当しない。",
+    "title": "医療機関宛メールにおける誤送信［2024年10月3日］"
+  },
+  {
+    "url": "https://www.city.shinagawa.tokyo.jp/kusei/press_release/1008468/1008497.html",
+    "action": "exclude",
+    "target": null,
+    "note": "公式ページの発表日は2024年であり、ページ更新日は2026年だが2026年公表の事故には該当しない。",
+    "title": "メールの誤送信［2024年9月30日］"
+  },
+  {
+    "url": "https://www.city.shinagawa.tokyo.jp/kusei/press_release/1008468/1008504.html",
+    "action": "exclude",
+    "target": null,
+    "note": "公式ページの発表日は2024年であり、ページ更新日は2026年だが2026年公表の事故には該当しない。",
+    "title": "通知の誤送付［2024年9月19日］"
+  },
+  {
+    "url": "https://www.city.shinagawa.tokyo.jp/kusei/press_release/1008468/1008506.html",
+    "action": "exclude",
+    "target": null,
+    "note": "公式ページの発表日は2024年であり、ページ更新日は2026年だが2026年公表の事故には該当しない。",
+    "title": "区立学校における体力テストデータの漏えい［2024年9月13日］"
+  },
+  {
+    "url": "https://www.city.shinagawa.tokyo.jp/kusei/press_release/1008468/1008508.html",
+    "action": "exclude",
+    "target": null,
+    "note": "公式ページの発表日は2024年であり、ページ更新日は2026年だが2026年公表の事故には該当しない。",
+    "title": "医療機関における受診券の紛失［2024年9月10日］"
+  },
+  {
+    "url": "https://www.city.shinagawa.tokyo.jp/kusei/press_release/1008468/1008510.html",
+    "action": "exclude",
+    "target": null,
+    "note": "公式ページの発表日は2024年であり、ページ更新日は2026年だが2026年公表の事故には該当しない。",
+    "title": "通知の誤送付［2024年9月2日］"
+  },
+  {
+    "url": "https://www.city.shinagawa.tokyo.jp/kusei/press_release/1008468/1008515.html",
+    "action": "exclude",
+    "target": null,
+    "note": "公式ページの発表日は2024年であり、ページ更新日は2026年だが2026年公表の事故には該当しない。",
+    "title": "公用携帯電話の紛失［2024年8月29日］"
+  },
+  {
+    "url": "https://www.city.shinagawa.tokyo.jp/kusei/press_release/1008468/1008522.html",
+    "action": "exclude",
+    "target": null,
+    "note": "公式ページの発表日は2024年であり、ページ更新日は2026年だが2026年公表の事故には該当しない。",
+    "title": "指定管理者によるメールアドレスの漏えい［2024年8月5日］"
+  },
+  {
+    "url": "https://www.city.shinagawa.tokyo.jp/kusei/press_release/1008468/1008530.html",
+    "action": "exclude",
+    "target": null,
+    "note": "公式ページの発表日は2024年であり、ページ更新日は2026年だが2026年公表の事故には該当しない。",
+    "title": "通知の誤送付［2024年7月17日］"
+  },
+  {
+    "url": "https://www.city.shinagawa.tokyo.jp/kusei/press_release/1008468/1008535.html",
+    "action": "exclude",
+    "target": null,
+    "note": "公式ページの発表日は2024年であり、ページ更新日は2026年だが2026年公表の事故には該当しない。",
+    "title": "受託事業者による通知の誤送付［2024年7月8日］"
+  },
+  {
+    "url": "https://www.city.shinagawa.tokyo.jp/kusei/press_release/1008468/1008542.html",
+    "action": "exclude",
+    "target": null,
+    "note": "公式ページの発表日は2024年であり、ページ更新日は2026年だが2026年公表の事故には該当しない。",
+    "title": "通知の誤送付［2024年6月19日］"
+  },
+  {
+    "url": "https://www.city.shinagawa.tokyo.jp/kusei/press_release/1008468/1008543.html",
+    "action": "exclude",
+    "target": null,
+    "note": "公式ページの発表日は2024年であり、ページ更新日は2026年だが2026年公表の事故には該当しない。",
+    "title": "卒業証書授与台帳の紛失［2024年6月18日］"
+  },
+  {
+    "url": "https://www.city.shinagawa.tokyo.jp/kusei/press_release/1008468/1008544.html",
+    "action": "exclude",
+    "target": null,
+    "note": "公式ページの発表日は2024年であり、ページ更新日は2026年だが2026年公表の事故には該当しない。",
+    "title": "通知の誤送付［2024年6月14日］"
+  },
+  {
+    "url": "https://www.city.shinagawa.tokyo.jp/kusei/press_release/1008468/1008556.html",
+    "action": "exclude",
+    "target": null,
+    "note": "公式ページの発表日は2024年であり、ページ更新日は2026年だが2026年公表の事故には該当しない。",
+    "title": "通知の誤送付［2024年5月15日］"
+  },
+  {
+    "url": "https://www.city.shinagawa.tokyo.jp/kusei/press_release/1008468/1008560.html",
+    "action": "exclude",
+    "target": null,
+    "note": "公式ページの発表日は2024年であり、ページ更新日は2026年だが2026年公表の事故には該当しない。",
+    "title": "メールアドレスの漏えい［2024年5月2日］"
+  },
+  {
+    "url": "https://www.city.shinagawa.tokyo.jp/kusei/press_release/1008468/1008566.html",
+    "action": "exclude",
+    "target": null,
+    "note": "公式ページの発表日は2024年であり、ページ更新日は2026年だが2026年公表の事故には該当しない。",
+    "title": "事業者に対する住民税納入通知書の誤送付［2024年4月23日］"
+  },
+  {
+    "url": "https://www.city.shinagawa.tokyo.jp/kusei/press_release/1008468/1008570.html",
+    "action": "exclude",
+    "target": null,
+    "note": "公式ページの発表日は2024年であり、ページ更新日は2026年だが2026年公表の事故には該当しない。",
+    "title": "通知の誤送付［2024年4月18日］"
+  },
+  {
+    "url": "https://www.city.shinagawa.tokyo.jp/kusei/press_release/1008468/1008572.html",
+    "action": "exclude",
+    "target": null,
+    "note": "公式ページの発表日は2024年であり、ページ更新日は2026年だが2026年公表の事故には該当しない。",
+    "title": "事業者宛メールにおけるアドレスの漏えい［2024年4月11日］"
+  },
+  {
+    "url": "https://www.city.shinagawa.tokyo.jp/kusei/press_release/1008468/1008605.html",
+    "action": "exclude",
+    "target": null,
+    "note": "公式ページの発表日は2024年であり、ページ更新日は2026年だが2026年公表の事故には該当しない。",
+    "title": "通知誤送付の事案の発生［2024年2月5日］"
+  },
+  {
+    "url": "https://www.city.shinagawa.tokyo.jp/kusei/press_release/1008649/1008658.html",
+    "action": "exclude",
+    "target": null,
+    "note": "公式ページの発表日は2023年であり、ページ更新日は2026年だが2026年公表の事故には該当しない。",
+    "title": "新型コロナウイルスワクチン接種勧奨はがきの誤送付［2023年12月8日］"
+  },
+  {
+    "url": "https://www.city.shizuoka.lg.jp/s3792/s001405.html",
+    "action": "add",
+    "target": "notice-74-74",
+    "note": "駐車券紛失届に記載された氏名、住所、電話番号、運転免許証番号、車種などが外部へ流出したおそれがあり、調査中です。",
+    "title": "静岡駅北口地下駐車場「エキパ」個人情報漏えいのおそれとお詫び"
+  },
+  {
+    "url": "https://www.city.suginami.tokyo.jp/news/30523.html",
+    "action": "link",
+    "target": "auto-20261120-c01cd8",
+    "note": "交付予約メール2,890件の漏えい確定という続報で、既存事案のsummaryと一致します。",
+    "title": "【第2報】不正アクセスに伴うメールアドレス漏えいの可能性について（2026年12月2日）"
+  },
+  {
+    "url": "https://www.city.suginami.tokyo.jp/news/30710.html",
+    "action": "link",
+    "target": "auto-20261211-c01cd8",
+    "note": "サイバーレコード経由のふるさと納税情報漏えいのおそれで、既存事案の対象が68人に更新されています。",
+    "title": "杉並区ふるさと納税支援業務事業者への不正アクセスによる個人情報漏えいのおそれについて（2026年12月25日更新）"
+  },
+  {
+    "url": "https://www.city.suginami.tokyo.jp/s005/news/30977.html",
+    "action": "exclude",
+    "target": null,
+    "note": "デジタル庁の事案を紹介する一般注意喚起で、区独自の漏えい対象は示されていません。",
+    "title": "【注意喚起】マイナポータル関連システムへの不正アクセスについて（2026年12月25日）"
+  },
+  {
+    "url": "https://www.city.suginami.tokyo.jp/s018/news/30371.html",
+    "action": "link",
+    "target": "auto-20261120-c01cd8",
+    "note": "TKCとアララを経由する交付予約メールの事案で既存summaryと一致します。",
+    "title": "不正アクセスに伴うメールアドレス漏えいの可能性について（2026年11月20日）"
+  },
+  {
+    "url": "https://www.city.sumida.lg.jp/kuseijoho/joho_kojin_kaigi/index.html",
+    "action": "exclude",
+    "target": null,
+    "note": "情報公開と個人情報保護制度の案内一覧で、漏えい事故の発表ではありません。",
+    "title": "情報公開・個人情報保護・会議の公開"
+  },
+  {
+    "url": "https://www.city.sumida.lg.jp/kuseijoho/kouhoukatudou/houdou/wadai/r7/080208.html",
+    "action": "exclude",
+    "target": null,
+    "note": "比例代表の投票用紙の二重交付で、個人情報漏えいの発表ではありません。",
+    "title": "衆議院議員総選挙における投票用紙の誤交付について【令和8年2月8日】"
+  },
+  {
+    "url": "https://www.city.taito.lg.jp/bunka_kanko/other/geirakusai.html",
+    "action": "link",
+    "target": "reviewed-20261201-4fdffd",
+    "note": "芸楽祭のカンフェティ委託販売に関する既存事案と一致します。",
+    "title": "「江戸まちたいとう芸楽祭」チケット販売サービス「カンフェティ」への不正アクセスによる個人情報流出【12月9日水曜日更新】"
+  },
+  {
+    "url": "https://www.city.taito.lg.jp/kosodatekyouiku/kosodate/nenrei/ninshinki/soudan_shien/attakahando.html",
+    "action": "link",
+    "target": "auto-20261210-4fdffd",
+    "note": "ベアーズのあったかハンド利用者情報の事案で既存summaryと一致します。",
+    "title": "「産前産後支援ヘルパー あったかハンド」のサービス提供事業者への不正アクセスによる個人情報の漏洩"
+  },
+  {
+    "url": "https://www.city.taito.lg.jp/kurashi/zeibangouseido/service/mainapotal_shougai.html",
+    "action": "exclude",
+    "target": null,
+    "note": "デジタル庁の事案による手続き停止の案内で、区独自の漏えい対象は示されていません。",
+    "title": "マイナポータルへの不正アクセスに伴う区の手続きへの影響について"
+  },
+  {
+    "url": "https://www.city.taito.lg.jp/kusei/sanka/release/press0812/25.html",
+    "action": "link",
+    "target": "auto-20261225-4fdffd",
+    "note": "区立図書館WebOPACの1,456人に関する既存事案と一致します。",
+    "title": "【プレスリリース】台東区立図書館の蔵書検索システムに対する不正アクセスによる個人情報の漏洩について"
+  },
+  {
+    "url": "https://www.city.taito.lg.jp/library/news/lib_news/kyoutsu/2026fuseiakusesu.html",
+    "action": "link",
+    "target": "auto-20261225-4fdffd",
+    "note": "区立図書館WebOPACの1,456人に関する既存事案と一致します。",
+    "title": "台東区立図書館の蔵書検索システム(WebOPAC)に対する不正アクセスの発⽣について"
+  },
+  {
+    "url": "https://www.city.yokohama.lg.jp/city-info/koho-kocho/press/kyoiku/2026/1225tobu.html",
+    "action": "add",
+    "target": "notice-74-86",
+    "note": "1年生の音楽の成績一覧表と学級名簿を紛失しました。情報の漏えいと二次被害は確認されていません。",
+    "title": "【記者発表】個人情報を含む書類の紛失について"
+  },
+  {
+    "url": "https://www.metro.tokyo.lg.jp/information/press/2026/12/2026122419",
+    "action": "link",
+    "target": "auto-20261224-ce76fe",
+    "note": "赤ちゃんファースト配送情報7,891件の事案で既存summaryと一致します。",
+    "title": "佐川急便株式会社への不正アクセスによる個人情報流出の可能性に伴う注意喚起"
+  },
+  {
+    "url": "https://www.pref.chiba.lg.jp/suidou/gyoumu/press/2026/rouei1222.html",
+    "action": "link",
+    "target": "auto-20261222-450a2e",
+    "note": "電算システム経由の水道請求情報519件の事案で既存summaryと一致します。",
+    "title": "千葉県営水道が委託している電子バーコード決済サービスに対する不正アクセスによる個人情報等漏えいについて"
+  },
+  {
+    "url": "https://www.pref.ehime.jp/page/163068.html",
+    "action": "add",
+    "target": "notice-74-89",
+    "note": "指定管理者TOBEMORI SEEDSがイベント参加者へのメールをToで一斉送信し、11件のメールアドレスが互いに見える状態になりました。",
+    "title": "【お知らせ】指定管理者による個人情報（メールアドレス）の漏洩について"
+  },
+  {
+    "url": "https://www.pref.ehime.jp/page/167087.html",
+    "action": "link",
+    "target": "auto-20261218-fe76b1",
+    "note": "介護労働安定センターの申込情報1,487件の事案で既存summaryと一致します。",
+    "title": "県の委託業者が利用する申込システムへの不正アクセスによる情報漏えいについて"
+  },
+  {
+    "url": "https://www.pref.ehime.jp/site/toyo/161789.html",
+    "action": "exclude",
+    "target": null,
+    "note": "監査の録音を保存した記録媒体の紛失です。個人情報の有無を確認できないため、現時点では掲載を見送ります。",
+    "title": "東予地方局地域福祉課のＩＣレコーダーのマイクロＳＤカード紛失について"
+  },
+  {
+    "url": "https://www.pref.gifu.lg.jp/site/pressrelease/533764.html",
+    "action": "link",
+    "target": "auto-20261218-de078f",
+    "note": "公式発表の事故主体・対象サービスが既存事案およびfeedのsummaryと一致する。",
+    "title": "「農業高校生海外実習派遣事業」「海外交流支援事業」における 不正アクセスに伴う個人情報漏えいの可能性について（第2報）"
+  },
+  {
+    "url": "https://www.pref.gunma.jp/site/houdou/788405.html",
+    "action": "link",
+    "target": "auto-20261225-03227e",
+    "note": "公式発表の事故主体・対象サービスが既存事案およびfeedのsummaryと一致する。",
+    "title": "委託事業に係る不正アクセスによる情報漏えいについて（企業局総務課）"
+  },
+  {
+    "url": "https://www.pref.hiroshima.lg.jp/soshiki/118/koukai-digital261221.html",
+    "action": "link",
+    "target": "auto-20261221-2447a7",
+    "note": "公式発表の事故主体・対象サービスが既存事案およびfeedのsummaryと一致する。",
+    "title": "Webフィルタリングサービス事業者への不正アクセスに伴う個人情報漏えいのおそれについて"
+  },
+  {
+    "url": "https://www.pref.hiroshima.lg.jp/soshiki/118/kyuusyoku-chukou.html",
+    "action": "link",
+    "target": "auto-20261222-2447a7",
+    "note": "公式発表の事故主体・対象サービスが既存事案およびfeedのsummaryと一致する。",
+    "title": "県立広島中学校・広島高等学校における寄宿舎給食管理システムへのサイバー攻撃について"
+  },
+  {
+    "url": "https://www.pref.ibaraki.jp/hokenfukushi/chofuku/choju/kansa261216.html",
+    "action": "link",
+    "target": "auto-20261218-edc0d3",
+    "note": "公式発表の事故主体・対象サービスが既存事案およびfeedのsummaryと一致する。",
+    "title": "（公財）介護労働安定センターが利用している申込システム「リザエン」における個人情報漏えいの可能性について"
+  },
+  {
+    "url": "https://www.pref.ibaraki.jp/hokenfukushi/kodomo/hoiku/20261209press.html",
+    "action": "link",
+    "target": "auto-20261209-edc0d3",
+    "note": "公式発表の事故主体・対象サービスが既存事案およびfeedのsummaryと一致する。",
+    "title": "看護職員向け研修管理システムに係る個人情報漏えいの可能性について"
+  },
+  {
+    "url": "https://www.pref.kagawa.lg.jp/bosai/bosai/1001677/1001725/1025943.html",
+    "action": "add",
+    "target": "notice-92-98",
+    "note": "委託事業者への不正アクセスにより、防災情報メールの登録メールアドレス約25,566件と職員安否確認システムの職員情報約8,593件が漏えいした可能性がある。",
+    "title": "不正アクセスによる防災情報メール等登録情報の流出"
+  },
+  {
+    "url": "https://www.pref.kagawa.lg.jp/kanko-bunka-sports/kanko/1005522/1005533/1021548.html",
+    "action": "add",
+    "target": "notice-92-99",
+    "note": "2026年2月9日、会員への補助金募集案内をBccではなくToで送信し、個人情報に当たる94件のメールアドレスが受信者に閲覧できる状態となった。",
+    "title": "公益社団法人香川県観光協会のメール誤送信による個人情報（メールアドレス）の流出"
+  },
+  {
+    "url": "https://www.pref.kagawa.lg.jp/kenko/fukushi/1002656/1030243.html",
+    "action": "add",
+    "target": "notice-92-100",
+    "note": "研修委託先が利用するリザエンへの不正アクセスにより、県委託研修の申込情報延べ123件が漏えいした可能性がある。全国の21,943件とは区別した県の対象件数。",
+    "title": "公益財団法人介護労働安定センターが利用するセミナー等申込システムに係る個人情報を含む顧客情報の漏洩について"
+  },
+  {
+    "url": "https://www.pref.kagawa.lg.jp/kenko/fukushi/1002814/1024180.html",
+    "action": "add",
+    "target": "notice-92-101",
+    "note": "2026年4月30日、別法人の提出書類をメールに誤添付した。書類には法人代表者の携帯電話番号とメールアドレス等が含まれていた。",
+    "title": "香川県健康福祉部障害福祉課におけるメールの誤送信について"
+  },
+  {
+    "url": "https://www.pref.kagawa.lg.jp/kenko/fukushi/1002814/1026104.html",
+    "action": "exclude",
+    "target": null,
+    "note": "添付資料に記載された漏えい内容は法人の補助金額で、個人情報の漏えいは確認できない。",
+    "title": "香川県健康福祉部障害福祉課における書類の誤送付"
+  },
+  {
+    "url": "https://www.pref.kagawa.lg.jp/kensei/pref/1015887/1015999/1016003/1025611.html",
+    "action": "add",
+    "target": "notice-92-103",
+    "note": "統計調査員が記入済み調査票1枚を紛失した。調査票には労働者の氏名又は符号、年齢、給与額等の記入欄がある。公表時点で情報流出は確認されていない。",
+    "title": "毎月勤労統計調査（特別調査）に関する調査票の紛失"
+  },
+  {
+    "url": "https://www.pref.kagawa.lg.jp/kensei/seisaku/1016545/1016569/1025508.html",
+    "action": "link",
+    "target": "auto-20261019-652495",
+    "note": "公式発表の事故主体・対象サービスが既存事案およびfeedのsummaryと一致する。",
+    "title": "ふるさと納税サイト「ふるさとチョイス」における不正アクセスによる個人情報の外部流出"
+  },
+  {
+    "url": "https://www.pref.kagawa.lg.jp/kosodate-kyoiku/kosodate/1004655/1004657/1023757.html",
+    "action": "add",
+    "target": "notice-92-105",
+    "note": "別の児童の保護者に送る書類へ内部資料を誤同封したため、児童2人の氏名、状況、支援方針、保護者に係る情報が漏えいした。",
+    "title": "子ども女性相談センターにおける個人情報漏えい"
+  },
+  {
+    "url": "https://www.pref.kagawa.lg.jp/kurashi-kankyo/jutaku/1006084/1006098.html",
+    "action": "exclude",
+    "target": null,
+    "note": "2025年公表の事案で2026年対象外。",
+    "title": "県営住宅家賃通知書の誤送付"
+  },
+  {
+    "url": "https://www.pref.kagawa.lg.jp/kurashi-kankyo/jutaku/1006156/1023282.html",
+    "action": "add",
+    "target": "notice-92-107",
+    "note": "指定管理者におけるランサムウェア感染に伴い、県営住宅の現入居者397人と退去者77人の氏名、団地名、部屋番号が漏えいした。現入居者分には電話番号も含まれる。",
+    "title": "株式会社穴吹ハウジングサービス等のランサムウエア感染による個人情報の漏えい"
+  },
+  {
+    "url": "https://www.pref.kagawa.lg.jp/shigoto/kigyoshien/1009564/1009766/1009853/1009874.html",
+    "action": "exclude",
+    "target": null,
+    "note": "2025年公表の事案で2026年対象外。",
+    "title": "かがわ産業支援財団職員のメールの誤送信による個人情報（メールアドレス）の流出"
+  },
+  {
+    "url": "https://www.pref.kagawa.lg.jp/shigoto/nogyo/1011507/1011803/1011804/1024086.html",
+    "action": "add",
+    "target": "notice-92-109",
+    "note": "学校へイベント案内を送信する際、BccではなくCcに指定したため、公立高校の事務職員29人のメールアドレスが受信者に閲覧できる状態となった。",
+    "title": "メール誤送信による個人情報（メールアドレス）の流出"
+  },
+  {
+    "url": "https://www.pref.kumamoto.jp/soshiki/32/287052.html",
+    "action": "add",
+    "target": "notice-110-110",
+    "note": "2026年の公式発表で個人情報漏えいを確認し、同じ対象業務の既存事案がありません。",
+    "title": "個人情報漏えい事案の発生について"
+  },
+  {
+    "url": "https://www.pref.mie.lg.jp/TOPICS/m0324000284.htm",
+    "action": "link",
+    "target": "auto-20261226-f6a1cb",
+    "note": "公式発表の事故主体と対象業務が、既存事案の情報源summaryに記載された内容と一致します。",
+    "title": "名鉄観光サービス株式会社で発生した不正アクセスに伴う情報の漏えいについて"
+  },
+  {
+    "url": "https://www.pref.nara.lg.jp/n038/p147099.html",
+    "action": "add",
+    "target": "notice-110-112",
+    "note": "2026年の公式発表で個人情報漏えいを確認し、同じ対象業務の既存事案がありません。",
+    "title": "NPO法人設立認証申請に係る個人情報の漏えいについて"
+  },
+  {
+    "url": "https://www.pref.nara.lg.jp/n067/p015063.html",
+    "action": "link",
+    "target": "auto-20261221-0d0b7a",
+    "note": "公式発表の事故主体と対象業務が、既存事案の情報源summaryに記載された内容と一致します。",
+    "title": "県の委託事業で利用する研修申込システムへの不正アクセスによる個人情報漏えいについて"
+  },
+  {
+    "url": "https://www.pref.niigata.lg.jp/sec/kodomokatei/0812181.html",
+    "action": "link",
+    "target": "auto-20261208-7ab422",
+    "note": "公式発表の事故主体と対象業務が、既存事案の情報源summaryに記載された内容と一致します。",
+    "title": "県が運営する婚活マッチングシステムへの不正アクセスによる個人情報の漏えいについて（第3報）"
+  },
+  {
+    "url": "https://www.pref.okayama.lg.jp/site/presssystem/1069438.html",
+    "action": "link",
+    "target": "auto-20261205-458731",
+    "note": "公式発表の事故主体と対象業務が、既存事案の情報源summaryに記載された内容と一致します。",
+    "title": "看護職員向け研修管理システムに係る個人情報漏えいの可能性について"
+  },
+  {
+    "url": "https://www.pref.okayama.lg.jp/site/presssystem/1071927.html",
+    "action": "link",
+    "target": "auto-20261218-458731",
+    "note": "公式発表の事故主体と対象業務が、既存事案の情報源summaryに記載された内容と一致します。",
+    "title": "介護関係研修等予約システムに係る個人情報漏えいについて"
+  },
+  {
+    "url": "https://www.pref.saga.lg.jp/kiji003121567/index.html",
+    "action": "exclude",
+    "target": null,
+    "note": "ふるさとチョイス運営会社が公表した全体の流出情報を紹介する注意喚起で、佐賀県分の被害範囲は示されていません。",
+    "title": "ふるさと納税ポータルサイト「ふるさとチョイス」における個人情報の外部流出に伴う注意喚起について"
+  },
+  {
+    "url": "https://www.pref.saitama.lg.jp/a0206/news/page/news2026122503.html",
+    "action": "link",
+    "target": "auto-20261225-3147be",
+    "note": "公式発表の事故主体と対象業務が、既存事案の情報源summaryに記載された内容と一致します。",
+    "title": "佐川急便株式会社で発生した不正アクセスに伴う個人情報流出の可能性について"
+  },
+  {
+    "url": "https://www.pref.saitama.lg.jp/a0603/news/news2026122501.html",
+    "action": "link",
+    "target": "auto-20261225-22fb21",
+    "note": "公式発表の事故主体と対象業務が、既存事案の情報源summaryに記載された内容と一致します。",
+    "title": "介護人材に係る事業で発生した不正アクセスに伴う 個人情報漏えいの可能性について"
+  },
+  {
+    "url": "https://www.pref.shiga.lg.jp/dd00/press-release/36148.html",
+    "action": "add",
+    "target": "shiga-water-20261225",
+    "note": "12月25日の県発表で確認しました。",
+    "title": "令和8年度人工衛星画像を用いた漏水リスク評価業務にかかる受託事業者への不要な個人情報の提供および不正アクセスについて"
+  },
+  {
+    "url": "https://www.pref.tochigi.lg.jp/m01/houdou/202612shimotuga.html",
+    "action": "add",
+    "target": "notice-110-121",
+    "note": "2026年の公式発表で個人情報漏えいを確認し、同じ対象業務の既存事案がありません。",
+    "title": "下都賀教育事務所における授業動画の誤公開による個人情報の漏えいについて"
+  },
+  {
+    "url": "https://www.pref.toyama.jp/1002/press/20261225hoppou.html",
+    "action": "link",
+    "target": "auto-20261225-530f5d",
+    "note": "公式発表の事故主体と対象業務が、既存事案の情報源summaryに記載された内容と一致します。",
+    "title": "運送業者への不正アクセスに伴う情報漏洩のおそれについて"
+  },
+  {
+    "url": "https://www.pref.toyama.jp/1501/hodo/20261225_izikannrishisutemu_jyouhourouei.html",
+    "action": "link",
+    "target": "auto-20261225-eaa951",
+    "note": "公式発表の事故主体と対象業務が、既存事案の情報源summaryに記載された内容と一致します。",
+    "title": "「富山県道路維持管理クラウドサービス」に係る個人情報漏えいについて"
+  },
+  {
+    "url": "https://www.pref.wakayama.lg.jp/prefg/022200/d00223187.html",
+    "action": "add",
+    "target": "wakayama-mail-20261022",
+    "note": "県の新着情報配信で公開日を確認しました。",
+    "title": "「わかやま移住PRマガジン」に係る個人情報漏えいの可能性に係る注意喚起について"
+  },
+  {
+    "url": "https://www.pref.yamagata.jp/090002/kourei.html",
+    "action": "link",
+    "target": "auto-20261218-c92a34",
+    "note": "公式発表の事故主体と対象業務が、既存事案の情報源summaryに記載された内容と一致します。",
+    "title": "介護未経験者向けの入門研修事業における個人情報漏えいのおそれについて"
+  },
+  {
+    "url": "https://www.pref.yamagata.jp/110009/press/r8ginokentei.html",
+    "action": "add",
+    "target": "notice-110-126",
+    "note": "2026年の公式発表で個人情報漏えいを確認し、同じ対象業務の既存事案がありません。",
+    "title": "技能検定合格証書の誤送付による個人情報の漏えいについて"
+  },
+  {
+    "url": "https://www.pref.yamagata.jp/551001/ychuou/r81225press2.html",
+    "action": "add",
+    "target": "notice-110-127",
+    "note": "2026年の公式発表で個人情報漏えいを確認し、同じ対象業務の既存事案がありません。",
+    "title": "山形県立中央病院における個人情報の漏えいについて"
+  },
+  {
+    "source": "千代田区",
+    "title": "行政文書の誤廃棄について",
+    "url": "https://www.city.chiyoda.lg.jp/koho/kurashi/koseki/koseki/gohaiki.html",
+    "action": "exclude",
+    "note": "戸籍の改製原附票の誤廃棄です。第三者への漏えいや閲覧の可能性は公表されていません。"
+  }
+]

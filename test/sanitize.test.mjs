@@ -24,8 +24,8 @@ const stubChrome = new Proxy({}, {
     return new Proxy({}, { get: (o, n) => (String(n).startsWith('on') ? listener() : noop) });
   }
 });
-const { sanitizeEntries, sanitizeMeta } =
-  new Function('chrome', 'fetch', SRC + '\nreturn { sanitizeEntries, sanitizeMeta };')(stubChrome, async () => {
+const { sanitizeEntries, sanitizeMeta, serviceList } =
+  new Function('chrome', 'fetch', SRC + '\nreturn { sanitizeEntries, sanitizeMeta, serviceList };')(stubChrome, async () => {
     throw new Error('no network in this test');
   });
 
@@ -34,6 +34,20 @@ const ok = (name, fn) => {
   try { fn(); pass++; }
   catch (e) { fail++; console.error('NG ' + name + '\n   ' + (e && e.message)); }
 };
+
+ok('配布する事案の照合条件が実際のスキャンに渡る', () => {
+  const raw = JSON.parse(readFileSync(new URL('../data/breaches.json', import.meta.url)));
+  const expected = raw.filter(e => e.match.names.length || e.match.domains.length);
+  const {entries, dropped} = sanitizeEntries(raw);
+  assert.equal(dropped, 0);
+  const services = serviceList(entries);
+  assert.ok(services.length > 0);
+  assert.deepEqual(services.map(e=>e.id), expected.map(e=>e.id));
+  for (const [k, service] of services.entries()) {
+    assert.deepEqual(service.domains, expected[k].match.domains);
+    assert.deepEqual(service.names, expected[k].match.names);
+  }
+});
 
 /* ---------------------------------------------- 出典のURL */
 ok('javascript: の出典は捨てる', () => {
@@ -93,10 +107,10 @@ ok('idかserviceが無い事案は捨てる', () => {
 });
 
 ok('件数に上限がある（描画とGmail照会が終わらなくなるのを防ぐ）', () => {
-  const huge = Array.from({ length: 20000 }, (_, i) => ({ id: 'i' + i, service: 'S' }));
+  const huge = Array.from({ length: 60000 }, (_, i) => ({ id: 'i' + i, service: 'S' }));
   const { entries, dropped } = sanitizeEntries(huge);
-  assert.equal(entries.length, 5000);
-  assert.equal(dropped, 15000);
+  assert.equal(entries.length, 50000);
+  assert.equal(dropped, 10000);
 });
 
 ok('長すぎる文字列は切られる', () => {

@@ -1,0 +1,82 @@
+[
+  {
+    "id": "ckc-2026-06-22",
+    "organization": "CKCネットワーク株式会社 / 学参",
+    "reason": "攻撃の報道は確認できるが、個人情報の対象・影響を説明する本文の確認が必要。",
+    "matches": [],
+    "url": "https://breachcheckjp.com/incidents/ckc-2026-06-22/",
+    "fingerprint": "9da86d94857e722647e1938fc7871051de85e9fba99c87a94f956426c140c50f"
+  },
+  {
+    "id": "tokai-comm-2026-01-30",
+    "organization": "株式会社TOKAIコミュニケーションズ",
+    "reason": "メールサービスへの侵入は確認できるが、個人情報が漏れた範囲を確認できない。",
+    "matches": [],
+    "url": "https://breachcheckjp.com/incidents/tokai-comm-2026-01-30/",
+    "fingerprint": "e88938afc96dfc8de4038c9f3c150ed826cd17e7f73168054fdac417f3d7e3af"
+  },
+  {
+    "id": "bandai-channel-2026-01",
+    "organization": "株式会社バンダイナムコフィルムワークス",
+    "reason": "出典が月次総括で公表日も未確認のため、個別の事故発表との照合が必要。",
+    "matches": [],
+    "url": "https://breachcheckjp.com/incidents/bandai-channel-2026-01/",
+    "fingerprint": "cdf6ea66d1ab27b092234bb51203500c296fc2fe9bfc802b1a9accc4e6189139"
+  },
+  {
+    "id": "sk-logi-2026-09-24",
+    "organization": "エスケーロジ株式会社",
+    "reason": "社内情報の漏えいは確認されているが、個人情報が含まれるか不明。",
+    "matches": [],
+    "url": "https://breachcheckjp.com/incidents/sk-logi-2026-09-24/",
+    "fingerprint": "bf33e488081d083721c736c47843512d67c2a87e4fc00e5cea40170b0ec548b4"
+  },
+  {
+    "id": "wasabi-2026-03-30",
+    "organization": "株式会社ワサビ",
+    "reason": "10月の既存事案とは時期と対象が異なりますが、Chatwork共有ファイルに個人情報が含まれたか確認できません。",
+    "matches": [],
+    "url": "https://breachcheckjp.com/incidents/wasabi-2026-03-30/",
+    "fingerprint": "6ac8632c2dffb4c6a7210981f3364709dc9d463201f405917f7b3aedc4ce00c7"
+  },
+  {
+    "id": "piece-2026-10-14",
+    "organization": "株式会社PIECE",
+    "reason": "予約管理アカウントの悪用はあるが、予約者情報の取得や流出は公表されていない。",
+    "matches": [],
+    "url": "https://breachcheckjp.com/incidents/piece-2026-10-14/",
+    "fingerprint": "f13130d6b9c21438e1e9582035bf6b8eba1bc74b4fe6b42c45caa7a0c2ed84cd"
+  },
+  {
+    "id": "hokan-2026-10-19",
+    "organization": "株式会社hokan",
+    "reason": "保険代理店の情報の流出はあるが、個人情報に当たる内容が特定されていない。",
+    "matches": [],
+    "url": "https://breachcheckjp.com/incidents/hokan-2026-10-19/",
+    "fingerprint": "12e0bcec76e1e84138013263220e8a171ba8f0749223d78f5f35664c668f5276"
+  },
+  {
+    "id": "rentio-karte-2026-11-18",
+    "organization": "レンティオ株式会社",
+    "reason": "識別用IDとおすすめ商品の流出のみで、個人情報との対応関係を確認する必要がある。",
+    "matches": [],
+    "url": "https://breachcheckjp.com/incidents/rentio-karte-2026-11-18/",
+    "fingerprint": "256e4ef41781773e06e1e15d66a4e9d6d9a6ef22a380b57820f622dacf0fc16f"
+  },
+  {
+    "id": "icubed-clomo-2026-11-16",
+    "organization": "株式会社アイキューブドシステムズ",
+    "reason": "登録情報の流出は確認されているが、情報の内容が非公表で個人情報への影響を判断できない。",
+    "matches": [],
+    "url": "https://breachcheckjp.com/incidents/icubed-clomo-2026-11-16/",
+    "fingerprint": "db9e946ab29ce579a397283852ff4ab74691efb8b99071c12fe30d8a5d0a1d82"
+  },
+  {
+    "id": "kami-montbell-2026-12-14",
+    "organization": "加美町",
+    "reason": "利用先での事故の紹介にとどまり、加美町の寄附者が対象に含まれるか確認が必要。",
+    "matches": [],
+    "url": "https://breachcheckjp.com/incidents/kami-montbell-2026-12-14/",
+    "fingerprint": "799477fb6d148a9398f9354158b3442f8230d3650ccfc733e384ce116a24ed9e"
+  }
+]

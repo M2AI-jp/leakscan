@@ -2,8 +2,8 @@
 (function (root) {
   'use strict';
 
-  const SEV3 = ['card', 'bank', 'password', 'id_document', 'login_credential'];
-  const SEV2 = ['name', 'address', 'phone', 'dob', 'password_hash', 'medical', 'point_balance', 'purchase_history', 'employment'];
+  const SEV3 = ['card', 'bank', 'password', 'id_document', 'my_number', 'login_credential'];
+  const SEV2 = ['name', 'address', 'phone', 'dob', 'password_hash', 'medical', 'point_balance', 'purchase_history', 'employment', 'gender', 'grades', 'license_number'];
 
   function severity(cats) {
     if (!cats || !cats.length) return 0;
@@ -32,9 +32,17 @@
     { cats: ['phone'], urgency: 2, title: 'SMSと電話の詐欺に警戒する',
       detail: '宅配便の不在通知、未払い料金、金融機関を名乗るSMSに注意してください。番号を押して折り返すのではなく、公式の番号に自分でかけ直します。' },
     { cats: ['address', 'name'], urgency: 1, title: '郵便とDMの不審物に注意する',
-      detail: '氏名と住所が揃っているため、実在感のある偽の請求書・架空請求の郵便が届くことがあります。心当たりのない支払い要求には応じないでください。' },
+      detail: '氏名や住所が記載されていても、正規の請求書とは限りません。心当たりのない支払い要求には応じないでください。' },
     { cats: ['dob'], urgency: 1, title: '生年月日を「本人確認」に使わない',
       detail: '生年月日は本人確認の質問やパスワードに使わないでください。漏れた属性は本人確認を突破する材料になります。' },
+    { cats: ['my_number'], urgency: 3, title: 'マイナンバーが対象に含まれるか確認する',
+      detail: '発表元から届いた個別の通知で、対象となった情報を確認してください。制度についてはデジタル庁の公式サイトに相談窓口が掲載されています。' },
+    { cats: ['license_number'], urgency: 2, title: '運転免許証番号の取り扱いを確認する',
+      detail: '発表元の公式窓口で、免許証の画像も対象に含まれるか確認してください。' },
+    { cats: ['grades'], urgency: 2, title: '学校の案内で対象者と書類を確認する',
+      detail: '学校からの通知を確認し、どの年度の成績や証明書が対象か分からない場合は、学校の窓口に問い合わせてください。' },
+    { cats: ['gender'], urgency: 1, title: '公表された情報の範囲を確認する',
+      detail: '性別のほかに、どの登録情報が対象になったか発表元の案内で確認してください。' },
     { cats: ['medical'], urgency: 2, title: '医療情報の悪用に注意する',
       detail: '健康状態に関する情報は、保険や勧誘を装った接触に使われることがあります。医療機関を名乗る連絡は折り返し確認してください。' },
     { cats: ['point_balance'], urgency: 2, title: 'ポイント残高と交換履歴を確認する',

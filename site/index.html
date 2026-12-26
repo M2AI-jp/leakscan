@@ -17,7 +17,7 @@
 <meta property="og:image" content="https://leakscan.matsunai.com/assets/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="2026年に漏洩した個人情報 705,634,077件">
+<meta property="og:image:alt" content="2026年公表の個人情報漏えい・漏えいの可能性 1,315,959,238件">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="assets/style.css">
 <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
@@ -32,7 +32,7 @@
     </a>
     <nav class="nav">
       <a class="anchor-nav" href="#data">漏洩データ</a>
-      <a class="nav-sub" href="list">漏洩企業一覧</a>
+      <a class="nav-sub" href="list">漏洩事案一覧</a>
       <a class="nav-sub2" href="install">自分でダウンロード</a>
       <a class="nav-cta" href="#use"><span class="cta-pre">Chrome</span>拡張機能を入れる</a>
       <button class="theme-toggle" id="theme" type="button">☾ Dark</button>
@@ -51,11 +51,11 @@
       </p>
 
       <div class="bignum">
-        <h1 class="bn-k">2026年に漏洩した個人情報</h1>
+        <h1 class="bn-k">2026年の公表事案に含まれる個人情報</h1>
         <div class="bn-v">
           <span class="bn-n" id="h-records">0</span><span class="bn-u">件</span>
         </div>
-        <p class="bn-n2">日本の人口の<b id="h-mult">—</b>倍<span>　重複を含む延べ件数です</span></p>
+        <p class="bn-n2">日本の人口の<b id="h-mult">—</b>倍<span>　確定・可能性・調査中を含む公表値の合計です。重複を含み、被害者の実人数ではありません</span></p>
       </div>
 
       <div class="hrow">
@@ -65,7 +65,7 @@
         </div>
         <div class="hs">
           <div class="v" id="h-cos">—</div>
-          <div class="k">企業・団体</div>
+          <div class="k">企業・行政機関・学校など</div>
         </div>
         <div class="hs">
           <div class="v" id="h-official">—</div>
@@ -74,8 +74,8 @@
       </div>
 
       <div class="cta-row">
-        <a class="btn btn-primary" href="#use">自分は何件漏れたか調べる</a>
-        <a class="btn btn-ghost" href="list">漏洩企業一覧</a>
+        <a class="btn btn-primary" href="#use">利用サービスの公表事案を調べる</a>
+        <a class="btn btn-ghost" href="list">漏洩事案一覧</a>
       </div>
 
       <ul class="trust">
@@ -170,7 +170,7 @@
     <h2>どう照合しているか</h2>
     <p class="sec-lead">
       Gmailの検索欄に <code>from:(ドメイン OR ブランド語 OR "表示名")</code> という検索を投げ、
-      結果一覧の行に出る差出人のアドレス・表示名・日付だけを読みます。1回に16社ぶんをまとめます（設定で変更できます）。
+      結果一覧の行に出る差出人のアドレス・表示名・日付だけを読みます。1回に16件ぶんをまとめます（設定で変更できます）。
       一致は1種類にまとめず、確度で3段階に分けて表示します。
     </p>
 
@@ -185,12 +185,12 @@
         <div class="tier-h"><span class="badge">関連ドメイン一致</span><span class="tier-s s-check">要確認</span></div>
         <p><b>ドメインは違うが、ブランド部分が一致。</b>
           <code>news@example-mail.com</code> のような配信専用の別ドメインを拾うためです。
-          <b>同じ語を使う別会社の可能性があります。</b>結果画面には差出人アドレスをそのまま並べるので、そこで確かめてください。</p>
+          <b>同じ語を使う別組織の可能性があります。</b>結果画面には差出人アドレスをそのまま並べるので、そこで確かめてください。</p>
       </div>
       <div class="tier">
         <div class="tier-h"><span class="badge">表示名一致</span><span class="tier-s s-weak">弱い</span></div>
         <p><b>ドメインは一致せず、差出人の表示名だけが一致。</b>
-          <b>その名前を騙るフィッシングメールも、名前が一部重なる別会社も当たります。</b>
+          <b>その名前を騙るフィッシングメールも、名前が一部重なる別組織も当たります。</b>
           消さずに、いちばん弱い一致という印を付けたまま出します。</p>
       </div>
     </div>
@@ -200,19 +200,19 @@
       <div class="method-b">
         <dl>
           <dt>一致は「あなたの情報が流出した」という意味ではありません</dt>
-          <dd>一致が示すのは<b>そのサービスを使っていた可能性が高い</b>ことだけです。漏洩の対象は「特定の期間に登録した会員」のように範囲が切られていることが多く、<b>自分がその範囲に入っていたかは、各社の公式発表と個別の通知にしか書かれていません。</b>差出人しか読まないこの作りでは、そこは原理的に判定できません。</dd>
+          <dd>一致が示すのは<b>そのサービスを使っていた可能性が高い</b>ことだけです。漏洩の対象は「特定の期間に登録した会員」のように範囲が切られていることが多く、<b>自分がその範囲に入っていたかは、各組織の公式発表と個別の通知にしか書かれていません。</b>差出人しか読まないこの作りでは、そこは原理的に判定できません。</dd>
 
           <dt>「該当なし」は安全の証明ではありません</dt>
           <dd>別のメールアドレスで登録したサービス、メールを一度も受け取っていないサービス（店頭や紙で登録したものなど）、メールを消したサービスは検出できません。ゴミ箱と迷惑メールは既定では検索しません（設定で含められます）。</dd>
 
           <dt>拾いすぎる側</dt>
-          <dd>表示名は<b>部分一致</b>で、日本語は2文字から照合します。そのため登録名を含む別会社の差出人も、その名前を騙るメールも当たります。全<span id="mt-cases">—</span>件のうち<b><span id="mt-nodomain">—</span>件（<span id="mt-nodomain-pct">—</span>%）は公表資料からドメインを取り出せず、表示名だけが頼りです。</b>関連ドメイン一致も、同じ語を使う別会社を拾うことがあります。いずれも<b>消さずに、どの段階で当たったかを必ず表示する</b>方針です。弱い一致を黙って強い一致に混ぜないことが、この作りでできる唯一の正直さだと考えています。</dd>
+          <dd>表示名は<b>部分一致</b>で、日本語は2文字から照合します。そのため登録名を含む別組織の差出人も、その名前を騙るメールも当たります。全<span id="mt-cases">—</span>件のうち<b><span id="mt-nodomain">—</span>件（<span id="mt-nodomain-pct">—</span>%）は表示名だけで照合します。</b>関連ドメイン一致も、同じ語を使う別組織を拾うことがあります。いずれも<b>消さずに、どの段階で当たったかを必ず表示する</b>方針です。一致の種類を結果画面で確認してください。</dd>
 
           <dt>読み落とす側</dt>
           <dd>拾いすぎを抑えるために、意図的に広げていない所があります。ブランド部分が<span id="mt-minbrand">—</span>文字以下のドメイン（<span id="mt-short">—</span>件）は広げません。短い英字は無関係な語に当たるためで、その代わり <code>abc.co.jp</code> が登録されていても <code>abc-card.co.jp</code> は一致しません。自治体・政府系のドメイン（<span id="mt-geo">—</span>件）も広げません。<code>pref.◯◯.jp</code> と <code>city.◯◯.◯◯.jp</code> は別の組織なのに、ブランド部分はどちらも同じ県名になってしまうからです。<code>mail</code>・<code>news</code>・<code>group</code> のような一般語も照合に使いません。</dd>
 
           <dt>データ側の限界</dt>
-          <dd>収録しているのは<b>日本国内で公表された事案だけ</b>で、海外サービスの漏洩は入っていません。照合に使っているのはドメイン<span id="mt-domains">—</span>件と表示名<span id="mt-names">—</span>件です。<b>グループ会社・親会社・プレスリリース配信サイト・業界共用ドメイン（信用金庫の共用ドメインなど）・省庁ドメインは、無関係な組織の利用者まで巻き込むため除外しています。</b>件数や漏洩項目は公表時点の値で、続報により変わります。集め方は<a href="list">一覧ページ</a>に書いています。</dd>
+          <dd>収録しているのは<b>日本国内で公表された事案だけ</b>で、海外サービスの漏洩は入っていません。照合に使っているのはドメイン<span id="mt-domains">—</span>件と表示名<span id="mt-names">—</span>件です。<b>グループ会社・親会社・プレスリリース配信サイト・業界共用ドメイン（信用金庫の共用ドメインなど）・省庁ドメインは、無関係な組織の利用者まで巻き込むため除外しています。</b>件数や漏洩項目は公表時点の値で、続報により変わります。<b><span id="mt-listing">—</span>件は差出人との照合対象に含まれず、一覧にだけ掲載されます。</b>自治体の書類事故などは、一覧で内容を確認してください。集め方は<a href="list">一覧ページ</a>に書いています。</dd>
 
           <dt>自分で確かめる</dt>
           <dd>照合は <a href="https://github.com/M2AI-jp/leakscan/blob/main/extension/lib/match.js">extension/lib/match.js</a> の1ファイルに全部入っています。通信もDOM操作もしない純粋な関数で、<a href="https://github.com/M2AI-jp/leakscan/blob/main/test/match.test.js">検査</a>も公開しています。<b>上の件数は、このページが読み込んだ <a href="data/breaches.json">breaches.json</a> を、拡張機能とまったく同じコードで数えた値です。</b>手で書いた数字ではないので、データが増えれば勝手に変わります。</dd>
@@ -233,7 +233,7 @@
         <p>Gmailの差出人を公表済みの漏洩事案と照合する無料ツール。マツナイ合同会社が運営しています。</p>
       </div>
       <nav class="foot-links" aria-label="フッター">
-        <a href="list">漏洩企業一覧</a>
+        <a href="list">漏洩事案一覧</a>
         <a href="install">自分でダウンロード</a>
         <a href="privacy">プライバシーポリシー</a>
         <a href="https://github.com/M2AI-jp/leakscan">GitHub</a>
@@ -246,7 +246,7 @@
     <div class="foot-cols">
       <div>
         <h4>このツールの限界</h4>
-        <p>「該当なし」は安全の証明ではありません。別アドレスで登録したサービスは検出できません。該当＝流出確定でもなく、対象かは各社の公式発表でご確認ください。 <a href="#match">照合の仕組みと限界</a></p>
+        <p>「該当なし」は安全の証明ではありません。別アドレスで登録したサービスは検出できません。該当＝流出確定でもなく、対象かは各組織の公式発表でご確認ください。 <a href="#match">照合の仕組みと限界</a></p>
       </div>
       <div>
         <h4>無保証について</h4>
@@ -254,7 +254,7 @@
       </div>
       <div>
         <h4>掲載データについて</h4>
-        <p>各社の公表資料・報道をもとにした二次情報です。件数や漏洩項目は公表時点のもので、続報により変わります。掲載企業を非難する目的ではありません。</p>
+        <p>各組織の公表資料・報道をもとにした二次情報です。件数や漏洩項目は公表時点のもので、続報により変わります。掲載組織を非難する目的ではありません。</p>
       </div>
     </div>
 
@@ -265,6 +265,7 @@
       <span class="dot">・</span><span>データ更新 <span id="updated">—</span></span>
       <span class="dot">・</span><span>解析・Cookieなし</span>
     </div>
+    <div class="mt-14">公開データの一部は、<a href="https://hackd.jp/">HackD｜日本のサイバー被害記録</a>と<a href="https://breachcheckjp.com/">個人情報漏えい事案チェッカー（breachcheckjp.com）</a>を加工して作成しています（<a href="https://creativecommons.org/licenses/by/4.0/deed.ja">CC BY 4.0</a>）。</div>
     <div class="copyright">© 2024 マツナイ合同会社</div>
   </div>
 </footer>
@@ -292,7 +293,7 @@
       }, 120);
     });
     document.getElementById('h-cases').textContent = entries.length + '件';
-    document.getElementById('h-cos').textContent = new Set(entries.map((e) => e.company)).size + '社';
+    document.getElementById('h-cos').textContent = new Set(entries.map((e) => e.company)).size + '組織';
     // 日本の人口（概数）との比。延べ件数なので「倍」は規模の目安として出す。
     const JP_POP = 124000000;
     document.getElementById('h-mult').textContent =
@@ -322,13 +323,14 @@
        ここに数字を手で書くと、データが増えた日に古い値だけが残る。 */
     var MT = window.LEAKSCAN_MATCH;
     if (MT) {
-      var mt = { domains: 0, names: 0, nodomain: 0, short: 0, geo: 0 };
+      var mt = { domains: 0, names: 0, nodomain: 0, listing: 0, short: 0, geo: 0 };
       entries.forEach(function (e) {
         var ds = (e.match && e.match.domains) || [];
         var ns = (e.match && e.match.names) || [];
         mt.domains += ds.length;
         mt.names += ns.length;
-        if (!ds.length) mt.nodomain++;
+        if (!ds.length && ns.length && !e.listing_only) mt.nodomain++;
+        if (e.listing_only || (!ds.length && !ns.length)) mt.listing++;
         ds.forEach(function (d) {
           if (MT.isGeoOrGov(d)) { mt.geo++; return; }
           if (MT.brandLabel(d).length < MT.MIN_BRAND) mt.short++;
@@ -343,6 +345,7 @@
       putMt('mt-domains', jp(mt.domains));
       putMt('mt-names', jp(mt.names));
       putMt('mt-nodomain', jp(mt.nodomain));
+      putMt('mt-listing', jp(mt.listing));
       putMt('mt-nodomain-pct', entries.length ? Math.round((mt.nodomain / entries.length) * 100) : 0);
       putMt('mt-minbrand', MT.MIN_BRAND - 1);
       putMt('mt-short', jp(mt.short));

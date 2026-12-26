@@ -1,8 +1,8 @@
 {
-  "version": "0.1.8",
-  "file": "leakscan-0.1.8.zip",
-  "size": 114779,
-  "sha256": "694bca7ecff72a210b10ff45b9572acf0da2889b0d17b588fe10ec8bc9beb1f8",
-  "entries": 590,
-  "built": "2026-11-07"
+  "version": "0.1.9",
+  "file": "leakscan-0.1.9.zip",
+  "size": 697216,
+  "sha256": "26ecd3a1df875389a0f40753e22b33058bc610d31001fd9b5523f322ac9e68c5",
+  "entries": 4040,
+  "built": "2026-12-26"
 }

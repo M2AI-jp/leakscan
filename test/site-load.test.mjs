@@ -47,6 +47,11 @@ const ok = async (name, fn) => {
   catch (e) { fail++; console.error('NG ' + name + '\n   ' + (e && e.message)); }
 };
 
+await ok('億単位で整数の末尾のゼロを落とさない', () => {
+  assert.equal(boot({}).fmtNum(1000000000), '10億件');
+  assert.equal(boot({}).fmtNum(1035574666), '10.36億件');
+});
+
 /* ---------------------------------------------- 事案が増えた日 */
 await ok('GitHubのデータが新しければ、そちらの事案を出す', async () => {
   const L = boot({
@@ -59,6 +64,18 @@ await ok('GitHubのデータが新しければ、そちらの事案を出す', a
   assert.equal(r.from, 'github');
   assert.equal(r.entries.length, 2);
   assert.equal(r.meta.updated, '2026-11-07');
+});
+
+await ok('同じ日の更新でも改訂番号の新しい事案を出す', async () => {
+  const L = boot({
+    'data/meta.json': base({ dataRevision: 2 }),
+    'data/breaches.json': ENT_SITE,
+    [GH + 'meta.json']: base({ dataRevision: 3 }),
+    [GH + 'breaches.json']: ENT_GH
+  });
+  const r = await L.load();
+  assert.equal(r.from, 'github');
+  assert.equal(r.entries.length, 2);
 });
 
 /* ---------------------------------------------- 新しい事案が無かった日 */

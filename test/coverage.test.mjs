@@ -3,6 +3,7 @@ import { mkdtempSync, mkdirSync, cpSync, writeFileSync, readFileSync, rmSync } f
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { execFileSync } from 'node:child_process';
+import { revision } from '../scripts/lib/review.mjs';
 const dir = mkdtempSync(join(tmpdir(), 'leakscan-'));
 try {
   cpSync(new URL('../scripts',import.meta.url), join(dir,'scripts'), {recursive:true});
@@ -19,7 +20,14 @@ try {
   assert.equal(entries.length,64);
   assert.deepEqual(entries.find(e=>e.company==='ABC').match.names,[]);
   assert.deepEqual(read('review/feed.json').map(x=>x.id),[incidents[64].id]);
+  save('review/decisions.json',[{id:incidents[64].id,revision:revision(incidents[64]),action:'exclude'}]);
+  run('coverage');
+  assert.deepEqual(read('review/feed.json'),[]);
   incidents[64].leaked_data=['phone'];
+  save('snapshot',{incidents}); run('autoadd'); run('coverage');
+  assert.equal(read('review/feed.json')[0].reason,'確認後に配信内容が変更されました');
+  assert.equal(read('data/breaches.json').length,64);
+  save('review/decisions.json',[]);
   save('snapshot',{incidents}); run('autoadd'); run('coverage');
   assert.equal(read('data/breaches.json').length,65);
   assert.deepEqual(read('review/feed.json'),[]);

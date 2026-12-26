@@ -1117,3 +1117,8 @@ section > .wrap > h2 { color: var(--fg-strong); }
 /* フッタの「限界」から節へ繋ぐリンク。既定では本文と同じ色で、
    リンクだと分からなかった。 */
 .foot-cols p a { color: var(--accent); text-decoration: underline; text-underline-offset: 2px; }
+
+/* 画面外の事案の描画は、スクロールで近づくまで待つ。 */
+.entries .entry { content-visibility: auto; contain-intrinsic-size: auto 270px; }
+.toolbar select { max-width: 100%; }
+.filter-hint { margin: 18px 0; font-size: 14px; color: var(--fg-muted); line-height: 1.7; }

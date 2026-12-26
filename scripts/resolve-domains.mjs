@@ -5,7 +5,7 @@
  * 「公式発表へのリンク」からホスト名を取り、それだけを採用する。
  * 企業自身のドメインで公表されている事実が根拠になる。
  */
-import { readFileSync, writeFileSync } from 'node:fs';
+import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
 
@@ -22,7 +22,7 @@ const NOT_OWN = [
   'prtimes.jp', 'kyodonewsprwire.jp', 'atpress.ne.jp', 'value-press.com', 'dreamnews.jp',
   'nikkei.com', 'yahoo.co.jp', 'asahi.com', 'yomiuri.co.jp', 'mainichi.jp', 'sankei.com',
   'itmedia.co.jp', 'impress.co.jp', 'nhk.or.jp', 'jiji.com', 'news.yahoo.co.jp',
-  'seory.co.jp', 'x.com', 'twitter.com', 'facebook.com', 'youtube.com', 'note.com',
+  'seory.co.jp', 'hackd.jp', 'breachcheckjp.com', 'security.qutori.jp', 'leakindex.jp', 'x.com', 'twitter.com', 'facebook.com', 'youtube.com', 'note.com',
   'google.com', 'docs.google.com', 'drive.google.com', 'amazonaws.com', 'cloudfront.net',
   'hatena.ne.jp', 'ameblo.jp', 'wixsite.com', 'jpcert.or.jp', 'ipa.go.jp', 'ppc.go.jp'
 ];
@@ -56,16 +56,19 @@ function registrable(host) {
   return i >= 0 ? h.slice(i) : h;
 }
 
+const historyPath = join(ROOT, 'review/domain-attempts.json');
+const history = existsSync(historyPath) ? JSON.parse(readFileSync(historyPath, 'utf8')) : {};
 const targets = db.filter(
-  (e) => e.auto && !(e.match.domains || []).length &&
+  (e) => !e.listing_only && e.auto && !(e.match.domains || []).length &&
          (e.sources || []).some((s) => s.url.includes('incidents.seory.co.jp'))
-).slice(0, LIMIT);
+).sort((a,b) => (history[a.id] || '').localeCompare(history[b.id] || '') || a.id.localeCompare(b.id)).slice(0, LIMIT);
 
 console.log(`対象 ${targets.length} 件（自動追記でドメイン未設定）`);
 
 let resolved = 0, official = 0, skipped = [];
 
 for (const e of targets) {
+  history[e.id] = new Date().toISOString();
   const src = e.sources.find((s) => s.url.includes('incidents.seory.co.jp'));
   await new Promise((r) => setTimeout(r, 700));   // 相手サーバへの配慮
   /* 情報源は断続的に 403 を返すので、1件あたり2回まで試す */
@@ -107,6 +110,7 @@ for (const e of targets) {
   console.log(`  ${e.company}  →  ${picked}`);
 }
 
+writeFileSync(historyPath, JSON.stringify(history, null, 2) + '\n');
 writeFileSync(join(ROOT, 'data/breaches.json'), JSON.stringify(db, null, 2) + '\n');
 console.log(`\nドメインを補完: ${resolved} 件 / 公式発表を出典に追加: ${official} 件`);
 if (skipped.length) {

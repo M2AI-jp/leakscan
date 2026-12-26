@@ -103,6 +103,7 @@
             "card",
             "bank",
             "id_document",
+            "my_number",
             "purchase_history",
             "member_id",
             "login_credential",
@@ -110,7 +111,9 @@
             "medical",
             "employment",
             "identifier",
-            "unknown"
+            "unknown",
+            "license_number",
+            "grades"
           ]
         }
       },
@@ -136,7 +139,10 @@
           "malware",
           "ransomware",
           "misconfiguration",
-          "unknown"
+          "unknown",
+          "mis_send",
+          "lost_device",
+          "insider"
         ]
       },
       "ai_link": {
@@ -175,6 +181,17 @@
       "auto": {
         "type": "boolean",
         "description": "情報源から自動生成した事案。人の確認を経ていないため、照合用ドメインは空で確度は保守側。"
+      },
+      "official": {
+        "type": "boolean"
+      },
+      "hackd_fingerprint": {
+        "type": "string",
+        "pattern": "^[0-9a-f]{64}$"
+      },
+      "listing_only": {
+        "type": "boolean",
+        "description": "差出人から対象者を判別できないため、一覧にのみ掲載する事案です。"
       }
     }
   }

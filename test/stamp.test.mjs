@@ -64,6 +64,10 @@ ok('version も更新日に合う（二つが食い違わない）', () => {
   assert.equal(meta().version, today.replace(/-/g, '.'));
 });
 
+ok('データの改訂番号が増える', () => {
+  assert.equal(meta().dataRevision, (before.dataRevision || 0) + 1);
+});
+
 ok('指紋が変わっている', () => {
   assert.notEqual(meta().fingerprint, before.fingerprint);
 });

@@ -33,6 +33,7 @@ const fingerprint = createHash('sha256').update(JSON.stringify(entries)).digest(
 const jstToday = () => new Date(Date.now() + 9 * 3600 * 1000).toISOString().slice(0, 10);
 const stamped = meta.fingerprint !== fingerprint;
 if (stamped) {
+  meta.dataRevision = (Number.isSafeInteger(meta.dataRevision) && meta.dataRevision >= 0 ? meta.dataRevision : 0) + 1;
   meta.fingerprint = fingerprint;
   meta.updated = jstToday();
   meta.version = meta.updated.replace(/-/g, '.');
@@ -170,7 +171,7 @@ const yearNote = !brandYear
       + ' extension/manifest.json と site/*.html の見出し・タイトル、scripts/og.mjs を見直してください'
     : `収録年: ${dataYears.join('・')}（商品名の ${brandYear} と一致）`;
 
-console.log(`${entries.length} 件 / ${stats.companies} 社 / ドメイン ${stats.domains} 件`);
+console.log(`${entries.length} 件 / ${stats.companies} 組織 / ドメイン ${stats.domains} 件`);
 console.log('生成: data/breaches.csv, data/domains.tsv, data/stats.json');
 console.log(stamped
   ? `更新日: ${meta.updated} に押した（事案の中身が変わったため）`

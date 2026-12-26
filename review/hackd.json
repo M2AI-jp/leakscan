@@ -1,0 +1,30 @@
+[
+  {
+    "id": "hackd-2bb3494eee5178e5baeb",
+    "organization": "株式会社日経ナショナル ジオグラフィック",
+    "url": "https://hackd.jp/ja/incidents/nikkei-account-compromise-2026-2/",
+    "reason": "確認できた日経ナショナルジオグラフィックへの影響は10月16日公表の開発用クラウド侵害であり、候補のMicrosoft 365事案との対応は確認できません。",
+    "fingerprint": "564d955e0be46e6394b3baa33497c29f931127cf20b306a9cc6a5612673b4903"
+  },
+  {
+    "id": "hackd-33417dd8ecb944399012",
+    "organization": "ヨシケイ開発株式会社",
+    "url": "https://hackd.jp/ja/incidents/nichirei-unauthorized-access-2026/",
+    "reason": "ニチレイ全体の事故は確認できましたが、ヨシケイ開発の個人情報への影響を示す個別公表は検索で確認できませんでした。",
+    "fingerprint": "e99e6177d1399e7e343462e5993cecbde091ad7db42de6d3f188dcddfdceb212"
+  },
+  {
+    "id": "hackd-4c6c87a0fc701d2093ce",
+    "organization": "TEIKOKU SOUTH ASIA",
+    "url": "https://hackd.jp/ja/incidents/teikoku-electric-mfg-account-compromise-2026/",
+    "reason": "4月28日の公式発表で受信メールの閲覧可能性は確認できましたが、メールに含まれる個人情報の範囲は明記されていません。",
+    "fingerprint": "09af616511ad67b061be5071edfc6ae0fdf6751e6cf0d8dce3dbe81281fb7d60"
+  },
+  {
+    "id": "hackd-7328123345084b261549",
+    "organization": "株式会社デンソー",
+    "url": "https://hackd.jp/ja/incidents/denso-unauthorized-access-2026/",
+    "reason": "公式発表では海外拠点の社外関係者情報などの流出可能性を示していますが、個人情報を含むか具体的な項目を確認できませんでした。",
+    "fingerprint": "ac84981031c5106ff38d2e58f3b219fd230fe3b1608f9ab12d0e3e95de451c1d"
+  }
+]

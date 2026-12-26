@@ -4,7 +4,7 @@ domain	id	service	company	disclosed
 109cinemas.net	auto-20261201-4d0378	109シネマズ	109シネマズ	2026-12-01
 114bank.co.jp	auto-20261112-0513b9	株式会社百十四銀行	株式会社百十四銀行	2026-11-12
 18shinwabank.co.jp	auto-20261105-cafc09	株式会社十八親和銀行	株式会社十八親和銀行	2026-11-05
-24028-net.jp	auto-20261211-5805b8	西松屋	西松屋	2026-12-11
+24028-net.jp	auto-20261211-5805b8	西松屋	株式会社西松屋チェーン	2026-12-11
 2nd-rtl.com	auto-20261220-17ed37	株式会社セカンドリテイリング	株式会社セカンドリテイリング	2026-12-20
 2rinkan.jp	auto-20260423-3d2a92	株式会社2りんかんイエローハット	株式会社2りんかんイエローハット	2026-04-23
 2rinkan.jp	auto-20261106-3d2a92	株式会社2りんかんイエローハット	株式会社2りんかんイエローハット	2026-11-06
@@ -20,7 +20,7 @@ activityjapan.com	auto-20260728-12795f	株式会社アクティビティジャ�
 adire.jp	auto-20261125-a4670b	弁護士法人AdIre法律事務所	弁護士法人AdIre法律事務所	2026-11-25
 advancesoft.jp	auto-20261023-723e07	アドバンスソフト株式会社	アドバンスソフト株式会社	2026-10-23
 aena.co.jp	aena-2026-10	アエナ オンラインショップ	アエナ	2026-10-14
-aflac.co.jp	aflac-2026-08	アフラック 契約者情報	アフラック生命保険	2026-08-01
+aflac.co.jp	aflac-2026-08	アフラック 契約者情報	アフラック生命保険	2026-06-30
 ageless.co.jp	auto-20261113-20d6a8	株式会社エイジレス	株式会社エイジレス	2026-11-13
 agileware.jp	auto-20261118-a0c292	株式会社アジャイルウェア	株式会社アジャイルウェア	2026-11-18
 ainj.co.jp	auto-20261117-070fe1	株式会社アインファーマシーズ	株式会社アインファーマシーズ	2026-11-17
@@ -28,6 +28,7 @@ aioinissaydowa.co.jp	auto-20261103-309a57	あいおいニッセイ同和損保	�
 air-closet.com	auto-20261118-1c26f6	株式会社エアークローゼット	株式会社エアークローゼット	2026-11-18
 airdo.jp	airdo-2026-11	メール配信	AIRDO	2026-11-04
 akachan.jp	auto-20261203-bedef0	株式会社赤ちゃん本舗	株式会社赤ちゃん本舗	2026-12-03
+akatake.co.jp	akatake-20260813	社内サーバー	赤武エンジニアリング株式会社	2026-08-13
 akibaoo.co.jp	auto-20261221-b72167	ハーマンズ株式会社	ハーマンズ株式会社	2026-12-21
 akishimagas.co.jp	auto-20261219-3e1c6e	昭島ガス株式会社	昭島ガス株式会社	2026-12-19
 akuru-inc.com	auto-20261203-04b98e	株式会社アクル	株式会社アクル	2026-12-03
@@ -140,15 +141,17 @@ cersi.jp	auto-20261026-4c90ff	一般社団法人企業環境リスク解決機�
 chariloto.jp	auto-20261024-0ed570	株式会社チャリ・ロト	株式会社チャリ・ロト	2026-10-24
 charmingcare.jp	auto-20261022-012840	一般社団法人チャーミングケア	一般社団法人チャーミングケア	2026-10-22
 checkinn.jp	auto-20261207-9a9059	Check Inn株式会社	Check Inn株式会社	2026-12-07
+chiba-u.ac.jp	school-review-2919	Microsoft 365の共有フォルダ	千葉大学	2026-04-17
 chibakogyo-bank.co.jp	auto-20261106-9462fb	ちば興銀	ちば興銀	2026-11-06
 chiikawabakery.jp	auto-20261030-3a35ff	株式会社エルティーアール	株式会社エルティーアール	2026-10-30
-chiikawamarket.jp	auto-20261113-69b6b3	ちいかわマーケットちいかわくじ	ちいかわマーケットちいかわくじ	2026-11-13
+chiikawamarket.jp	auto-20261113-69b6b3	ちいかわマーケットちいかわくじ	株式会社グレイ・パーカー・サービス	2026-11-13
 chobirich.com	chobirich-2026-11	ちょびリッチ	ちょびリッチ	2026-11-04
 chuden.co.jp	auto-20260804-b01b43	中部電力株式会社	中部電力株式会社	2026-08-04
 chuden.co.jp	auto-20261026-b01b43	中部電力株式会社	中部電力株式会社	2026-10-26
 chugoku-np.co.jp	auto-20261212-9817e5	中国新聞社	中国新聞社	2026-12-12
 chuo-alps.com	auto-20261106-33427f	中央アルプス観光株式会社	中央アルプス観光株式会社	2026-11-06
 city.adachi.tokyo.jp	auto-20260824-7931a5	足立区	足立区	2026-08-24
+city.chiba.jp	notice-0-0	ちばし安全・安心メール等の情報配信サービス	千葉市	2026-10-16
 city.chikugo.lg.jp	auto-20261207-dd0288	筑後市	筑後市	2026-12-07
 city.chitose.lg.jp	auto-20261027-ef3946	千歳市	千歳市	2026-10-27
 city.chuo.lg.jp	auto-20261030-d185df	中央区	中央区	2026-10-30
@@ -168,6 +171,7 @@ city.kashiwa.lg.jp	auto-20261113-11e241	柏市	柏市	2026-11-13
 city.katsushika.lg.jp	auto-20261016-03ca91	葛飾区	葛飾区	2026-10-16
 city.katsushika.lg.jp	auto-20261223-03ca91	葛飾区	葛飾区	2026-12-23
 city.kawasaki.jp	auto-20261102-dc22e8	川崎市	川崎市	2026-11-02
+city.kawasaki.jp	notice-0-7	宮前生活環境事業所のごみ収集車	川崎市	2026-12-07
 city.kishiwada.lg.jp	auto-20261205-952e76	岸和田市	岸和田市	2026-12-05
 city.kita.lg.jp	auto-20261115-043bf6	北区	北区	2026-11-15
 city.kitakyushu.lg.jp	auto-20261014-a7767b	北九州市	北九州市	2026-10-14
@@ -191,13 +195,52 @@ city.nerima.tokyo.jp	auto-20260213-e31679	練馬区	練馬区	2026-02-13
 city.nerima.tokyo.jp	auto-20260909-e31679	練馬区	練馬区	2026-09-09
 city.nerima.tokyo.jp	auto-20261209-e31679	練馬区	練馬区	2026-12-09
 city.niigata.lg.jp	auto-20261113-3eb2ff	新潟市	新潟市	2026-11-13
-city.osaka.lg.jp	auto-20261103-e812dc	大阪市	大阪市	2026-11-03
+city.osaka.lg.jp	auto-20261103-e812dc	大阪市行政オンラインシステム	大阪市	2026-11-03
+city.osaka.lg.jp	osaka-0000670431	西成区役所における結核健診の受診票の紛失	大阪市	2026-01-13
+city.osaka.lg.jp	osaka-0000672499	住之江区役所における選挙関係文書の誤送付による個人情報の漏えい	大阪市	2026-02-03
+city.osaka.lg.jp	osaka-0000674351	こども青少年局におけるメール誤送信による個人情報の漏えい	大阪市	2026-02-27
+city.osaka.lg.jp	osaka-0000675331	大阪市立中学校における個人情報を含む文書の一時紛失	大阪市	2026-03-12
+city.osaka.lg.jp	osaka-0000675429	大阪市立小学校における個人情報を含む文書の誤配付	大阪市	2026-03-13
+city.osaka.lg.jp	osaka-0000675916	大阪マラソン2026における個人情報の漏えい	大阪市	2026-03-25
+city.osaka.lg.jp	osaka-0000676247	東成区役所保健福祉課における介護用品支給事業の公文書の紛失	大阪市	2026-03-27
+city.osaka.lg.jp	osaka-0000676256	東淀川区役所における選挙関係文書の紛失	大阪市	2026-03-26
+city.osaka.lg.jp	osaka-0000678874	大阪市立小学校における個人情報を含む文書の紛失	大阪市	2026-05-13
 city.osaka.lg.jp	osaka-0000679194	生野区役所	大阪市	2026-05-19
 city.osaka.lg.jp	osaka-0000680432	大阪市保健所	大阪市	2026-06-04
+city.osaka.lg.jp	osaka-0000681675	あべの市税事務所における固定資産税・都市計画税（家屋）の課税誤り及び個人情報の漏えい	大阪市	2026-06-22
+city.osaka.lg.jp	osaka-0000681685	あべの市税事務所における固定資産税・都市計画税（土地）の課税誤り及び個人情報の漏えい	大阪市	2026-06-22
+city.osaka.lg.jp	osaka-0000681757	大阪市立小学校における個人情報を含む児童の絵画作品の紛失	大阪市	2026-06-19
+city.osaka.lg.jp	osaka-0000681837	大阪市立小学校におけるミマモルメ誤配信による個人情報等の漏えい	大阪市	2026-06-19
+city.osaka.lg.jp	osaka-0000682244	こども青少年局におけるクラウドサービスの閲覧権限設定誤りによる個人情報等の漏えい	大阪市	2026-06-26
+city.osaka.lg.jp	osaka-0000682486	こども青少年局におけるメール誤送信による個人情報の漏えい	大阪市	2026-06-30
+city.osaka.lg.jp	osaka-0000683607	大阪市立中学校における個人情報を含む文書の誤配付	大阪市	2026-07-13
+city.osaka.lg.jp	osaka-0000683842	大阪市立小学校における個人情報を含む文書の誤配付	大阪市	2026-07-16
+city.osaka.lg.jp	osaka-0000684366	西区役所広報紙配付委託業者における個人情報漏えい	大阪市	2026-07-27
+city.osaka.lg.jp	osaka-0000685766	こども青少年局におけるクラウドサービス上の添付資料誤りによる個人情報等の漏えい	大阪市	2026-08-20
+city.osaka.lg.jp	osaka-0000685813	大阪市立美術館におけるメール誤送信による個人情報の漏えい	大阪市	2026-08-19
 city.osaka.lg.jp	osaka-0000687145	大阪市立総合生涯学習センター	大阪市	2026-09-08
+city.osaka.lg.jp	osaka-0000687217	大阪市立小学校における個人情報を含む文書の誤配付	大阪市	2026-09-09
+city.osaka.lg.jp	osaka-0000687493	採用試験録画面接システム事業者における個人情報の漏えいの可能性	大阪市	2026-09-15
 city.osaka.lg.jp	osaka-0000687654	大阪市立美術館	大阪市	2026-09-24
+city.osaka.lg.jp	osaka-0000688056	児童いきいき放課後事業運営・管理事業者における個人情報の漏えいの可能性	大阪市	2026-09-30
 city.osaka.lg.jp	osaka-0000688772	大阪歴史博物館	大阪市	2026-10-08
+city.osaka.lg.jp	osaka-0000688977	大阪市保健所における個人情報を含む書類の紛失	大阪市	2026-10-16
+city.osaka.lg.jp	osaka-0000689080	住之江区役所における民間事業者を活用した課外学習支援事業に係る個人情報等漏えい	大阪市	2026-10-20
+city.osaka.lg.jp	osaka-0000689168	咲くやこの花賞受賞者等支援事業企画運営業務委託事業者による個人情報の漏えい	大阪市	2026-10-15
+city.osaka.lg.jp	osaka-0000689349	西区役所における民間事業者を活用した課外学習支援事業に係る個人情報等漏えい	大阪市	2026-10-20
+city.osaka.lg.jp	osaka-0000689857	西淀川区役所における民間事業者を活用した課外学習支援事業に係る個人情報等漏えい	大阪市	2026-10-26
+city.osaka.lg.jp	osaka-0000690861	児童いきいき放課後事業運営・管理事業者における個人情報の漏えいの可能性（第2報）	大阪市	2026-11-09
+city.osaka.lg.jp	osaka-0000691115	大阪市プレミアム付商品券2026事業において利用するメール配信サービスでの情報漏えいの可能性（第1報）	大阪市	2026-11-06
+city.osaka.lg.jp	osaka-0000691211	大阪歴史博物館において利用する電子チケット販売・管理サービスでの情報漏えいの可能性（第1報）	大阪市	2026-11-09
+city.osaka.lg.jp	osaka-0000691595	「令和8年度浪速区中学生の学力向上支援事業」における個人情報の漏えい	大阪市	2026-11-13
+city.osaka.lg.jp	osaka-0000691734	大阪市立こども文化センターにおいて利用する電子チケット販売・管理サービスでの情報漏えいの可能性（第1報）	大阪市	2026-11-17
+city.osaka.lg.jp	osaka-0000692983	消防局の消防情報システムの運用保守業務における個人情報を含むSSDの紛失	大阪市	2026-12-02
+city.osaka.lg.jp	osaka-0000693951	福祉局における情報公開請求にかかる個人情報等の漏えい	大阪市	2026-12-15
+city.osaka.lg.jp	osaka-0000694164	大阪市子育て応援ヘルパー派遣事業利用者における個人情報の漏えい	大阪市	2026-12-23
 city.osaka.lg.jp	osaka-0000695173	大阪市立美術館	大阪市	2026-12-22
+city.osaka.lg.jp	osaka-0000695312	大阪市立自然史博物館における個人情報の漏えい	大阪市	2026-12-23
+city.osaka.lg.jp	osaka-0000695537	弁天町市税事務所における固定資産税・都市計画税（家屋）の課税誤り及び個人情報の漏えい	大阪市	2026-12-25
+city.osaka.lg.jp	osaka-0000695596	大阪市立小学校における個人情報を含む文書の誤配付	大阪市	2026-12-24
 city.osaka.lg.jp	osaka-fire-20260820	消防局北消防署	大阪市	2026-08-20
 city.osaka.lg.jp	osaka-library-20261216	早川福祉会館点字図書室	大阪市	2026-12-16
 city.ota.gunma.jp	auto-20261112-f4730a	太田市	太田市	2026-11-12
@@ -216,10 +259,15 @@ city.sendai.jp	auto-20261106-5b2340	仙台市	仙台市	2026-11-06
 city.shibukawa.lg.jp	auto-20261204-f922c4	渋川市	渋川市	2026-12-04
 city.shibuya.tokyo.jp	auto-20261028-5f823c	渋谷区	渋谷区	2026-10-28
 city.shimotsuke.lg.jp	auto-20261022-2bab64	下野市	下野市	2026-10-22
+city.shinagawa.tokyo.jp	notice-29-29	会計年度任用職員の採用手続き	品川区	2026-03-16
+city.shinagawa.tokyo.jp	notice-29-30	就学通知	品川区	2026-02-06
+city.shinagawa.tokyo.jp	notice-29-31	豊葉の杜学園の校外学習	品川区	2026-06-01
+city.shinagawa.tokyo.jp	notice-29-32	しながわ電気・ガス料金緊急支援事業	品川区	2026-10-29
 city.shizuoka.lg.jp	auto-20261224-51de89	静岡市	静岡市	2026-12-24
 city.shizuoka.lg.jp	auto-20261224-8028ae	静岡市	静岡市	2026-12-24
 city.shizuoka.lg.jp	auto-20261224-e674ae	静岡市	静岡市	2026-12-24
 city.shizuoka.lg.jp	auto-20261224-edd396	静岡市	静岡市	2026-12-24
+city.shunan.lg.jp	shunan-usb-20261118	市立中学校のUSBメモリ	周南市	2026-11-18
 city.suginami.tokyo.jp	auto-20261014-c01cd8	杉並区	杉並区	2026-10-14
 city.suginami.tokyo.jp	auto-20261218-c01cd8	杉並区	杉並区	2026-12-18
 city.suzuka.lg.jp	auto-20261105-1191fa	鈴鹿市	鈴鹿市	2026-11-05
@@ -232,6 +280,8 @@ city.takatsuki.osaka.jp	auto-20261204-b3a73b	高槻市	高槻市	2026-12-04
 city.takatsuki.osaka.jp	auto-20261207-b3a73b	高槻市	高槻市	2026-12-07
 city.toyohashi.lg.jp	auto-20261103-9eed92	豊橋市	豊橋市	2026-11-03
 city.tsukuba.lg.jp	auto-20261116-be337e	つくば市	つくば市	2026-11-16
+city.tsukuba.lg.jp	tsukuba-disclosure-20261126	生活保護関係の開示文書	つくば市	2026-11-26
+city.urasoe.lg.jp	school-urasoe-20260313	港川中学校	浦添市	2026-03-13
 city.ureshino.lg.jp	auto-20261030-c08623	嬉野市	嬉野市	2026-10-30
 city.utsunomiya.lg.jp	auto-20261102-d9399e	宇都宮市	宇都宮市	2026-11-02
 city.yamanashi.yamanashi.jp	auto-20261021-5c0b40	山梨市	山梨市	2026-10-21
@@ -259,6 +309,7 @@ commerce-design.net	auto-20261221-b448db	コマースデザイン株式会社	�
 commmune.com	commune-2026-10	commune / commune for work（企業コミュニティ）	コミューン	2026-10-21
 communeinc.com	commune-2026-10	commune / commune for work（企業コミュニティ）	コミューン	2026-10-21
 consortium-osaka.gr.jp	auto-20261028-904f11	特定非営利活動法人大学コンソーシアム大阪	特定非営利活動法人大学コンソーシアム大阪	2026-10-28
+coreca.co.jp	coreca-20261210	駐車場等の業務画像管理	株式会社コレカ	2026-12-10
 corona.co.jp	auto-20260828-e88f7b	株式会社コロナ	株式会社コロナ	2026-08-28
 corona.co.jp	auto-20261113-e88f7b	株式会社コロナ	株式会社コロナ	2026-11-13
 cosme.net	istyle-cosme-2026-11	@cosme（アットコスメ）	アイスタイル	2026-11-02
@@ -323,7 +374,6 @@ ee-ties.com	auto-20261127-03a64d	株式会社タイズ	株式会社タイズ	202
 eg-energy.jp	auto-20260114-3b8d03	ENEOSグローブエナジー株式会社	ENEOSグローブエナジー株式会社	2026-01-14
 ehime-np.co.jp	auto-20261023-6a9a56	愛媛新聞社	愛媛新聞社	2026-10-23
 eikoh.co.jp	auto-20261030-f92b73	株式会社栄光	株式会社栄光	2026-10-30
-eki-net.com	jreast-2026-10	JRE POINT / えきねっと 関連	東日本旅客鉄道（JR東日本）	2026-10-09
 ekitan.com	ekitan-2026-11	駅探メール配信	駅探	2026-11-03
 elecom.co.jp	auto-20261207-90bf6a	エレコム株式会社	エレコム株式会社	2026-12-07
 elecom.co.jp	auto-20261207-b4645f	エレコム株式会社	エレコム株式会社	2026-12-07
@@ -376,6 +426,7 @@ fujita-hu.ac.jp	auto-20261217-46ec04	藤田医科大学	藤田医科大学	2026-
 fujita-kanko.co.jp	auto-20261002-c50bf6	藤田観光株式会社	藤田観光株式会社	2026-10-02
 fujiya-peko.co.jp	auto-20261112-5d1f85	株式会社不二家	株式会社不二家	2026-11-12
 fukoku-life.co.jp	auto-20261202-1e5bad	富国生命保険相互会社	富国生命保険相互会社	2026-12-02
+fukuoka-u.ac.jp	school-review-2325	SMART SPI	福岡大学	2026-07-09
 fukuokabank.co.jp	auto-20261105-31625b	株式会社福岡銀行	株式会社福岡銀行	2026-11-05
 furyu.jp	auto-20261217-27ad49	フリュー株式会社	フリュー株式会社	2026-12-17
 future-shop.jp	auto-20261023-68659d	株式会社フューチャーショップ	株式会社フューチャーショップ	2026-10-23
@@ -400,7 +451,7 @@ gmo-ps.com	auto-20261105-3935d1	GMOペイメントサービス株式会社	GMO�
 gmo-research.ai	gmo-research-infoq-2026-10	infoQ（アンケートモニター）	GMOリサーチ&AI	2026-10-05
 gmo-research.jp	gmo-research-infoq-2026-10	infoQ（アンケートモニター）	GMOリサーチ&AI	2026-10-05
 gmo.jp	gmo-onamae-desktopcloud-2026-10	お名前.com デスクトップクラウド	GMOインターネットグループ	2026-10-21
-gmogshd.com	gmo-trustlogin-2026-10	トラスト・ログイン	GMOグローバルサイン・ホールディングス	2026-10-31
+gmogshd.com	gmo-trustlogin-2026-10	トラスト・ログイン	GMOグローバルサイン・ホールディングス	2026-09-16
 godai.co.jp	auto-20260810-03c0ce	五大開発株式会社	五大開発株式会社	2026-08-10
 gogin.co.jp	auto-20261106-a33aef	株式会社山陰合同銀行	株式会社山陰合同銀行	2026-11-06
 goinc.jp	auto-20261119-4cd0e2	GO株式会社	GO株式会社	2026-11-19
@@ -408,8 +459,8 @@ goldwin.co.jp	auto-20261117-30d5f2	株式会社ゴールドウイン	株式会�
 golf-school-guide.jp	auto-20261030-3759d8	株式会社ティータイム	株式会社ティータイム	2026-10-30
 golfdigest.co.jp	auto-20261117-6d9974	株式会社ゴルフダイジェスト・オンライン	株式会社ゴルフダイジェスト・オンライン	2026-11-17
 goods-co.net	auto-20261029-67b606	株式会社グッズ	株式会社グッズ	2026-10-29
-goodsmile.com	goodsmile-2026-10	グッドスマイルオンラインショップ	グッドスマイルカンパニー	2026-10-01
-goodsmileshop.com	goodsmile-2026-10	グッドスマイルオンラインショップ	グッドスマイルカンパニー	2026-10-01
+goodsmile.com	goodsmile-2026-10	グッドスマイルオンラインショップ	グッドスマイルカンパニー	2026-10-23
+goodsmileshop.com	goodsmile-2026-10	グッドスマイルオンラインショップ	グッドスマイルカンパニー	2026-10-23
 goq.co.jp	auto-20261112-05522e	GoQSystem	GoQSystem	2026-11-12
 gotbb.jp	auto-20260126-d70a07	株式会社ジーオーティー	株式会社ジーオーティー	2026-01-26
 grantthornton.jp	auto-20261225-264d26	太陽有限責任監査法人	太陽有限責任監査法人	2026-12-25
@@ -451,7 +502,7 @@ hoiku-is.jp	auto-20261029-71ef68	株式会社e-CHANNEL	株式会社e-CHANNEL	202
 hokuyobank.co.jp	auto-20261105-034555	株式会社北洋銀行	株式会社北洋銀行	2026-11-05
 hololivepro.com	auto-20261117-a5811b	hololive production OFFICIAL SHOP	hololive production OFFICIAL SHOP	2026-11-17
 hoshino-t.co.jp	auto-20261024-dfdbb6	株式会社星野商店	株式会社星野商店	2026-10-24
-hottomotto.com	hottomotto-2026-11	ほっともっと	プレナス	2026-11-05
+hottomotto.com	hottomotto-2026-11	ほっともっと	プレナス	2026-11-04
 houjin-tmu.ac.jp	auto-20260107-ba2474	東京都公立大学法人	東京都公立大学法人	2026-01-07
 housefoods-group.com	auto-20261119-fcd244	ハウス食品グループ本社株式会社	ハウス食品グループ本社株式会社	2026-11-19
 housepayment.co.jp	auto-20261022-84919e	ハウスペイメント	ハウスペイメント	2026-10-22
@@ -484,13 +535,15 @@ iyotetsu-takashimaya.co.jp	auto-20261223-981b50	株式会社伊予鉄髙島屋	�
 ja-kyosai.or.jp	auto-20260127-47db2d	JA共済連	JA共済連	2026-01-27
 ja-kyosai.or.jp	auto-20261104-47db2d	JA共済連	JA共済連	2026-11-04
 jaccs.co.jp	auto-20261104-46c79b	株式会社ジャックス	株式会社ジャックス	2026-11-04
+jahmc.or.jp	qt-2026-8	岩手県支部のメールアカウント	日本医業経営コンサルタント協会	2026-06-04
 jal.co.jp	auto-20261030-364b15	日本航空、日本トランスオーシャン航空	日本航空、日本トランスオーシャン航空	2026-10-30
 jama.or.jp	auto-20261218-47e87a	一般社団法人日本自動車工業会	一般社団法人日本自動車工業会	2026-12-18
 janis.mhlw.go.jp	auto-20261106-7702b0	厚生労働省	厚生労働省	2026-11-06
 janpara.co.jp	auto-20261204-bc0641	株式会社じゃんぱら	株式会社じゃんぱら	2026-12-04
 japan-toreca.com	auto-20261222-b67da5	株式会社日本トレカセンター	株式会社日本トレカセンター	2026-12-22
-japanpost.jp	japanpost-2026-11	委託先経由	日本郵便	2026-11-05
+japanpost.jp	japanpost-2026-11	集荷・配達業務（CBcloudのピックゴー）	日本郵便	2026-11-05
 japanticket.com	japanticket-2026-10	Japanticket	ジャパンチケット	2026-10-30
+japantimes.co.jp	japantimes-20261002	グループ管理サーバー	株式会社ジャパンタイムズ	2026-10-02
 jaxa.jp	auto-20261124-28af11	国立研究開発法人宇宙航空研究開発機構	国立研究開発法人宇宙航空研究開発機構	2026-11-24
 jbcc.co.jp	auto-20261214-4ab138	JBCC株式会社	JBCC株式会社	2026-12-14
 jcci.or.jp	auto-20261110-e6b5c4	日本商工会議所	日本商工会議所	2026-11-10
@@ -513,13 +566,10 @@ jnsa.org	auto-20261106-0f5839	特定非営利活動法人日本ネットワー�
 joshin.co.jp	joshin-2026-10	Joshin web / ジョーシン会員	上新電機	2026-10-26
 jp.canon	auto-20261120-2b37fc	キヤノンマーケティングジャパン株式会社	キヤノンマーケティングジャパン株式会社	2026-11-20
 jp.sharp	auto-20261119-03a400	シャープ	シャープ	2026-11-19
-jpma.or.jp	auto-20261030-8abe63	日本製薬工業協会	日本製薬工業協会	2026-10-30
 jr-central.co.jp	jr-central-market-2026-10	JR東海MARKET	東海旅客鉄道（JR東海）	2026-10-13
 jr-shikoku.co.jp	auto-20261022-da9888	四国旅客鉄道株式会社	四国旅客鉄道株式会社	2026-10-22
 jr-tower.com	auto-20261117-ee5e59	札幌駅総合開発株式会社	札幌駅総合開発株式会社	2026-11-17
 jreast.co.jp	auto-20261218-57204e	東日本旅客鉄道株式会社	東日本旅客鉄道株式会社	2026-12-18
-jreast.co.jp	jreast-2026-10	JRE POINT / えきねっと 関連	東日本旅客鉄道（JR東日本）	2026-10-09
-jrepoint.jp	jreast-2026-10	JRE POINT / えきねっと 関連	東日本旅客鉄道（JR東日本）	2026-10-09
 jrkyushu.co.jp	jrkyushu-2026-10	JR九州 会員サービス	九州旅客鉄道（JR九州）	2026-10-09
 jrwest-hotels.jp	auto-20261207-8c4f64	JR西日本ホテルズ	JR西日本ホテルズ	2026-12-07
 jsce.or.jp	auto-20261029-375a67	公益社団法人土木学会	公益社団法人土木学会	2026-10-29
@@ -541,6 +591,7 @@ kanehara-shuppan.co.jp	auto-20261023-6dc36b	金原出版株式会社	金原出�
 kanomax.co.jp	auto-20261026-0cf99a	日本カノマックス株式会社	日本カノマックス株式会社	2026-10-26
 katashinakogen.co.jp	auto-20261024-af647c	大都開発株式会社	大都開発株式会社	2026-10-24
 kawajun.co.jp	auto-20261111-586733	河淳株式会社	河淳株式会社	2026-11-11
+kawakami-kikai.info	kawakami-20260810	東大阪リユースセンターでのデータ消去	株式会社川上キカイ	2026-08-10
 kddi-fs.com	auto-20261118-af9d6a	auフィナンシャルサービス株式会社	auフィナンシャルサービス株式会社	2026-11-18
 kddi.com	auto-20261030-991ba3	KDDI株式会社	KDDI株式会社	2026-10-30
 kddi.com	kddi-isp-mail-2026-07	ISPメールシステム（au one net 等）	KDDI	2026-07-06
@@ -555,6 +606,7 @@ kinkos.co.jp	auto-20261102-bd46c8	キンコーズ・ジャパン株式会社	キ
 kintetsu-hotels.jp	miyako-hotels-2026-11	都プラス	近鉄・都ホテルズ	2026-11-02
 kintetsu-re.co.jp	auto-20261102-d6cf40	近鉄不動産株式会社	近鉄不動産株式会社	2026-11-02
 kirinholdings.com	auto-20261110-5485ce	キリンビール株式会社、キリンビバレッジ株式会社	キリンビール株式会社、キリンビバレッジ株式会社	2026-11-10
+kitakyu-u.ac.jp	school-review-1030	事務職員のパソコン	北九州市立大学	2026-05-26
 kiyokawaya.co.jp	auto-20261111-40e54d	株式会社清川屋	株式会社清川屋	2026-11-11
 kobe-np.co.jp	kobe-np-2026-11	神戸新聞NEXT メールマガジン	神戸新聞社	2026-11-02
 kohnan-sendai.or.jp	auto-20261110-c3c81b	一般財団法人広南会広南病院	一般財団法人広南会広南病院	2026-11-10
@@ -576,6 +628,7 @@ kufu.co.jp	auto-20261126-5da670	株式会社くふうカンパニー	株式会�
 kuronekoyamato.co.jp	yamato-atobarai-2026-10	クロネコあと払い	ヤマト運輸	2026-10-16
 kuwatechno.jp	auto-20261026-3abaf7	株式会社桑原	株式会社桑原	2026-10-26
 kuzefuku.com	stcousair-2026-11	St.Cousair / 久世福商店	サンクゼール	2026-11-03
+kwansei.ac.jp	school-review-761	外部SNS hyocomの授業コミュニティ	関西学院大学	2026-09-01
 kyoritsu-biyo.com	auto-20261124-ade86b	共立美容外科	共立美容外科	2026-11-24
 kyoto.coop	auto-20261113-48ce05	京都生活協同組合	京都生活協同組合	2026-11-13
 kyotobank.co.jp	auto-20261202-0a1c4f	株式会社京都銀行	株式会社京都銀行	2026-12-02
@@ -590,7 +643,8 @@ layerx.co.jp	auto-20261116-ce8dec	株式会社LayerX	株式会社LayerX	2026-11-
 legoland.jp	auto-20261118-341d9f	LEGOLAND Japan合同会社	LEGOLAND Japan合同会社	2026-11-18
 libnet.co.jp	auto-20261225-166729	株式会社リブネット	株式会社リブネット	2026-12-25
 lifecard.co.jp	lifecard-2026-10	ライフカード（Cuenote FC経由）	ライフカード	2026-10-28
-lifecorp.jp	lifecorp-2026-11	ライフ公式アプリ / ネットスーパー	ライフコーポレーション	2026-11-06
+lifecorp.jp	auto-20261102-3fde67	ライフ公式アプリ	ライフコーポレーション	2026-11-02
+lifecorp.jp	lifecorp-2026-11	ライフネットスーパー	ライフコーポレーション	2026-11-06
 lifenet-seimei.co.jp	auto-20261127-2d3017	ライフネット生命保険株式会社	ライフネット生命保険株式会社	2026-11-27
 lifepepper.co.jp	auto-20261023-43f5de	株式会社LIFE PEPPER	株式会社LIFE PEPPER	2026-10-23
 living.jp	auto-20261030-5441c7	株式会社サンケイリビング新聞社	株式会社サンケイリビング新聞社	2026-10-30
@@ -642,6 +696,7 @@ metro.tokyo.lg.jp	auto-20260527-a914c4	東京都(保健医療局)	東京都(保�
 metro.tokyo.lg.jp	auto-20261110-ce76fe	東京都	東京都	2026-11-10
 mie-u.ac.jp	auto-20261126-a76498	国立大学法人三重大学	国立大学法人三重大学	2026-11-26
 mie-u.ac.jp	mie-u-20260807	三重大学 教務システム	国立大学法人三重大学	2026-08-07
+mie-u.ac.jp	mie-u-list-20260824	オープンキャンパス受付名簿	国立大学法人三重大学	2026-08-24
 milbon.com	auto-20261221-1edb19	株式会社ミルボン	株式会社ミルボン	2026-12-21
 milbon.com	auto-20261221-53c14f	株式会社ミルボン	株式会社ミルボン	2026-12-21
 milbon.com	auto-20261221-95ea9f	株式会社ミルボン	株式会社ミルボン	2026-12-21
@@ -675,6 +730,7 @@ mos.co.jp	mos-burger-2026-11	モスバーガー	モスフードサービス	2026
 mos.jp	mos-burger-2026-11	モスバーガー	モスフードサービス	2026-11-04
 mosh.jp	auto-20261117-67078e	MOSH株式会社	MOSH株式会社	2026-11-17
 mosh.jp	auto-20261119-67078e	MOSH株式会社	MOSH株式会社	2026-11-19
+motoya-educates.co.jp	motoya-20261222	自動車学校9校等の申込・問い合わせフォーム	株式会社モトヤエデュケイツ	2026-12-22
 mrmax.co.jp	mrmax-2026-10	ミスターマックス 会員・アプリ	ミスターマックス	2026-10-06
 ms-ins.com	auto-20261103-ad0c64	三井住友海上火災保険株式会社	三井住友海上火災保険株式会社	2026-11-03
 msa-life.co.jp	auto-20261106-2b1b2e	三井住友海上あいおい生命保険株式会社	三井住友海上あいおい生命保険株式会社	2026-11-06
@@ -685,6 +741,7 @@ mtg.gr.jp	auto-20261116-2e28e4	株式会社MTG	株式会社MTG	2026-11-16
 mtg.gr.jp	auto-20261130-2e28e4	株式会社MTG	株式会社MTG	2026-11-30
 muji.com	ryohin-keikaku-muji-2026-10	MUJI passport / 無印良品ネットストア	良品計画	2026-10-30
 muji.net	ryohin-keikaku-muji-2026-10	MUJI passport / 無印良品ネットストア	良品計画	2026-10-30
+murasekabanko.co.jp	qt-2026-9	村瀬鞄行オンラインショップ	株式会社村瀬鞄行	2026-06-17
 murata.com	auto-20260306-06f39d	株式会社村田製作所	株式会社村田製作所	2026-03-06
 murauchi.co.jp	murauchi-2026-09	MURAUCHI.com	村内ファニチャーアクセス	2026-09-15
 murauchi.com	murauchi-2026-09	MURAUCHI.com	村内ファニチャーアクセス	2026-09-15
@@ -813,7 +870,7 @@ pizzahut.co.jp	pizzahut-jp-2026-10	ピザハットオンライン	日本ピザ�
 pizzahut.jp	pizzahut-jp-2026-10	ピザハットオンライン	日本ピザハット	2026-10-23
 plala.or.jp	sonet-plala-2026-10	So-net / plala	ソニーネットワークコミュニケーションズ	2026-10-27
 playtruejapan.org	auto-20261102-cd1671	公益財団法人日本アンチ・ドーピング機構	公益財団法人日本アンチ・ドーピング機構	2026-11-02
-plenus.co.jp	hottomotto-2026-11	ほっともっと	プレナス	2026-11-05
+plenus.co.jp	hottomotto-2026-11	ほっともっと	プレナス	2026-11-04
 poke-m.com	auto-20261118-1f7c8c	株式会社雨風太陽	株式会社雨風太陽	2026-11-18
 pokecazilla.com	auto-20261221-39178b	株式会社カブキ	株式会社カブキ	2026-12-21
 pokepay.jp	auto-20261114-80a1a8	株式会社ポケットチェンジ	株式会社ポケットチェンジ	2026-11-14
@@ -829,6 +886,7 @@ pref.hiroshima.lg.jp	auto-20261023-77df34	広島県	広島県	2026-10-23
 pref.ishikawa.lg.jp	auto-20261118-cc6ebd	石川県	石川県	2026-11-18
 pref.kanagawa.jp	auto-20261029-4bc3d1	神奈川県	神奈川県	2026-10-29
 pref.kumamoto.jp	auto-20261202-c86a39	熊本県	熊本県	2026-12-02
+pref.kumamoto.jp	notice-110-110	介護関係業務の研修等予約システム	熊本県	2026-12-18
 pref.kyoto.jp	auto-20260804-a29f6c	京都府	京都府	2026-08-04
 pref.kyoto.jp	auto-20261023-56a610	京都府	京都府	2026-10-23
 pref.kyoto.jp	auto-20261023-a29f6c	京都府	京都府	2026-10-23
@@ -839,11 +897,12 @@ pref.miyazaki.lg.jp	auto-20261027-8cc62d	宮崎県	宮崎県	2026-10-27
 pref.nagano.lg.jp	auto-20261116-c56d9b	長野県	長野県	2026-11-16
 pref.nagasaki.lg.jp	auto-20261222-3d7455	長崎県	長崎県	2026-12-22
 pref.nara.lg.jp	auto-20261120-0d0b7a	奈良県	奈良県	2026-11-20
+pref.nara.lg.jp	notice-110-112	NPO法人設立認証申請	奈良県	2026-12-21
 pref.niigata.lg.jp	auto-20261021-7ab422	新潟県	新潟県	2026-10-21
 pref.niigata.lg.jp	auto-20261222-7ab422	新潟県	新潟県	2026-12-22
 pref.okayama.jp	auto-20261103-458731	岡山県	岡山県	2026-11-03
 pref.okinawa.lg.jp	auto-20261029-8d3669	沖縄県	沖縄県	2026-10-29
-pref.okinawa.lg.jp	auto-20261030-f2f64f	沖縄県	沖縄県	2026-10-30
+pref.okinawa.lg.jp	auto-20261030-f2f64f	中城公園・沖縄県県民の森のキャンプ場予約	沖縄県	2026-10-30
 pref.osaka.lg.jp	auto-20261113-171a41	大阪府	大阪府	2026-11-13
 pref.osaka.lg.jp	auto-20261113-880780	大阪府	大阪府	2026-11-13
 pref.saga.lg.jp	auto-20261028-22d53b	佐賀県	佐賀県	2026-10-28
@@ -853,8 +912,11 @@ pref.shiga.lg.jp	auto-20261202-a34b3a	滋賀県	滋賀県	2026-12-02
 pref.shimane.lg.jp	auto-20261102-7e6c5c	島根県	島根県	2026-11-02
 pref.shizuoka.jp	auto-20260819-b527e5	静岡県	静岡県	2026-08-19
 pref.tochigi.lg.jp	auto-20261127-325f33	栃木県	栃木県	2026-11-27
+pref.tochigi.lg.jp	notice-110-121	下都賀教育事務所の授業動画	栃木県	2026-12-23
 pref.toyama.jp	auto-20261105-eaa951	富山県	富山県	2026-11-05
 pref.yamagata.jp	auto-20261211-c92a34	山形県	山形県	2026-12-11
+pref.yamagata.jp	notice-110-126	技能検定合格証書	山形県	2026-12-22
+pref.yamagata.jp	notice-110-127	山形県立中央病院	山形県立中央病院	2026-12-25
 pref.yamaguchi.lg.jp	auto-20261202-5c0f88	山口県	山口県	2026-12-02
 pref.yamanashi.jp	auto-20261104-b7e27f	山梨県	山梨県	2026-11-04
 prestige-cs.co.jp	prestige-core-2026-11	ロードサービス（グループ業務システム）	プレステージ・コアソリューション	2026-11-02
@@ -873,7 +935,6 @@ rakuten-sec.co.jp	rakuten-sec-2026-11	メール配信	楽天証券	2026-11-05
 ramrock.co.jp	auto-20260825-963105	株式会社ラムロック	株式会社ラムロック	2026-08-25
 rbc.co.jp	auto-20261023-e9633e	琉球放送株式会社	琉球放送株式会社	2026-10-23
 recruit.co.jp	recruit-carsensor-2026-10	カーセンサーnet / C-MATCH	リクルート	2026-10-21
-regza.com	auto-20261026-360822	TVS REGZA株式会社	TVS REGZA株式会社	2026-10-26
 reloclub.jp	auto-20261109-e6d98d	株式会社リロクラブ	株式会社リロクラブ	2026-11-09
 renown.com	auto-20261023-930e1d	小泉アパレル	小泉アパレル	2026-10-23
 rescue-sonpo.jp	auto-20261204-bda706	レスキュー損害保険株式会社	レスキュー損害保険株式会社	2026-12-04
@@ -895,6 +956,7 @@ rokkatei.co.jp	auto-20261118-6cdedd	株式会社六花亭	株式会社六花亭	
 runnet.jp	auto-20261129-8f5606	株式会社アールビーズ	株式会社アールビーズ	2026-11-29
 rvsta.co.jp	auto-20261023-9007c0	リバスタ	リバスタ	2026-10-23
 ryobi.co.jp	auto-20261030-6ccff8	株式会社両備システムズ	株式会社両備システムズ	2026-10-30
+ryomo.co.jp	ryomo-20260815	社内システム	株式会社両毛システムズ	2026-08-15
 ryugin.co.jp	ryugin-2026-11	repica 経由のメール配信	琉球銀行	2026-11-02
 s-cs-c.com	auto-20261030-cc0f38	株式会社CS-C	株式会社CS-C	2026-10-30
 s-yeg.gr.jp	auto-20260630-2ffb1c	相模原商工会議所青年部	相模原商工会議所青年部	2026-06-30
@@ -908,7 +970,7 @@ saisoncard.co.jp	saison-mujicard-2026-11	MUJIカード	クレディセゾン	202
 saitama-u.ac.jp	auto-20261222-75401a	国立大学法人埼玉大学	国立大学法人埼玉大学	2026-12-22
 sakepro.jp	auto-20261022-88a277	新潟日報社	新潟日報社	2026-10-22
 sakura-kogyo.co.jp	auto-20260320-c47116	サクラ工業株式会社	サクラ工業株式会社	2026-03-20
-sakura.ad.jp	sakura-internet-2026-09	さくらのレンタルサーバ 等	さくらインターネット	2026-09-10
+sakura.ad.jp	sakura-internet-2026-09	さくらのレンタルサーバ 等	さくらインターネット	2026-08-17
 samantha.co.jp	samantha-2026-11	公式オンラインショップ	サマンサタバサジャパンリミテッド	2026-11-05
 sanfrecce.co.jp	auto-20261112-29f013	サンフレッチェ広島	サンフレッチェ広島	2026-11-12
 sankei.jp	auto-20261118-e10a18	株式会社産経デジタル	株式会社産経デジタル	2026-11-18
@@ -933,7 +995,7 @@ sega.jp	segafave-2026-11	ALL.Net / Aime	セガフェイブ	2026-11-02
 segafave.co.jp	segafave-2026-11	ALL.Net / Aime	セガフェイブ	2026-11-02
 seicomart.co.jp	seicomart-2026-09	セイコーマート 会員サービス	セコマ	2026-09-29
 seiho.or.jp	auto-20260729-f9eb82	生命保険協会	生命保険協会	2026-07-29
-seijoishii.com	seijoishii-2026-11	成城石井オンラインショップ	成城石井	2026-11-04
+seijoishii.com	seijoishii-2026-11	成城石井オンラインショップ	成城石井	2026-11-03
 seisadohto.ac.jp	auto-20261120-f7fd59	星槎道都大学	星槎道都大学	2026-11-20
 sej.co.jp	seven-7now-2026-11	7NOW デリバリー	セブン‐イレブン・ジャパン	2026-11-03
 sekiguchi.shop	auto-20261116-63aedd	株式会社セキグチ	株式会社セキグチ	2026-11-16
@@ -946,7 +1008,7 @@ shimamura.gr.jp	auto-20261117-0ff593	株式会社しまむら	株式会社しま
 shimatabi-rito.com	auto-20261029-217847	しまたび	しまたび	2026-10-29
 shinwart.co.jp	auto-20261218-8085dc	鈴与シンワート株式会社	鈴与シンワート株式会社	2026-12-18
 shippio.io	auto-20261104-607fa3	株式会社Shippio	株式会社Shippio	2026-11-04
-shiraume.or.jp	auto-20260303-0d6341	白梅豊岡病院	白梅豊岡病院	2026-03-03
+shiraume.or.jp	auto-20260303-0d6341	医療法人社団白梅会	白梅豊岡病院	2026-03-03
 shiro-shiro.jp	auto-20261216-47f22f	株式会社シロ	株式会社シロ	2026-12-16
 shiseido.com	auto-20261106-4a44b5	株式会社資生堂	株式会社資生堂	2026-11-06
 shizuokagas.co.jp	auto-20261022-ce7584	静岡ガス株式会社	静岡ガス株式会社	2026-10-22
@@ -971,6 +1033,7 @@ smbc-cf.com	smbc-cf-2026-11	プロミス 等（保証業務システム）	SMBC�
 smbc.co.jp	smbc-bank-2026-11	アララメッセージ経由のメール配信	三井住友銀行	2026-11-05
 smbcnikko.co.jp	auto-20261111-a3d0dd	SMBC日興証券株式会社	SMBC日興証券株式会社	2026-11-11
 smt-cinema.com	auto-20261104-fff735	株式会社松竹マルチプレックスシアターズ	株式会社松竹マルチプレックスシアターズ	2026-11-04
+snapmart.jp	creave-20261016	Snapmart	株式会社CREAVE	2026-10-16
 snowpeak.co.jp	auto-20261113-8576e6	スノーピーク	スノーピーク	2026-11-13
 so-net.ne.jp	sonet-plala-2026-10	So-net / plala	ソニーネットワークコミュニケーションズ	2026-10-27
 socialinterior.com	auto-20261117-bab9a7	株式会社ソーシャルインテリア	株式会社ソーシャルインテリア	2026-11-17
@@ -1044,6 +1107,7 @@ tepco.co.jp	auto-20261030-05bb78	東京電力ホールディングス株式会�
 teras2024.co.jp	auto-20261022-d61589	テラスネオでんき	テラスネオでんき	2026-10-22
 terilogy-sw.com	auto-20261118-9f41a0	株式会社テリロジーサービスウェア	株式会社テリロジーサービスウェア	2026-11-18
 terrada.co.jp	auto-20261105-a88047	寺田倉庫株式会社	寺田倉庫株式会社	2026-11-05
+thers.ac.jp	school-review-1117	Microsoft SharePoint	東海国立大学機構	2026-07-16
 thinkr.jp	auto-20261120-c53f40	株式会社THINKR	株式会社THINKR	2026-11-20
 ths-fooduniform.jp	auto-20261105-d85939	株式会社ティーエッチエス	株式会社ティーエッチエス	2026-11-05
 timee.co.jp	auto-20261119-9bf288	株式会社タイミー	株式会社タイミー	2026-11-19
@@ -1051,7 +1115,6 @@ times-info.net	timescar-2026-09	タイムズカー / タイムズカーシェア
 timescar.jp	timescar-2026-09	タイムズカー / タイムズカーシェア	タイムズモビリティ	2026-09-28
 timetreeapp.com	auto-20261112-a6938d	株式会社TimeTree	株式会社TimeTree	2026-11-12
 tkc.jp	auto-20261102-db7d4d	株式会社TKC	株式会社TKC	2026-11-02
-tkc.jp	tkc-2026-11	自治体向けメール配信	TKC	2026-11-02
 tm-erde.co.jp	auto-20261124-a89bf4	ティーエムエルデ株式会社	ティーエムエルデ株式会社	2026-11-24
 tochigibank.co.jp	auto-20261120-78caf7	株式会社栃木銀行	株式会社栃木銀行	2026-11-20
 toda.co.jp	auto-20261007-1feabc	戸田建設	戸田建設	2026-10-07
@@ -1090,14 +1153,16 @@ tribeau.jp	auto-20261119-fe4325	株式会社トリビュー	株式会社トリ�
 tribeck.jp	auto-20261112-7d7261	トライベック	トライベック	2026-11-12
 trustbank.co.jp	auto-20261005-652495	株式会社トラストバンク	株式会社トラストバンク	2026-10-05
 trustbank.co.jp	auto-20261019-652495	株式会社トラストバンク	株式会社トラストバンク	2026-10-19
-trustlogin.com	gmo-trustlogin-2026-10	トラスト・ログイン	GMOグローバルサイン・ホールディングス	2026-10-31
+trustlogin.com	gmo-trustlogin-2026-10	トラスト・ログイン	GMOグローバルサイン・ホールディングス	2026-09-16
 tsi-holdings.com	auto-20261127-13bb73	株式会社TSIホールディングス	株式会社TSIホールディングス	2026-11-17
 tsr-net.co.jp	auto-20261221-21e02f	東京商工リサーチ	東京商工リサーチ	2026-12-21
 tsu-airportline.co.jp	auto-20261218-35ff5c	津エアポートライン株式会社	津エアポートライン株式会社	2026-12-18
+tsuda.ac.jp	school-review-1134	TsudaNet Portal System	津田塾大学	2026-05-08
 tsukaeru.net	auto-20261107-d67706	使えるねっと	使えるねっと	2026-11-07
 tsumura.co.jp	auto-20261201-8dfae5	株式会社ツムラ	株式会社ツムラ	2026-12-01
 tsuyoshinagabuchi.com	auto-20261026-cf7cca	株式会社コウズ	株式会社コウズ	2026-10-26
 ttcg.jp	auto-20261207-13e2ee	東京テアトル株式会社	東京テアトル株式会社	2026-12-07
+u-tokai.ac.jp	school-review-2239	山中湖セミナーハウス予約サイト	東海大学	2026-08-05
 uchicomi.com	uchicomi-2026-11	ウチコミ!	ウチコミ	2026-11-04
 ucoop.or.jp	ucoop-2026-11	ユーコープ	生活協同組合ユーコープ	2026-11-02
 unifa-e.com	auto-20261117-a596ba	ユニファ株式会社	ユニファ株式会社	2026-11-17
