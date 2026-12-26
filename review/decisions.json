@@ -1769,10 +1769,10 @@
   },
   {
     "id": "20261125-cae799",
-    "action": "add",
-    "target": "reviewed-20261125-cae799",
+    "action": "exclude",
+    "target": null,
     "revision": "f772feb2b50f268ebc03f34bfd9094b0a873c68a76d094f1864334974e2dcce6",
-    "note": "アプリのシステムへの不正アクセスを受け、顧客情報の漏えいの有無が調査されています。"
+    "note": "11月26日の同じ公式アプリ事案の続報で、調査の結果、顧客の個人情報の漏洩がなかったことを確認したと明記しています。"
   },
   {
     "id": "20261125-a9dba5",
@@ -2504,10 +2504,10 @@
   },
   {
     "id": "20261023-8d27f2",
-    "action": "link",
-    "target": "paycloud-valuecard-2026-10",
+    "action": "exclude",
+    "target": null,
     "revision": "42e9ba05d5f863121039656e9052a140b9b0290107a43d9dd68d036e774049d8",
-    "note": "既存のValue CardのID・PIN・残高流出と同じ事案です。"
+    "note": "12月18日の調査完了後の最終報で、掲載対象のValue CardのID・PIN・残高1,424,748件は個人情報に該当しないと明記しています（11月18日の専用サイト事案とは別枠で確認）。"
   },
   {
     "id": "20261023-2c74b7",
@@ -2888,5 +2888,166 @@
     "target": "auto-20261113-69b6b3",
     "revision": "22d9811b2f4bf0379b8e9d6b3f72e942f29e8f249242b1d5aa0bbbc100d7c73d",
     "note": "運営会社の公式発表を確認しました。"
+  },
+  {
+    "id": "20261026-27b9cb",
+    "action": "exclude",
+    "target": null,
+    "note": "11月11日の精査で登録データの外部流出の事実がなかったと報告されています。",
+    "revision": "absent"
+  },
+  {
+    "id": "20261023-0b967e",
+    "action": "exclude",
+    "target": null,
+    "note": "11月11日更新で登録情報の漏えいは確認されなかったと報告されています。",
+    "revision": "absent"
+  },
+  {
+    "id": "20261023-56a610",
+    "action": "exclude",
+    "target": null,
+    "note": "京都市と京都府の11月12日の発表で、あじわい館に登録されたメールアドレス約1,500件の漏えいは否定されました。",
+    "revision": "absent"
+  },
+  {
+    "id": "20261023-63f976",
+    "action": "exclude",
+    "target": null,
+    "note": "11月12日の調査完了報告で配信リストは外部に漏えいしていないと確認されています。",
+    "revision": "absent"
+  },
+  {
+    "id": "20261023-6dc36b",
+    "action": "exclude",
+    "target": null,
+    "note": "最終調査結果で、読者情報と配信履歴は外部に漏えいしていなかったと確認されています。",
+    "revision": "absent"
+  },
+  {
+    "id": "20261023-8dae42",
+    "action": "exclude",
+    "target": null,
+    "note": "11月11日の第三報で、専門機関の調査が完了し、登録した配信先情報の漏えいは確認されなかったと報告されています。",
+    "revision": "absent"
+  },
+  {
+    "id": "20261023-a29f6c",
+    "action": "exclude",
+    "target": null,
+    "note": "京都府の11月12日の発表で、生涯現役クリエイティブセンターの受講生ら15,576人分の個人情報の漏えいは否定されました。",
+    "revision": "absent"
+  },
+  {
+    "id": "20261023-e9633e",
+    "action": "exclude",
+    "target": null,
+    "note": "11月11日の最終調査結果で、はじめてばこの読者情報、配信履歴等の持ち出しは確認されず、登録データの安全性を確認したと公表されています。",
+    "revision": "absent"
+  },
+  {
+    "id": "20261027-71fcc1",
+    "action": "exclude",
+    "target": null,
+    "note": "11月25日の最終報で、外部専門機関の調査が完了し、登録した配信先リストの漏えいは確認されなかったと報告されています。",
+    "revision": "absent"
+  },
+  {
+    "id": "20261022-07ee0a",
+    "action": "exclude",
+    "target": null,
+    "note": "第二報で財団の配信先情報の漏えいは確認されなかったと報告されています。",
+    "revision": "absent"
+  },
+  {
+    "id": "20261022-1be700",
+    "action": "exclude",
+    "target": null,
+    "note": "11月11日の第二報で登録情報は漏えい対象に含まれていなかったと報告されています。",
+    "revision": "absent"
+  },
+  {
+    "id": "20261022-6e8b63",
+    "action": "exclude",
+    "target": null,
+    "note": "11月18日の最終報でWORKUSの顧客情報は持ち出されたデータに含まれなかったと確認されています。",
+    "revision": "absent"
+  },
+  {
+    "id": "20261022-7aaed3",
+    "action": "exclude",
+    "target": null,
+    "note": "11月27日の調査結果で、eポイントモール会員のメールアドレスと内部管理IDは漏えい対象に含まれていなかったと確認されています。",
+    "revision": "absent"
+  },
+  {
+    "id": "20261022-84919e",
+    "action": "exclude",
+    "target": null,
+    "note": "11月12日の最終報で、アドレス情報、配信履歴、その他データの外部持ち出しは確認されなかったと報告されています。",
+    "revision": "absent"
+  },
+  {
+    "id": "20261022-9e9213",
+    "action": "exclude",
+    "target": null,
+    "note": "11月12日の公式発表で、大会ボランティアの応募代表者288人分の個人情報の漏えいは否定されました。",
+    "revision": "absent"
+  },
+  {
+    "id": "20261022-d61589",
+    "action": "exclude",
+    "target": null,
+    "note": "11月13日掲載の続報で、顧客15963件の氏名とメールアドレスが漏えい対象に含まれず、漏えいの事実がないと確定しています。",
+    "revision": "absent"
+  },
+  {
+    "id": "20261104-6059ea",
+    "action": "exclude",
+    "target": null,
+    "note": "11月6日の第2報で、同じ11月4日公表のアンケートシステムについて個人情報漏えいは発生していないと確認し、顧客・モニター情報データベースへのアクセスや参照も否定しています。",
+    "revision": "72a5bb72f9113eed38208f91e7d5e81dab847400757f18386923cd781ce0390b"
+  },
+  {
+    "id": "20261023-796564",
+    "action": "exclude",
+    "target": null,
+    "note": "11月12日の公式続報は10月23日のeヘルスケアのブラストメール事故を明示し、詳細調査と外部調査の結果、顧客・配信先情報は漏洩に至らなかったと結論付けています。",
+    "revision": "2b962c5edd4ef2801559014359f292203b6f524f4a47908c66636032f4cbdb3d"
+  },
+  {
+    "id": "20261021-ff28fd",
+    "action": "exclude",
+    "target": null,
+    "note": "12月17日更新で最終報告と追加分析を受け、アイ・メール環境の情報漏えいはないと明記されており、初報の配信基盤事故と一致します。",
+    "revision": "b1aa4cefdf7f5727994ff29cd26099ac5ba1b17e1a89d436d5ef5489395eebca"
+  },
+  {
+    "id": "20261021-5c0b40",
+    "action": "exclude",
+    "target": null,
+    "note": "11月27日の第2報で防災防犯メール登録者の情報漏えいはなかったと明記されています。10月13日のアルカディア案件とは別です。",
+    "revision": "7410f30bb08256e5859f3c82b66537598c3e7acb0f264ae07f08782a72b1af78"
+  },
+  {
+    "id": "20261109-0751c6",
+    "action": "link",
+    "target": "auto-20261109-0751c6",
+    "note": "11月9日の公式発表で都道府県と郵便番号を確認し、旧配信IDの重複を統合しました。",
+    "revision": "5e821bac43113ecdb08a0046ee0b4cfbcfce2e8e7d8448d326a1d93c383d903d"
+  },
+  {
+    "id": "20261109-cd3b93",
+    "action": "exclude",
+    "target": null,
+    "note": "同じ公式発表の新しい配信IDに統合しました。",
+    "revision": "absent"
+  },
+  {
+    "id": "20261214-a22bc6",
+    "action": "link",
+    "target": "auto-20261214-a22bc6",
+    "note": "ジャストシステムが運営するJust MyShopの公表日と対象件数が一致しました。",
+    "revision": "0aec2524b8d2c5858d3841a83c6f287b98b9b24b724d9b3fa0b5080ef6ddd7f3"
   }
 ]

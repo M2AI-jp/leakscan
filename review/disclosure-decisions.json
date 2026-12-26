@@ -108,8 +108,9 @@
     "url": "https://www.shudo-u.ac.jp/gakuen/information/b53fil000000008q.html",
     "disclosed": "2026-09-30",
     "company": "学校法人修道学園（広島修道大学など）",
-    "action": "link",
-    "target": "hackd-475b1446e9fb24a79d9c"
+    "action": "exclude",
+    "target": null,
+    "note": "11月25日終報は9月30日・10月8日の既報を明示し、外部専門機関の調査完了後に個人情報と口座情報の漏えいを示す痕跡がなかったと報告しています。"
   },
   {
     "url": "https://www.nagano-toshi-gas.co.jp/news/2026/10/post-97.html",
@@ -122,8 +123,9 @@
     "url": "https://www.shudo-u.ac.jp/gakuen/information/mh85jl0000000021.html",
     "disclosed": "2026-10-08",
     "company": "学校法人修道学園（広島修道大学など）",
-    "action": "link",
-    "target": "hackd-475b1446e9fb24a79d9c"
+    "action": "exclude",
+    "target": null,
+    "note": "11月25日終報は9月30日・10月8日の既報を明示し、外部専門機関の調査完了後に個人情報と口座情報の漏えいを示す痕跡がなかったと報告しています。"
   },
   {
     "url": "https://www.city.ayase.kanagawa.jp/soshiki/hishokohoka/pressrelease/press_48/25246.html",
@@ -486,8 +488,9 @@
     "url": "https://www.shudo-u.ac.jp/gakuen/information/guk2ma0000000021.html",
     "disclosed": "2026-11-25",
     "company": "学校法人修道学園（広島修道大学など）",
-    "action": "link",
-    "target": "hackd-475b1446e9fb24a79d9c"
+    "action": "exclude",
+    "target": null,
+    "note": "11月25日終報は9月30日・10月8日の既報を明示し、外部専門機関の調査完了後に個人情報と口座情報の漏えいを示す痕跡がなかったと報告しています。"
   },
   {
     "url": "https://www.city.koriyama.lg.jp/site/mynumber/196483.html",
@@ -507,8 +510,9 @@
     "url": "https://www.shudo-u.ac.jp/news/20261126-unauthorizedaccess.html",
     "disclosed": "2026-11-26",
     "company": "学校法人修道学園（広島修道大学など）",
-    "action": "link",
-    "target": "hackd-475b1446e9fb24a79d9c"
+    "action": "exclude",
+    "target": null,
+    "note": "11月25日終報は9月30日・10月8日の既報を明示し、外部専門機関の調査完了後に個人情報と口座情報の漏えいを示す痕跡がなかったと報告しています。"
   },
   {
     "url": "https://city.hirosaki.aomori.jp/fukushi/kenko/yoyaku.html",
@@ -4360,8 +4364,9 @@
     "url": "https://www.tamiya.com/japan/newstopics/news_1982",
     "disclosed": "2026-11-11",
     "company": "タミヤ",
-    "action": "add",
-    "target": "disclosure-589"
+    "action": "exclude",
+    "target": null,
+    "note": "11月11日18時追記では、調査により漏えいしたのはサービス契約情報のみで、掲載対象であるイベント参加者などの顧客情報・読者情報・配信履歴の漏えいはないと確認しています。"
   },
   {
     "url": "https://www.caresupply.co.jp/media_upload/news20261023.pdf",
@@ -4439,8 +4444,9 @@
     "url": "https://contents.xj-storage.jp/xcontents/AS71226/a90ef759/c4e7/403b/8096/5a78ba81a912/140120261023555340.pdf",
     "disclosed": "2026-10-23",
     "company": "株式会社バリューデザイン",
-    "action": "link",
-    "target": "paycloud-valuecard-2026-10"
+    "action": "exclude",
+    "target": null,
+    "note": "12月18日の調査完了後の最終報で、掲載対象のValue CardのID・PIN・残高1,424,748件は個人情報に該当しないと明記しています（11月18日の専用サイト事案とは別枠で確認）。"
   },
   {
     "url": "https://www2.sannichi.co.jp/GUIDANCE/2028/info/cd/90001/seq/12",
@@ -4461,8 +4467,9 @@
     "url": "https://www.tohohd.co.jp/news/files/261023.pdf",
     "disclosed": "2026-10-23",
     "company": "東邦ホールディングス",
-    "action": "link",
-    "target": "auto-20261023-796564"
+    "action": "exclude",
+    "target": null,
+    "note": "11月12日の公式続報は10月23日のeヘルスケアのブラストメール事故を明示し、詳細調査と外部調査の結果、顧客・配信先情報は漏洩に至らなかったと結論付けています。"
   },
   {
     "url": "https://libe-tax.com/news/20261024",
@@ -5281,8 +5288,9 @@
     "url": "https://contents.xj-storage.jp/xcontents/AS71226/11457cb9/b53f/44df/8ad2/d28683c4156b/140120261118582408.pdf",
     "disclosed": "2026-11-18",
     "company": "株式会社バリューデザイン",
-    "action": "link",
-    "target": "paycloud-valuecard-2026-10"
+    "action": "exclude",
+    "target": null,
+    "note": "12月18日の調査完了後の最終報で、掲載対象のValue CardのID・PIN・残高1,424,748件は個人情報に該当しないと明記しています（11月18日の専用サイト事案とは別枠で確認）。"
   },
   {
     "url": "https://righttouch.co.jp/news/VqQzcDMM",
@@ -8668,8 +8676,9 @@
     "url": "https://www.thinca.co.jp/news/20260901_news/",
     "disclosed": "2026-09-01",
     "company": "シンカ",
-    "action": "add",
-    "target": "disclosure-1180"
+    "action": "exclude",
+    "target": null,
+    "note": "9月17日の調査結果は8月28日・9月1日の既報を明示し、外部調査完了後に不正プログラムの実行・外部送信の形跡がなく、申込者等の情報漏えいは確認されなかったと報告しています。"
   },
   {
     "url": "https://www.portusinc.co.jp/sys/wp-content/themes/portus/images/news/%E3%83%A9%E3%83%B3%E3%82%B5%E3%83%A0%E3%82%A6%E3%82%A7%E3%82%A2%E8%A2%AB%E5%AE%B3%E3%81%AE%E7%99%BA%E7%94%9F%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A62.pdf",
@@ -9705,8 +9714,9 @@
     "url": "https://www.okamura.co.jp/corporate/info/2026/20261027.html",
     "disclosed": "2026-10-27",
     "company": "オカムラ",
-    "action": "link",
-    "target": "auto-20261027-71fcc1"
+    "action": "exclude",
+    "target": null,
+    "note": "11月25日の最終報で、外部専門機関の調査が完了し、登録した配信先リストの漏えいは確認されなかったと報告されています。"
   },
   {
     "url": "https://www.sourcenext.com/support/i/2026/1027_info/",
@@ -11265,8 +11275,9 @@
     "url": "https://www.eneos.co.jp/announcement/20261126.html",
     "disclosed": "2026-11-26",
     "company": "ENEOS株式会社",
-    "action": "link",
-    "target": "reviewed-20261125-cae799"
+    "action": "exclude",
+    "target": null,
+    "note": "11月26日の同じ公式アプリ事案の続報で、調査の結果、顧客の個人情報の漏洩がなかったことを確認したと明記しています。"
   },
   {
     "url": "https://e-infonet.jp/news/detail.html?dispmid=594&itemid=1069",
@@ -13340,5 +13351,23 @@
     "url": "https://www.kyuden.co.jp/td/press/2026/261105.html",
     "target": "auto-20261105-69c7d6",
     "action": "link"
+  },
+  {
+    "company": "ENEOS株式会社",
+    "url": "https://www.eneos.co.jp/announcement/20261125.html",
+    "disclosed": "2026-11-25",
+    "action": "exclude",
+    "target": null,
+    "note": "11月26日の同じ公式アプリ事案の続報で、調査の結果、顧客の個人情報の漏洩がなかったことを確認したと明記しています。",
+    "followup": "https://www.eneos.co.jp/announcement/20261126.html"
+  },
+  {
+    "company": "株式会社アイ・コミュニケーション",
+    "url": "https://www.sc-p.jp/news/20261021/",
+    "disclosed": "2026-11-19",
+    "action": "exclude",
+    "target": null,
+    "note": "12月17日更新で最終報告と追加分析を受け、アイ・メール環境の情報漏えいはないと明記されており、初報の配信基盤事故と一致します。",
+    "followup": "https://www.sc-p.jp/news/20261021/"
   }
 ]

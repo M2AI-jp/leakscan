@@ -1119,8 +1119,9 @@
   {
     "id": "hackd-475b1446e9fb24a79d9c",
     "fingerprint": "59680e6ab187928a28594e8ee900ca256df7a894eb8b280d7b5f0983e835b099",
-    "action": "add",
-    "target": "hackd-475b1446e9fb24a79d9c"
+    "action": "exclude",
+    "target": null,
+    "note": "11月25日終報は9月30日・10月8日の既報を明示し、外部専門機関の調査完了後に個人情報と口座情報の漏えいを示す痕跡がなかったと報告しています。"
   },
   {
     "id": "hackd-e47063db2f5299938602",
@@ -3433,8 +3434,9 @@
   {
     "id": "hackd-0252fe8581b9eeb5a59c",
     "fingerprint": "face4f53a39405eb5888275689b6f5a3db609ada372b51559dfee5008e29fa05",
-    "action": "link",
-    "target": "reviewed-20261125-cae799"
+    "action": "exclude",
+    "target": null,
+    "note": "11月26日の同じ公式アプリ事案の続報で、調査の結果、顧客の個人情報の漏洩がなかったことを確認したと明記しています。"
   },
   {
     "id": "hackd-210b0b3152e748221eef",

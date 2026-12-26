@@ -130,6 +130,7 @@ jobs:
           node test/domains.test.mjs
           node test/feed.test.mjs
           node test/coverage.test.mjs
+          node test/review-ledgers.test.mjs
           node test/db-mirror.test.mjs
           node test/sanitize.test.mjs
           node test/scan.test.mjs

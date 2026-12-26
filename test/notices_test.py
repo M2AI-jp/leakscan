@@ -30,6 +30,23 @@ class MonthlyNoticesTest(unittest.TestCase):
         self.assertEqual(visited, [base+'index.html', base+'dec.html'])
         self.assertEqual([r['url'] for r in rows], [base+'incident.html'])
 
+    def test_partial_failure_preserves_success_and_continues(self):
+        base = 'https://www.city.kumamoto.jp/'
+        pages = {
+            base+'index.html': '<a href="failed.html">報道発表 令和8年12月</a><a href="ok.html">報道発表 令和8年11月</a>',
+            base+'ok.html': '<a href="incident.html">個人情報の誤交付</a>'
+        }
+        def fetch(req, timeout):
+            if req.full_url.endswith('failed.html'):
+                raise OSError('HTTP 500')
+            return Response(req.full_url, pages[req.full_url])
+        with patch.object(notices, 'urlopen', fetch), patch.object(notices.time, 'sleep'):
+            with self.assertRaises(notices.PartialScanError) as raised:
+                notices.scan(dict(name='熊本市',url=base+'index.html',format='html',follow='monthly'))
+        self.assertEqual([r['url'] for r in raised.exception.matches], [base+'incident.html'])
+        self.assertEqual(raised.exception.failures[0]['url'], base+'failed.html')
+        self.assertEqual(raised.exception.failures[0]['error'], 'HTTP 500')
+
     def test_missing_monthly_links_fail(self):
         url = 'https://www.city.kumamoto.jp/index.html'
         with patch.object(notices, 'urlopen', return_value=Response(url, '<a href="/">ホーム</a>')):

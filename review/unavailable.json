@@ -3,11 +3,13 @@
     "name": "熊本市",
     "url": "https://www.city.kumamoto.jp/list04254.html",
     "format": "html",
-    "follow": "monthly"
+    "follow": "monthly",
+    "error": "HTTP Error 500: Internal Server Error"
   },
   {
     "name": "愛知県",
     "url": "https://www.pref.aichi.jp/rss/10/list7.xml",
-    "format": "rss"
+    "format": "rss",
+    "error": "HTTP Error 403: Forbidden"
   }
 ]

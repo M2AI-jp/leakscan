@@ -816,10 +816,10 @@
   },
   {
     "id": "paycloud-valuedesign-2026-10-23",
-    "action": "link",
-    "target": "paycloud-valuecard-2026-10",
+    "action": "exclude",
+    "target": null,
     "fingerprint": "64f7e8ea493e2d3be4bb07c95043d5c706e172d2e3e1e498d2719b8a59cd7b34",
-    "note": "対象組織・サービスと漏えい内容が一致し、既存事案またはその続報に当たります。"
+    "note": "12月18日の調査完了後の最終報で、掲載対象のValue CardのID・PIN・残高1,424,748件は個人情報に該当しないと明記しています（11月18日の専用サイト事案とは別枠で確認）。"
   },
   {
     "id": "andst-2026-10-23",
@@ -992,10 +992,10 @@
   },
   {
     "id": "shinka-2026-08-28",
-    "action": "link",
-    "target": "disclosure-1180",
+    "action": "exclude",
+    "target": null,
     "fingerprint": "87c2dae5b038e55526eeb0186997b9855b61566b16ea5d4a5fba770e1aaf75b8",
-    "note": "公表資料で個人情報を外部から取得できた可能性が確認されました。"
+    "note": "9月17日の調査結果は8月28日・9月1日の既報を明示し、外部調査完了後に不正プログラムの実行・外部送信の形跡がなく、申込者等の情報漏えいは確認されなかったと報告しています。"
   },
   {
     "id": "commune-2026-10-09",
@@ -2308,10 +2308,10 @@
   },
   {
     "id": "dearcare-2026-10-26",
-    "action": "add",
-    "target": "bc-dearcare-2026-10-26",
+    "action": "exclude",
+    "target": null,
     "fingerprint": "5ee69a2d66bb7a081ddbca77ff8767b5bea1f4f56dddf312af8bc7386080d0a9",
-    "note": "外部システムの改ざんがあり、サービス利用者の個人情報が漏れた可能性を否定できないと公表されている。"
+    "note": "11月4日の第三報は10月26日の初報と同じ事故について個人情報の流出有無の調査終了を明示し、外部流出は確認されなかったと結論付けています。"
   },
   {
     "id": "aidma-mamaworks-2026-10-20",
@@ -3137,10 +3137,10 @@
   },
   {
     "id": "shizuoka-ccc-blastmail-2026-10-24",
-    "action": "add",
-    "target": "bc-shizuoka-ccc-blastmail-2026-10-24",
+    "action": "exclude",
+    "target": null,
     "fingerprint": "9034ea1586bad4eded032bbbc7934276caf06544129d8f2037dc0063ba873285",
-    "note": "メール配信サービスの侵害を受け、施設の登録者情報が漏れた可能性を否定できないと公表されている。"
+    "note": "11月12日の続報で、11月10日に外部専門機関の調査が完了し、CCCが管理する個人情報の漏えいがなかったと確認されています。"
   },
   {
     "id": "ngt48-blastmail-2026-10-24",
@@ -3151,17 +3151,17 @@
   },
   {
     "id": "yamada-shoten-blastmail-2026-10-24",
-    "action": "add",
-    "target": "bc-yamada-shoten-blastmail-2026-10-24",
+    "action": "exclude",
+    "target": null,
     "fingerprint": "5a4c579af7c4ac8216fc34b68a7f23705a62067a22a42c066edf03c8765cfdf8",
-    "note": "対象組織または対象サービスが既存候補と異なる個人情報事案です。"
+    "note": "11月10日の追記で外部専門企業の調査完了と個別契約の調査結果を報告し、読者情報・配信履歴などが漏えいしていないと確認しています。"
   },
   {
     "id": "maaru-blastmail-2026-10-30",
-    "action": "add",
-    "target": "bc-maaru-blastmail-2026-10-30",
+    "action": "exclude",
+    "target": null,
     "fingerprint": "c3bf12792ac860815ceb27678a558d008dfb830e099524c0aa87b30b7d966d6e",
-    "note": "既存候補とは被害組織または対象サービス・発生経緯が異なる個人情報事案です。"
+    "note": "同じ公式ページの11月12日更新部分で、ブラストメールへの不正アクセスによる施設利用者の個人情報漏えいはなかったと明記されています。"
   },
   {
     "id": "ejudo-blastmail-2026-10-24",
@@ -4842,7 +4842,7 @@
   {
     "id": "opendoor-travelko-2026-11-09",
     "action": "link",
-    "target": "auto-20261109-cd3b93",
+    "target": "auto-20261109-0751c6",
     "fingerprint": "64311adbe3d5c1ed00cac009bba2da9cc5bec02099ab17c48130bfe1a200ff1d"
   },
   {
@@ -6622,9 +6622,10 @@
   },
   {
     "id": "shijonawate-icuco-2026-11-12",
-    "action": "add",
-    "target": "bc-shijonawate-icuco-2026-11-12",
-    "fingerprint": "8d07727309c513031d9a698dc42719296763b0631c1d392dd29451b7debf44dd"
+    "action": "exclude",
+    "target": null,
+    "fingerprint": "8d07727309c513031d9a698dc42719296763b0631c1d392dd29451b7debf44dd",
+    "note": "11月18日の調査結果で、11月12日公表の公立園のシステムでは第三者による情報取得も個人情報漏えいもなかったと明記しています。"
   },
   {
     "id": "yonezawa-teket-2026-11-11",

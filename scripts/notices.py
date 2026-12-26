@@ -54,6 +54,13 @@ def parse(raw, kind):
             rows.append((link.get('href') or link.text, node.findtext('{*}title')))
     return rows
 
+class PartialScanError(RuntimeError):
+    """月別一覧の取得結果と、再取得が必要なページを保持する。"""
+    def __init__(self, matches, failures):
+        super().__init__(f"月別一覧のうち{len(failures)}ページを取得できませんでした")
+        self.matches = matches
+        self.failures = failures
+
 def scan(source):
     name, url = source['name'], source['url']
     req = Request(url,headers={'User-Agent':'LeakScan/1.0 (+https://leakscan.matsunai.com)'})
@@ -69,6 +76,7 @@ def scan(source):
     if source.get('follow') == 'monthly':
         # 月の一覧は固定URLにせず、公式の報道発表一覧から取得する。
         seen = set()
+        failures = []
         for href, title in rows:
             if not href or not title or not re.search(r'報道発表\s*令和\d+年\d+月', title):
                 continue
@@ -78,9 +86,14 @@ def scan(source):
             seen.add(link)
             if len(seen) > 1:
                 time.sleep(1)
-            result.extend(scan(dict(name=name, url=link, format='html')))
+            try:
+                result.extend(scan(dict(name=name, url=link, format='html')))
+            except Exception as err:
+                failures.append(dict(name=name, url=link, format='html', error=str(err)))
         if not seen:
             raise ValueError('月別の報道発表一覧が見つかりません')
+        if failures:
+            raise PartialScanError(result, failures)
     for href, title in rows:
         if not href or not title:
             continue
@@ -121,23 +134,32 @@ def main():
             if n: time.sleep(1)
             try:
                 results.append((source,scan(source),None))
+            except PartialScanError as err:
+                results.append((source,err.matches,err))
             except Exception as err:
                 results.append((source,[],str(err)))
         return results
     failures = []
+    incomplete_sources = 0
+    collected_count = 0
     with ThreadPoolExecutor(max_workers=8) as pool:
         for group in pool.map(run,groups.values()):
             for source, matches, err in group:
                 if err:
                     print(f"::warning::{source['name']} {source['url']} {err}")
-                    failures.append(source)
+                    incomplete_sources += 1
+                    if isinstance(err, PartialScanError):
+                        failures.extend(err.failures)
+                    else:
+                        failures.append({**source, 'error': str(err)})
+                collected_count += len(matches)
                 for match in matches:
                     found[match['url']] = match
     rows = [v for k,v in sorted(found.items()) if k not in known and closed.get(k)!=v['title']]
     queue.write_text(json.dumps(rows,ensure_ascii=False,indent=2)+'\n')
     (ROOT/'review/unavailable.json').write_text(json.dumps(failures,ensure_ascii=False,indent=2)+'\n')
-    print(f'取得成功 {len(sources)-len(failures)}/{len(sources)}、公式発表・報道の確認候補 {len(rows)} 件')
-    if len(sources)==len(failures):
+    print(f'取得成功 {len(sources)-incomplete_sources}/{len(sources)}、公式発表・報道の確認候補 {len(rows)} 件')
+    if len(sources)==incomplete_sources and not collected_count:
         raise RuntimeError('すべての情報源の取得に失敗しました')
 
 if __name__ == '__main__':
