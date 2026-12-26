@@ -1,5 +1,462 @@
 [
   {
+    "id": "auto-20261225-00ee5a",
+    "company": "株式会社ゆうちょ銀行",
+    "service": "株式会社ゆうちょ銀行",
+    "sector": "金融・保険",
+    "match": {
+      "domains": [],
+      "names": [
+        "株式会社ゆうちょ銀行",
+        "ゆうちょ銀行"
+      ]
+    },
+    "disclosed": "2026-12-25",
+    "records": "739件",
+    "records_num": 739,
+    "categories": [
+      "address",
+      "bank",
+      "name",
+      "phone"
+    ],
+    "status": "confirmed",
+    "scope": "株式会社ゆうちょ銀行が公表した不正アクセスによる事案。漏洩した情報は住所、銀行口座情報、氏名、電話番号。公表件数は739件。発覚は2026年12月24日。詳細は出典の公式発表を参照。",
+    "cause": "unauthorized_access",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "ゆうちょ銀行の事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261225-00ee5a/"
+      }
+    ],
+    "official": false
+  },
+  {
+    "id": "auto-20261225-03227e",
+    "company": "群馬県企業局",
+    "service": "群馬県企業局",
+    "sector": "公共",
+    "match": {
+      "domains": [],
+      "names": [
+        "群馬県企業局"
+      ]
+    },
+    "disclosed": "2026-12-25",
+    "records": "50件",
+    "records_num": 50,
+    "categories": [
+      "address",
+      "bank",
+      "name",
+      "phone"
+    ],
+    "status": "confirmed",
+    "scope": "群馬県企業局が公表した委託先・サプライヤの侵害による事案。漏洩した情報は住所、銀行口座情報、氏名、電話番号。公表件数は50件。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "群馬県企業局の事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261225-03227e/"
+      }
+    ],
+    "official": false
+  },
+  {
+    "id": "auto-20261225-10e7b1",
+    "company": "養老町",
+    "service": "養老町",
+    "sector": "公共",
+    "match": {
+      "domains": [
+        "town.yoro.gifu.jp"
+      ],
+      "names": [
+        "養老町"
+      ]
+    },
+    "disclosed": "2026-12-25",
+    "records": "17,319件",
+    "records_num": 17319,
+    "categories": [
+      "address",
+      "dob",
+      "email",
+      "name",
+      "login_credential",
+      "phone"
+    ],
+    "status": "confirmed",
+    "scope": "養老町が公表した委託先・サプライヤの侵害による事案。漏洩した情報は住所、生年月日、メールアドレス、氏名、ログイン認証情報、電話番号。公表件数は17,319件。発覚は2026年12月22日。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "養老町 公式発表",
+        "url": "https://www.town.yoro.gifu.jp/tourism/learning/1003879.html"
+      },
+      {
+        "title": "養老町の事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261225-10e7b1/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261225-166729",
+    "company": "株式会社リブネット",
+    "service": "株式会社リブネット",
+    "sector": "IT・ソフトウェア",
+    "match": {
+      "domains": [
+        "libnet.co.jp"
+      ],
+      "names": [
+        "株式会社リブネット",
+        "リブネット"
+      ]
+    },
+    "disclosed": "2026-12-25",
+    "records": "17,319件",
+    "records_num": 17319,
+    "categories": [
+      "address",
+      "dob",
+      "email",
+      "name",
+      "login_credential",
+      "phone"
+    ],
+    "status": "confirmed",
+    "scope": "株式会社リブネットが公表したマルウェア感染による事案。漏洩した情報は住所、生年月日、メールアドレス、氏名、ログイン認証情報、電話番号。公表件数は17,319件。発覚は2026年12月22日。詳細は出典の公式発表を参照。",
+    "cause": "malware",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "株式会社リブネット 公式発表",
+        "url": "https://www.libnet.co.jp/news/entry-928.html"
+      },
+      {
+        "title": "リブネットの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261225-166729/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261225-264d26",
+    "company": "太陽有限責任監査法人",
+    "service": "太陽有限責任監査法人",
+    "sector": "未分類",
+    "match": {
+      "domains": [
+        "grantthornton.jp"
+      ],
+      "names": [
+        "太陽有限責任監査法人"
+      ]
+    },
+    "disclosed": "2026-12-25",
+    "records": "公表なし",
+    "records_num": null,
+    "categories": [
+      "address",
+      "name"
+    ],
+    "status": "investigating",
+    "scope": "太陽有限責任監査法人が公表した委託先・サプライヤの侵害による事案。漏洩した可能性がある情報は住所、氏名。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "太陽有限責任監査法人 公式発表",
+        "url": "https://www.grantthornton.jp/news-topics/assurance/20261225/"
+      },
+      {
+        "title": "太陽有限責任監査法人の事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261225-264d26/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261225-4da6df",
+    "company": "サッポロビール",
+    "service": "サッポロビール",
+    "sector": "食品",
+    "match": {
+      "domains": [
+        "sapporobreweries.com"
+      ],
+      "names": [
+        "サッポロビール"
+      ]
+    },
+    "disclosed": "2026-12-25",
+    "records": "公表なし",
+    "records_num": null,
+    "categories": [
+      "address",
+      "email",
+      "name",
+      "phone"
+    ],
+    "status": "investigating",
+    "scope": "サッポロビールが公表した委託先・サプライヤの侵害による事案。漏洩した可能性がある情報は住所、メールアドレス、氏名、電話番号。発覚は2026年12月23日。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "サッポロビール 公式発表",
+        "url": "https://www.sapporobreweries.com/notice/detail/20261225000030.html"
+      },
+      {
+        "title": "サッポロビールの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261225-4da6df/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261225-64e86f",
+    "company": "公益財団法人日本ゴルフ協会",
+    "service": "公益財団法人日本ゴルフ協会",
+    "sector": "団体",
+    "match": {
+      "domains": [
+        "jga.or.jp"
+      ],
+      "names": [
+        "公益財団法人日本ゴルフ協会",
+        "日本ゴルフ協会"
+      ]
+    },
+    "disclosed": "2026-12-25",
+    "records": "12,400件",
+    "records_num": 12400,
+    "categories": [
+      "address",
+      "bank",
+      "dob",
+      "email",
+      "name",
+      "phone"
+    ],
+    "status": "confirmed",
+    "scope": "公益財団法人日本ゴルフ協会が公表した不正アクセスによる事案。漏洩した情報は住所、銀行口座情報、生年月日、メールアドレス、氏名、電話番号。公表件数は12,400件。発覚は2026年12月10日。詳細は出典の公式発表を参照。",
+    "cause": "unauthorized_access",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "公益財団法人日本ゴルフ協会 公式発表",
+        "url": "https://www.jga.or.jp/"
+      },
+      {
+        "title": "日本ゴルフ協会の事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261225-64e86f/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261225-b32ae2",
+    "company": "千葉県",
+    "service": "千葉県",
+    "sector": "公共",
+    "match": {
+      "domains": [
+        "pref.chiba.lg.jp"
+      ],
+      "names": [
+        "千葉県"
+      ]
+    },
+    "disclosed": "2026-12-25",
+    "records": "最大36件（可能性）",
+    "records_num": 36,
+    "categories": [
+      "address",
+      "dob",
+      "email",
+      "name",
+      "phone"
+    ],
+    "status": "possible",
+    "scope": "千葉県が公表した委託先・サプライヤの侵害による事案。漏洩した可能性がある情報は住所、生年月日、メールアドレス、氏名、電話番号。公表件数は最大36件（可能性）。発覚は2026年12月14日。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "千葉県 公式発表",
+        "url": "https://www.pref.chiba.lg.jp/sanjin/press/2026/houdouhaltupyou.html"
+      },
+      {
+        "title": "千葉県の事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261225-b32ae2/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261225-b794d2",
+    "company": "新潟大学",
+    "service": "新潟大学",
+    "sector": "教育",
+    "match": {
+      "domains": [
+        "niigata-u.ac.jp"
+      ],
+      "names": [
+        "新潟大学"
+      ]
+    },
+    "disclosed": "2026-12-25",
+    "records": "最大25,027件（可能性）",
+    "records_num": 25027,
+    "categories": [
+      "email",
+      "name"
+    ],
+    "status": "possible",
+    "scope": "新潟大学が公表した委託先・サプライヤの侵害による事案。漏洩した可能性がある情報はメールアドレス、氏名。公表件数は最大25,027件（可能性）。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "新潟大学 公式発表",
+        "url": "https://www.niigata-u.ac.jp/news/2026/1312237/"
+      },
+      {
+        "title": "新潟大学の事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261225-b794d2/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261225-c13a33",
+    "company": "株式会社秀英予備校",
+    "service": "株式会社秀英予備校",
+    "sector": "未分類",
+    "match": {
+      "domains": [],
+      "names": [
+        "株式会社秀英予備校",
+        "秀英予備校"
+      ]
+    },
+    "disclosed": "2026-12-25",
+    "records": "9件",
+    "records_num": 9,
+    "categories": [
+      "name",
+      "phone"
+    ],
+    "status": "confirmed",
+    "scope": "株式会社秀英予備校が公表した委託先・サプライヤの侵害による事案。漏洩した情報は氏名、電話番号。公表件数は9件。発覚は2026年12月22日。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "秀英予備校の事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261225-c13a33/"
+      }
+    ],
+    "official": false
+  },
+  {
+    "id": "auto-20261225-e48e68",
+    "company": "チューリッヒ生命",
+    "service": "チューリッヒ生命",
+    "sector": "未分類",
+    "match": {
+      "domains": [
+        "zurichlife.co.jp"
+      ],
+      "names": [
+        "チューリッヒ生命"
+      ]
+    },
+    "disclosed": "2026-12-25",
+    "records": "公表なし",
+    "records_num": null,
+    "categories": [
+      "address",
+      "dob",
+      "email",
+      "name",
+      "phone"
+    ],
+    "status": "investigating",
+    "scope": "チューリッヒ生命が公表した不正アクセスによる事案。漏洩した可能性がある情報は住所、生年月日、メールアドレス、氏名、電話番号。発覚は2026年12月22日。詳細は出典の公式発表を参照。",
+    "cause": "unauthorized_access",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "チューリッヒ生命 公式発表",
+        "url": "https://www.zurichlife.co.jp/notice/info-20261225"
+      },
+      {
+        "title": "チューリッヒ生命の事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261225-e48e68/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261224-46d0c7",
+    "company": "東洋水産株式会社",
+    "service": "東洋水産株式会社",
+    "sector": "飲食",
+    "match": {
+      "domains": [
+        "maruchan.co.jp"
+      ],
+      "names": [
+        "東洋水産株式会社",
+        "東洋水産"
+      ]
+    },
+    "disclosed": "2026-12-24",
+    "records": "公表なし",
+    "records_num": null,
+    "categories": [
+      "address",
+      "email",
+      "name",
+      "phone"
+    ],
+    "status": "investigating",
+    "scope": "東洋水産株式会社が公表した委託先・サプライヤの侵害による事案。漏洩した可能性がある情報は住所、メールアドレス、氏名、電話番号。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "東洋水産株式会社 公式発表",
+        "url": "https://www.maruchan.co.jp/news_topics/entry/2026/12/post_20211226.html"
+      },
+      {
+        "title": "東洋水産の事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261224-46d0c7/"
+      }
+    ],
+    "official": true
+  },
+  {
     "id": "auto-20261224-508e78",
     "company": "株式会社 FIXER",
     "service": "株式会社 FIXER",
@@ -15,10 +472,11 @@
     "records": "公表なし",
     "records_num": null,
     "categories": [
-      "email"
+      "email",
+      "name"
     ],
     "status": "investigating",
-    "scope": "株式会社 FIXERが公表した設定不備による事案。漏洩した可能性がある情報はメールアドレス。発覚は2026年12月22日。詳細は出典の公式発表を参照。",
+    "scope": "株式会社 FIXERが公表した設定不備による事案。漏洩した可能性がある情報はメールアドレス、氏名。発覚は2026年12月22日。詳細は出典の公式発表を参照。",
     "cause": "misconfiguration",
     "ai_link": "unconfirmed",
     "auto": true,
@@ -29,6 +487,195 @@
       }
     ],
     "official": false
+  },
+  {
+    "id": "auto-20261224-51de89",
+    "company": "静岡市",
+    "service": "静岡市",
+    "sector": "公共",
+    "match": {
+      "domains": [
+        "city.shizuoka.lg.jp"
+      ],
+      "names": [
+        "静岡市"
+      ]
+    },
+    "disclosed": "2026-12-24",
+    "records": "最大1,448件（可能性）",
+    "records_num": 1448,
+    "categories": [
+      "email"
+    ],
+    "status": "possible",
+    "scope": "静岡市が公表した委託先・サプライヤの侵害による事案。漏洩した可能性がある情報はメールアドレス。公表件数は最大1,448件（可能性）。発覚は2026年10月29日。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "静岡市 公式発表",
+        "url": "https://www.city.shizuoka.lg.jp/documents/59843/20261224005.pdf"
+      },
+      {
+        "title": "静岡市の事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261224-51de89/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261224-5f6c14",
+    "company": "中日本ハイウェイ・メンテナンス北陸株式会社",
+    "service": "中日本ハイウェイ・メンテナンス北陸株式会社",
+    "sector": "サービス",
+    "match": {
+      "domains": [
+        "c-nexco-hmh.jp"
+      ],
+      "names": [
+        "中日本ハイウェイ・メンテナンス北陸株式会社",
+        "中日本ハイウェイ・メンテナンス北陸"
+      ]
+    },
+    "disclosed": "2026-12-24",
+    "records": "1件",
+    "records_num": 1,
+    "categories": [
+      "email"
+    ],
+    "status": "confirmed",
+    "scope": "中日本ハイウェイ・メンテナンス北陸株式会社が公表した脆弱性の悪用による事案。漏洩した情報はメールアドレス。公表件数は1件。発覚は2026年8月4日。詳細は出典の公式発表を参照。",
+    "cause": "vulnerability",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "中日本ハイウェイ・メンテナンス北陸株式会社 公式発表",
+        "url": "https://c-nexco-hmh.jp/news/1623/"
+      },
+      {
+        "title": "中日本ハイウェイ・メンテナンス北陸の事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261224-5f6c14/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261224-8028ae",
+    "company": "静岡市",
+    "service": "静岡市",
+    "sector": "公共",
+    "match": {
+      "domains": [
+        "city.shizuoka.lg.jp"
+      ],
+      "names": [
+        "静岡市"
+      ]
+    },
+    "disclosed": "2026-12-24",
+    "records": "2件",
+    "records_num": 2,
+    "categories": [
+      "dob",
+      "medical"
+    ],
+    "status": "confirmed",
+    "scope": "静岡市が公表した委託先・サプライヤの侵害による事案。漏洩した情報は生年月日、医療・健康に関する情報。公表件数は2件。発覚は2026年12月21日。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "静岡市 公式発表",
+        "url": "https://www.city.shizuoka.lg.jp/documents/59843/20261224005.pdf"
+      },
+      {
+        "title": "静岡市の事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261224-8028ae/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261224-91cbdc",
+    "company": "射水ケーブルネットワーク株式会社",
+    "service": "射水ケーブルネットワーク株式会社",
+    "sector": "未分類",
+    "match": {
+      "domains": [
+        "canet.ne.jp"
+      ],
+      "names": [
+        "射水ケーブルネットワーク株式会社",
+        "射水ケーブルネットワーク"
+      ]
+    },
+    "disclosed": "2026-12-24",
+    "records": "最大3,953件（可能性）",
+    "records_num": 3953,
+    "categories": [
+      "name"
+    ],
+    "status": "possible",
+    "scope": "射水ケーブルネットワーク株式会社が公表した不正アクセスによる事案。漏洩した可能性がある情報は氏名。公表件数は最大3,953件（可能性）。発覚は2026年12月15日。詳細は出典の公式発表を参照。",
+    "cause": "unauthorized_access",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "射水ケーブルネットワーク株式会社 公式発表",
+        "url": "https://www.canet.ne.jp/news_important/unauthorized_access/"
+      },
+      {
+        "title": "射水ケーブルネットワークの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261224-91cbdc/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261224-a615f4",
+    "company": "日本リテイルシステム株式会社",
+    "service": "日本リテイルシステム株式会社",
+    "sector": "IT・ソフトウェア",
+    "match": {
+      "domains": [
+        "alljrs.co.jp"
+      ],
+      "names": [
+        "日本リテイルシステム株式会社",
+        "日本リテイルシステム"
+      ]
+    },
+    "disclosed": "2026-12-24",
+    "records": "公表なし",
+    "records_num": null,
+    "categories": [
+      "address",
+      "dob",
+      "email",
+      "name",
+      "login_credential",
+      "phone"
+    ],
+    "status": "investigating",
+    "scope": "日本リテイルシステム株式会社が公表したマルウェア感染による事案。漏洩した可能性がある情報は住所、生年月日、メールアドレス、氏名、ログイン認証情報、電話番号。詳細は出典の公式発表を参照。",
+    "cause": "malware",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "日本リテイルシステム株式会社 公式発表",
+        "url": "https://www.alljrs.co.jp/news2/article_00062.html"
+      },
+      {
+        "title": "日本リテイルシステムの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261224-a615f4/"
+      }
+    ],
+    "official": true
   },
   {
     "id": "auto-20261224-c80986",
@@ -65,6 +712,123 @@
       }
     ],
     "official": false
+  },
+  {
+    "id": "auto-20261224-e674ae",
+    "company": "静岡市",
+    "service": "静岡市",
+    "sector": "公共",
+    "match": {
+      "domains": [
+        "city.shizuoka.lg.jp"
+      ],
+      "names": [
+        "静岡市"
+      ]
+    },
+    "disclosed": "2026-12-24",
+    "records": "960件",
+    "records_num": 960,
+    "categories": [
+      "address",
+      "email",
+      "name",
+      "login_credential",
+      "phone"
+    ],
+    "status": "confirmed",
+    "scope": "静岡市が公表した委託先・サプライヤの侵害による事案。漏洩した情報は住所、メールアドレス、氏名、ログイン認証情報、電話番号。公表件数は960件。発覚は2026年12月23日。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "静岡市 公式発表",
+        "url": "https://www.city.shizuoka.lg.jp/gomi/s000679.html"
+      },
+      {
+        "title": "静岡市の事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261224-e674ae/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261224-edd396",
+    "company": "静岡市",
+    "service": "静岡市",
+    "sector": "公共",
+    "match": {
+      "domains": [
+        "city.shizuoka.lg.jp"
+      ],
+      "names": [
+        "静岡市"
+      ]
+    },
+    "disclosed": "2026-12-24",
+    "records": "17件",
+    "records_num": 17,
+    "categories": [
+      "dob",
+      "email"
+    ],
+    "status": "confirmed",
+    "scope": "静岡市が公表した委託先・サプライヤの侵害による事案。漏洩した情報は生年月日、メールアドレス。公表件数は17件。発覚は2026年11月18日。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "静岡市 公式発表",
+        "url": "https://www.city.shizuoka.lg.jp/documents/59843/20261224005.pdf"
+      },
+      {
+        "title": "静岡市の事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261224-edd396/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261224-f5a415",
+    "company": "公益社団法人ジャパン・プロフェッショナル・バスケットボールリーグ",
+    "service": "公益社団法人ジャパン・プロフェッショナル・バスケットボールリーグ",
+    "sector": "交通",
+    "match": {
+      "domains": [
+        "bleague.jp"
+      ],
+      "names": [
+        "公益社団法人ジャパン・プロフェッショナル・バスケットボールリーグ",
+        "ジャパン・プロフェッショナル・バスケットボールリーグ"
+      ]
+    },
+    "disclosed": "2026-12-24",
+    "records": "1,169件",
+    "records_num": 1169,
+    "categories": [
+      "address",
+      "email",
+      "name",
+      "phone"
+    ],
+    "status": "confirmed",
+    "scope": "公益社団法人ジャパン・プロフェッショナル・バスケットボールリーグが公表した脆弱性の悪用による事案。漏洩した情報は住所、メールアドレス、氏名、電話番号。公表件数は1,169件。発覚は2026年12月11日。詳細は出典の公式発表を参照。",
+    "cause": "vulnerability",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "公益社団法人ジャパン・プロフェッショナル・バスケットボールリーグ 公式発表",
+        "url": "https://www.bleague.jp/news_detail/id=669331"
+      },
+      {
+        "title": "ジャパン・プロフェッショナル・バスケットボールリーグの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261224-f5a415/"
+      }
+    ],
+    "official": true
   },
   {
     "id": "auto-20261223-03ca91",
@@ -339,6 +1103,47 @@
       {
         "title": "日本ケンタッキー・フライド・チキンの事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20261223-716f79/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "auto-20261223-73b933",
+    "company": "バリュエンスジャパン株式会社",
+    "service": "バリュエンスジャパン株式会社",
+    "sector": "未分類",
+    "match": {
+      "domains": [
+        "valuence.inc"
+      ],
+      "names": [
+        "バリュエンスジャパン株式会社",
+        "バリュエンスジャパン"
+      ]
+    },
+    "disclosed": "2026-12-23",
+    "records": "96件",
+    "records_num": 96,
+    "categories": [
+      "address",
+      "dob",
+      "email",
+      "name",
+      "phone"
+    ],
+    "status": "confirmed",
+    "scope": "バリュエンスジャパン株式会社が公表した不正アクセスによる事案。漏洩した情報は住所、生年月日、メールアドレス、氏名、電話番号。公表件数は96件。発覚は2026年12月18日。詳細は出典の公式発表を参照。",
+    "cause": "unauthorized_access",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "バリュエンスジャパン株式会社 公式発表",
+        "url": "https://www.valuence.inc/news/2026/12/23/unauthorized-access-to-allu-global-online-store/"
+      },
+      {
+        "title": "バリュエンスジャパンの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261223-73b933/"
       }
     ],
     "official": true
@@ -1128,6 +1933,38 @@
     "official": true
   },
   {
+    "id": "auto-20261222-cd92d6",
+    "company": "国立研究開発法人日本医療研究開発機構",
+    "service": "国立研究開発法人日本医療研究開発機構",
+    "sector": "医療・ヘルスケア",
+    "match": {
+      "domains": [],
+      "names": [
+        "国立研究開発法人日本医療研究開発機構"
+      ]
+    },
+    "disclosed": "2026-12-22",
+    "records": "公表なし",
+    "records_num": null,
+    "categories": [
+      "dob",
+      "email",
+      "name"
+    ],
+    "status": "investigating",
+    "scope": "国立研究開発法人日本医療研究開発機構が公表したマルウェア感染による事案。漏洩した可能性がある情報は生年月日、メールアドレス、氏名。発覚は2026年12月19日。詳細は出典の公式発表を参照。",
+    "cause": "malware",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "国立研究開発法人日本医療研究開発機構の事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261222-cd92d6/"
+      }
+    ],
+    "official": false
+  },
+  {
     "id": "auto-20261222-e38013",
     "company": "一般社団法人日本専門医機構",
     "service": "一般社団法人日本専門医機構",
@@ -1168,6 +2005,41 @@
       }
     ],
     "official": true
+  },
+  {
+    "id": "auto-20261222-ff66b7",
+    "company": "デジタル庁",
+    "service": "デジタル庁",
+    "sector": "公共",
+    "match": {
+      "domains": [],
+      "names": [
+        "デジタル庁"
+      ]
+    },
+    "disclosed": "2026-12-22",
+    "records": "最大300,000件（可能性）",
+    "records_num": 300000,
+    "categories": [
+      "address",
+      "bank",
+      "email",
+      "my_number",
+      "name",
+      "phone"
+    ],
+    "status": "possible",
+    "scope": "デジタル庁が公表した不正アクセスによる事案。漏洩した可能性がある情報は住所、銀行口座情報、メールアドレス、マイナンバー、氏名、電話番号。公表件数は最大300,000件（可能性）。発覚は2026年12月19日。詳細は出典の公式発表を参照。",
+    "cause": "unauthorized_access",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "デジタル庁の事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261222-ff66b7/"
+      }
+    ],
+    "official": false
   },
   {
     "id": "auto-20261221-0307af",
@@ -2707,6 +3579,47 @@
       }
     ],
     "official": false
+  },
+  {
+    "id": "auto-20261218-bfb07d",
+    "company": "マインドフリー株式会社",
+    "service": "マインドフリー株式会社",
+    "sector": "未分類",
+    "match": {
+      "domains": [
+        "mindfree.jp"
+      ],
+      "names": [
+        "マインドフリー株式会社",
+        "マインドフリー"
+      ]
+    },
+    "disclosed": "2026-12-18",
+    "records": "45,199件",
+    "records_num": 45199,
+    "categories": [
+      "address",
+      "dob",
+      "email",
+      "name",
+      "phone"
+    ],
+    "status": "confirmed",
+    "scope": "マインドフリー株式会社が公表した認証情報の悪用・不正ログインによる事案。漏洩した情報は住所、生年月日、メールアドレス、氏名、電話番号。公表件数は45,199件。発覚は2026年12月14日。詳細は出典の公式発表を参照。",
+    "cause": "credential",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "マインドフリー株式会社 公式発表",
+        "url": "https://mindfree.jp/news/98089/"
+      },
+      {
+        "title": "マインドフリーの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261218-bfb07d/"
+      }
+    ],
+    "official": true
   },
   {
     "id": "auto-20261218-c01cd8",
@@ -14527,6 +15440,38 @@
     "official": true
   },
   {
+    "id": "auto-20261120-4ae317",
+    "company": "株式会社Restartz",
+    "service": "株式会社Restartz",
+    "sector": "未分類",
+    "match": {
+      "domains": [],
+      "names": [
+        "株式会社Restartz",
+        "Restartz"
+      ]
+    },
+    "disclosed": "2026-11-20",
+    "records": "最大6件（可能性）",
+    "records_num": 6,
+    "categories": [
+      "email",
+      "name"
+    ],
+    "status": "possible",
+    "scope": "株式会社Restartzが公表した設定不備による事案。漏洩した可能性がある情報はメールアドレス、氏名。公表件数は最大6件（可能性）。詳細は出典の公式発表を参照。",
+    "cause": "misconfiguration",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "Restartzの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261120-4ae317/"
+      }
+    ],
+    "official": false
+  },
+  {
     "id": "auto-20261120-4b59ac",
     "company": "一般社団法人長崎国際観光コンベンション協会",
     "service": "一般社団法人長崎国際観光コンベンション協会",
@@ -21140,6 +22085,36 @@
       }
     ],
     "official": true
+  },
+  {
+    "id": "auto-20261113-a6c3f5",
+    "company": "独立行政法人国民生活センター",
+    "service": "独立行政法人国民生活センター",
+    "sector": "団体",
+    "match": {
+      "domains": [],
+      "names": [
+        "独立行政法人国民生活センター"
+      ]
+    },
+    "disclosed": "2026-11-13",
+    "records": "最大11,844件（可能性）",
+    "records_num": 11844,
+    "categories": [
+      "email"
+    ],
+    "status": "possible",
+    "scope": "独立行政法人国民生活センターが公表した委託先・サプライヤの侵害による事案。漏洩した可能性がある情報はメールアドレス。公表件数は最大11,844件（可能性）。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "独立行政法人国民生活センターの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261113-a6c3f5/"
+      }
+    ],
+    "official": false
   },
   {
     "id": "auto-20261113-ad7ac4",
@@ -39622,8 +40597,8 @@
       ]
     },
     "disclosed": "2026-10-22",
-    "records": "最大14,594件（可能性）",
-    "records_num": 14594,
+    "records": "最大22,003件（可能性）",
+    "records_num": 22003,
     "categories": [
       "address",
       "email",
@@ -39631,8 +40606,8 @@
       "phone"
     ],
     "status": "possible",
-    "scope": "フジッコ株式会社が公表した委託先・サプライヤの侵害による事案。漏洩した可能性がある情報は住所、メールアドレス、氏名、電話番号。公表件数は最大14,594件（可能性）。発覚は2026年10月21日。詳細は出典の公式発表を参照。",
-    "cause": "vendor",
+    "scope": "フジッコ株式会社が公表したマルウェア感染による事案。漏洩した可能性がある情報は住所、メールアドレス、氏名、電話番号。公表件数は最大22,003件（可能性）。発覚は2026年10月21日。詳細は出典の公式発表を参照。",
+    "cause": "malware",
     "ai_link": "unconfirmed",
     "auto": true,
     "sources": [
