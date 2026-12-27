@@ -72,11 +72,144 @@
     "fingerprint": "db9e946ab29ce579a397283852ff4ab74691efb8b99071c12fe30d8a5d0a1d82"
   },
   {
+    "id": "nagano-city-miraihakken-2026-12-14",
+    "organization": "長野市",
+    "reason": "前回の確認後に公表内容が更新されました",
+    "matches": [
+      "hackd-801682e47445d4e41522"
+    ],
+    "url": "https://breachcheckjp.com/incidents/nagano-city-miraihakken-2026-12-14/",
+    "fingerprint": "5c3449767aa0bb1900f66b3c661ec9c11b8eb65521ebe5fca223e24a390ba73f"
+  },
+  {
     "id": "kami-montbell-2026-12-14",
     "organization": "加美町",
     "reason": "利用先での事故の紹介にとどまり、加美町の寄附者が対象に含まれるか確認が必要。",
     "matches": [],
     "url": "https://breachcheckjp.com/incidents/kami-montbell-2026-12-14/",
     "fingerprint": "799477fb6d148a9398f9354158b3442f8230d3650ccfc733e384ce116a24ed9e"
+  },
+  {
+    "id": "shiro-ec-card-2026-12-16",
+    "organization": "株式会社シロ",
+    "reason": "前回の確認後に公表内容が更新されました",
+    "matches": [
+      "auto-20261216-47f22f"
+    ],
+    "url": "https://breachcheckjp.com/incidents/shiro-ec-card-2026-12-16/",
+    "fingerprint": "c07e8b45235e1cf6857c87591c1dce2f74dcd2b34d75135a541eadccec7c9dcc"
+  },
+  {
+    "id": "dcm-sagawa-2026-12-22",
+    "organization": "DCMホールディングス株式会社",
+    "reason": "前回の確認後に公表内容が更新されました",
+    "matches": [
+      "bc-dcm-sagawa-2026-12-22"
+    ],
+    "url": "https://breachcheckjp.com/incidents/dcm-sagawa-2026-12-22/",
+    "fingerprint": "cab9137f356408fe3aecdf4b1379fdd0b88ead329be22d9bb0802ad0dafe8d4b"
+  },
+  {
+    "id": "sumitomolife-vitalitycoin-2026-12-25",
+    "organization": "住友生命保険相互会社",
+    "reason": "同じ組織または発表の既存事案を確認してください",
+    "matches": [
+      "auto-20261109-c8a171"
+    ],
+    "url": "https://breachcheckjp.com/incidents/sumitomolife-vitalitycoin-2026-12-25/",
+    "fingerprint": "2e23902070bd3121275fbb6e0db392804300a6ea12cc5eb3d5e9f41dccd27333"
+  },
+  {
+    "id": "antepost-cloudcatcher-2026-12-23",
+    "organization": "アンテポスト株式会社",
+    "reason": "個人情報の種類または発表資料を確認してください",
+    "matches": [],
+    "url": "https://breachcheckjp.com/incidents/antepost-cloudcatcher-2026-12-23/",
+    "fingerprint": "1e3f0b9d0cd503dca3d0ff4f4e96688140cd8864db6e0e99876f27ee83774c91"
+  },
+  {
+    "id": "ccnet-app-medias-2026-12-14",
+    "organization": "CCNet株式会社",
+    "reason": "同じ組織または発表の既存事案を確認してください",
+    "matches": [
+      "auto-20261214-7edeed"
+    ],
+    "url": "https://breachcheckjp.com/incidents/ccnet-app-medias-2026-12-14/",
+    "fingerprint": "3266a4bb0d55c0be7e783afc3d975dc626ecf75c46e3591668f41a3411c64d56"
+  },
+  {
+    "id": "gunma-kiryukogyo-chat-2026-12-23",
+    "organization": "群馬県（高校教育課）",
+    "reason": "同じ組織または発表の既存事案を確認してください",
+    "matches": [
+      "auto-20261223-3a857a",
+      "auto-20261222-1fee2e",
+      "auto-20261222-3a857a",
+      "hackd-d131ac1c70fc709e424e",
+      "bc-gunma-pref-2026-10-29",
+      "auto-20260501-489cb2",
+      "hackd-078e90473804fd513151"
+    ],
+    "url": "https://breachcheckjp.com/incidents/gunma-kiryukogyo-chat-2026-12-23/",
+    "fingerprint": "af3a78753f1736a6c563e95a89d7f48a7f300c4cbab59c94dd57baf8f64e51a0"
+  },
+  {
+    "id": "gunma-setanorin-form-2026-12-23",
+    "organization": "群馬県（高校教育課）",
+    "reason": "同じ組織または発表の既存事案を確認してください",
+    "matches": [
+      "auto-20261223-3a857a",
+      "auto-20261222-1fee2e",
+      "auto-20261222-3a857a",
+      "hackd-d131ac1c70fc709e424e",
+      "bc-gunma-pref-2026-10-29",
+      "auto-20260501-489cb2",
+      "hackd-078e90473804fd513151"
+    ],
+    "url": "https://breachcheckjp.com/incidents/gunma-setanorin-form-2026-12-23/",
+    "fingerprint": "6dedf441efa0b664ac48e028cb4ad5cf06d595c938f90dcba8b03adb1c271fd8"
+  },
+  {
+    "id": "nagano-pref-rezaen-2026-12-24",
+    "organization": "長野県（健康福祉部 介護支援課・障がい者支援課）",
+    "reason": "同じ組織または発表の既存事案を確認してください",
+    "matches": [
+      "auto-20261224-c56d9b",
+      "auto-20261116-c56d9b",
+      "disclosure-956"
+    ],
+    "url": "https://breachcheckjp.com/incidents/nagano-pref-rezaen-2026-12-24/",
+    "fingerprint": "31dca919ff3f291c2c601e853a88e2c2886a734da382422f9f815ffd23d91b4f"
+  },
+  {
+    "id": "dir-naito-2026-10-15",
+    "organization": "株式会社大和総研",
+    "reason": "同じ組織または発表の既存事案を確認してください",
+    "matches": [
+      "auto-20261015-3bac8e",
+      "auto-20261015-3fb1b4"
+    ],
+    "url": "https://breachcheckjp.com/incidents/dir-naito-2026-10-15/",
+    "fingerprint": "329b39ad1b3c08b4d385f4e5a860202cdcafe031aec498b9f15f27e3d02423f3"
+  },
+  {
+    "id": "dcm-alpha-campaign-2026-12-25",
+    "organization": "DCMホールディングス株式会社",
+    "reason": "同じ組織または発表の既存事案を確認してください",
+    "matches": [
+      "bc-dcm-sagawa-2026-12-22"
+    ],
+    "url": "https://breachcheckjp.com/incidents/dcm-alpha-campaign-2026-12-25/",
+    "fingerprint": "61174c71117c13655b0bb143c6e6cefa246a81876d5dc4f36bc4b5eaa664e295"
+  },
+  {
+    "id": "seagaia-densan-2026-12-22",
+    "organization": "フェニックスリゾート株式会社",
+    "reason": "同じ組織または発表の既存事案を確認してください",
+    "matches": [
+      "bc-seagaia-activalues-2026-12-10"
+    ],
+    "url": "https://breachcheckjp.com/incidents/seagaia-densan-2026-12-22/",
+    "fingerprint": "69683f4d352179795cb255d6b06eede5fcb5da68a1059bdb9abdfe778ab0ba53"
   }
 ]

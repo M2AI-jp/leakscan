@@ -1,5 +1,75 @@
 [
   {
+    "id": "hackd-987c5ae25844a5d85246",
+    "organization": "株式会社ベネッセコーポレーション",
+    "url": "https://hackd.jp/ja/incidents/benesse-unauthorized-access-2026/",
+    "reason": "個人情報の項目を要確認",
+    "fingerprint": "9277b16ba91ebc53efbc48b7c435e0610296f114db68d462bebc9f912549a883"
+  },
+  {
+    "id": "hackd-270f999ff2702da80bf5",
+    "organization": "セカンドリテイリング",
+    "url": "https://hackd.jp/ja/incidents/second-retailing-unauthorized-access-2026/",
+    "reason": "個人情報への影響を要確認",
+    "fingerprint": "703276ee3e6ba9d7ef6f5dfc4f1f572f5456b107d1e3d7bf1bb1d3547f07a523"
+  },
+  {
+    "id": "hackd-8e01f65fbe3b214ebd57",
+    "organization": "ニッセン",
+    "url": "https://hackd.jp/ja/incidents/nissen-unauthorized-access-2026/",
+    "reason": "確認後に配信内容が変更されました",
+    "fingerprint": "cf7d955616c749e33e707d94e92fcf4ab053dba8e5364e4234c8ca9202f66e38"
+  },
+  {
+    "id": "hackd-5c4e203b6fd03bd7dce7",
+    "organization": "ブレイブソフト株式会社",
+    "url": "https://hackd.jp/ja/incidents/bravesoft-supply-chain-2026/",
+    "reason": "確認後に配信内容が変更されました",
+    "fingerprint": "0fc265f25be21313e47e9ea58bbb6d65da606b137f0e0d818cee85fa53df9f5b"
+  },
+  {
+    "id": "hackd-e426ab5d9547114ea6bc",
+    "organization": "中国新聞社",
+    "url": "https://hackd.jp/ja/incidents/bravesoft-supply-chain-2026/",
+    "reason": "確認後に配信内容が変更されました",
+    "fingerprint": "6fda5a1f68c69fbb33260276679e36cdcb5ddcfc9475ef34e741b7d88afae992"
+  },
+  {
+    "id": "hackd-f75bee521a0e1a2a1ef6",
+    "organization": "愛知県選挙管理委員会",
+    "url": "https://hackd.jp/ja/incidents/bravesoft-supply-chain-2026/",
+    "reason": "確認後に配信内容が変更されました",
+    "fingerprint": "150b5a9d320a3b4fdaa0b492e90069029676741ef1a35334de75167a803ce28f"
+  },
+  {
+    "id": "hackd-c06a70f271f02e32d73d",
+    "organization": "株式会社オリエンタルランド",
+    "url": "https://hackd.jp/ja/incidents/bravesoft-supply-chain-2026/",
+    "reason": "確認後に配信内容が変更されました",
+    "fingerprint": "1cbf167da4ae2eeee70a247c1cdd8b6576852d041b2d48b83da5c570c0ac68f0"
+  },
+  {
+    "id": "hackd-f1540939fc039b0cb94f",
+    "organization": "ミリアルリゾートホテルズ",
+    "url": "https://hackd.jp/ja/incidents/bravesoft-supply-chain-2026/",
+    "reason": "確認後に配信内容が変更されました",
+    "fingerprint": "60570cff1aa430d90f2043ab4c101e0dc1d88cc41e65a99053a00a8e14310c8a"
+  },
+  {
+    "id": "hackd-cbc9b5af73e8391155b7",
+    "organization": "舞浜リゾートライン",
+    "url": "https://hackd.jp/ja/incidents/bravesoft-supply-chain-2026/",
+    "reason": "確認後に配信内容が変更されました",
+    "fingerprint": "3308d599cdbe8fe7f8101f206b6e8d166dacc4fc0cb6e25a7a4d0382db95b8eb"
+  },
+  {
+    "id": "hackd-6b3fcdb6fcd1cecafc7e",
+    "organization": "エバーリッジ",
+    "url": "https://hackd.jp/ja/incidents/bravesoft-supply-chain-2026/",
+    "reason": "確認後に配信内容が変更されました",
+    "fingerprint": "04615d65787e2fedd76a88aaf732f4ef06c90821711d82e20d62a6245face77a"
+  },
+  {
     "id": "hackd-2bb3494eee5178e5baeb",
     "organization": "株式会社日経ナショナル ジオグラフィック",
     "url": "https://hackd.jp/ja/incidents/nikkei-account-compromise-2026-2/",

@@ -1,1 +1,82 @@
-[]
+[
+  {
+    "id": "20261225-fc9272",
+    "reason": "重複の可能性",
+    "organization": "東京ガスファシリティサービス株式会社",
+    "url": "https://incidents.seory.co.jp/incidents/20261225-fc9272/",
+    "matches": [
+      "bc-tgfs-mit-2026-12-25",
+      "reviewed-20261120-3ffef1"
+    ]
+  },
+  {
+    "id": "20261225-c8a171",
+    "reason": "個人情報の項目を要確認",
+    "organization": "住友生命保険相互会社",
+    "url": "https://incidents.seory.co.jp/incidents/20261225-c8a171/",
+    "matches": []
+  },
+  {
+    "id": "20261225-9283ca",
+    "reason": "個人情報の項目を要確認",
+    "organization": "国土交通省",
+    "url": "https://incidents.seory.co.jp/incidents/20261225-9283ca/",
+    "matches": [
+      "bc-mlit-mail-2026-12-25",
+      "bc-mlit-satsuki-2026-12-25",
+      "disclosure-783"
+    ]
+  },
+  {
+    "id": "20261225-03a400",
+    "reason": "重複の可能性",
+    "organization": "シャープ",
+    "url": "https://incidents.seory.co.jp/incidents/20261225-03a400/",
+    "matches": [
+      "bc-sharp-sagawa-2026-12-25"
+    ]
+  },
+  {
+    "id": "20261224-b01b43",
+    "reason": "重複の可能性",
+    "organization": "中部電力株式会社",
+    "url": "https://incidents.seory.co.jp/incidents/20261224-b01b43/",
+    "matches": [
+      "public-3bf77d4da4bb05ef6c"
+    ]
+  },
+  {
+    "id": "20261223-441c41",
+    "reason": "重複の可能性",
+    "organization": "北広島市",
+    "url": "https://incidents.seory.co.jp/incidents/20261223-441c41/",
+    "matches": [
+      "bc-kitahiroshima-cyberrecords-2026-12-23"
+    ]
+  },
+  {
+    "id": "20261222-54c18e",
+    "reason": "重複の可能性",
+    "organization": "ペットメディカルサポート株式会社",
+    "url": "https://incidents.seory.co.jp/incidents/20261222-54c18e/",
+    "matches": [
+      "bc-petmedical-psinsurance-web-2026-12-22"
+    ]
+  },
+  {
+    "id": "20261221-cdb807",
+    "reason": "個人情報の項目を要確認",
+    "organization": "Notta株式会社",
+    "url": "https://incidents.seory.co.jp/incidents/20261221-cdb807/",
+    "matches": []
+  },
+  {
+    "id": "20261215-efc6b5",
+    "reason": "重複の可能性",
+    "organization": "深川市",
+    "url": "https://incidents.seory.co.jp/incidents/20261215-efc6b5/",
+    "matches": [
+      "disclosure-251"
+    ]
+  }
+]

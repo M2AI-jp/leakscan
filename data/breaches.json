@@ -1,5 +1,37 @@
 [
   {
+    "id": "auto-20261226-0f87d0",
+    "company": "INTERMESTIC INC.",
+    "service": "INTERMESTIC INC.",
+    "sector": "未分類",
+    "match": {
+      "domains": [],
+      "names": [
+        "INTERMESTIC INC."
+      ]
+    },
+    "disclosed": "2026-12-26",
+    "records": "公表なし",
+    "records_num": null,
+    "categories": [
+      "address",
+      "name",
+      "phone"
+    ],
+    "status": "investigating",
+    "scope": "INTERMESTIC INC.が公表した委託先・サプライヤの侵害による事案。漏洩した可能性がある情報は住所、氏名、電話番号。発覚は2026年12月25日。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "INTERMESTIC INC.の事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261226-0f87d0/"
+      }
+    ],
+    "official": false
+  },
+  {
     "id": "auto-20261226-f6a1cb",
     "company": "三重県",
     "service": "三重県",
@@ -112,6 +144,39 @@
       }
     ],
     "official": true
+  },
+  {
+    "id": "auto-20261225-012f2d",
+    "company": "株式会社オカムラ食品工業",
+    "service": "株式会社オカムラ食品工業",
+    "sector": "食品",
+    "match": {
+      "domains": [],
+      "names": [
+        "株式会社オカムラ食品工業",
+        "オカムラ食品工業"
+      ]
+    },
+    "disclosed": "2026-12-25",
+    "records": "公表なし",
+    "records_num": null,
+    "categories": [
+      "address",
+      "name",
+      "phone"
+    ],
+    "status": "investigating",
+    "scope": "株式会社オカムラ食品工業が公表した委託先・サプライヤの侵害による事案。漏洩した可能性がある情報は住所、氏名、電話番号。発覚は2026年12月21日。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "オカムラ食品工業の事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261225-012f2d/"
+      }
+    ],
+    "official": false
   },
   {
     "id": "auto-20261225-03227e",
@@ -603,6 +668,70 @@
     "official": true
   },
   {
+    "id": "auto-20261225-7214c3",
+    "company": "イケア・ジャパン株式会社",
+    "service": "イケア・ジャパン株式会社",
+    "sector": "未分類",
+    "match": {
+      "domains": [],
+      "names": [
+        "イケア・ジャパン株式会社",
+        "イケア・ジャパン"
+      ]
+    },
+    "disclosed": "2026-12-25",
+    "records": "最大2,880,000件（可能性）",
+    "records_num": 2880000,
+    "categories": [
+      "email",
+      "name"
+    ],
+    "status": "possible",
+    "scope": "イケア・ジャパン株式会社が公表した委託先・サプライヤの侵害による事案。漏洩した可能性がある情報はメールアドレス、氏名。公表件数は最大2,880,000件（可能性）。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "イケア・ジャパンの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261225-7214c3/"
+      }
+    ],
+    "official": false
+  },
+  {
+    "id": "auto-20261225-abcad8",
+    "company": "三省堂書店",
+    "service": "三省堂書店",
+    "sector": "小売",
+    "match": {
+      "domains": [],
+      "names": [
+        "三省堂書店"
+      ]
+    },
+    "disclosed": "2026-12-25",
+    "records": "公表なし",
+    "records_num": null,
+    "categories": [
+      "address",
+      "name",
+      "phone"
+    ],
+    "status": "investigating",
+    "scope": "三省堂書店が公表した委託先・サプライヤの侵害による事案。漏洩した可能性がある情報は住所、氏名、電話番号。発覚は2026年12月21日。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "三省堂書店の事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261225-abcad8/"
+      }
+    ],
+    "official": false
+  },
+  {
     "id": "auto-20261225-b32ae2",
     "company": "千葉県",
     "service": "千葉県",
@@ -840,6 +969,41 @@
       {
         "url": "https://www.pref.toyama.jp/1501/hodo/20261225_izikannrishisutemu_jyouhourouei.html",
         "title": "「富山県道路維持管理クラウドサービス」に係る個人情報漏えいについて"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "bc-amiami-sagawa-2026-12-25",
+    "company": "大網株式会社",
+    "service": "あみあみ（商品の配送）",
+    "sector": "小売",
+    "match": {
+      "domains": [],
+      "names": [
+        "大網株式会社"
+      ]
+    },
+    "disclosed": "2026-12-25",
+    "records": "公表なし",
+    "records_num": null,
+    "categories": [
+      "name",
+      "address",
+      "phone"
+    ],
+    "status": "possible",
+    "cause": "unauthorized_access",
+    "ai_link": "unconfirmed",
+    "scope": "あみあみ（商品の配送）に関する事案です。氏名、住所、電話番号が漏えいした可能性があります。関連先は佐川急便株式会社（お荷物問い合わせサービス）です。",
+    "sources": [
+      {
+        "title": "関連する公式発表",
+        "url": "https://shopping.geocities.jp/amiami/"
+      },
+      {
+        "title": "個人情報漏えい事案チェッカー（breachcheckjp.com）を加工して作成（CC BY 4.0）",
+        "url": "https://breachcheckjp.com/incidents/amiami-sagawa-2026-12-25/"
       }
     ],
     "official": true
@@ -1296,6 +1460,46 @@
       {
         "title": "個人情報漏えい事案チェッカー（breachcheckjp.com）を加工して作成（CC BY 4.0）",
         "url": "https://breachcheckjp.com/incidents/tgfs-mit-2026-12-25/"
+      }
+    ],
+    "official": true
+  },
+  {
+    "id": "bc-usael-triphoo-2026-12-25",
+    "company": "株式会社USAEL",
+    "service": "旅行会社向け予約・販売・管理システム「TRIPHOO」",
+    "sector": "IT・ソフトウェア",
+    "match": {
+      "domains": [],
+      "names": [
+        "株式会社USAEL"
+      ]
+    },
+    "disclosed": "2026-12-25",
+    "records": "1,700,000件（可能性）",
+    "records_num": 1700000,
+    "categories": [
+      "name",
+      "dob",
+      "gender",
+      "address",
+      "phone",
+      "email",
+      "id_document",
+      "login_credential"
+    ],
+    "status": "possible",
+    "cause": "unauthorized_access",
+    "ai_link": "unconfirmed",
+    "scope": "旅行会社向け予約・販売・管理システム「TRIPHOO」に関する事案です。氏名、生年月日、性別、住所、電話番号、メールアドレス、本人確認書類の画像、ログイン認証情報が漏えいした可能性があります。",
+    "sources": [
+      {
+        "title": "関連する公式発表",
+        "url": "https://www.usael.co.jp/news/incident-202612/"
+      },
+      {
+        "title": "個人情報漏えい事案チェッカー（breachcheckjp.com）を加工して作成（CC BY 4.0）",
+        "url": "https://breachcheckjp.com/incidents/usael-triphoo-2026-12-25/"
       }
     ],
     "official": true
@@ -3282,6 +3486,39 @@
       }
     ],
     "official": true
+  },
+  {
+    "id": "auto-20261223-76a7b8",
+    "company": "浦臼町",
+    "service": "浦臼町",
+    "sector": "公共",
+    "match": {
+      "domains": [],
+      "names": [
+        "浦臼町"
+      ]
+    },
+    "disclosed": "2026-12-23",
+    "records": "最大9,885件（可能性）",
+    "records_num": 9885,
+    "categories": [
+      "address",
+      "email",
+      "name",
+      "phone"
+    ],
+    "status": "possible",
+    "scope": "浦臼町が公表した委託先・サプライヤの侵害による事案。漏洩した可能性がある情報は住所、メールアドレス、氏名、電話番号。公表件数は最大9,885件（可能性）。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "浦臼町の事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261223-76a7b8/"
+      }
+    ],
+    "official": false
   },
   {
     "id": "auto-20261223-7702b0",
@@ -9683,6 +9920,40 @@
       }
     ],
     "official": true
+  },
+  {
+    "id": "auto-20261218-e2e83b",
+    "company": "釧路市",
+    "service": "釧路市",
+    "sector": "公共",
+    "match": {
+      "domains": [],
+      "names": [
+        "釧路市"
+      ]
+    },
+    "disclosed": "2026-12-18",
+    "records": "最大5,730件（可能性）",
+    "records_num": 5730,
+    "categories": [
+      "address",
+      "dob",
+      "email",
+      "name",
+      "phone"
+    ],
+    "status": "possible",
+    "scope": "釧路市が公表した委託先・サプライヤの侵害による事案。漏洩した可能性がある情報は住所、生年月日、メールアドレス、氏名、電話番号。公表件数は最大5,730件（可能性）。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "釧路市の事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261218-e2e83b/"
+      }
+    ],
+    "official": false
   },
   {
     "id": "auto-20261218-e31679",
@@ -58927,6 +59198,37 @@
       }
     ],
     "official": true
+  },
+  {
+    "id": "auto-20261116-012f2d",
+    "company": "株式会社オカムラ食品工業",
+    "service": "株式会社オカムラ食品工業",
+    "sector": "食品",
+    "match": {
+      "domains": [],
+      "names": [
+        "株式会社オカムラ食品工業",
+        "オカムラ食品工業"
+      ]
+    },
+    "disclosed": "2026-11-16",
+    "records": "8,197件",
+    "records_num": 8197,
+    "categories": [
+      "email"
+    ],
+    "status": "confirmed",
+    "scope": "株式会社オカムラ食品工業が公表した委託先・サプライヤの侵害による事案。漏洩した情報はメールアドレス。公表件数は8,197件。発覚は2026年11月12日。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "オカムラ食品工業の事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261116-012f2d/"
+      }
+    ],
+    "official": false
   },
   {
     "id": "auto-20261116-0602a8",
@@ -132647,7 +132949,9 @@
     "service": "株式会社スマレジ",
     "sector": "未分類",
     "match": {
-      "domains": [],
+      "domains": [
+        "smaregi.jp"
+      ],
       "names": [
         "株式会社スマレジ",
         "スマレジ"
@@ -132698,7 +133002,9 @@
     "service": "LEGOLAND Japan合同会社",
     "sector": "未分類",
     "match": {
-      "domains": [],
+      "domains": [
+        "legoland.jp"
+      ],
       "names": [
         "LEGOLAND Japan合同会社",
         "LEGOLAND Japan"
@@ -133396,7 +133702,9 @@
     "service": "株式会社アイスタイル",
     "sector": "未分類",
     "match": {
-      "domains": [],
+      "domains": [
+        "istyle.co.jp"
+      ],
       "names": [
         "株式会社アイスタイル",
         "アイスタイル"
@@ -133435,7 +133743,9 @@
     "service": "株式会社Progate",
     "sector": "未分類",
     "match": {
-      "domains": [],
+      "domains": [
+        "progate.com"
+      ],
       "names": [
         "株式会社Progate",
         "Progate"
@@ -133455,11 +133765,15 @@
     "auto": true,
     "sources": [
       {
+        "title": "株式会社Progate 公式発表",
+        "url": "https://progate.com/about/news/619"
+      },
+      {
         "title": "Progateの事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20260916-55d6ef/"
       }
     ],
-    "official": false
+    "official": true
   },
   {
     "id": "auto-20260916-cfe2da",
@@ -134049,7 +134363,9 @@
     "service": "ロート製薬株式会社",
     "sector": "医療・ヘルスケア",
     "match": {
-      "domains": [],
+      "domains": [
+        "rohto.co.jp"
+      ],
       "names": [
         "ロート製薬株式会社",
         "ロート製薬"
@@ -134111,7 +134427,9 @@
     "service": "一般財団法人日本エネルギー経済研究所",
     "sector": "エネルギー",
     "match": {
-      "domains": [],
+      "domains": [
+        "ieej.or.jp"
+      ],
       "names": [
         "一般財団法人日本エネルギー経済研究所",
         "日本エネルギー経済研究所"
@@ -134863,7 +135181,9 @@
     "service": "東京科学大学",
     "sector": "教育",
     "match": {
-      "domains": [],
+      "domains": [
+        "isct.ac.jp"
+      ],
       "names": [
         "東京科学大学"
       ]
@@ -135338,7 +135658,9 @@
     "service": "株式会社ポータス",
     "sector": "未分類",
     "match": {
-      "domains": [],
+      "domains": [
+        "portusinc.co.jp"
+      ],
       "names": [
         "株式会社ポータス",
         "ポータス"
@@ -135387,7 +135709,9 @@
     "service": "株式会社第一飼料",
     "sector": "未分類",
     "match": {
-      "domains": [],
+      "domains": [
+        "daiichishiryo.co.jp"
+      ],
       "names": [
         "株式会社第一飼料",
         "第一飼料"
@@ -135412,11 +135736,15 @@
     "auto": true,
     "sources": [
       {
+        "title": "株式会社第一飼料 公式発表",
+        "url": "https://www.daiichishiryo.co.jp/doc/info.pdf"
+      },
+      {
         "title": "第一飼料の事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20260831-c514ba/"
       }
     ],
-    "official": false
+    "official": true
   },
   {
     "id": "auto-20260828-453361",
@@ -135424,7 +135752,9 @@
     "service": "SANKO FASTEM (VIETNAM) LTD.",
     "sector": "未分類",
     "match": {
-      "domains": [],
+      "domains": [
+        "sanko-techno.co.jp"
+      ],
       "names": [
         "SANKO FASTEM (VIETNAM) LTD."
       ]
@@ -135444,6 +135774,10 @@
     "ai_link": "unconfirmed",
     "auto": true,
     "sources": [
+      {
+        "title": "SANKO FASTEM (VIETNAM) LTD. 公式発表",
+        "url": "https://sanko-techno.co.jp/wp-content/uploads/2026/08/20260828_%E6%B5%B7%E5%A4%96%E9%80%A3%E7%B5%90%E5%AD%90%E4%BC%9A%E7%A4%BE%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E3%83%A9%E3%83%B3%E3%82%B5%E3%83%A0%E3%82%A6%E3%82%A7%E3%82%A2%E8%A2%AB%E5%AE%B3%E3%81%AE%E7%99%BA%E7%94%9F%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B.pdf"
+      },
       {
         "title": "SANKO FASTEM (VIETNAM) LTD.の事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20260828-453361/"
@@ -135925,7 +136259,9 @@
     "service": "株式会社ナカトミ",
     "sector": "未分類",
     "match": {
-      "domains": [],
+      "domains": [
+        "nakatomi-sangyo.com"
+      ],
       "names": [
         "株式会社ナカトミ",
         "ナカトミ"
@@ -135948,11 +136284,15 @@
     "auto": true,
     "sources": [
       {
+        "title": "株式会社ナカトミ 公式発表",
+        "url": "https://www.nakatomi-sangyo.com/info/20260826.pdf"
+      },
+      {
         "title": "ナカトミの事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20260825-0aec78/"
       }
     ],
-    "official": false
+    "official": true
   },
   {
     "id": "auto-20260825-963105",
@@ -136824,7 +137164,9 @@
     "service": "原田産業株式会社",
     "sector": "未分類",
     "match": {
-      "domains": [],
+      "domains": [
+        "haradacorp.co.jp"
+      ],
       "names": [
         "原田産業株式会社",
         "原田産業"
@@ -137664,7 +138006,9 @@
     "service": "株式会社ZOZO",
     "sector": "未分類",
     "match": {
-      "domains": [],
+      "domains": [
+        "zozo.com"
+      ],
       "names": [
         "株式会社ZOZO",
         "ZOZO"
@@ -137684,11 +138028,15 @@
     "auto": true,
     "sources": [
       {
+        "title": "株式会社ZOZO 公式発表",
+        "url": "https://corp.zozo.com/20260807-907630/"
+      },
+      {
         "title": "ZOZOの事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20260807-1d993c/"
       }
     ],
-    "official": false
+    "official": true
   },
   {
     "id": "hackd-6c0477b05e78ede44f6e",
@@ -138689,7 +139037,9 @@
     "service": "株式会社ファクトリージャパングループ",
     "sector": "未分類",
     "match": {
-      "domains": [],
+      "domains": [
+        "factoryjapan.jp"
+      ],
       "names": [
         "株式会社ファクトリージャパングループ",
         "ファクトリージャパングループ"
@@ -138712,11 +139062,15 @@
     "auto": true,
     "sources": [
       {
+        "title": "株式会社ファクトリージャパングループ 公式発表",
+        "url": "https://factoryjapan.jp/wp/wp-content/uploads/2026/08/0804-1.pdf"
+      },
+      {
         "title": "ファクトリージャパングループの事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20260804-c94d43/"
       }
     ],
-    "official": false
+    "official": true
   },
   {
     "id": "bc-meitetsu-kyosho-2026-07-02",
@@ -142260,7 +142614,9 @@
     "service": "学校法人武蔵野大学",
     "sector": "教育",
     "match": {
-      "domains": [],
+      "domains": [
+        "musashino-u.ac.jp"
+      ],
       "names": [
         "学校法人武蔵野大学",
         "武蔵野大学"
@@ -143643,7 +143999,9 @@
     "service": "株式会社ファクトリージャパングループ",
     "sector": "未分類",
     "match": {
-      "domains": [],
+      "domains": [
+        "factoryjapan.jp"
+      ],
       "names": [
         "株式会社ファクトリージャパングループ",
         "ファクトリージャパングループ"
@@ -143761,7 +144119,9 @@
     "service": "八王子市",
     "sector": "公共",
     "match": {
-      "domains": [],
+      "domains": [
+        "city.hachioji.tokyo.jp"
+      ],
       "names": [
         "八王子市"
       ]
@@ -143781,11 +144141,15 @@
     "auto": true,
     "sources": [
       {
+        "title": "八王子市 公式発表",
+        "url": "https://www.city.hachioji.tokyo.jp/shisei/001/001/009/001/p033364_d/fil/080611i.pdf"
+      },
+      {
         "title": "八王子市の事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20260611-47ed28/"
       }
     ],
-    "official": false
+    "official": true
   },
   {
     "id": "auto-20261124-b08698",
@@ -148595,7 +148959,9 @@
     "service": "株式会社CAMPFIRE",
     "sector": "未分類",
     "match": {
-      "domains": [],
+      "domains": [
+        "campfire.co.jp"
+      ],
       "names": [
         "株式会社CAMPFIRE",
         "CAMPFIRE"

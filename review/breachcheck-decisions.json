@@ -12501,5 +12501,17 @@
     "action": "link",
     "target": "auto-20261225-10e7b1",
     "fingerprint": "16a170c678b01206ba3878ee37162cfd3cbb2f92ea2f62f1002ba62ad12e7b92"
+  },
+  {
+    "id": "usael-triphoo-2026-12-25",
+    "action": "add",
+    "target": "bc-usael-triphoo-2026-12-25",
+    "fingerprint": "d458e76a0cd405ce2e92eb4533b23e72c86adc1d195ba6572ebe56770d553eb6"
+  },
+  {
+    "id": "amiami-sagawa-2026-12-25",
+    "action": "add",
+    "target": "bc-amiami-sagawa-2026-12-25",
+    "fingerprint": "3d2aa7c595d2c043b51deb88bb2ba9446eab0381ae7d5d28d2caa7fc1a8c641e"
   }
 ]

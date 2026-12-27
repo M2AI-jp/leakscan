@@ -1,9 +1,80 @@
 [
   {
     "name": "熊本市",
-    "url": "https://www.city.kumamoto.jp/list04254.html",
+    "url": "https://www.city.kumamoto.jp/list04854.html",
     "format": "html",
-    "follow": "monthly",
+    "error": "HTTP Error 500: Internal Server Error"
+  },
+  {
+    "name": "熊本市",
+    "url": "https://www.city.kumamoto.jp/list04851.html",
+    "format": "html",
+    "error": "HTTP Error 500: Internal Server Error"
+  },
+  {
+    "name": "熊本市",
+    "url": "https://www.city.kumamoto.jp/list04835.html",
+    "format": "html",
+    "error": "HTTP Error 500: Internal Server Error"
+  },
+  {
+    "name": "熊本市",
+    "url": "https://www.city.kumamoto.jp/list04830.html",
+    "format": "html",
+    "error": "HTTP Error 500: Internal Server Error"
+  },
+  {
+    "name": "熊本市",
+    "url": "https://www.city.kumamoto.jp/list04824.html",
+    "format": "html",
+    "error": "HTTP Error 500: Internal Server Error"
+  },
+  {
+    "name": "熊本市",
+    "url": "https://www.city.kumamoto.jp/list04819.html",
+    "format": "html",
+    "error": "HTTP Error 500: Internal Server Error"
+  },
+  {
+    "name": "熊本市",
+    "url": "https://www.city.kumamoto.jp/list04817.html",
+    "format": "html",
+    "error": "HTTP Error 500: Internal Server Error"
+  },
+  {
+    "name": "熊本市",
+    "url": "https://www.city.kumamoto.jp/list04809.html",
+    "format": "html",
+    "error": "HTTP Error 500: Internal Server Error"
+  },
+  {
+    "name": "熊本市",
+    "url": "https://www.city.kumamoto.jp/list04800.html",
+    "format": "html",
+    "error": "HTTP Error 500: Internal Server Error"
+  },
+  {
+    "name": "熊本市",
+    "url": "https://www.city.kumamoto.jp/list04797.html",
+    "format": "html",
+    "error": "HTTP Error 500: Internal Server Error"
+  },
+  {
+    "name": "熊本市",
+    "url": "https://www.city.kumamoto.jp/list04791.html",
+    "format": "html",
+    "error": "HTTP Error 500: Internal Server Error"
+  },
+  {
+    "name": "熊本市",
+    "url": "https://www.city.kumamoto.jp/list04787.html",
+    "format": "html",
+    "error": "HTTP Error 500: Internal Server Error"
+  },
+  {
+    "name": "熊本市",
+    "url": "https://www.city.kumamoto.jp/list04784.html",
+    "format": "html",
     "error": "HTTP Error 500: Internal Server Error"
   },
   {
