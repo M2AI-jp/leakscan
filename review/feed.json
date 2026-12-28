@@ -1,5 +1,28 @@
 [
   {
+    "id": "20261227-a18823",
+    "reason": "個人情報の項目を要確認",
+    "organization": "ユーシーカード株式会社",
+    "url": "https://incidents.seory.co.jp/incidents/20261227-a18823/",
+    "matches": []
+  },
+  {
+    "id": "20261227-436fd1",
+    "reason": "重複の可能性",
+    "organization": "株式会社クレディセゾン",
+    "url": "https://incidents.seory.co.jp/incidents/20261227-436fd1/",
+    "matches": [
+      "saison-mujicard-2026-11"
+    ]
+  },
+  {
+    "id": "20261226-98b203",
+    "reason": "個人情報の項目を要確認",
+    "organization": "鉄道情報システム株式会社",
+    "url": "https://incidents.seory.co.jp/incidents/20261226-98b203/",
+    "matches": []
+  },
+  {
     "id": "20261225-fc9272",
     "reason": "重複の可能性",
     "organization": "東京ガスファシリティサービス株式会社",
@@ -10,11 +33,105 @@
     ]
   },
   {
+    "id": "20261225-f0f81d",
+    "reason": "重複の可能性",
+    "organization": "株式会社東急コミュニティー",
+    "url": "https://incidents.seory.co.jp/incidents/20261225-f0f81d/",
+    "matches": [
+      "bc-sesion-suginami-teket-2026-11-08"
+    ]
+  },
+  {
+    "id": "20261225-e4c0d0",
+    "reason": "個人情報の項目を要確認",
+    "organization": "大阪芸術大学",
+    "url": "https://incidents.seory.co.jp/incidents/20261225-e4c0d0/",
+    "matches": []
+  },
+  {
+    "id": "20261225-e2ab86",
+    "reason": "重複の可能性",
+    "organization": "中国電力株式会社",
+    "url": "https://incidents.seory.co.jp/incidents/20261225-e2ab86/",
+    "matches": [
+      "bc-chugoku-energia-seller-2026-12-25"
+    ]
+  },
+  {
+    "id": "20261225-e18e0e",
+    "reason": "重複の可能性",
+    "organization": "大和大学",
+    "url": "https://incidents.seory.co.jp/incidents/20261225-e18e0e/",
+    "matches": [
+      "bc-hakuho-entrance-2026-12-25",
+      "edu3-yamato-20261225"
+    ]
+  },
+  {
     "id": "20261225-c8a171",
     "reason": "個人情報の項目を要確認",
     "organization": "住友生命保険相互会社",
     "url": "https://incidents.seory.co.jp/incidents/20261225-c8a171/",
     "matches": []
+  },
+  {
+    "id": "20261225-c6e24b",
+    "reason": "個人情報の項目を要確認",
+    "organization": "商船三井クルーズ株式会社",
+    "url": "https://incidents.seory.co.jp/incidents/20261225-c6e24b/",
+    "matches": [
+      "bc-moc-reservation-2026-12-25"
+    ]
+  },
+  {
+    "id": "20261225-bf8a03",
+    "reason": "個人情報の項目を要確認",
+    "organization": "株式会社メニコン",
+    "url": "https://incidents.seory.co.jp/incidents/20261225-bf8a03/",
+    "matches": []
+  },
+  {
+    "id": "20261225-bebc34",
+    "reason": "重複の可能性",
+    "organization": "大和大学白鳳短期大学部",
+    "url": "https://incidents.seory.co.jp/incidents/20261225-bebc34/",
+    "matches": [
+      "bc-hakuho-entrance-2026-12-25",
+      "edu3-yamato-20261225"
+    ]
+  },
+  {
+    "id": "20261225-bbaa4e",
+    "reason": "個人情報の項目を要確認",
+    "organization": "株式会社Eストアー",
+    "url": "https://incidents.seory.co.jp/incidents/20261225-bbaa4e/",
+    "matches": []
+  },
+  {
+    "id": "20261225-a705e2",
+    "reason": "個人情報の項目を要確認",
+    "organization": "宝酒造株式会社",
+    "url": "https://incidents.seory.co.jp/incidents/20261225-a705e2/",
+    "matches": []
+  },
+  {
+    "id": "20261225-a34b3a",
+    "reason": "重複の可能性",
+    "organization": "滋賀県",
+    "url": "https://incidents.seory.co.jp/incidents/20261225-a34b3a/",
+    "matches": [
+      "shiga-water-20261225"
+    ]
+  },
+  {
+    "id": "20261225-9d5192",
+    "reason": "重複の可能性",
+    "organization": "音更町",
+    "url": "https://incidents.seory.co.jp/incidents/20261225-9d5192/",
+    "matches": [
+      "public-22e4d4037ad92f7725",
+      "public-03f0408df81fa6ebde"
+    ]
   },
   {
     "id": "20261225-9283ca",
@@ -28,12 +145,78 @@
     ]
   },
   {
+    "id": "20261225-903f9e",
+    "reason": "重複の可能性",
+    "organization": "株式会社ベルーナ",
+    "url": "https://incidents.seory.co.jp/incidents/20261225-903f9e/",
+    "matches": [
+      "beluna-notice-2026-11"
+    ]
+  },
+  {
+    "id": "20261225-51515f",
+    "reason": "重複の可能性",
+    "organization": "カインズ",
+    "url": "https://incidents.seory.co.jp/incidents/20261225-51515f/",
+    "matches": [
+      "bc-cainz-sagawa-2026-12-25"
+    ]
+  },
+  {
+    "id": "20261225-46c79b",
+    "reason": "重複の可能性",
+    "organization": "株式会社ジャックス",
+    "url": "https://incidents.seory.co.jp/incidents/20261225-46c79b/",
+    "matches": [
+      "reviewed-20261207-46c79b",
+      "reviewed-20261120-46c79b"
+    ]
+  },
+  {
+    "id": "20261225-3eb2ff",
+    "reason": "重複の可能性",
+    "organization": "新潟市",
+    "url": "https://incidents.seory.co.jp/incidents/20261225-3eb2ff/",
+    "matches": [
+      "notice-16-19",
+      "notice-16-18",
+      "notice-16-17"
+    ]
+  },
+  {
+    "id": "20261225-355521",
+    "reason": "重複の可能性",
+    "organization": "DCMホールディングス株式会社",
+    "url": "https://incidents.seory.co.jp/incidents/20261225-355521/",
+    "matches": [
+      "bc-dcm-sagawa-2026-12-22"
+    ]
+  },
+  {
+    "id": "20261225-075827",
+    "reason": "個人情報の項目を要確認",
+    "organization": "オーケー株式会社",
+    "url": "https://incidents.seory.co.jp/incidents/20261225-075827/",
+    "matches": [
+      "disclosure-829"
+    ]
+  },
+  {
     "id": "20261225-03a400",
     "reason": "重複の可能性",
     "organization": "シャープ",
     "url": "https://incidents.seory.co.jp/incidents/20261225-03a400/",
     "matches": [
       "bc-sharp-sagawa-2026-12-25"
+    ]
+  },
+  {
+    "id": "20261224-dcab0e",
+    "reason": "重複の可能性",
+    "organization": "株式会社サンクゼール",
+    "url": "https://incidents.seory.co.jp/incidents/20261224-dcab0e/",
+    "matches": [
+      "stcousair-2026-11"
     ]
   },
   {
@@ -46,12 +229,50 @@
     ]
   },
   {
+    "id": "20261224-3efeb6",
+    "reason": "重複の可能性",
+    "organization": "ヒューマンリソシア株式会社",
+    "url": "https://incidents.seory.co.jp/incidents/20261224-3efeb6/",
+    "matches": [
+      "reviewed-20261130-3efeb6",
+      "hackd-ba629af68085e1900048"
+    ]
+  },
+  {
+    "id": "20261223-841744",
+    "reason": "重複の可能性",
+    "organization": "株式会社セブン‐イレブン・ジャパン",
+    "url": "https://incidents.seory.co.jp/incidents/20261223-841744/",
+    "matches": [
+      "bc-sej-chatplus-2026-12-23",
+      "seven-7now-2026-11"
+    ]
+  },
+  {
+    "id": "20261223-7aaed3",
+    "reason": "重複の可能性",
+    "organization": "東北電力フロンティア株式会社",
+    "url": "https://incidents.seory.co.jp/incidents/20261223-7aaed3/",
+    "matches": [
+      "reviewed-20261125-05e36c"
+    ]
+  },
+  {
     "id": "20261223-441c41",
     "reason": "重複の可能性",
     "organization": "北広島市",
     "url": "https://incidents.seory.co.jp/incidents/20261223-441c41/",
     "matches": [
       "bc-kitahiroshima-cyberrecords-2026-12-23"
+    ]
+  },
+  {
+    "id": "20261223-128830",
+    "reason": "重複の可能性",
+    "organization": "公益財団法人日本サッカー協会",
+    "url": "https://incidents.seory.co.jp/incidents/20261223-128830/",
+    "matches": [
+      "bc-jfa-mediachannel-2026-12-23"
     ]
   },
   {
@@ -64,11 +285,47 @@
     ]
   },
   {
+    "id": "20261222-355521",
+    "reason": "重複の可能性",
+    "organization": "DCMホールディングス株式会社",
+    "url": "https://incidents.seory.co.jp/incidents/20261222-355521/",
+    "matches": [
+      "bc-dcm-sagawa-2026-12-22"
+    ]
+  },
+  {
+    "id": "20261221-de6a2a",
+    "reason": "個人情報の項目を要確認",
+    "organization": "スカパーJSAT株式会社",
+    "url": "https://incidents.seory.co.jp/incidents/20261221-de6a2a/",
+    "matches": []
+  },
+  {
     "id": "20261221-cdb807",
     "reason": "個人情報の項目を要確認",
     "organization": "Notta株式会社",
     "url": "https://incidents.seory.co.jp/incidents/20261221-cdb807/",
     "matches": []
+  },
+  {
+    "id": "20261221-a05243",
+    "reason": "重複の可能性",
+    "organization": "三井住友信託銀行株式会社",
+    "url": "https://incidents.seory.co.jp/incidents/20261221-a05243/",
+    "matches": [
+      "hackd-a36f1681a96acfbda590",
+      "reviewed-20261127-a05243",
+      "bc-smtb-fleekdrive-arara-2026-11-13"
+    ]
+  },
+  {
+    "id": "20261221-44fbcd",
+    "reason": "重複の可能性",
+    "organization": "コーナン商事株式会社",
+    "url": "https://incidents.seory.co.jp/incidents/20261221-44fbcd/",
+    "matches": [
+      "bc-kohnanshoji-ebase-2026-12-21"
+    ]
   },
   {
     "id": "20261215-efc6b5",
@@ -77,6 +334,144 @@
     "url": "https://incidents.seory.co.jp/incidents/20261215-efc6b5/",
     "matches": [
       "disclosure-251"
+    ]
+  },
+  {
+    "id": "20261214-8c42f0",
+    "reason": "確認後に配信内容が変更されました",
+    "organization": "GMOインターネット株式会社",
+    "url": "https://incidents.seory.co.jp/incidents/20261214-8c42f0/",
+    "matches": [
+      "gmo-onamae-desktopcloud-2026-10"
+    ]
+  },
+  {
+    "id": "20261211-c01cd8",
+    "reason": "確認後に配信内容が変更されました",
+    "organization": "杉並区",
+    "url": "https://incidents.seory.co.jp/incidents/20261211-c01cd8/",
+    "matches": [
+      "auto-20261211-c01cd8"
+    ]
+  },
+  {
+    "id": "20261210-79a424",
+    "reason": "確認後に配信内容が変更されました",
+    "organization": "株式会社Cygames",
+    "url": "https://incidents.seory.co.jp/incidents/20261210-79a424/",
+    "matches": []
+  },
+  {
+    "id": "20261210-434753",
+    "reason": "重複の可能性",
+    "organization": "株式会社コレカ",
+    "url": "https://incidents.seory.co.jp/incidents/20261210-434753/",
+    "matches": [
+      "coreca-20261210"
+    ]
+  },
+  {
+    "id": "20261209-7bce45",
+    "reason": "確認後に配信内容が変更されました",
+    "organization": "佛教大学",
+    "url": "https://incidents.seory.co.jp/incidents/20261209-7bce45/",
+    "matches": [
+      "reviewed-20261209-7bce45"
+    ]
+  },
+  {
+    "id": "20261207-46c79b",
+    "reason": "確認後に配信内容が変更されました",
+    "organization": "株式会社ジャックス",
+    "url": "https://incidents.seory.co.jp/incidents/20261207-46c79b/",
+    "matches": [
+      "reviewed-20261207-46c79b"
+    ]
+  },
+  {
+    "id": "20261202-c7f9df",
+    "reason": "重複の可能性",
+    "organization": "宮崎三菱自動車販売株式会社",
+    "url": "https://incidents.seory.co.jp/incidents/20261202-c7f9df/",
+    "matches": [
+      "bc-miyazakimmc-m365-2026-12-02"
+    ]
+  },
+  {
+    "id": "20261202-711303",
+    "reason": "確認後に配信内容が変更されました",
+    "organization": "ネオス株式会社",
+    "url": "https://incidents.seory.co.jp/incidents/20261202-711303/",
+    "matches": [
+      "reviewed-20261202-711303"
+    ]
+  },
+  {
+    "id": "20261202-2f9c0d",
+    "reason": "確認後に配信内容が変更されました",
+    "organization": "株式会社シー・ビー・ティ・ソリューションズ",
+    "url": "https://incidents.seory.co.jp/incidents/20261202-2f9c0d/",
+    "matches": [
+      "reviewed-20261202-2f9c0d"
+    ]
+  },
+  {
+    "id": "20261109-b32f93",
+    "reason": "確認後に配信内容が変更されました",
+    "organization": "株式会社明治座",
+    "url": "https://incidents.seory.co.jp/incidents/20261109-b32f93/",
+    "matches": []
+  },
+  {
+    "id": "20261106-6629c3",
+    "reason": "確認後に配信内容が変更されました",
+    "organization": "チューリッヒ保険会社",
+    "url": "https://incidents.seory.co.jp/incidents/20261106-6629c3/",
+    "matches": [
+      "reviewed-20261106-6629c3"
+    ]
+  },
+  {
+    "id": "20261104-2685cf",
+    "reason": "確認後に配信内容が変更されました",
+    "organization": "株式会社ちょびリッチ",
+    "url": "https://incidents.seory.co.jp/incidents/20261104-2685cf/",
+    "matches": [
+      "chobirich-2026-11"
+    ]
+  },
+  {
+    "id": "20261104-2643a9",
+    "reason": "確認後に配信内容が変更されました",
+    "organization": "ソラシドエア",
+    "url": "https://incidents.seory.co.jp/incidents/20261104-2643a9/",
+    "matches": [
+      "solaseed-2026-11"
+    ]
+  },
+  {
+    "id": "20261104-1d924e",
+    "reason": "確認後に配信内容が変更されました",
+    "organization": "株式会社アイデアログ",
+    "url": "https://incidents.seory.co.jp/incidents/20261104-1d924e/",
+    "matches": [
+      "reviewed-20261104-1d924e"
+    ]
+  },
+  {
+    "id": "20261021-68659d",
+    "reason": "確認後に配信内容が変更されました",
+    "organization": "株式会社フューチャーショップ",
+    "url": "https://incidents.seory.co.jp/incidents/20261021-68659d/",
+    "matches": []
+  },
+  {
+    "id": "20260930-a639dd",
+    "reason": "確認後に配信内容が変更されました",
+    "organization": "佐川急便株式会社",
+    "url": "https://incidents.seory.co.jp/incidents/20260930-a639dd/",
+    "matches": [
+      "sagawa-2026-10"
     ]
   }
 ]

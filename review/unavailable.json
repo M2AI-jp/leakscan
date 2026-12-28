@@ -49,12 +49,6 @@
   },
   {
     "name": "熊本市",
-    "url": "https://www.city.kumamoto.jp/list04800.html",
-    "format": "html",
-    "error": "HTTP Error 500: Internal Server Error"
-  },
-  {
-    "name": "熊本市",
     "url": "https://www.city.kumamoto.jp/list04797.html",
     "format": "html",
     "error": "HTTP Error 500: Internal Server Error"
@@ -62,12 +56,6 @@
   {
     "name": "熊本市",
     "url": "https://www.city.kumamoto.jp/list04791.html",
-    "format": "html",
-    "error": "HTTP Error 500: Internal Server Error"
-  },
-  {
-    "name": "熊本市",
-    "url": "https://www.city.kumamoto.jp/list04787.html",
     "format": "html",
     "error": "HTTP Error 500: Internal Server Error"
   },

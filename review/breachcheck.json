@@ -211,5 +211,128 @@
     ],
     "url": "https://breachcheckjp.com/incidents/seagaia-densan-2026-12-22/",
     "fingerprint": "69683f4d352179795cb255d6b06eede5fcb5da68a1059bdb9abdfe778ab0ba53"
+  },
+  {
+    "id": "chuden-mytalent-2026-12-24",
+    "organization": "中部電力株式会社",
+    "reason": "同じ組織または発表の既存事案を確認してください",
+    "matches": [
+      "auto-20261026-b01b43",
+      "auto-20260804-b01b43"
+    ],
+    "url": "https://breachcheckjp.com/incidents/chuden-mytalent-2026-12-24/",
+    "fingerprint": "ae62e54fb9cc21aeaaf4deebb191611a3e9147ae38821301aff0882ad70d697f"
+  },
+  {
+    "id": "granvista-ignition-2026-12-25",
+    "organization": "株式会社グランビスタ ホテル＆リゾート",
+    "reason": "同じ組織または発表の既存事案を確認してください",
+    "matches": [
+      "auto-20261225-83ac3f",
+      "auto-20261208-83ac3f",
+      "auto-20261120-83ac3f",
+      "auto-20261104-83ac3f"
+    ],
+    "url": "https://breachcheckjp.com/incidents/granvista-ignition-2026-12-25/",
+    "fingerprint": "23868bb2f8d80b893620c73a152d3eb19814c5b69e52c3824dbf5f07224d0157"
+  },
+  {
+    "id": "canet-server-2026-12-24",
+    "organization": "射水ケーブルネットワーク株式会社",
+    "reason": "同じ組織または発表の既存事案を確認してください",
+    "matches": [
+      "auto-20261224-91cbdc"
+    ],
+    "url": "https://breachcheckjp.com/incidents/canet-server-2026-12-24/",
+    "fingerprint": "5b49b2d5ce1cc240759299496c8ff20d9cc921403f82379bee082fec186c24ba"
+  },
+  {
+    "id": "musashino-gakuin-2026-12-26",
+    "organization": "武蔵野短期大学",
+    "reason": "個人情報の種類または発表資料を確認してください",
+    "matches": [],
+    "url": "https://breachcheckjp.com/incidents/musashino-gakuin-2026-12-26/",
+    "fingerprint": "8f4b8970bf2dcecb71b10e43ca76c539fba4e44b89e7fb3bf32006de0a6abdf1"
+  },
+  {
+    "id": "motoya-educates-2026-12-22",
+    "organization": "株式会社モトヤエデュケイツ",
+    "reason": "同じ組織または発表の既存事案を確認してください",
+    "matches": [
+      "motoya-20261222"
+    ],
+    "url": "https://breachcheckjp.com/incidents/motoya-educates-2026-12-22/",
+    "fingerprint": "bd54ad8f93482782a4be191722e3e27906a258e71c4f745f427d6b28bb9cdbe2"
+  },
+  {
+    "id": "missha-mmds-2026-12-21",
+    "organization": "MISSHA JAPAN",
+    "reason": "個人情報の種類または発表資料を確認してください",
+    "matches": [],
+    "url": "https://breachcheckjp.com/incidents/missha-mmds-2026-12-21/",
+    "fingerprint": "612636f89b2d4c867a2b52b0bdcca678563336b360e45a45e408edca896142a9"
+  },
+  {
+    "id": "hamagakuen-mypage-2026-12-27",
+    "organization": "株式会社浜学園",
+    "reason": "同じ組織または発表の既存事案を確認してください",
+    "matches": [
+      "auto-20261227-ab13b5"
+    ],
+    "url": "https://breachcheckjp.com/incidents/hamagakuen-mypage-2026-12-27/",
+    "fingerprint": "5baefb1081cef32a22394beaa4c02d02a20b45dddc6a51dac3053da490efcc2a"
+  },
+  {
+    "id": "saison-monitoring-2026-12-27",
+    "organization": "株式会社クレディセゾン",
+    "reason": "同じ組織または発表の既存事案を確認してください",
+    "matches": [
+      "saison-mujicard-2026-11",
+      "auto-20261031-436fd1",
+      "auto-20261028-436fd1"
+    ],
+    "url": "https://breachcheckjp.com/incidents/saison-monitoring-2026-12-27/",
+    "fingerprint": "22e5f619852070f791406e134c17364825964e874a47ab085ce4b541d2b1b6a2"
+  },
+  {
+    "id": "toto-hiliving-haiso-2026-12-25",
+    "organization": "TOTO株式会社",
+    "reason": "同じ組織または発表の既存事案を確認してください",
+    "matches": [
+      "auto-20261225-31f7a6"
+    ],
+    "url": "https://breachcheckjp.com/incidents/toto-hiliving-haiso-2026-12-25/",
+    "fingerprint": "a0e62c909bf4ea2dfb2c1ca36d48772290e8db0b6edb1c27e79087a481169284"
+  },
+  {
+    "id": "worldfit-mail-2026-11-17",
+    "organization": "株式会社ワールドフィット",
+    "reason": "同じ組織または発表の既存事案を確認してください",
+    "matches": [
+      "bc-worldfit-web-2026-12-25"
+    ],
+    "url": "https://breachcheckjp.com/incidents/worldfit-mail-2026-11-17/",
+    "fingerprint": "2098568b36c1dd7e627ac3803b712d459aad265d96e5f354d831c44c98b53de4"
+  },
+  {
+    "id": "arum-factory365-2026-12-22",
+    "organization": "アルム株式会社",
+    "reason": "同じ組織または発表の既存事案を確認してください",
+    "matches": [
+      "auto-20261222-82fb82"
+    ],
+    "url": "https://breachcheckjp.com/incidents/arum-factory365-2026-12-22/",
+    "fingerprint": "ed681408b342fef5caa159feefd549016fac9faed881cd96ee62a3650c9b9ead"
+  },
+  {
+    "id": "chiba-suido-densan-2026-12-22",
+    "organization": "千葉県営水道",
+    "reason": "同じ組織または発表の既存事案を確認してください",
+    "matches": [
+      "auto-20261222-450a2e",
+      "auto-20261215-2d88fe"
+    ],
+    "url": "https://breachcheckjp.com/incidents/chiba-suido-densan-2026-12-22/",
+    "fingerprint": "21d39c7463ad473daf102bd44989d5c1065280f1adc327ac7299c5448a9d4aa0"
   }
 ]

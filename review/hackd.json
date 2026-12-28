@@ -1,17 +1,115 @@
 [
   {
+    "id": "hackd-70cbd5814cdaa3a0f99b",
+    "organization": "アニメイト",
+    "url": "https://hackd.jp/ja/incidents/animate-unauthorized-access-2026/",
+    "reason": "確認後に配信内容が変更されました",
+    "fingerprint": "f38cfb4d9aff7a875d82aabf1d4227138a75a6f78842fcbf7a295f42e205d771"
+  },
+  {
+    "id": "hackd-ac70d68ee91d39f8e6e5",
+    "organization": "グランビスタ ホテル＆リゾート株式会社",
+    "url": "https://hackd.jp/ja/incidents/granvista-hotels-resorts-unauthorized-access-2026/",
+    "reason": "既存組織の事案との同一性を要確認",
+    "fingerprint": "ca0bdc57aac140c757e5e625cbc4a488d1a9e135d607abb5a2b14061ce2fce0b"
+  },
+  {
+    "id": "hackd-159fa65e3195d80b1c9c",
+    "organization": "住友生命保険相互会社",
+    "url": "https://hackd.jp/ja/incidents/sumitomo-life-insurance-unauthorized-access-2026/",
+    "reason": "個人情報の項目を要確認",
+    "fingerprint": "5bab3cce0e09afb3137648dd8cf1b737c9c28c40e426c1d1d1bde0eebab81162"
+  },
+  {
+    "id": "hackd-47bb59893770e4fc6d31",
+    "organization": "チューリッヒ生命保険株式会社",
+    "url": "https://hackd.jp/ja/incidents/zurich-life-insurance-japan-unauthorized-access-2026/",
+    "reason": "既存組織の事案との同一性を要確認",
+    "fingerprint": "98862bf61d0ce5414f336a9300ca79db6a575f33b9ebbbc3f6d06b044754f638"
+  },
+  {
     "id": "hackd-987c5ae25844a5d85246",
     "organization": "株式会社ベネッセコーポレーション",
     "url": "https://hackd.jp/ja/incidents/benesse-unauthorized-access-2026/",
     "reason": "個人情報の項目を要確認",
-    "fingerprint": "9277b16ba91ebc53efbc48b7c435e0610296f114db68d462bebc9f912549a883"
+    "fingerprint": "a69a7d86706233a5ecfbfc60f6ca4a2a64283cacdd51b4cedb0f0e8aee3dd85f"
+  },
+  {
+    "id": "hackd-53d4def9f4ba27540124",
+    "organization": "アンテポスト株式会社",
+    "url": "https://hackd.jp/ja/incidents/antepost-unauthorized-access-2026/",
+    "reason": "個人情報の項目を要確認",
+    "fingerprint": "6843eee9aef242c1a9558d30c8606ba1ca184e81a348f1e7a64bad096ecefdd7"
+  },
+  {
+    "id": "hackd-e1afb6b3bf88e03dd63c",
+    "organization": "新潟県立看護大学",
+    "url": "https://hackd.jp/ja/incidents/niigata-college-of-nursing-unauthorized-access-2026/",
+    "reason": "確認後に配信内容が変更されました",
+    "fingerprint": "20097fe51e296a052802cfd704e2654acdc332c7e0ad77d4f3110584e936f912"
+  },
+  {
+    "id": "hackd-0b59f06e217d8e4fe61e",
+    "organization": "パン・パシフィック・インターナショナルホールディングス",
+    "url": "https://hackd.jp/ja/incidents/pan-pacific-international-unauthorized-access-2026/",
+    "reason": "確認後に配信内容が変更されました",
+    "fingerprint": "96053fb19ea6bb01e049b4fe51325ee1e1e1ec942260c425b068d18477a51653"
+  },
+  {
+    "id": "hackd-1fd28cac314239ea5b7f",
+    "organization": "パン・パシフィック・インターナショナルフィナンシャルサービス",
+    "url": "https://hackd.jp/ja/incidents/pan-pacific-international-unauthorized-access-2026/",
+    "reason": "組織別の公表日を要確認",
+    "fingerprint": "88afb0e6cd6fd618b51516fa3bcbe447400416cf1ce32df8ea3a6dfbd37bf2c7"
   },
   {
     "id": "hackd-270f999ff2702da80bf5",
     "organization": "セカンドリテイリング",
     "url": "https://hackd.jp/ja/incidents/second-retailing-unauthorized-access-2026/",
     "reason": "個人情報への影響を要確認",
-    "fingerprint": "703276ee3e6ba9d7ef6f5dfc4f1f572f5456b107d1e3d7bf1bb1d3547f07a523"
+    "fingerprint": "e64d6d933d01fde441dee8de20dc3310d09a16cd45d69a46036489f85e532c16"
+  },
+  {
+    "id": "hackd-a678fee9767568717d15",
+    "organization": "エン・ジャパン株式会社",
+    "url": "https://hackd.jp/ja/incidents/en-japan-unauthorized-access-2026/",
+    "reason": "確認後に配信内容が変更されました",
+    "fingerprint": "820afefd558b629bf476631beaf9861952438c19f88fb6b69d5e3901996b3d8e"
+  },
+  {
+    "id": "hackd-6fc5c5f6ecb6a165bedf",
+    "organization": "コナミデジタルエンタテインメント",
+    "url": "https://hackd.jp/ja/incidents/konami-digital-entertainment-unauthorized-access-2026/",
+    "reason": "確認後に配信内容が変更されました",
+    "fingerprint": "6eb188f3bfe5e28b47866a568af78bd66ca2eba65095b5daa9bcaea6ebb25fb5"
+  },
+  {
+    "id": "hackd-3514045583d774053048",
+    "organization": "株式会社コナミスポーツ",
+    "url": "https://hackd.jp/ja/incidents/konami-digital-entertainment-unauthorized-access-2026/",
+    "reason": "確認後に配信内容が変更されました",
+    "fingerprint": "b7b6cb92a008acf7a0074edbac5a1e9156987f6964e513dc928997b6c94cc110"
+  },
+  {
+    "id": "hackd-0c5effc8f25df1cf4e35",
+    "organization": "伊藤忠テクノソリューションズ",
+    "url": "https://hackd.jp/ja/incidents/itochu-techno-solutions-unauthorized-access-2026/",
+    "reason": "確認後に配信内容が変更されました",
+    "fingerprint": "6e35a62d9af4a8676e49420c2c2763462801021392b93e5aadc3e3fea3e5f123"
+  },
+  {
+    "id": "hackd-366e70e667d72311d706",
+    "organization": "クロスプラス",
+    "url": "https://hackd.jp/ja/incidents/cross-plus-unauthorized-access-2026/",
+    "reason": "個人情報の項目を要確認",
+    "fingerprint": "b808e2f6f09c2d68e31ec0da94a7112a69aa9918525455e381057cf01e52edef"
+  },
+  {
+    "id": "hackd-ad4d4351fa28650ce638",
+    "organization": "GMOインターネット株式会社",
+    "url": "https://hackd.jp/ja/incidents/gmo-internet-unauthorized-access-2026-3/",
+    "reason": "確認後に配信内容が変更されました",
+    "fingerprint": "81273823fdf25563dcafefc29725100eab2d3ec3ef5c479829b67eb0e5fbf17e"
   },
   {
     "id": "hackd-8e01f65fbe3b214ebd57",
@@ -68,6 +166,601 @@
     "url": "https://hackd.jp/ja/incidents/bravesoft-supply-chain-2026/",
     "reason": "確認後に配信内容が変更されました",
     "fingerprint": "04615d65787e2fedd76a88aaf732f4ef06c90821711d82e20d62a6245face77a"
+  },
+  {
+    "id": "hackd-b9a37a97d1afa9570b9d",
+    "organization": "GMOグローバルサイン・ホールディングス",
+    "url": "https://hackd.jp/ja/incidents/gmo-globalsign-k-k-unauthorized-access-2026/",
+    "reason": "確認後に配信内容が変更されました",
+    "fingerprint": "372cdd8389759fc92927b1a5c0c27c491b32e4921711201dd9ff62800e3a36d8"
+  },
+  {
+    "id": "hackd-6e5abe4d1a1d4961c9dc",
+    "organization": "TCG",
+    "url": "https://hackd.jp/ja/incidents/tcg-unauthorized-access-2026/",
+    "reason": "確認後に配信内容が変更されました",
+    "fingerprint": "1bfa6d4540d414b6d6e5892ae23b4fc21d06d63c906f098afc11a1e152a4fa66"
+  },
+  {
+    "id": "hackd-7aad989eadd2a8a73e7c",
+    "organization": "株式会社プレイド",
+    "url": "https://hackd.jp/ja/incidents/plaid-unauthorized-access-2026/",
+    "reason": "確認後に配信内容が変更されました",
+    "fingerprint": "7cd4b2bec230be834ab42654f9d9d5526272c3ad8f7f5caa390f39d1f4515a0a"
+  },
+  {
+    "id": "hackd-368007fce0fb30c2c4e5",
+    "organization": "四国電力",
+    "url": "https://hackd.jp/ja/incidents/plaid-unauthorized-access-2026/",
+    "reason": "確認後に配信内容が変更されました",
+    "fingerprint": "a727e8400df54eb8411f2a03249dd05255788a28ba46f8e9734183d8e21a12e6"
+  },
+  {
+    "id": "hackd-e3139000a2430c9ce0d0",
+    "organization": "阪急阪神ホテルズ",
+    "url": "https://hackd.jp/ja/incidents/plaid-unauthorized-access-2026/",
+    "reason": "確認後に配信内容が変更されました",
+    "fingerprint": "9fa08ceb0c946e81a5eb5e2fdfb17dcc252292bec6724d3803533030df4133ab"
+  },
+  {
+    "id": "hackd-2642fa92b69bcef19817",
+    "organization": "オプテージ",
+    "url": "https://hackd.jp/ja/incidents/plaid-unauthorized-access-2026/",
+    "reason": "確認後に配信内容が変更されました",
+    "fingerprint": "c5f871e18cb262f8e52ce05815894d1fdff1e50831c2127523ab774c215b3e00"
+  },
+  {
+    "id": "hackd-b7d1c7d771d8e1155e45",
+    "organization": "ソーシャルインテリア",
+    "url": "https://hackd.jp/ja/incidents/plaid-unauthorized-access-2026/",
+    "reason": "確認後に配信内容が変更されました",
+    "fingerprint": "eb79e62f67fef3ce25a0f225ec00aaf9175f9b7c5a2f89f52231c57329fde864"
+  },
+  {
+    "id": "hackd-aceae7d00ea26cafde5b",
+    "organization": "モリサワ",
+    "url": "https://hackd.jp/ja/incidents/plaid-unauthorized-access-2026/",
+    "reason": "確認後に配信内容が変更されました",
+    "fingerprint": "a152406c61b8e4d39e2a00a71eed4b47cf4150ad38ef6d79f52833b70e1e80dc"
+  },
+  {
+    "id": "hackd-e7256973365f5ad77ac3",
+    "organization": "アインホールディングス",
+    "url": "https://hackd.jp/ja/incidents/plaid-unauthorized-access-2026/",
+    "reason": "確認後に配信内容が変更されました",
+    "fingerprint": "33285242746745ce4b443a618c8dea1c8a394b9dcc18d21495c0e5856e378904"
+  },
+  {
+    "id": "hackd-a44f4afd4898c54352a1",
+    "organization": "ゴルフダイジェスト・オンライン",
+    "url": "https://hackd.jp/ja/incidents/plaid-unauthorized-access-2026/",
+    "reason": "確認後に配信内容が変更されました",
+    "fingerprint": "7dbd8f0149e045fbc0939b2949aaad3c235898042c95823560201c642989f37b"
+  },
+  {
+    "id": "hackd-72f768d1ea6b8dec1bb2",
+    "organization": "オーケー",
+    "url": "https://hackd.jp/ja/incidents/plaid-unauthorized-access-2026/",
+    "reason": "確認後に配信内容が変更されました",
+    "fingerprint": "a695a6229e1f27d220444b31a14a5bdd94fa26f1dffe194e4938621b201f8fe6"
+  },
+  {
+    "id": "hackd-e6e226f33d348ae849cb",
+    "organization": "ジンズ",
+    "url": "https://hackd.jp/ja/incidents/plaid-unauthorized-access-2026/",
+    "reason": "確認後に配信内容が変更されました",
+    "fingerprint": "052d950440982d49ba8272268c82653afad9245bacc9b68619afb1c5279e719e"
+  },
+  {
+    "id": "hackd-7ebcef651ea475ecbf32",
+    "organization": "クラブツーリズム株式会社",
+    "url": "https://hackd.jp/ja/incidents/plaid-unauthorized-access-2026/",
+    "reason": "確認後に配信内容が変更されました",
+    "fingerprint": "01e4c17ad396c847c2d8843a96a0f0c4b787d1129c6de1eae355e7f0bfcdef40"
+  },
+  {
+    "id": "hackd-879dfa69289e6cf8b29c",
+    "organization": "しまむら",
+    "url": "https://hackd.jp/ja/incidents/plaid-unauthorized-access-2026/",
+    "reason": "確認後に配信内容が変更されました",
+    "fingerprint": "2d2362c114c023d225477fb171fed0b693f54dcfb7db6736bec54375fcebe4a6"
+  },
+  {
+    "id": "hackd-85c0a51da09a9ea54457",
+    "organization": "overflow",
+    "url": "https://hackd.jp/ja/incidents/plaid-unauthorized-access-2026/",
+    "reason": "確認後に配信内容が変更されました",
+    "fingerprint": "7ea4daf6e4ab9f3874ae7c81ad184e2cc5db756ec00370f63788b81257fa90e3"
+  },
+  {
+    "id": "hackd-10514fc2f25fe1ccc85d",
+    "organization": "テレビ東京",
+    "url": "https://hackd.jp/ja/incidents/plaid-unauthorized-access-2026/",
+    "reason": "確認後に配信内容が変更されました",
+    "fingerprint": "fbf77a9f1dbe2557fe869e4182241023ce0d239cdd356887bdec573b6b048a11"
+  },
+  {
+    "id": "hackd-257d54e258bb54856825",
+    "organization": "WOWOW",
+    "url": "https://hackd.jp/ja/incidents/plaid-unauthorized-access-2026/",
+    "reason": "確認後に配信内容が変更されました",
+    "fingerprint": "e06a1e30087ba1d1ed10f194de80203046aef2676b97380262621b087f0b3422"
+  },
+  {
+    "id": "hackd-a1c766752338907fb101",
+    "organization": "日本経済新聞社",
+    "url": "https://hackd.jp/ja/incidents/plaid-unauthorized-access-2026/",
+    "reason": "確認後に配信内容が変更されました",
+    "fingerprint": "a93def3c9ab6bee06950c92d0dcd4ccd70089f3138402d2be18c3194be305b18"
+  },
+  {
+    "id": "hackd-e6bfa75964139cc11158",
+    "organization": "フランフラン",
+    "url": "https://hackd.jp/ja/incidents/plaid-unauthorized-access-2026/",
+    "reason": "確認後に配信内容が変更されました",
+    "fingerprint": "15cf2a17386be3bc5a982853c59ab2ca93855a4381d751fb6eb1f16d8fcdbf92"
+  },
+  {
+    "id": "hackd-14dd03357d21b594967b",
+    "organization": "アインズ＆トルペ",
+    "url": "https://hackd.jp/ja/incidents/plaid-unauthorized-access-2026/",
+    "reason": "確認後に配信内容が変更されました",
+    "fingerprint": "bc78d5d23a6539e34549f725a2d3248b07018cf653b36711330c55874eb3c0d9"
+  },
+  {
+    "id": "hackd-d621635862731aa65903",
+    "organization": "アユーラ",
+    "url": "https://hackd.jp/ja/incidents/plaid-unauthorized-access-2026/",
+    "reason": "確認後に配信内容が変更されました",
+    "fingerprint": "b37de0e124debee3c731bec0ff94b84c12b01add573776340b7b5c7a807268c2"
+  },
+  {
+    "id": "hackd-3e5445fae497566b8f35",
+    "organization": "株式会社ミスミ",
+    "url": "https://hackd.jp/ja/incidents/plaid-unauthorized-access-2026/",
+    "reason": "確認後に配信内容が変更されました",
+    "fingerprint": "c38caecef4d479cc1be73c552137177644716bd7f698d77249fff76048585820"
+  },
+  {
+    "id": "hackd-380d7e5898aef4d0da0d",
+    "organization": "株式会社CAMPFIRE",
+    "url": "https://hackd.jp/ja/incidents/plaid-unauthorized-access-2026/",
+    "reason": "確認後に配信内容が変更されました",
+    "fingerprint": "7a3835782f1812605aa62541455257483647dab35dc833e38b88ae7073978b4f"
+  },
+  {
+    "id": "hackd-798151ab7eb1f138bd6a",
+    "organization": "株式会社ワールド",
+    "url": "https://hackd.jp/ja/incidents/plaid-unauthorized-access-2026/",
+    "reason": "確認後に配信内容が変更されました",
+    "fingerprint": "271bc28f5a3155afe4fbe97d8d10cb297b0a9915307d9ad208ecb4650ba88e85"
+  },
+  {
+    "id": "hackd-d68a8530977a8a75d526",
+    "organization": "ミスミグループ本社",
+    "url": "https://hackd.jp/ja/incidents/plaid-unauthorized-access-2026/",
+    "reason": "確認後に配信内容が変更されました",
+    "fingerprint": "be005560e140a75a972dd99a09bd034f94f71a89d09e667fa42c2e9da83c50ba"
+  },
+  {
+    "id": "hackd-2a9bc9d07791df1ca784",
+    "organization": "ゴールドウイン",
+    "url": "https://hackd.jp/ja/incidents/plaid-unauthorized-access-2026/",
+    "reason": "確認後に配信内容が変更されました",
+    "fingerprint": "445258ba640eb972330b68acea69fd8be8379fcb7b0c64519c0b0b7d26d03265"
+  },
+  {
+    "id": "hackd-45789f6f5bc1cbeb0fff",
+    "organization": "株式会社三陽商会",
+    "url": "https://hackd.jp/ja/incidents/plaid-unauthorized-access-2026/",
+    "reason": "確認後に配信内容が変更されました",
+    "fingerprint": "228a47a461720b4214a4de1f8b4c8ca97556cc16ab06d6ab42e85a4120aca430"
+  },
+  {
+    "id": "hackd-0b7851493f3e9321011d",
+    "organization": "シャープ株式会社",
+    "url": "https://hackd.jp/ja/incidents/plaid-unauthorized-access-2026/",
+    "reason": "確認後に配信内容が変更されました",
+    "fingerprint": "9f4ec506e6117f3d7f243cfdd8ad3cf5951acf735a58238579772a72b6cf87e4"
+  },
+  {
+    "id": "hackd-4d0a6d0eee1ec6d886f8",
+    "organization": "株式会社ディーエイチシー",
+    "url": "https://hackd.jp/ja/incidents/plaid-unauthorized-access-2026/",
+    "reason": "確認後に配信内容が変更されました",
+    "fingerprint": "6d782c5fdb74209c165afed36d5b62359be42d83f256e23686148c4d3f74b413"
+  },
+  {
+    "id": "hackd-449e3e95de6d590085f0",
+    "organization": "株式会社タイミー",
+    "url": "https://hackd.jp/ja/incidents/plaid-unauthorized-access-2026/",
+    "reason": "確認後に配信内容が変更されました",
+    "fingerprint": "a79e8cbad2c9a6cab0b54e77ec396947a5d152889454254f991ce5117cfad542"
+  },
+  {
+    "id": "hackd-cc05de3ef4e16867687d",
+    "organization": "株式会社スクー",
+    "url": "https://hackd.jp/ja/incidents/plaid-unauthorized-access-2026/",
+    "reason": "確認後に配信内容が変更されました",
+    "fingerprint": "e291d91d8953c8f840c4df62b66cc325036ebc9f8e4240ae19767a6b1b34c36e"
+  },
+  {
+    "id": "hackd-223532eb23c62a8cca0c",
+    "organization": "株式会社ミツモア",
+    "url": "https://hackd.jp/ja/incidents/plaid-unauthorized-access-2026/",
+    "reason": "確認後に配信内容が変更されました",
+    "fingerprint": "be50c02510d039a912ea3da0e28881c52bd7a2aae7f950a3a010806cf3c98dc7"
+  },
+  {
+    "id": "hackd-86f1207ed9ea325915bf",
+    "organization": "プラス株式会社 ジョインテックスカンパニー",
+    "url": "https://hackd.jp/ja/incidents/plaid-unauthorized-access-2026/",
+    "reason": "確認後に配信内容が変更されました",
+    "fingerprint": "200bb5b290364c20d7a05a30aeb323beee8b384f72b364f207a1e1f759b5d8a5"
+  },
+  {
+    "id": "hackd-76995cb63116b4e1e239",
+    "organization": "カイテク株式会社",
+    "url": "https://hackd.jp/ja/incidents/plaid-unauthorized-access-2026/",
+    "reason": "確認後に配信内容が変更されました",
+    "fingerprint": "1766a8a2936f4bdacc863a35b70e1e58292f9f865c8a7af8aac25a18497a979d"
+  },
+  {
+    "id": "hackd-e9b3002178ee6fde55d9",
+    "organization": "毎日新聞社",
+    "url": "https://hackd.jp/ja/incidents/plaid-unauthorized-access-2026/",
+    "reason": "確認後に配信内容が変更されました",
+    "fingerprint": "cf5f4fcc0a86ce7b2dbaa1905ac18834046fa1122e3c10d231e82112164981e2"
+  },
+  {
+    "id": "hackd-e1ec531af53a4d48edc8",
+    "organization": "三菱UFJ銀行",
+    "url": "https://hackd.jp/ja/incidents/plaid-unauthorized-access-2026/",
+    "reason": "確認後に配信内容が変更されました",
+    "fingerprint": "3f12acdc26889d1bd9e1cf3710d4f5aec98ec53765751c561343ae6c32451802"
+  },
+  {
+    "id": "hackd-f58d303e2cdbcb552539",
+    "organization": "三井住友銀行",
+    "url": "https://hackd.jp/ja/incidents/plaid-unauthorized-access-2026/",
+    "reason": "確認後に配信内容が変更されました",
+    "fingerprint": "990848c363e36793637b409b34e76e45eea5dd8289636c031695dcaac48270dc"
+  },
+  {
+    "id": "hackd-187bf5c9c7221bfcc307",
+    "organization": "丸井グループ",
+    "url": "https://hackd.jp/ja/incidents/plaid-unauthorized-access-2026/",
+    "reason": "確認後に配信内容が変更されました",
+    "fingerprint": "ff6fd67056e65f095ec45d0e9bfe02d3828e07518faa1892fb9cd23396af7280"
+  },
+  {
+    "id": "hackd-b77a0229a22560e541fd",
+    "organization": "クラシル株式会社",
+    "url": "https://hackd.jp/ja/incidents/plaid-unauthorized-access-2026/",
+    "reason": "確認後に配信内容が変更されました",
+    "fingerprint": "6ddfcaab89f82b2044382f5483efb713a265f0bc8e7be7a892af2ced4176070a"
+  },
+  {
+    "id": "hackd-3579a74df0efc53e661a",
+    "organization": "株式会社ティンパンアレイ",
+    "url": "https://hackd.jp/ja/incidents/plaid-unauthorized-access-2026/",
+    "reason": "確認後に配信内容が変更されました",
+    "fingerprint": "346e2ee33b8f561599f84ce58bb90165362e6a7d07584c2f23f495ef28a3a04b"
+  },
+  {
+    "id": "hackd-04cc39aa69e288ccb185",
+    "organization": "GO株式会社",
+    "url": "https://hackd.jp/ja/incidents/plaid-unauthorized-access-2026/",
+    "reason": "確認後に配信内容が変更されました",
+    "fingerprint": "3be39e44f44e3369f32637c3c12adb275234d6065fff21b2bf767253464539f6"
+  },
+  {
+    "id": "hackd-077afa75515c3929e93a",
+    "organization": "株式会社カウネット",
+    "url": "https://hackd.jp/ja/incidents/plaid-unauthorized-access-2026/",
+    "reason": "確認後に配信内容が変更されました",
+    "fingerprint": "6545988f62f710f9f19c0ce98858d8755c22634203dad4a96e07e67e4fbaa672"
+  },
+  {
+    "id": "hackd-e6af50ecce2c109d9f81",
+    "organization": "株式会社ZOZO",
+    "url": "https://hackd.jp/ja/incidents/plaid-unauthorized-access-2026/",
+    "reason": "確認後に配信内容が変更されました",
+    "fingerprint": "d2840980a0cc06835c6382d76d24b2ad4f9d613d60d8a43c174ce761caf29fdf"
+  },
+  {
+    "id": "hackd-6f91a9b26590fa494ca9",
+    "organization": "NTTソルマーレ株式会社",
+    "url": "https://hackd.jp/ja/incidents/plaid-unauthorized-access-2026/",
+    "reason": "確認後に配信内容が変更されました",
+    "fingerprint": "e07877c2f322b289e45ec83b3b3be8a8004d910edff12a32d625e99f649caed8"
+  },
+  {
+    "id": "hackd-7d86ce93c031d7dbc892",
+    "organization": "RIZAP株式会社",
+    "url": "https://hackd.jp/ja/incidents/plaid-unauthorized-access-2026/",
+    "reason": "確認後に配信内容が変更されました",
+    "fingerprint": "c3754b727c9feb71b69eac2bf9798f4a0a8101381f877d21d25b50d4e7e26393"
+  },
+  {
+    "id": "hackd-020442d8cbc6d4f61184",
+    "organization": "株式会社ジェーシービー",
+    "url": "https://hackd.jp/ja/incidents/plaid-unauthorized-access-2026/",
+    "reason": "確認後に配信内容が変更されました",
+    "fingerprint": "4816536efd7eb9c830a14f031cfa5af5475874e3e93845afeb7213c26fe351ae"
+  },
+  {
+    "id": "hackd-8fa1ebfcb67214998073",
+    "organization": "株式会社四国銀行",
+    "url": "https://hackd.jp/ja/incidents/plaid-unauthorized-access-2026/",
+    "reason": "確認後に配信内容が変更されました",
+    "fingerprint": "d94c6bed0dd87309fadce621910ee2ce8e60184dc4cdae844577c4fced61ad38"
+  },
+  {
+    "id": "hackd-0684ae65dcbd1d50b9aa",
+    "organization": "サントリーウエルネス株式会社",
+    "url": "https://hackd.jp/ja/incidents/plaid-unauthorized-access-2026/",
+    "reason": "確認後に配信内容が変更されました",
+    "fingerprint": "021853b38d08fafe95431a07a78d2213bbaa8e39495c00b5b55a7172394db9f3"
+  },
+  {
+    "id": "hackd-807a2ed4779339a9c7f4",
+    "organization": "Peach Aviation株式会社",
+    "url": "https://hackd.jp/ja/incidents/plaid-unauthorized-access-2026/",
+    "reason": "確認後に配信内容が変更されました",
+    "fingerprint": "e9d70b628b6bc406932f2ad8d983d942a4138fa7b4cd57b5592bca90a6371381"
+  },
+  {
+    "id": "hackd-25e8c073c54916643bcf",
+    "organization": "株式会社アテニア",
+    "url": "https://hackd.jp/ja/incidents/plaid-unauthorized-access-2026/",
+    "reason": "確認後に配信内容が変更されました",
+    "fingerprint": "b77290ef844a75a3429c459ac4b9bb161a956163bbba1f35007f1bfcb7071a9e"
+  },
+  {
+    "id": "hackd-27a939d3e3a2dd1b01b6",
+    "organization": "株式会社雨風太陽",
+    "url": "https://hackd.jp/ja/incidents/plaid-unauthorized-access-2026/",
+    "reason": "確認後に配信内容が変更されました",
+    "fingerprint": "eb8565d7bd65419701b9ecc8fc7c43dda7de0dbaae79ae5588f0754690083f4c"
+  },
+  {
+    "id": "hackd-94512e532110505e4ba0",
+    "organization": "株式会社ニューバランスジャパン",
+    "url": "https://hackd.jp/ja/incidents/plaid-unauthorized-access-2026/",
+    "reason": "確認後に配信内容が変更されました",
+    "fingerprint": "9ecc03c55e1cd2ad127265fc724012c76b8b46c0d58507803d0eb0dbeb5ae43f"
+  },
+  {
+    "id": "hackd-a60d1873a7836d7a789d",
+    "organization": "ミスターマックス",
+    "url": "https://hackd.jp/ja/incidents/plaid-unauthorized-access-2026/",
+    "reason": "確認後に配信内容が変更されました",
+    "fingerprint": "1cb06cf1b165132ee58bfc7bde6f68f6c9af12cf2012d6e717939d3b945c742c"
+  },
+  {
+    "id": "hackd-ff7419dd236816dfd4f6",
+    "organization": "株式会社集英社",
+    "url": "https://hackd.jp/ja/incidents/plaid-unauthorized-access-2026/",
+    "reason": "確認後に配信内容が変更されました",
+    "fingerprint": "a9e399c2f5945291f9f965e0121aa58fd702fcfdc7ea3e9ed4d05fd973a0c457"
+  },
+  {
+    "id": "hackd-0ea1e74c639985dce24a",
+    "organization": "国分グループ本社株式会社",
+    "url": "https://hackd.jp/ja/incidents/plaid-unauthorized-access-2026/",
+    "reason": "確認後に配信内容が変更されました",
+    "fingerprint": "12524c996dd894e0869f25174deeabb4bf5a49d4ba1c8115d86e37af225e4a9f"
+  },
+  {
+    "id": "hackd-70aae0139d709565fbe8",
+    "organization": "S.RIDE株式会社",
+    "url": "https://hackd.jp/ja/incidents/plaid-unauthorized-access-2026/",
+    "reason": "確認後に配信内容が変更されました",
+    "fingerprint": "1ccf0b8e44e5ed227cfdff25d0a583be4ae63d4536ee8c7746ce3e5751f8fb0a"
+  },
+  {
+    "id": "hackd-dd81f7aac24917ea27ee",
+    "organization": "株式会社PHONE APPLI",
+    "url": "https://hackd.jp/ja/incidents/plaid-unauthorized-access-2026/",
+    "reason": "確認後に配信内容が変更されました",
+    "fingerprint": "f5957aaf94a442631af13cb1a8c50b40cb296e4e1f84d21a3865ad98f7e99592"
+  },
+  {
+    "id": "hackd-634db575270c20f32079",
+    "organization": "株式会社RightTouch",
+    "url": "https://hackd.jp/ja/incidents/plaid-unauthorized-access-2026/",
+    "reason": "確認後に配信内容が変更されました",
+    "fingerprint": "c6a8f06ec04215c66ec9534ac4b58b43421968ae0166b30514ee24f023662ac5"
+  },
+  {
+    "id": "hackd-3f988c3c853a435557f8",
+    "organization": "株式会社みずほ銀行",
+    "url": "https://hackd.jp/ja/incidents/plaid-unauthorized-access-2026/",
+    "reason": "確認後に配信内容が変更されました",
+    "fingerprint": "467d4d584b62045356059915f4812e02218f7cce5548b0db2cf0ab72a8b3c425"
+  },
+  {
+    "id": "hackd-21c5c3b49afbfa657549",
+    "organization": "三菱UFJ eスマート証券株式会社",
+    "url": "https://hackd.jp/ja/incidents/plaid-unauthorized-access-2026/",
+    "reason": "確認後に配信内容が変更されました",
+    "fingerprint": "016f97976ce62e391e5be952aa573e7aed35ac9b937b59c8ba5c4137167bbba3"
+  },
+  {
+    "id": "hackd-afa707b89002093872ee",
+    "organization": "株式会社エポスカード",
+    "url": "https://hackd.jp/ja/incidents/plaid-unauthorized-access-2026/",
+    "reason": "確認後に配信内容が変更されました",
+    "fingerprint": "a79632fdc56bc274517d4126d16155368a3679d749e198ec109b1a10ca9e405e"
+  },
+  {
+    "id": "hackd-61dd767fa9014eb0b2e4",
+    "organization": "株式会社丸井",
+    "url": "https://hackd.jp/ja/incidents/plaid-unauthorized-access-2026/",
+    "reason": "確認後に配信内容が変更されました",
+    "fingerprint": "f6c26a81fb7936c6510e41b960cf5c867a68c0ebf8e1a48815dc8b4eab26361a"
+  },
+  {
+    "id": "hackd-9f89e571416db6a34497",
+    "organization": "小林製薬株式会社",
+    "url": "https://hackd.jp/ja/incidents/plaid-unauthorized-access-2026/",
+    "reason": "確認後に配信内容が変更されました",
+    "fingerprint": "f7896813e7b5c0ea74b2c95a277628e1ebcdc6b6dcaf04bfdcfea9d673552e90"
+  },
+  {
+    "id": "hackd-da739f0a80c46bef9798",
+    "organization": "楽天証券株式会社",
+    "url": "https://hackd.jp/ja/incidents/plaid-unauthorized-access-2026/",
+    "reason": "確認後に配信内容が変更されました",
+    "fingerprint": "d7509eff8a3845fa27363329cbe097342b6cd244fbfc95b2f2fa0a2cc9d413e4"
+  },
+  {
+    "id": "hackd-e06640b9135d977953d3",
+    "organization": "株式会社マイナビ",
+    "url": "https://hackd.jp/ja/incidents/plaid-unauthorized-access-2026/",
+    "reason": "確認後に配信内容が変更されました",
+    "fingerprint": "88083dd6d7405ac5b27aef1b9c7d917f89e9f54cc21bde9472afba01a1de8233"
+  },
+  {
+    "id": "hackd-d7cdf2b460d05e604f60",
+    "organization": "株式会社GoQSystem",
+    "url": "https://hackd.jp/ja/incidents/goqsystem-unauthorized-access-2026/",
+    "reason": "確認後に配信内容が変更されました",
+    "fingerprint": "6eee0289a8aa44d2f9a589594ed3fee0fef8b269fa16358c9395748e9bf988b9"
+  },
+  {
+    "id": "hackd-59f97eed701254e1c43c",
+    "organization": "新潟県",
+    "url": "https://hackd.jp/ja/incidents/goqsystem-unauthorized-access-2026/",
+    "reason": "確認後に配信内容が変更されました",
+    "fingerprint": "8a4966fb08b088832d83dd52ad3c45cc7f4bec619800e3c6c8c8c6a23efdc248"
+  },
+  {
+    "id": "hackd-a936f2f810883bea8680",
+    "organization": "バリューブックス",
+    "url": "https://hackd.jp/ja/incidents/goqsystem-unauthorized-access-2026/",
+    "reason": "確認後に配信内容が変更されました",
+    "fingerprint": "bb9ad460b313018a826d10dd0f023e210f4c173e17a943ed647107a17ca0d33e"
+  },
+  {
+    "id": "hackd-73916ce8bad905dd4402",
+    "organization": "MTG",
+    "url": "https://hackd.jp/ja/incidents/goqsystem-unauthorized-access-2026/",
+    "reason": "確認後に配信内容が変更されました",
+    "fingerprint": "936dc5f040653c48f7538b8d8ef1b586a0bdc4f99dfc5d5fa2339e30b9370be3"
+  },
+  {
+    "id": "hackd-a887afff78e4640a350e",
+    "organization": "ハンコヤストア",
+    "url": "https://hackd.jp/ja/incidents/goqsystem-unauthorized-access-2026/",
+    "reason": "確認後に配信内容が変更されました",
+    "fingerprint": "d311e80c0a49f0c254eef335603add0b7dd15ae6bb44bcb65938b95f1a8d3cea"
+  },
+  {
+    "id": "hackd-1932f0b65c5955fb7f17",
+    "organization": "グリーンインダストリー",
+    "url": "https://hackd.jp/ja/incidents/goqsystem-unauthorized-access-2026/",
+    "reason": "確認後に配信内容が変更されました",
+    "fingerprint": "658f1825ddf8e9d7c070e4792a96f799fdb3d955ff40369a16ea13d2918e7881"
+  },
+  {
+    "id": "hackd-a63005d806d3db07e06d",
+    "organization": "韓国広場",
+    "url": "https://hackd.jp/ja/incidents/goqsystem-unauthorized-access-2026/",
+    "reason": "確認後に配信内容が変更されました",
+    "fingerprint": "8e48ca56fcf5fabc346fcac907b069fc9d98d46bf68545bf372a0f317379cef0"
+  },
+  {
+    "id": "hackd-8ceb68f8e9092e44de2e",
+    "organization": "株式会社Philocoffea",
+    "url": "https://hackd.jp/ja/incidents/goqsystem-unauthorized-access-2026/",
+    "reason": "確認後に配信内容が変更されました",
+    "fingerprint": "21e60e90002d364d49fe52e825789ed5cc7afac863b736834ef3bf8eb6965447"
+  },
+  {
+    "id": "hackd-ac5db1d55c26388d8522",
+    "organization": "株式会社アールケイエンタープライズ",
+    "url": "https://hackd.jp/ja/incidents/goqsystem-unauthorized-access-2026/",
+    "reason": "確認後に配信内容が変更されました",
+    "fingerprint": "9a8b84cbefbbe32db08a713c7c87d1564880c1ab58856b586a64fc8b4cf8a593"
+  },
+  {
+    "id": "hackd-3cb57aebe94c26ddcfbe",
+    "organization": "鴨川シーワールド オルカショップ",
+    "url": "https://hackd.jp/ja/incidents/goqsystem-unauthorized-access-2026/",
+    "reason": "確認後に配信内容が変更されました",
+    "fingerprint": "c251029bd16ec48833fb7af59ff2d796b32276ea754518f82e60298cede7f5e7"
+  },
+  {
+    "id": "hackd-7be6472af3d35ccc2d4a",
+    "organization": "神戸須磨シーワールドオンラインショップ",
+    "url": "https://hackd.jp/ja/incidents/goqsystem-unauthorized-access-2026/",
+    "reason": "確認後に配信内容が変更されました",
+    "fingerprint": "ec1c1529584ca1518e58a216a6ac7700599d3553b86a613562f013c3338c72c1"
+  },
+  {
+    "id": "hackd-0bdbcd5977309d41bf47",
+    "organization": "株式会社四国シキシマパン",
+    "url": "https://hackd.jp/ja/incidents/goqsystem-unauthorized-access-2026/",
+    "reason": "確認後に配信内容が変更されました",
+    "fingerprint": "c4cdd746716058b4bf2bb0415961a3816e9f5d5007a3206b48ba83e9b00c503a"
+  },
+  {
+    "id": "hackd-5bc1857f9b4af92f1100",
+    "organization": "三菱ケミカル・クリンスイ株式会社",
+    "url": "https://hackd.jp/ja/incidents/goqsystem-unauthorized-access-2026/",
+    "reason": "確認後に配信内容が変更されました",
+    "fingerprint": "c7c5d006a20fd6471945aa2ef43fa7cad77d896869685d3a4945f62a7b7f1f91"
+  },
+  {
+    "id": "hackd-afd1b0db607c668c9d22",
+    "organization": "株式会社コンテンツシード",
+    "url": "https://hackd.jp/ja/incidents/goqsystem-unauthorized-access-2026/",
+    "reason": "確認後に配信内容が変更されました",
+    "fingerprint": "ff29aaf448795b2d2d11f9c18024b45a8cbc5da6f727b3f853b85571ba9a7016"
+  },
+  {
+    "id": "hackd-5a82d36d40b1eb7ff952",
+    "organization": "黄桜株式会社",
+    "url": "https://hackd.jp/ja/incidents/goqsystem-unauthorized-access-2026/",
+    "reason": "確認後に配信内容が変更されました",
+    "fingerprint": "576503a05e0a11508968ecdee288336eddd891963abee9d0b583d42ecca91b6e"
+  },
+  {
+    "id": "hackd-b7bc2c7ed4e2fdf808ec",
+    "organization": "株式会社すえ木工",
+    "url": "https://hackd.jp/ja/incidents/goqsystem-unauthorized-access-2026/",
+    "reason": "確認後に配信内容が変更されました",
+    "fingerprint": "87f5d5f88080fa57f0507c31c9d5a37319d7196ef185684b64f1136482b50b85"
+  },
+  {
+    "id": "hackd-d6f24fd10e8e659654ba",
+    "organization": "株式会社SSS(社名刺繍無料の作業着屋)",
+    "url": "https://hackd.jp/ja/incidents/goqsystem-unauthorized-access-2026/",
+    "reason": "確認後に配信内容が変更されました",
+    "fingerprint": "8dd1e6b1f5fc99281ec1dec95cb9ca822df7410a102038e23e63ea2667fd181e"
+  },
+  {
+    "id": "hackd-de4a031773de9232662a",
+    "organization": "はんこ祭り",
+    "url": "https://hackd.jp/ja/incidents/goqsystem-unauthorized-access-2026/",
+    "reason": "確認後に配信内容が変更されました",
+    "fingerprint": "716da264563a1f78bc4d944b59a5c7531d3bd1ca54554a26f5e934628b4b6844"
+  },
+  {
+    "id": "hackd-eb360a7a6910290a0d85",
+    "organization": "飯田商店",
+    "url": "https://hackd.jp/ja/incidents/goqsystem-unauthorized-access-2026/",
+    "reason": "確認後に配信内容が変更されました",
+    "fingerprint": "ae951703ddac090e333bc35e774f50f7612dfdebac454825902266fb8bebc654"
+  },
+  {
+    "id": "hackd-e6093e8f35dbadb456e5",
+    "organization": "越後製菓株式会社",
+    "url": "https://hackd.jp/ja/incidents/goqsystem-unauthorized-access-2026/",
+    "reason": "確認後に配信内容が変更されました",
+    "fingerprint": "c1a2637323c3c3b64bf2b4618f9dfab42008755cb4cabfb008ab6ce36fd4fe3d"
   },
   {
     "id": "hackd-2bb3494eee5178e5baeb",

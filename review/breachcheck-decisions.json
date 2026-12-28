@@ -12513,5 +12513,23 @@
     "action": "add",
     "target": "bc-amiami-sagawa-2026-12-25",
     "fingerprint": "3d2aa7c595d2c043b51deb88bb2ba9446eab0381ae7d5d28d2caa7fc1a8c641e"
+  },
+  {
+    "id": "moviewalker-ticket-2026-12-22",
+    "action": "add",
+    "target": "bc-moviewalker-ticket-2026-12-22",
+    "fingerprint": "d656b2a01c6f2759ba192eed59325a839c33b1c97bb3872ae4be6359c097326a"
+  },
+  {
+    "id": "diskunion-mmds-2026-12-08",
+    "action": "add",
+    "target": "bc-diskunion-mmds-2026-12-08",
+    "fingerprint": "574b7fd1fb3f828afdd357092c22e12f234540d92f483a63d6da7ad18f8421bf"
+  },
+  {
+    "id": "worldfit-web-2026-12-25",
+    "action": "add",
+    "target": "bc-worldfit-web-2026-12-25",
+    "fingerprint": "0567f08d5f40395bf3f781b73abfdcfe717564097e92ba0ac5fb67157def289f"
   }
 ]
