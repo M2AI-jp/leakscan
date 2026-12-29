@@ -1,10 +1,59 @@
 [
   {
+    "id": "hackd-b5cfba4496e930928976",
+    "organization": "イオンリテール株式会社",
+    "url": "https://hackd.jp/ja/incidents/aeon-retail-unauthorized-access-2026/",
+    "reason": "個人情報の項目を要確認",
+    "fingerprint": "c79ea0b1e8c1b223b4b625f08adb87945093cb9888d97af8fea533817e05c8a2"
+  },
+  {
+    "id": "hackd-fe2e621f018926b47ab9",
+    "organization": "クリエーションライン株式会社",
+    "url": "https://hackd.jp/ja/incidents/creationline-unauthorized-access-2026/",
+    "reason": "既存組織の事案との同一性を要確認",
+    "fingerprint": "6622f1b680bccd85bcfa9b77295bb0d8b321262ed568bc5eebe42fa0494d75bd"
+  },
+  {
+    "id": "hackd-433b189ebe05ba8c3d25",
+    "organization": "三井不動産リアルティ株式会社",
+    "url": "https://hackd.jp/ja/incidents/mitsui-fudosan-realty-unauthorized-access-2026/",
+    "reason": "既存組織の事案との同一性を要確認",
+    "fingerprint": "843e6f0fc257b33368b8cc2c610e985729e48b6a4c9d3d3f46ee5ce66b734ecd"
+  },
+  {
+    "id": "hackd-c45ed7ac0e1f051d1997",
+    "organization": "株式会社クレディセゾン",
+    "url": "https://hackd.jp/ja/incidents/credit-saison-unauthorized-access-2026/",
+    "reason": "既存組織の事案との同一性を要確認",
+    "fingerprint": "486ea260b7ac273f1474da537d6cf794b472cf919c98d76beefc408c7fbc8ca5"
+  },
+  {
+    "id": "hackd-8dbc014afb9ee2f6d48d",
+    "organization": "ユーシーカード株式会社",
+    "url": "https://hackd.jp/ja/incidents/credit-saison-unauthorized-access-2026/",
+    "reason": "組織別の公表日を要確認",
+    "fingerprint": "e08433a2aa3a6c6b56e3d74502a332e693cf740f64fd7f5b81fdf0726625d345"
+  },
+  {
     "id": "hackd-70cbd5814cdaa3a0f99b",
     "organization": "アニメイト",
     "url": "https://hackd.jp/ja/incidents/animate-unauthorized-access-2026/",
     "reason": "確認後に配信内容が変更されました",
     "fingerprint": "f38cfb4d9aff7a875d82aabf1d4227138a75a6f78842fcbf7a295f42e205d771"
+  },
+  {
+    "id": "hackd-40e807bb6dd3026f8cad",
+    "organization": "デジタル庁",
+    "url": "https://hackd.jp/ja/incidents/digital-agency-unauthorized-access-2026-3/",
+    "reason": "確認後に配信内容が変更されました",
+    "fingerprint": "1ebaadd415255bfd86cdb9519d855e2360d1c8ca54c484c7897a984eeea1a668"
+  },
+  {
+    "id": "hackd-38066ac0ae15c3e6f6b2",
+    "organization": "フジッコ株式会社",
+    "url": "https://hackd.jp/ja/incidents/fuji-oil-unauthorized-access-2026/",
+    "reason": "既存組織の事案との同一性を要確認",
+    "fingerprint": "c034f2d4b14e7b465d67ecba7bc1fa73a1b8b44ba57a73dc3a2bef688f53b598"
   },
   {
     "id": "hackd-ac70d68ee91d39f8e6e5",
@@ -32,7 +81,7 @@
     "organization": "株式会社ベネッセコーポレーション",
     "url": "https://hackd.jp/ja/incidents/benesse-unauthorized-access-2026/",
     "reason": "個人情報の項目を要確認",
-    "fingerprint": "a69a7d86706233a5ecfbfc60f6ca4a2a64283cacdd51b4cedb0f0e8aee3dd85f"
+    "fingerprint": "d39cb89143ae10776ef216d7bf1ec3d9da467f15f43e3a824820025a3c4a6a87"
   },
   {
     "id": "hackd-53d4def9f4ba27540124",
@@ -40,6 +89,13 @@
     "url": "https://hackd.jp/ja/incidents/antepost-unauthorized-access-2026/",
     "reason": "個人情報の項目を要確認",
     "fingerprint": "6843eee9aef242c1a9558d30c8606ba1ca184e81a348f1e7a64bad096ecefdd7"
+  },
+  {
+    "id": "hackd-54a74ae428df7322441c",
+    "organization": "公益財団法人日本サッカー協会",
+    "url": "https://hackd.jp/ja/incidents/japan-football-association-jfa-unauthorized-access-2026-2/",
+    "reason": "既存組織の事案との同一性を要確認",
+    "fingerprint": "a0002b3cdbc535f6fe552ac28218f95b459ed0d0e54a6ea476d80a36465f6149"
   },
   {
     "id": "hackd-e1afb6b3bf88e03dd63c",
@@ -109,7 +165,7 @@
     "organization": "GMOインターネット株式会社",
     "url": "https://hackd.jp/ja/incidents/gmo-internet-unauthorized-access-2026-3/",
     "reason": "確認後に配信内容が変更されました",
-    "fingerprint": "81273823fdf25563dcafefc29725100eab2d3ec3ef5c479829b67eb0e5fbf17e"
+    "fingerprint": "94c49e800f50e4b5802da044f901f1aa846589e7be8c0b0a56a6c3d0fc108b35"
   },
   {
     "id": "hackd-8e01f65fbe3b214ebd57",
@@ -175,11 +231,123 @@
     "fingerprint": "372cdd8389759fc92927b1a5c0c27c491b32e4921711201dd9ff62800e3a36d8"
   },
   {
+    "id": "hackd-10ce8bbb4d097d4e7028",
+    "organization": "西日本電信電話株式会社",
+    "url": "https://hackd.jp/ja/incidents/ntt-west-nippon-telegraph-and-telephone-west-unauthorized-access-2026/",
+    "reason": "確認後に配信内容が変更されました",
+    "fingerprint": "29a0fa282405a27b8e2a481e247aac7a171bfcd6102970d3d63de69c2b025b52"
+  },
+  {
+    "id": "hackd-421a2cb5bb1eeebee306",
+    "organization": "近畿大学",
+    "url": "https://hackd.jp/ja/incidents/ntt-west-nippon-telegraph-and-telephone-west-unauthorized-access-2026/",
+    "reason": "確認後に配信内容が変更されました",
+    "fingerprint": "2d3a68c464f230ebf7e1cb3466aadb905a76fa3b535c821bc466a5f159110dbb"
+  },
+  {
+    "id": "hackd-e263e66a615956b16696",
+    "organization": "名古屋大学",
+    "url": "https://hackd.jp/ja/incidents/ntt-west-nippon-telegraph-and-telephone-west-unauthorized-access-2026/",
+    "reason": "確認後に配信内容が変更されました",
+    "fingerprint": "69917de6ca304fe27c32089360aef339c8a33f28f3653d463d97c15d4282e3fe"
+  },
+  {
+    "id": "hackd-7cd57c6ba6a4474a05f1",
+    "organization": "名古屋外国語大学",
+    "url": "https://hackd.jp/ja/incidents/ntt-west-nippon-telegraph-and-telephone-west-unauthorized-access-2026/",
+    "reason": "確認後に配信内容が変更されました",
+    "fingerprint": "419990fce5636b05dc332cead73996cc23787c962c0038467ec87d153eca1545"
+  },
+  {
+    "id": "hackd-441833649c74fcdbc2e2",
+    "organization": "大阪経済大学",
+    "url": "https://hackd.jp/ja/incidents/ntt-west-nippon-telegraph-and-telephone-west-unauthorized-access-2026/",
+    "reason": "確認後に配信内容が変更されました",
+    "fingerprint": "e27a7a283e746254e41b4077418a97433172ca714a22129bd02cccfcdf518fd1"
+  },
+  {
+    "id": "hackd-1f4cfa46204ddf37fc3e",
+    "organization": "大和大学",
+    "url": "https://hackd.jp/ja/incidents/ntt-west-nippon-telegraph-and-telephone-west-unauthorized-access-2026/",
+    "reason": "確認後に配信内容が変更されました",
+    "fingerprint": "b3d45f2bba2b054c330f7b7c9adc0d177c6d2fcdd2ea7a54473617a85bec5d92"
+  },
+  {
+    "id": "hackd-9aaab4e9469f2e608a17",
+    "organization": "ZEN大学",
+    "url": "https://hackd.jp/ja/incidents/ntt-west-nippon-telegraph-and-telephone-west-unauthorized-access-2026/",
+    "reason": "確認後に配信内容が変更されました",
+    "fingerprint": "eea0d15dd2f16dae54711c909f724a704cd27283cedc9351003e26d3dff0783e"
+  },
+  {
+    "id": "hackd-42370488ccdc74c3bab7",
+    "organization": "大阪経済法科大学",
+    "url": "https://hackd.jp/ja/incidents/ntt-west-nippon-telegraph-and-telephone-west-unauthorized-access-2026/",
+    "reason": "確認後に配信内容が変更されました",
+    "fingerprint": "0afc95f240a6661e0496e64f4f13954e1a5fbad2a1fea85606024b11e2309af3"
+  },
+  {
+    "id": "hackd-5e698ff8db801e1902ae",
+    "organization": "関西大学",
+    "url": "https://hackd.jp/ja/incidents/ntt-west-nippon-telegraph-and-telephone-west-unauthorized-access-2026/",
+    "reason": "確認後に配信内容が変更されました",
+    "fingerprint": "bb983f2cf27746f46a672f83d8d407322862b0804ee3c80c5338557f5438aad6"
+  },
+  {
+    "id": "hackd-bee99aad868e28dec5b7",
+    "organization": "愛知学院大学",
+    "url": "https://hackd.jp/ja/incidents/ntt-west-nippon-telegraph-and-telephone-west-unauthorized-access-2026/",
+    "reason": "組織別の公表日を要確認",
+    "fingerprint": "a65738c509a3a1ddf6f57a8fd32151a3b1a943a38ec671dbdaf48a3bb6cad5a8"
+  },
+  {
+    "id": "hackd-354d5f9cc327e21b7b8d",
+    "organization": "金沢工業大学",
+    "url": "https://hackd.jp/ja/incidents/ntt-west-nippon-telegraph-and-telephone-west-unauthorized-access-2026/",
+    "reason": "組織別の公表日を要確認",
+    "fingerprint": "468c57b1dd00161ab5de7b79bd63cb2dac57b2dda0042097894657eb7def0b3f"
+  },
+  {
+    "id": "hackd-7f709249a897f862ce36",
+    "organization": "東京大学",
+    "url": "https://hackd.jp/ja/incidents/ntt-west-nippon-telegraph-and-telephone-west-unauthorized-access-2026/",
+    "reason": "組織別の公表日を要確認",
+    "fingerprint": "c6c94ab93d130a7fc849e0aa67da92af7b8ba4466d81d183a0c9883c1f7a03d9"
+  },
+  {
+    "id": "hackd-105fcf9ca06bee6f0801",
+    "organization": "同志社大学",
+    "url": "https://hackd.jp/ja/incidents/ntt-west-nippon-telegraph-and-telephone-west-unauthorized-access-2026/",
+    "reason": "組織別の公表日を要確認",
+    "fingerprint": "09fd8fb6afb6db2c5fa54ec9392713fdf3282186067cc91901e6ebc295781c7a"
+  },
+  {
+    "id": "hackd-e1ce010f527445cc4217",
+    "organization": "長崎大学",
+    "url": "https://hackd.jp/ja/incidents/ntt-west-nippon-telegraph-and-telephone-west-unauthorized-access-2026/",
+    "reason": "組織別の公表日を要確認",
+    "fingerprint": "f539091e6f5a20bc4170a89eda039a651f30e8785c468e5e0e2af00a34c7b3f6"
+  },
+  {
+    "id": "hackd-58dc7f12d0a83777eeae",
+    "organization": "立教大学",
+    "url": "https://hackd.jp/ja/incidents/ntt-west-nippon-telegraph-and-telephone-west-unauthorized-access-2026/",
+    "reason": "組織別の公表日を要確認",
+    "fingerprint": "3905d25f3cf6236a33814f15539934f6e66129f4c2c56f2694d7a0fe6640932d"
+  },
+  {
     "id": "hackd-6e5abe4d1a1d4961c9dc",
     "organization": "TCG",
     "url": "https://hackd.jp/ja/incidents/tcg-unauthorized-access-2026/",
     "reason": "確認後に配信内容が変更されました",
     "fingerprint": "1bfa6d4540d414b6d6e5892ae23b4fc21d06d63c906f098afc11a1e152a4fa66"
+  },
+  {
+    "id": "hackd-635e87a211e196a3b0af",
+    "organization": "株式会社メニコン",
+    "url": "https://hackd.jp/ja/incidents/menicon-unauthorized-access-2026/",
+    "reason": "確認後に配信内容が変更されました",
+    "fingerprint": "d7f52e364250678197c1b2749befb3fd556f6c19c82c0a31089b09e70ac7a637"
   },
   {
     "id": "hackd-7aad989eadd2a8a73e7c",

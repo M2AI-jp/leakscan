@@ -1,7 +1,87 @@
 [
   {
+    "source": "中央区",
+    "title": "レッツ中央「ライフサポート倶楽部」不正アクセスに関するお知らせ",
+    "url": "https://www.city.chuo.lg.jp/a0016/shigoto/koyouroudou/kinrousha/kosyaosirase.html"
+  },
+  {
+    "source": "江戸川区",
+    "title": "2026年12月28日 区が過去に利用していた外部サービス提供事業者における個人情報の漏洩",
+    "url": "https://www.city.edogawa.tokyo.jp/e004/kuseijoho/kohokocho/press/2026/12/1228.html"
+  },
+  {
     "source": "北区",
     "title": "マイナポータルの一部サービス停止及び不正アクセスについて（令和8年12月25日）",
     "url": "https://www.city.kita.lg.jp/living/registration/1001648/1027255.html"
+  },
+  {
+    "source": "仙台市",
+    "title": "ホームページへの個人情報の誤掲載について",
+    "url": "https://www.city.sendai.jp/shogai-nanbyo/20261228_kisyahappyou.html"
+  },
+  {
+    "source": "静岡市",
+    "title": "上下水道に関する個人情報漏えいのおそれ",
+    "url": "https://www.city.shizuoka.lg.jp/s4283/s012233.html"
+  },
+  {
+    "source": "東京都",
+    "title": "佐川急便株式会社への不正アクセスによる個人情報流出の可能性について",
+    "url": "https://www.metro.tokyo.lg.jp/information/press/2026/12/2026122801"
+  },
+  {
+    "source": "東京都",
+    "title": "契約事務における厳格管理情報の誤掲載について",
+    "url": "https://www.metro.tokyo.lg.jp/information/press/2026/12/2026122802"
+  },
+  {
+    "source": "福岡県",
+    "title": "不正アクセスにより個人情報が漏えいした可能性のある事案について（注意喚起）",
+    "url": "https://www.pref.fukuoka.lg.jp/contents/rojin-nohi.html"
+  },
+  {
+    "source": "群馬県",
+    "title": "個人情報を含む文書の所在不明事案について（監理課・安中土木事務所）",
+    "url": "https://www.pref.gunma.jp/site/houdou/788798.html"
+  },
+  {
+    "source": "奈良県",
+    "title": "県の委託事業で発生した不正ログインによる個人情報漏えいについて",
+    "url": "https://www.pref.nara.lg.jp/n067/p015064.html"
+  },
+  {
+    "source": "奈良県",
+    "title": "奈良県道路維持管理クラウドサービスの個人情報漏えいについて",
+    "url": "https://www.pref.nara.lg.jp/n136/p133092.html"
+  },
+  {
+    "source": "滋賀県",
+    "title": "令和8年度人工衛星画像を用いた漏水リスク評価業務にかかる受託事業者への不要な個人情報の提供および不正アクセスについて(第2報)",
+    "url": "https://www.pref.shiga.lg.jp/dd00/press-release/36162.html"
+  },
+  {
+    "source": "山形県",
+    "title": "佐川急便株式会社のウェブサイトへの不正アクセスによる個人情報漏えいのおそれについて",
+    "url": "https://www.pref.yamagata.jp/090002/sagawa.html"
+  },
+  {
+    "source": "Security NEXT",
+    "title": "不動産査定システムから顧客情報などが流出 - 三井不動産リアルティ",
+    "url": "https://www.security-next.com/194344"
+  },
+  {
+    "source": "Security NEXT",
+    "title": "委託先が測量や登記関連の書類を紛失 - 福岡県",
+    "url": "https://www.security-next.com/194727"
+  },
+  {
+    "source": "Security NEXT",
+    "title": "クレカ情報流出時の対応ガイド - 初動の証拠保全を重視",
+    "url": "https://www.security-next.com/194777"
+  },
+  {
+    "source": "Security NEXT",
+    "title": "イオンのネットスーパーにサイバー攻撃 - サービスを一時停止",
+    "url": "https://www.security-next.com/194806"
   }
 ]

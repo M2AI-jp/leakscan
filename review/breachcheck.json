@@ -56,6 +56,16 @@
     "fingerprint": "12e0bcec76e1e84138013263220e8a171ba8f0749223d78f5f35664c668f5276"
   },
   {
+    "id": "prestige-pcs-2026-11-02",
+    "organization": "株式会社プレステージ・インターナショナル",
+    "reason": "前回の確認後に公表内容が更新されました",
+    "matches": [
+      "prestige-core-2026-11"
+    ],
+    "url": "https://breachcheckjp.com/incidents/prestige-pcs-2026-11-02/",
+    "fingerprint": "7449347dda79e4040b706539fd06a7c82e4528ee154ae62c45a7ba05660e46e5"
+  },
+  {
     "id": "rentio-karte-2026-11-18",
     "organization": "レンティオ株式会社",
     "reason": "識別用IDとおすすめ商品の流出のみで、個人情報との対応関係を確認する必要がある。",
@@ -88,6 +98,16 @@
     "matches": [],
     "url": "https://breachcheckjp.com/incidents/kami-montbell-2026-12-14/",
     "fingerprint": "799477fb6d148a9398f9354158b3442f8230d3650ccfc733e384ce116a24ed9e"
+  },
+  {
+    "id": "mfrealty-satei-2026-12-14",
+    "organization": "三井不動産リアルティ株式会社",
+    "reason": "前回の確認後に公表内容が更新されました",
+    "matches": [
+      "bc-mfrealty-satei-2026-12-14"
+    ],
+    "url": "https://breachcheckjp.com/incidents/mfrealty-satei-2026-12-14/",
+    "fingerprint": "12a811098179456d68e84235bd92914ab024cda7811357f695ddde25826da3e5"
   },
   {
     "id": "shiro-ec-card-2026-12-16",
@@ -228,6 +248,7 @@
     "organization": "株式会社グランビスタ ホテル＆リゾート",
     "reason": "同じ組織または発表の既存事案を確認してください",
     "matches": [
+      "auto-20261228-83ac3f",
       "auto-20261225-83ac3f",
       "auto-20261208-83ac3f",
       "auto-20261120-83ac3f",
@@ -334,5 +355,314 @@
     ],
     "url": "https://breachcheckjp.com/incidents/chiba-suido-densan-2026-12-22/",
     "fingerprint": "21d39c7463ad473daf102bd44989d5c1065280f1adc327ac7299c5448a9d4aa0"
+  },
+  {
+    "id": "minkabu-fx-2026-12-28",
+    "organization": "株式会社ミンカブ・ジ・インフォノイド",
+    "reason": "同じ組織または発表の既存事案を確認してください",
+    "matches": [
+      "auto-20261127-a6a225",
+      "hackd-08de01e2e3647baf8f92"
+    ],
+    "url": "https://breachcheckjp.com/incidents/minkabu-fx-2026-12-28/",
+    "fingerprint": "d6c6199b12f0e23c52969d5abb005fd4f3699d8ddb20cc380e76ee247da27ee7"
+  },
+  {
+    "id": "uccard-saison-monitoring-2026-12-27",
+    "organization": "ユーシーカード株式会社",
+    "reason": "個人情報の種類または発表資料を確認してください",
+    "matches": [],
+    "url": "https://breachcheckjp.com/incidents/uccard-saison-monitoring-2026-12-27/",
+    "fingerprint": "d7d651ae3b430235eb503ade2cf19bce99b54e3750b6431c9977f07fa3da820c"
+  },
+  {
+    "id": "mbs-yonchannel-2026-12-27",
+    "organization": "株式会社MBS",
+    "reason": "同じ組織または発表の既存事案を確認してください",
+    "matches": [
+      "auto-20261227-9a0798",
+      "auto-20261201-9a0798"
+    ],
+    "url": "https://breachcheckjp.com/incidents/mbs-yonchannel-2026-12-27/",
+    "fingerprint": "c63a7ae911002343513fc330a60be7ead31e5260ffd1b05edae565f5bbdbf981"
+  },
+  {
+    "id": "tottoribank-seiko-contract-2026-12-24",
+    "organization": "株式会社鳥取銀行",
+    "reason": "同じ組織または発表の既存事案を確認してください",
+    "matches": [
+      "auto-20261106-157e48"
+    ],
+    "url": "https://breachcheckjp.com/incidents/tottoribank-seiko-contract-2026-12-24/",
+    "fingerprint": "d94052ac9697694da2e0068be19909887dfc740496c2db225148056b60fe3ea7"
+  },
+  {
+    "id": "fukuda-sagawa-2026-12-25",
+    "organization": "フクダ電子株式会社",
+    "reason": "同じ組織または発表の既存事案を確認してください",
+    "matches": [
+      "fukuda-lifetech-20260209"
+    ],
+    "url": "https://breachcheckjp.com/incidents/fukuda-sagawa-2026-12-25/",
+    "fingerprint": "552ad4d742398b853863a2aa8b5ec7fe1a1417c2efc86f3f609238190bcfc7a8"
+  },
+  {
+    "id": "sendai-nanbyo-shiteii-2026-12-28",
+    "organization": "仙台市",
+    "reason": "同じ組織または発表の既存事案を確認してください",
+    "matches": [
+      "auto-20261211-5b2340",
+      "auto-20261118-5b2340",
+      "auto-20261106-5b2340"
+    ],
+    "url": "https://breachcheckjp.com/incidents/sendai-nanbyo-shiteii-2026-12-28/",
+    "fingerprint": "8b8eb547896aa8f745acfee72c22eaf8dadd5f7de6e67622f5c44d27da3eaf17"
+  },
+  {
+    "id": "yayoi-keihinext-miletos-2026-12-18",
+    "organization": "弥生株式会社",
+    "reason": "同じ組織または発表の既存事案を確認してください",
+    "matches": [
+      "bc-yayoi-notionai-2026-11-12"
+    ],
+    "url": "https://breachcheckjp.com/incidents/yayoi-keihinext-miletos-2026-12-18/",
+    "fingerprint": "e8edc63156d8a670615021210b7d3b0f23bcde858dc89da8b13be5026b10c389"
+  },
+  {
+    "id": "utokyo-mdx-2026-12-25",
+    "organization": "国立大学法人東京大学",
+    "reason": "同じ組織または発表の既存事案を確認してください",
+    "matches": [
+      "edu-ntt-tokyo-20261218",
+      "auto-20261204-8302c9"
+    ],
+    "url": "https://breachcheckjp.com/incidents/utokyo-mdx-2026-12-25/",
+    "fingerprint": "5384ab43773c2d9b3a0196ef311a4d367fb2a35f2d5e35e5e2fb68de8a74465c"
+  },
+  {
+    "id": "mie-shogu-mwt-2026-12-26",
+    "organization": "三重県（障がい福祉課）",
+    "reason": "同じ組織または発表の既存事案を確認してください",
+    "matches": [
+      "auto-20261226-f6a1cb",
+      "auto-20261218-f6a1cb",
+      "auto-20261209-f6a1cb",
+      "auto-20261128-f6a1cb",
+      "auto-20261030-f6a1cb",
+      "reviewed-20261021-f6a1cb"
+    ],
+    "url": "https://breachcheckjp.com/incidents/mie-shogu-mwt-2026-12-26/",
+    "fingerprint": "da11823bb9cb622e029463223300541f53e5694c7361180e5f51f8c160f1c7e2"
+  },
+  {
+    "id": "vitabrid-akuru-2026-12-26",
+    "organization": "株式会社ビタブリッドジャパン",
+    "reason": "同じ組織または発表の既存事案を確認してください",
+    "matches": [
+      "auto-20261226-217a46",
+      "auto-20261119-217a46"
+    ],
+    "url": "https://breachcheckjp.com/incidents/vitabrid-akuru-2026-12-26/",
+    "fingerprint": "5502be2730f399391433927c6a465878663236918f8fca7ee7c59a6dd8eef334"
+  },
+  {
+    "id": "resocia-ferretone-2026-12-24",
+    "organization": "ヒューマンリソシア株式会社",
+    "reason": "同じ組織または発表の既存事案を確認してください",
+    "matches": [
+      "reviewed-20261130-3efeb6",
+      "auto-20261126-3efeb6",
+      "hackd-ba629af68085e1900048"
+    ],
+    "url": "https://breachcheckjp.com/incidents/resocia-ferretone-2026-12-24/",
+    "fingerprint": "91a9412ea2bc8ad51e227e4ab3d9989f08dbba7e3735a49a88421c5503ffa29e"
+  },
+  {
+    "id": "expert-chapro-2026-12-16",
+    "organization": "株式会社エキスパート",
+    "reason": "同じ組織または発表の既存事案を確認してください",
+    "matches": [
+      "hackd-e9dc930645f136b4e161"
+    ],
+    "url": "https://breachcheckjp.com/incidents/expert-chapro-2026-12-16/",
+    "fingerprint": "360ce13cde001953efb965460335fc5f01e357ab012b6c46d881032e651c9fed"
+  },
+  {
+    "id": "shizuoka-city-tax-2026-12-25",
+    "organization": "静岡市",
+    "reason": "同じ組織または発表の既存事案を確認してください",
+    "matches": [
+      "auto-20261228-e674ae",
+      "auto-20261224-51de89",
+      "auto-20261224-8028ae",
+      "auto-20261224-e674ae",
+      "auto-20261224-edd396",
+      "auto-20261027-50c0f7",
+      "auto-20261027-e674ae",
+      "notice-74-74",
+      "auto-20261013-e674ae"
+    ],
+    "url": "https://breachcheckjp.com/incidents/shizuoka-city-tax-2026-12-25/",
+    "fingerprint": "0df2e146f5755ec24f7bdc76fe590a7403cac5b9bcd157403db33a6757d1dd43"
+  },
+  {
+    "id": "faber-mieruca-help-2026-12-28",
+    "organization": "株式会社Faber Company",
+    "reason": "同じ組織または発表の既存事案を確認してください",
+    "matches": [
+      "auto-20261228-f99ec3"
+    ],
+    "url": "https://breachcheckjp.com/incidents/faber-mieruca-help-2026-12-28/",
+    "fingerprint": "025d024b31d6eba0225cd3229a6a023e7aab6aaecaa8d8e6e4d6b47787090a14"
+  },
+  {
+    "id": "ehime-cyberrecords-2026-12-28",
+    "organization": "愛媛県",
+    "reason": "同じ組織または発表の既存事案を確認してください",
+    "matches": [
+      "auto-20261218-fe76b1",
+      "disclosure-1053",
+      "disclosure-1047",
+      "notice-74-89"
+    ],
+    "url": "https://breachcheckjp.com/incidents/ehime-cyberrecords-2026-12-28/",
+    "fingerprint": "e46abe3029e1a79664f23adc6dba67e05b6f925ca1bf021eac4d5b6b487ddbd9"
+  },
+  {
+    "id": "kracie-sagawa-2026-12-28",
+    "organization": "クラシエ株式会社",
+    "reason": "同じ組織または発表の既存事案を確認してください",
+    "matches": [
+      "kracie-2026-11"
+    ],
+    "url": "https://breachcheckjp.com/incidents/kracie-sagawa-2026-12-28/",
+    "fingerprint": "8a3159567088f943111ef1fab88d8f89ca3332958fe7658aac08a4a9c9755e54"
+  },
+  {
+    "id": "jamstec-2026-12-28",
+    "organization": "国立研究開発法人海洋研究開発機構",
+    "reason": "同じ組織または発表の既存事案を確認してください",
+    "matches": [
+      "auto-20261228-fe3e0f"
+    ],
+    "url": "https://breachcheckjp.com/incidents/jamstec-2026-12-28/",
+    "fingerprint": "84ed5118fa34e44773c31536e06069c4a0c037ba13a7830d45ccbebe825f59fa"
+  },
+  {
+    "id": "miyazaki-pref-rezaen-2026-12-18",
+    "organization": "宮崎県（福祉保健部 長寿介護課）",
+    "reason": "同じ組織または発表の既存事案を確認してください",
+    "matches": [
+      "auto-20261223-8cc62d",
+      "auto-20261218-8cc62d",
+      "reviewed-20261216-8cc62d",
+      "auto-20261105-8cc62d",
+      "auto-20261027-8cc62d",
+      "auto-20261013-8cc62d"
+    ],
+    "url": "https://breachcheckjp.com/incidents/miyazaki-pref-rezaen-2026-12-18/",
+    "fingerprint": "49ff54959bc068bc0a8fe09d5e41ad9667f680d0ffbf24ab09572b0fe4a60f8c"
+  },
+  {
+    "id": "fukuyama-sagawa-2026-12-28",
+    "organization": "福山市",
+    "reason": "同じ組織または発表の既存事案を確認してください",
+    "matches": [
+      "public-2ab298d8e6c0893082"
+    ],
+    "url": "https://breachcheckjp.com/incidents/fukuyama-sagawa-2026-12-28/",
+    "fingerprint": "a0726b48e3fe1a70f5ab69b588e7edc500c741aeca18b198cdb778f2c27305bf"
+  },
+  {
+    "id": "kashiwa-sagawa-2026-12-23",
+    "organization": "柏市",
+    "reason": "同じ組織または発表の既存事案を確認してください",
+    "matches": [
+      "edu-kashiwa-20261118",
+      "auto-20261113-11e241",
+      "auto-20261015-11e241"
+    ],
+    "url": "https://breachcheckjp.com/incidents/kashiwa-sagawa-2026-12-23/",
+    "fingerprint": "dc4274250913591e05ff0598e3b7b3a72b752f56d7fabd2fe9b083480329ae6c"
+  },
+  {
+    "id": "tokyo-pcr-sagawa-2026-12-28",
+    "organization": "東京都（保健医療局）",
+    "reason": "同じ組織または発表の既存事案を確認してください",
+    "matches": [
+      "auto-20261224-ce76fe",
+      "auto-20261217-ce76fe",
+      "auto-20261214-ce76fe",
+      "reviewed-20261208-ce76fe",
+      "tokyo-2026120803",
+      "tokyo-2026112513",
+      "auto-20261120-ce76fe",
+      "auto-20261118-6e4573",
+      "auto-20261118-ce76fe",
+      "tokyo-2026111811",
+      "tokyo-2026111610",
+      "tokyo-2026111323",
+      "auto-20261111-ce76fe",
+      "auto-20261110-ce76fe",
+      "tokyo-2026102713",
+      "tokyo-2026102601",
+      "tokyo-2026102316",
+      "tokyo-2026102116",
+      "tokyo-2026101605",
+      "tokyo-2026071601",
+      "tokyo-2026061902",
+      "tokyo-2026061807",
+      "auto-20260527-a914c4",
+      "auto-20260525-160b3c",
+      "tokyo-2026040808",
+      "tokyo-2026040305",
+      "tokyo-2026030611",
+      "auto-20260213-ce76fe",
+      "auto-20260107-ba2474"
+    ],
+    "url": "https://breachcheckjp.com/incidents/tokyo-pcr-sagawa-2026-12-28/",
+    "fingerprint": "0140037fc6093ae5b827a171cbe19021f35a197845b2628d82bc96a31e5cf02d"
+  },
+  {
+    "id": "nissui-alpha-2026-12-28",
+    "organization": "株式会社ニッスイ",
+    "reason": "同じ組織または発表の既存事案を確認してください",
+    "matches": [
+      "auto-20261211-76e0c5"
+    ],
+    "url": "https://breachcheckjp.com/incidents/nissui-alpha-2026-12-28/",
+    "fingerprint": "2ca0b7d184dfe953519646f2a9c6f49ab99e071bb66b0ecfa6074df2ae49fdaa"
+  },
+  {
+    "id": "tenchijin-storage-2026-12-25",
+    "organization": "株式会社天地人",
+    "reason": "同じ組織または発表の既存事案を確認してください",
+    "matches": [
+      "bc-tenchijin-notionai-2026-12-02"
+    ],
+    "url": "https://breachcheckjp.com/incidents/tenchijin-storage-2026-12-25/",
+    "fingerprint": "86409a734ce993ddd74474764cdfdf7e0b49c56d86c03abdcae385d3a97d280b"
+  },
+  {
+    "id": "fukushima-suido-tenchijin-2026-12-28",
+    "organization": "福島市（上下水道局）",
+    "reason": "同じ組織または発表の既存事案を確認してください",
+    "matches": [
+      "auto-20261104-611726",
+      "auto-20261014-611726"
+    ],
+    "url": "https://breachcheckjp.com/incidents/fukushima-suido-tenchijin-2026-12-28/",
+    "fingerprint": "736184b990ca05ee56c8d583bb835e69c428b71e7a9dec29d773e304886b9e11"
+  },
+  {
+    "id": "fukuoka-buzen-shorui-2026-11-30",
+    "organization": "福岡県",
+    "reason": "同じ組織または発表の既存事案を確認してください",
+    "matches": [
+      "bc-fukuoka-pref-kaigoninsho-2026-09-29",
+      "auto-20260803-73a1e1"
+    ],
+    "url": "https://breachcheckjp.com/incidents/fukuoka-buzen-shorui-2026-11-30/",
+    "fingerprint": "fccccccfae2216398e4d6dfca93d6011451d3c184cc525a62b9e6d1199585d9d"
   }
 ]

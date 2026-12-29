@@ -1,5 +1,131 @@
 [
   {
+    "id": "20261228-fe76b1",
+    "reason": "重複の可能性",
+    "organization": "愛媛県",
+    "url": "https://incidents.seory.co.jp/incidents/20261228-fe76b1/",
+    "matches": [
+      "disclosure-1053",
+      "disclosure-1047",
+      "bc-tobe-arara-2026-11-04",
+      "notice-74-89"
+    ]
+  },
+  {
+    "id": "20261228-e9a615",
+    "reason": "重複の可能性",
+    "organization": "山口県",
+    "url": "https://incidents.seory.co.jp/incidents/20261228-e9a615/",
+    "matches": [
+      "bc-yamaguchi-daj-2026-12-07",
+      "disclosure-1012",
+      "bc-yamaguchi-vitality-2026-11-11"
+    ]
+  },
+  {
+    "id": "20261228-ce76fe",
+    "reason": "重複の可能性",
+    "organization": "東京都",
+    "url": "https://incidents.seory.co.jp/incidents/20261228-ce76fe/",
+    "matches": [
+      "reviewed-20261208-ce76fe",
+      "tokyo-2026120803",
+      "tokyo-2026112513",
+      "tokyo-2026111811",
+      "tokyo-2026111610",
+      "tokyo-2026111323"
+    ]
+  },
+  {
+    "id": "20261228-c92a34",
+    "reason": "重複の可能性",
+    "organization": "山形県",
+    "url": "https://incidents.seory.co.jp/incidents/20261228-c92a34/",
+    "matches": [
+      "notice-110-126"
+    ]
+  },
+  {
+    "id": "20261228-b00108",
+    "reason": "個人情報の項目を要確認",
+    "organization": "株式会社インテリックスホールディングス",
+    "url": "https://incidents.seory.co.jp/incidents/20261228-b00108/",
+    "matches": []
+  },
+  {
+    "id": "20261228-a6a225",
+    "reason": "重複の可能性",
+    "organization": "株式会社ミンカブ・ジ・インフォノイド",
+    "url": "https://incidents.seory.co.jp/incidents/20261228-a6a225/",
+    "matches": [
+      "hackd-08de01e2e3647baf8f92"
+    ]
+  },
+  {
+    "id": "20261228-8c0016",
+    "reason": "重複の可能性",
+    "organization": "奈良県",
+    "url": "https://incidents.seory.co.jp/incidents/20261228-8c0016/",
+    "matches": [
+      "notice-110-112"
+    ]
+  },
+  {
+    "id": "20261228-6feba2",
+    "reason": "重複の可能性",
+    "organization": "建設技能人材機構",
+    "url": "https://incidents.seory.co.jp/incidents/20261228-6feba2/",
+    "matches": [
+      "bc-jac-japany-2026-12-23"
+    ]
+  },
+  {
+    "id": "20261228-6c7510",
+    "reason": "個人情報の項目を要確認",
+    "organization": "イオンリテール株式会社",
+    "url": "https://incidents.seory.co.jp/incidents/20261228-6c7510/",
+    "matches": [
+      "public-e3ba3fae423797ef32",
+      "public-e71c76b664ae5499bb"
+    ]
+  },
+  {
+    "id": "20261228-5c0f88",
+    "reason": "重複の可能性",
+    "organization": "山口県",
+    "url": "https://incidents.seory.co.jp/incidents/20261228-5c0f88/",
+    "matches": [
+      "bc-yamaguchi-daj-2026-12-07",
+      "disclosure-1012",
+      "bc-yamaguchi-vitality-2026-11-11"
+    ]
+  },
+  {
+    "id": "20261228-47ed28",
+    "reason": "個人情報の項目を要確認",
+    "organization": "八王子市",
+    "url": "https://incidents.seory.co.jp/incidents/20261228-47ed28/",
+    "matches": []
+  },
+  {
+    "id": "20261228-44fbcd",
+    "reason": "重複の可能性",
+    "organization": "コーナン商事株式会社",
+    "url": "https://incidents.seory.co.jp/incidents/20261228-44fbcd/",
+    "matches": [
+      "bc-kohnanshoji-ebase-2026-12-21"
+    ]
+  },
+  {
+    "id": "20261228-0d0b7a",
+    "reason": "重複の可能性",
+    "organization": "奈良県",
+    "url": "https://incidents.seory.co.jp/incidents/20261228-0d0b7a/",
+    "matches": [
+      "notice-110-112"
+    ]
+  },
+  {
     "id": "20261227-a18823",
     "reason": "個人情報の項目を要確認",
     "organization": "ユーシーカード株式会社",
@@ -14,6 +140,13 @@
     "matches": [
       "saison-mujicard-2026-11"
     ]
+  },
+  {
+    "id": "20261227-3ab5bf",
+    "reason": "個人情報の項目を要確認",
+    "organization": "医療法人徳洲会野田総合病院",
+    "url": "https://incidents.seory.co.jp/incidents/20261227-3ab5bf/",
+    "matches": []
   },
   {
     "id": "20261226-98b203",
@@ -124,6 +257,13 @@
     ]
   },
   {
+    "id": "20261225-a30ff6",
+    "reason": "個人情報の項目を要確認",
+    "organization": "財務省(財務局)",
+    "url": "https://incidents.seory.co.jp/incidents/20261225-a30ff6/",
+    "matches": []
+  },
+  {
     "id": "20261225-9d5192",
     "reason": "重複の可能性",
     "organization": "音更町",
@@ -152,6 +292,13 @@
     "matches": [
       "beluna-notice-2026-11"
     ]
+  },
+  {
+    "id": "20261225-66499b",
+    "reason": "個人情報の項目を要確認",
+    "organization": "株式会社サミーネットワークス",
+    "url": "https://incidents.seory.co.jp/incidents/20261225-66499b/",
+    "matches": []
   },
   {
     "id": "20261225-51515f",
@@ -220,6 +367,20 @@
     ]
   },
   {
+    "id": "20261224-d00add",
+    "reason": "個人情報の項目を要確認",
+    "organization": "公益財団法人中央区勤労者サービス公社",
+    "url": "https://incidents.seory.co.jp/incidents/20261224-d00add/",
+    "matches": []
+  },
+  {
+    "id": "20261224-ce43d6",
+    "reason": "個人情報の項目を要確認",
+    "organization": "Dataiku Japan株式会社",
+    "url": "https://incidents.seory.co.jp/incidents/20261224-ce43d6/",
+    "matches": []
+  },
+  {
     "id": "20261224-b01b43",
     "reason": "重複の可能性",
     "organization": "中部電力株式会社",
@@ -255,6 +416,15 @@
     "url": "https://incidents.seory.co.jp/incidents/20261223-7aaed3/",
     "matches": [
       "reviewed-20261125-05e36c"
+    ]
+  },
+  {
+    "id": "20261223-6feba2",
+    "reason": "重複の可能性",
+    "organization": "建設技能人材機構",
+    "url": "https://incidents.seory.co.jp/incidents/20261223-6feba2/",
+    "matches": [
+      "bc-jac-japany-2026-12-23"
     ]
   },
   {
@@ -346,6 +516,23 @@
     ]
   },
   {
+    "id": "20261214-6b447a",
+    "reason": "個人情報の項目を要確認",
+    "organization": "日本ロレアル株式会社",
+    "url": "https://incidents.seory.co.jp/incidents/20261214-6b447a/",
+    "matches": []
+  },
+  {
+    "id": "20261214-2a0b2b",
+    "reason": "重複の可能性",
+    "organization": "三井不動産リアルティ株式会社",
+    "url": "https://incidents.seory.co.jp/incidents/20261214-2a0b2b/",
+    "matches": [
+      "bc-mfrealty-satei-2026-12-14",
+      "mitsui-fudosan-2026-11"
+    ]
+  },
+  {
     "id": "20261211-c01cd8",
     "reason": "確認後に配信内容が変更されました",
     "organization": "杉並区",
@@ -416,11 +603,39 @@
     ]
   },
   {
+    "id": "20261120-ff66b7",
+    "reason": "確認後に配信内容が変更されました",
+    "organization": "デジタル庁",
+    "url": "https://incidents.seory.co.jp/incidents/20261120-ff66b7/",
+    "matches": [
+      "reviewed-20261120-ff66b7"
+    ]
+  },
+  {
+    "id": "20261113-ff7c7f",
+    "reason": "重複の可能性",
+    "organization": "ムーンスター",
+    "url": "https://incidents.seory.co.jp/incidents/20261113-ff7c7f/",
+    "matches": [
+      "hackd-71efbcb60132c6687a2c"
+    ]
+  },
+  {
     "id": "20261109-b32f93",
     "reason": "確認後に配信内容が変更されました",
     "organization": "株式会社明治座",
     "url": "https://incidents.seory.co.jp/incidents/20261109-b32f93/",
     "matches": []
+  },
+  {
+    "id": "20261107-742460",
+    "reason": "重複の可能性",
+    "organization": "三井不動産リアルティ九州株式会社",
+    "url": "https://incidents.seory.co.jp/incidents/20261107-742460/",
+    "matches": [
+      "bc-mfrealty-satei-2026-12-14",
+      "mitsui-fudosan-2026-11"
+    ]
   },
   {
     "id": "20261106-6629c3",
@@ -459,10 +674,26 @@
     ]
   },
   {
+    "id": "20261102-03f80d",
+    "reason": "確認後に配信内容が変更されました",
+    "organization": "株式会社プレステージ・コアソリューション",
+    "url": "https://incidents.seory.co.jp/incidents/20261102-03f80d/",
+    "matches": [
+      "prestige-core-2026-11"
+    ]
+  },
+  {
     "id": "20261021-68659d",
     "reason": "確認後に配信内容が変更されました",
     "organization": "株式会社フューチャーショップ",
     "url": "https://incidents.seory.co.jp/incidents/20261021-68659d/",
+    "matches": []
+  },
+  {
+    "id": "20261015-3a3cf4",
+    "reason": "個人情報の項目を要確認",
+    "organization": "丸木医科器械株式会社",
+    "url": "https://incidents.seory.co.jp/incidents/20261015-3a3cf4/",
     "matches": []
   },
   {

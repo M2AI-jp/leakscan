@@ -12531,5 +12531,95 @@
     "action": "add",
     "target": "bc-worldfit-web-2026-12-25",
     "fingerprint": "0567f08d5f40395bf3f781b73abfdcfe717564097e92ba0ac5fb67157def289f"
+  },
+  {
+    "id": "ssk-sagawa-2026-12-23",
+    "action": "add",
+    "target": "bc-ssk-sagawa-2026-12-23",
+    "fingerprint": "465216b009923c39b8a7ef12ec76a9d9d2136278fbcb4469ab62b3f1a24e5275"
+  },
+  {
+    "id": "jiho-sagawa-2026-12-24",
+    "action": "add",
+    "target": "bc-jiho-sagawa-2026-12-24",
+    "fingerprint": "c9ecbe90efa40af48cb573bc4354547d537c2547ad141fe719c10d8de3a05cc8"
+  },
+  {
+    "id": "anytimefitness-geppy-2026-12-25",
+    "action": "add",
+    "target": "bc-anytimefitness-geppy-2026-12-25",
+    "fingerprint": "315509551d0abd4e034a6491cdd2a8130c2812119e05e84ee35082e5f38f6e03"
+  },
+  {
+    "id": "lec-livecall-2026-12-25",
+    "action": "add",
+    "target": "bc-lec-livecall-2026-12-25",
+    "fingerprint": "f82927f34aff0eeba57269827ed556c2683ecca19dabfc1ae0215edc31b17d86"
+  },
+  {
+    "id": "tcw-mwt-2026-12-22",
+    "action": "add",
+    "target": "bc-tcw-mwt-2026-12-22",
+    "fingerprint": "48c1643e6fe38011f39376067ef9297ad1ac45d6fbe5d9f762915291892bc15c"
+  },
+  {
+    "id": "aionline-gastro-2026-12-28",
+    "action": "add",
+    "target": "bc-aionline-gastro-2026-12-28",
+    "fingerprint": "ed186fa802d03cc7556a5c3c89a689c1ec611b48c9414e5c6fa96f80570633b6"
+  },
+  {
+    "id": "kanoya-saikyumap-2026-12-28",
+    "action": "add",
+    "target": "bc-kanoya-saikyumap-2026-12-28",
+    "fingerprint": "329afcc317eeaa682af5e944c597ad9a022ac853794c7bed5277f0e56dba5f65"
+  },
+  {
+    "id": "zurichlife-mypage-2026-12-22",
+    "action": "add",
+    "target": "bc-zurichlife-mypage-2026-12-22",
+    "fingerprint": "a01c33c8fecc26ed3980e889d576a74f3b03de59b59a6987f476d256f927e0ef"
+  },
+  {
+    "id": "sapporo-park-ransom-2026-12-28",
+    "action": "add",
+    "target": "bc-sapporo-park-ransom-2026-12-28",
+    "fingerprint": "866734258a3f15f7d31e0c2d544c2b70d524b50e2dd25a4ed389bd90225e3cde"
+  },
+  {
+    "id": "willers-mobi-2026-12-28",
+    "action": "add",
+    "target": "bc-willers-mobi-2026-12-28",
+    "fingerprint": "73793ebf96f6b5b58d59143e1bc96744eb634f6b0c472ad07cbb2be5950fa3ae"
+  },
+  {
+    "id": "rifu-mobi-2026-12-28",
+    "action": "add",
+    "target": "bc-rifu-mobi-2026-12-28",
+    "fingerprint": "700b85a174b411adf8f54d39089e5ce4e809611c21adf203daf35d133dbc8d7e"
+  },
+  {
+    "id": "veltex-sagawa-2026-12-28",
+    "action": "add",
+    "target": "bc-veltex-sagawa-2026-12-28",
+    "fingerprint": "49f22dccbf5908b5235ea0ab62e1d20872bd8dac3cd5c1e6a1cd2760e500437d"
+  },
+  {
+    "id": "hino-gururin-2026-12-28",
+    "action": "add",
+    "target": "bc-hino-gururin-2026-12-28",
+    "fingerprint": "701a3d4406bf5adbbd8cdead02f46a33cf0eb799510c52c4710b3854a1478156"
+  },
+  {
+    "id": "imuraya-alpha-2026-12-25",
+    "action": "add",
+    "target": "bc-imuraya-alpha-2026-12-25",
+    "fingerprint": "b531b6674c8064fd0efdbf17fff70c21df2890daea2d4d2b02d07b2b4c918b7e"
+  },
+  {
+    "id": "nanairolife-2026-12-28",
+    "action": "add",
+    "target": "bc-nanairolife-2026-12-28",
+    "fingerprint": "eba7e97e22ca065c94e63a323a9b769bf6a3aa992b9160111d160fab50d58c16"
   }
 ]
