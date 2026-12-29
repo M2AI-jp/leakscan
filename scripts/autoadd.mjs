@@ -12,7 +12,7 @@ import { readFileSync, writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
 import {
-  fetchFeedOrSkip, isPersonal, knownIndex, isKnown,
+  publicationCutoff, fetchFeedOrSkip, isPersonal, knownIndex, isKnown,
   categoriesOf, causeOf, statusOf, recordsOf, scopeOf
 } from './lib/source-feed.mjs';
 import { guessSector } from './lib/sector.mjs';
@@ -50,9 +50,7 @@ function shortName(name) {
 
 const feed = await fetchFeedOrSkip('事案の自動追記');
 const idx = knownIndex(db, new Set(feed.incidents.map(i => i.id)));
-const cutoff = MAX_AGE_DAYS
-  ? new Date(Date.now() - MAX_AGE_DAYS * 86400000).toISOString().slice(0, 10)
-  : '0000-00-00';
+const cutoff = publicationCutoff(MAX_AGE_DAYS);
 
 const cands = feed.incidents
   .filter((inc) => isPersonal(inc))

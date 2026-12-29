@@ -10,6 +10,13 @@
 export const FEED_URL = 'https://incidents.seory.co.jp/incidents.json';
 export const UA = { 'user-agent': 'LeakScan/1.0 (+https://leakscan.matsunai.com)' };
 
+/** 日本時間の公表日で対象を絞る。0 は日数制限なし。 */
+export function publicationCutoff(maxAgeDays) {
+  if (!maxAgeDays) return '0000-00-00';
+  const jst = Date.now() + 9 * 3600000;
+  return new Date(jst - maxAgeDays * 86400000).toISOString().slice(0, 10);
+}
+
 /** 個人に関する情報。これを1つも含まない事案は収録しない */
 const PERSONAL = [
   'email', 'name', 'address', 'phone', 'birthdate', 'card_number', 'card_expiry',

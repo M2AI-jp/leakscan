@@ -4,7 +4,7 @@
 import { readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
-import { fetchFeedOrSkip, isPersonal, knownIndex, isKnown, recordsOf, categoriesOf, causeOf, statusOf } from './lib/source-feed.mjs';
+import { publicationCutoff, fetchFeedOrSkip, isPersonal, knownIndex, isKnown, recordsOf, categoriesOf, causeOf, statusOf } from './lib/source-feed.mjs';
 
 import { decisions } from './lib/review.mjs';
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
@@ -13,9 +13,7 @@ const MAX_AGE_DAYS = Number(process.env.MAX_AGE_DAYS || 0);   // 0 = 制限な�
 
 const feed = await fetchFeedOrSkip('未収録の事案の収集');
 const idx = knownIndex(db, new Set(feed.incidents.map(i => i.id)));
-const cutoff = MAX_AGE_DAYS
-  ? new Date(Date.now() - MAX_AGE_DAYS * 86400000).toISOString().slice(0, 10)
-  : '0000-00-00';
+const cutoff = publicationCutoff(MAX_AGE_DAYS);
 
 let personal = 0, known = { id: 0, company: 0 }, old = 0;
 const cands = [];
