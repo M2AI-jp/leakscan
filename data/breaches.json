@@ -1,5 +1,206 @@
 [
   {
+    "id": "auto-20261229-1e19b1",
+    "company": "株式会社ハンズ",
+    "service": "株式会社ハンズ",
+    "sector": "未分類",
+    "match": {
+      "domains": [],
+      "names": [
+        "株式会社ハンズ",
+        "ハンズ"
+      ]
+    },
+    "disclosed": "2026-12-29",
+    "records": "19件",
+    "records_num": 19,
+    "categories": [
+      "address",
+      "email",
+      "name",
+      "phone"
+    ],
+    "status": "confirmed",
+    "scope": "株式会社ハンズが公表した委託先・サプライヤの侵害による事案。漏洩した情報は住所、メールアドレス、氏名、電話番号。公表件数は19件。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "ハンズの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261229-1e19b1/"
+      }
+    ],
+    "official": false
+  },
+  {
+    "id": "auto-20261229-881ead",
+    "company": "株式会社ヤクルト球団",
+    "service": "株式会社ヤクルト球団",
+    "sector": "未分類",
+    "match": {
+      "domains": [],
+      "names": [
+        "株式会社ヤクルト球団",
+        "ヤクルト球団"
+      ]
+    },
+    "disclosed": "2026-12-29",
+    "records": "公表なし",
+    "records_num": null,
+    "categories": [
+      "address",
+      "name",
+      "phone"
+    ],
+    "status": "investigating",
+    "scope": "株式会社ヤクルト球団が公表した委託先・サプライヤの侵害による事案。漏洩した可能性がある情報は住所、氏名、電話番号。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "ヤクルト球団の事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261229-881ead/"
+      }
+    ],
+    "official": false
+  },
+  {
+    "id": "auto-20261229-c2fcd8",
+    "company": "株式会社トレジャー・ファクトリー",
+    "service": "株式会社トレジャー・ファクトリー",
+    "sector": "未分類",
+    "match": {
+      "domains": [],
+      "names": [
+        "株式会社トレジャー・ファクトリー",
+        "トレジャー・ファクトリー"
+      ]
+    },
+    "disclosed": "2026-12-29",
+    "records": "1件",
+    "records_num": 1,
+    "categories": [
+      "address",
+      "card",
+      "email",
+      "name",
+      "phone"
+    ],
+    "status": "confirmed",
+    "scope": "株式会社トレジャー・ファクトリーが公表した脆弱性の悪用による事案。漏洩した情報は住所、クレジットカード情報、メールアドレス、氏名、電話番号。公表件数は1件。発覚は2026年12月25日。詳細は出典の公式発表を参照。",
+    "cause": "vulnerability",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "トレジャー・ファクトリーの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261229-c2fcd8/"
+      }
+    ],
+    "official": false
+  },
+  {
+    "id": "auto-20261228-11bdee",
+    "company": "石井食品株式会社",
+    "service": "石井食品株式会社",
+    "sector": "食品",
+    "match": {
+      "domains": [],
+      "names": [
+        "石井食品株式会社",
+        "石井食品"
+      ]
+    },
+    "disclosed": "2026-12-28",
+    "records": "公表なし",
+    "records_num": null,
+    "categories": [
+      "address",
+      "email",
+      "name",
+      "phone"
+    ],
+    "status": "investigating",
+    "scope": "石井食品株式会社が公表した委託先・サプライヤの侵害による事案。漏洩した可能性がある情報は住所、メールアドレス、氏名、電話番号。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "石井食品の事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261228-11bdee/"
+      }
+    ],
+    "official": false
+  },
+  {
+    "id": "auto-20261228-1ad746",
+    "company": "ちふれ",
+    "service": "ちふれ",
+    "sector": "未分類",
+    "match": {
+      "domains": [],
+      "names": [
+        "ちふれ"
+      ]
+    },
+    "disclosed": "2026-12-28",
+    "records": "公表なし",
+    "records_num": null,
+    "categories": [
+      "address",
+      "name",
+      "phone"
+    ],
+    "status": "investigating",
+    "scope": "ちふれが公表した委託先・サプライヤの侵害による事案。漏洩した可能性がある情報は住所、氏名、電話番号。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "ちふれの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261228-1ad746/"
+      }
+    ],
+    "official": false
+  },
+  {
+    "id": "auto-20261228-273480",
+    "company": "オリックス・レンテック株式会社",
+    "service": "オリックス・レンテック株式会社",
+    "sector": "未分類",
+    "match": {
+      "domains": [],
+      "names": [
+        "オリックス・レンテック株式会社",
+        "オリックス・レンテック"
+      ]
+    },
+    "disclosed": "2026-12-28",
+    "records": "公表なし",
+    "records_num": null,
+    "categories": [
+      "address",
+      "name",
+      "phone"
+    ],
+    "status": "investigating",
+    "scope": "オリックス・レンテック株式会社が公表した委託先・サプライヤの侵害による事案。漏洩した可能性がある情報は住所、氏名、電話番号。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "オリックス・レンテックの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261228-273480/"
+      }
+    ],
+    "official": false
+  },
+  {
     "id": "auto-20261228-2eb8c9",
     "company": "江戸川区",
     "service": "江戸川区",
@@ -65,6 +266,39 @@
     "official": false
   },
   {
+    "id": "auto-20261228-7841e1",
+    "company": "株式会社ラストワンマイル",
+    "service": "株式会社ラストワンマイル",
+    "sector": "未分類",
+    "match": {
+      "domains": [],
+      "names": [
+        "株式会社ラストワンマイル",
+        "ラストワンマイル"
+      ]
+    },
+    "disclosed": "2026-12-28",
+    "records": "最大31,098件（可能性）",
+    "records_num": 31098,
+    "categories": [
+      "address",
+      "name",
+      "phone"
+    ],
+    "status": "possible",
+    "scope": "株式会社ラストワンマイルが公表した委託先・サプライヤの侵害による事案。漏洩した可能性がある情報は住所、氏名、電話番号。公表件数は最大31,098件（可能性）。発覚は2026年12月25日。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "ラストワンマイルの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261228-7841e1/"
+      }
+    ],
+    "official": false
+  },
+  {
     "id": "auto-20261228-83ac3f",
     "company": "株式会社グランビスタホテル&リゾート",
     "service": "株式会社グランビスタホテル&リゾート",
@@ -99,6 +333,74 @@
     "official": false
   },
   {
+    "id": "auto-20261228-a08b48",
+    "company": "株式会社ニチイケアパレス",
+    "service": "株式会社ニチイケアパレス",
+    "sector": "未分類",
+    "match": {
+      "domains": [],
+      "names": [
+        "株式会社ニチイケアパレス",
+        "ニチイケアパレス"
+      ]
+    },
+    "disclosed": "2026-12-28",
+    "records": "2,149件",
+    "records_num": 2149,
+    "categories": [
+      "dob",
+      "email",
+      "name",
+      "phone"
+    ],
+    "status": "confirmed",
+    "scope": "株式会社ニチイケアパレスが公表した委託先・サプライヤの侵害による事案。漏洩した情報は生年月日、メールアドレス、氏名、電話番号。公表件数は2,149件。発覚は2026年12月20日。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "ニチイケアパレスの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261228-a08b48/"
+      }
+    ],
+    "official": false
+  },
+  {
+    "id": "auto-20261228-ab4045",
+    "company": "株式会社ニチイ学館",
+    "service": "株式会社ニチイ学館",
+    "sector": "未分類",
+    "match": {
+      "domains": [],
+      "names": [
+        "株式会社ニチイ学館",
+        "ニチイ学館"
+      ]
+    },
+    "disclosed": "2026-12-28",
+    "records": "47,733件",
+    "records_num": 47733,
+    "categories": [
+      "dob",
+      "email",
+      "name",
+      "phone"
+    ],
+    "status": "confirmed",
+    "scope": "株式会社ニチイ学館が公表した委託先・サプライヤの侵害による事案。漏洩した情報は生年月日、メールアドレス、氏名、電話番号。公表件数は47,733件。発覚は2026年12月20日。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "ニチイ学館の事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261228-ab4045/"
+      }
+    ],
+    "official": false
+  },
+  {
     "id": "auto-20261228-e674ae",
     "company": "静岡市",
     "service": "静岡市",
@@ -125,6 +427,40 @@
       {
         "title": "静岡市の事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20261228-e674ae/"
+      }
+    ],
+    "official": false
+  },
+  {
+    "id": "auto-20261228-e90533",
+    "company": "三協フロンテア株式会社",
+    "service": "三協フロンテア株式会社",
+    "sector": "未分類",
+    "match": {
+      "domains": [],
+      "names": [
+        "三協フロンテア株式会社",
+        "三協フロンテア"
+      ]
+    },
+    "disclosed": "2026-12-28",
+    "records": "公表なし",
+    "records_num": null,
+    "categories": [
+      "address",
+      "email",
+      "name",
+      "phone"
+    ],
+    "status": "investigating",
+    "scope": "三協フロンテア株式会社が公表した委託先・サプライヤの侵害による事案。漏洩した可能性がある情報は住所、メールアドレス、氏名、電話番号。発覚は2026年11月17日。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "三協フロンテアの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261228-e90533/"
       }
     ],
     "official": false
@@ -482,7 +818,7 @@
     "id": "bc-willers-mobi-2026-12-28",
     "company": "WILLERS PTE. LTD.",
     "service": "オンデマンド交通「mobi」の予約システム（mobiシステム）",
-    "sector": "未分類",
+    "sector": "交通",
     "match": {
       "domains": [],
       "names": [
@@ -1436,6 +1772,40 @@
       }
     ],
     "official": true
+  },
+  {
+    "id": "auto-20261225-5a381d",
+    "company": "株式会社トリドールホールディングス",
+    "service": "株式会社トリドールホールディングス",
+    "sector": "未分類",
+    "match": {
+      "domains": [],
+      "names": [
+        "株式会社トリドールホールディングス",
+        "トリドールホールディングス"
+      ]
+    },
+    "disclosed": "2026-12-25",
+    "records": "329,380件",
+    "records_num": 329380,
+    "categories": [
+      "dob",
+      "email",
+      "name",
+      "phone"
+    ],
+    "status": "confirmed",
+    "scope": "株式会社トリドールホールディングスが公表した委託先・サプライヤの侵害による事案。漏洩した情報は生年月日、メールアドレス、氏名、電話番号。公表件数は329,380件。発覚は2026年12月18日。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "トリドールホールディングスの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261225-5a381d/"
+      }
+    ],
+    "official": false
   },
   {
     "id": "auto-20261225-6030ef",
@@ -4241,7 +4611,7 @@
     "id": "bc-jiho-sagawa-2026-12-24",
     "company": "株式会社じほう",
     "service": "商品の配送（佐川急便に委託した荷物）",
-    "sector": "未分類",
+    "sector": "物流",
     "match": {
       "domains": [],
       "names": [
@@ -7441,6 +7811,41 @@
     "official": true
   },
   {
+    "id": "auto-20261222-7841e1",
+    "company": "株式会社ラストワンマイル",
+    "service": "株式会社ラストワンマイル",
+    "sector": "未分類",
+    "match": {
+      "domains": [],
+      "names": [
+        "株式会社ラストワンマイル",
+        "ラストワンマイル"
+      ]
+    },
+    "disclosed": "2026-12-22",
+    "records": "最大25,245件（可能性）",
+    "records_num": 25245,
+    "categories": [
+      "address",
+      "bank",
+      "email",
+      "name",
+      "phone"
+    ],
+    "status": "possible",
+    "scope": "株式会社ラストワンマイルが公表した委託先・サプライヤの侵害による事案。漏洩した可能性がある情報は住所、銀行口座情報、メールアドレス、氏名、電話番号。公表件数は最大25,245件（可能性）。発覚は2026年12月17日。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "ラストワンマイルの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261222-7841e1/"
+      }
+    ],
+    "official": false
+  },
+  {
     "id": "auto-20261222-7ab422",
     "company": "新潟県",
     "service": "新潟県",
@@ -7608,8 +8013,8 @@
       ]
     },
     "disclosed": "2026-12-22",
-    "records": "最大119件（可能性）",
-    "records_num": 119,
+    "records": "最大2,283件（可能性）",
+    "records_num": 2283,
     "categories": [
       "address",
       "dob",
@@ -7618,7 +8023,7 @@
       "phone"
     ],
     "status": "possible",
-    "scope": "株式会社阪急阪神ホテルズが公表した委託先・サプライヤの侵害による事案。漏洩した可能性がある情報は住所、生年月日、メールアドレス、氏名、電話番号。公表件数は最大119件（可能性）。詳細は出典の公式発表を参照。",
+    "scope": "株式会社阪急阪神ホテルズが公表した委託先・サプライヤの侵害による事案。漏洩した可能性がある情報は住所、生年月日、メールアドレス、氏名、電話番号。公表件数は最大2,283件（可能性）。詳細は出典の公式発表を参照。",
     "cause": "vendor",
     "ai_link": "unconfirmed",
     "auto": true,
@@ -8205,6 +8610,10 @@
       {
         "title": "個人情報漏えい事案チェッカー（breachcheckjp.com）を加工して作成（CC BY 4.0）",
         "url": "https://breachcheckjp.com/incidents/zurichlife-mypage-2026-12-22/"
+      },
+      {
+        "title": "HackD｜日本のサイバー被害記録（照合に使用）",
+        "url": "https://hackd.jp/ja/incidents/zurich-life-insurance-japan-unauthorized-access-2026/"
       }
     ],
     "official": true
@@ -10317,13 +10726,13 @@
       ]
     },
     "disclosed": "2026-12-19",
-    "records": "公表なし",
-    "records_num": null,
+    "records": "156件",
+    "records_num": 156,
     "categories": [
       "name"
     ],
-    "status": "investigating",
-    "scope": "昭島ガス株式会社が公表した委託先・サプライヤの侵害による事案。漏洩した可能性がある情報は氏名。詳細は出典の公式発表を参照。",
+    "status": "confirmed",
+    "scope": "昭島ガス株式会社が公表した委託先・サプライヤの侵害による事案。漏洩した情報は氏名。公表件数は156件。詳細は出典の公式発表を参照。",
     "cause": "vendor",
     "ai_link": "unconfirmed",
     "auto": true,
@@ -15572,6 +15981,10 @@
       {
         "title": "個人情報漏えい事案チェッカー（breachcheckjp.com）を加工して作成（CC BY 4.0）",
         "url": "https://breachcheckjp.com/incidents/obayashi-nemesiis-2026-12-16/"
+      },
+      {
+        "title": "HackD｜日本のサイバー被害記録（照合に使用）",
+        "url": "https://hackd.jp/ja/incidents/obayashi-unauthorized-access-2026/"
       }
     ],
     "official": true
@@ -45430,6 +45843,40 @@
     "official": true
   },
   {
+    "id": "auto-20261125-7841e1",
+    "company": "株式会社ラストワンマイル",
+    "service": "株式会社ラストワンマイル",
+    "sector": "未分類",
+    "match": {
+      "domains": [],
+      "names": [
+        "株式会社ラストワンマイル",
+        "ラストワンマイル"
+      ]
+    },
+    "disclosed": "2026-11-25",
+    "records": "99,692件",
+    "records_num": 99692,
+    "categories": [
+      "dob",
+      "email",
+      "name",
+      "phone"
+    ],
+    "status": "confirmed",
+    "scope": "株式会社ラストワンマイルが公表した委託先・サプライヤの侵害による事案。漏洩した情報は生年月日、メールアドレス、氏名、電話番号。公表件数は99,692件。発覚は2026年11月24日。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "ラストワンマイルの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261125-7841e1/"
+      }
+    ],
+    "official": false
+  },
+  {
     "id": "auto-20261125-911324",
     "company": "株式会社ミスターマックス",
     "service": "株式会社ミスターマックス",
@@ -70793,6 +71240,37 @@
       }
     ],
     "official": true
+  },
+  {
+    "id": "auto-20261112-a08b48",
+    "company": "株式会社ニチイケアパレス",
+    "service": "株式会社ニチイケアパレス",
+    "sector": "未分類",
+    "match": {
+      "domains": [],
+      "names": [
+        "株式会社ニチイケアパレス",
+        "ニチイケアパレス"
+      ]
+    },
+    "disclosed": "2026-11-12",
+    "records": "公表なし",
+    "records_num": null,
+    "categories": [
+      "email"
+    ],
+    "status": "investigating",
+    "scope": "株式会社ニチイケアパレスが公表した委託先・サプライヤの侵害による事案。漏洩した可能性がある情報はメールアドレス。詳細は出典の公式発表を参照。",
+    "cause": "vendor",
+    "ai_link": "unconfirmed",
+    "auto": true,
+    "sources": [
+      {
+        "title": "ニチイケアパレスの事案（情報源の記録）",
+        "url": "https://incidents.seory.co.jp/incidents/20261112-a08b48/"
+      }
+    ],
+    "official": false
   },
   {
     "id": "auto-20261112-a4c0f2",
@@ -103672,7 +104150,9 @@
     "service": "株式会社cotta",
     "sector": "未分類",
     "match": {
-      "domains": [],
+      "domains": [
+        "cotta.co.jp"
+      ],
       "names": [
         "株式会社cotta",
         "cotta"
@@ -103695,6 +104175,10 @@
     "ai_link": "unconfirmed",
     "auto": true,
     "sources": [
+      {
+        "title": "株式会社cotta 公式発表",
+        "url": "https://www.cotta.co.jp/wp/wp-content/uploads/2026/10/%E3%82%AF%E3%83%AC%E3%82%B8%E3%83%83%E3%83%88%E3%82%AB%E3%83%BC%E3%83%89%E6%B1%BA%E6%B8%88%E3%81%AE%E4%B8%80%E6%99%82%E5%81%9C%E6%AD%A2%E3%81%8A%E3%82%88%E3%81%B3%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%81%AE%E5%8F%AF%E8%83%BD%E6%80%A7%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B.pdf"
+      },
       {
         "title": "cottaの事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20261026-06a2bb/"
@@ -103956,7 +104440,9 @@
     "service": "バリューコマース株式会社",
     "sector": "未分類",
     "match": {
-      "domains": [],
+      "domains": [
+        "valuecommerce.co.jp"
+      ],
       "names": [
         "バリューコマース株式会社",
         "バリューコマース"
@@ -104040,7 +104526,9 @@
     "service": "スタークス株式会社",
     "sector": "未分類",
     "match": {
-      "domains": [],
+      "domains": [
+        "starx.co.jp"
+      ],
       "names": [
         "スタークス株式会社",
         "スタークス"
@@ -106674,7 +107162,9 @@
     "service": "埼玉県",
     "sector": "公共",
     "match": {
-      "domains": [],
+      "domains": [
+        "pref.saitama.lg.jp"
+      ],
       "names": [
         "埼玉県"
       ]
@@ -106692,11 +107182,15 @@
     "auto": true,
     "sources": [
       {
+        "title": "埼玉県 公式発表",
+        "url": "https://www.pref.saitama.lg.jp/a0603/news/page/news20261023.html"
+      },
+      {
         "title": "埼玉県の事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20261023-22fb21/"
       }
     ],
-    "official": false
+    "official": true
   },
   {
     "id": "auto-20261023-236218",
@@ -106741,7 +107235,9 @@
     "service": "株式会社アイスタイル",
     "sector": "未分類",
     "match": {
-      "domains": [],
+      "domains": [
+        "istyle.co.jp"
+      ],
       "names": [
         "株式会社アイスタイル",
         "アイスタイル"
@@ -106760,6 +107256,10 @@
     "ai_link": "unconfirmed",
     "sources": [
       {
+        "title": "株式会社アイスタイル 公式発表",
+        "url": "https://www.istyle.co.jp/news/info/2026/10/20261023.html"
+      },
+      {
         "title": "株式会社アイスタイルの事案（セキュリコ）",
         "url": "https://incidents.seory.co.jp/incidents/20261023-26bf4f/"
       },
@@ -106777,7 +107277,9 @@
     "service": "株式会社 Mizkan",
     "sector": "未分類",
     "match": {
-      "domains": [],
+      "domains": [
+        "mizkan.co.jp"
+      ],
       "names": [
         "株式会社 Mizkan",
         "Mizkan"
@@ -106931,7 +107433,9 @@
     "service": "江戸川区",
     "sector": "公共",
     "match": {
-      "domains": [],
+      "domains": [
+        "city.edogawa.tokyo.jp"
+      ],
       "names": [
         "江戸川区"
       ]
@@ -106953,11 +107457,15 @@
     "auto": true,
     "sources": [
       {
+        "title": "江戸川区 公式発表",
+        "url": "https://www.city.edogawa.tokyo.jp/e004/kuseijoho/kohokocho/press/2026/10/1023-2.html"
+      },
+      {
         "title": "江戸川区の事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20261023-2eb8c9/"
       }
     ],
-    "official": false
+    "official": true
   },
   {
     "id": "auto-20261023-2ec83c",
@@ -107087,7 +107595,9 @@
     "service": "島根県",
     "sector": "公共",
     "match": {
-      "domains": [],
+      "domains": [
+        "pref.shimane.lg.jp"
+      ],
       "names": [
         "島根県"
       ]
@@ -107108,11 +107618,15 @@
     "auto": true,
     "sources": [
       {
+        "title": "島根県 公式発表",
+        "url": "https://www.pref.shimane.lg.jp/press_release/2026/arat0fkhnsm8.html"
+      },
+      {
         "title": "島根県の事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20261023-3555b4/"
       }
     ],
-    "official": false
+    "official": true
   },
   {
     "id": "auto-20261023-43f5de",
@@ -107243,7 +107757,9 @@
     "service": "京都市",
     "sector": "公共",
     "match": {
-      "domains": [],
+      "domains": [
+        "city.kyoto.lg.jp"
+      ],
       "names": [
         "京都市"
       ]
@@ -107261,6 +107777,10 @@
     "ai_link": "unconfirmed",
     "auto": true,
     "sources": [
+      {
+        "title": "京都市 公式発表",
+        "url": "https://www.city.kyoto.lg.jp/sankan/cmsfiles/contents/0000359/359652/houdousiryou.pdf"
+      },
       {
         "title": "京都市の事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20261023-4cb414/"
@@ -108065,7 +108585,9 @@
     "service": "山梨県",
     "sector": "公共",
     "match": {
-      "domains": [],
+      "domains": [
+        "pref.yamanashi.jp"
+      ],
       "names": [
         "山梨県"
       ]
@@ -108084,11 +108606,15 @@
     "auto": true,
     "sources": [
       {
+        "title": "山梨県 公式発表",
+        "url": "https://www.pref.yamanashi.jp/documents/128246/release1023.pdf"
+      },
+      {
         "title": "山梨県の事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20261023-b7e27f/"
       }
     ],
-    "official": false
+    "official": true
   },
   {
     "id": "auto-20261023-c3befc",
@@ -108209,7 +108735,9 @@
     "service": "埼玉県",
     "sector": "公共",
     "match": {
-      "domains": [],
+      "domains": [
+        "pref.saitama.lg.jp"
+      ],
       "names": [
         "埼玉県"
       ]
@@ -108228,11 +108756,15 @@
     "auto": true,
     "sources": [
       {
+        "title": "埼玉県 公式発表",
+        "url": "https://www.pref.saitama.lg.jp/b0617/nenrin-saitama2026/1022hodohappyo.html"
+      },
+      {
         "title": "埼玉県の事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20261023-edd972/"
       }
     ],
-    "official": false
+    "official": true
   },
   {
     "id": "auto-20261023-f1b3cc",
@@ -110057,7 +110589,9 @@
     "service": "鹿児島市",
     "sector": "公共",
     "match": {
-      "domains": [],
+      "domains": [
+        "city.kagoshima.lg.jp"
+      ],
       "names": [
         "鹿児島市"
       ]
@@ -110076,12 +110610,16 @@
     "ai_link": "unconfirmed",
     "sources": [
       {
+        "title": "鹿児島市 公式発表",
+        "url": "https://www.city.kagoshima.lg.jp/soumu/soumu/soumu/documents/roueikouhyou30.pdf"
+      },
+      {
         "title": "鹿児島市の事案（セキュリコ）",
         "url": "https://incidents.seory.co.jp/incidents/20261022-174351/"
       }
     ],
     "auto": true,
-    "official": false
+    "official": true
   },
   {
     "id": "auto-20261022-18090d",
@@ -110400,7 +110938,9 @@
     "service": "株式会社サンケイリビング新聞社",
     "sector": "メディア",
     "match": {
-      "domains": [],
+      "domains": [
+        "living.jp"
+      ],
       "names": [
         "株式会社サンケイリビング新聞社",
         "サンケイリビング新聞社"
@@ -110423,6 +110963,10 @@
     "ai_link": "unconfirmed",
     "auto": true,
     "sources": [
+      {
+        "title": "株式会社サンケイリビング新聞社 公式発表",
+        "url": "https://oshirase.living.jp/news/20261022.html"
+      },
       {
         "title": "サンケイリビング新聞社の事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20261022-5441c7/"
@@ -110807,7 +111351,9 @@
     "service": "SmartHR",
     "sector": "未分類",
     "match": {
-      "domains": [],
+      "domains": [
+        "smarthr.co.jp"
+      ],
       "names": [
         "SmartHR"
       ]
@@ -110959,7 +111505,9 @@
     "service": "株式会社Urth",
     "sector": "未分類",
     "match": {
-      "domains": [],
+      "domains": [
+        "u-rth.com"
+      ],
       "names": [
         "株式会社Urth",
         "Urth"
@@ -110980,11 +111528,15 @@
     "auto": true,
     "sources": [
       {
+        "title": "株式会社Urth 公式発表",
+        "url": "https://u-rth.com/post/blastmail-unauthorized-access-notice-1/"
+      },
+      {
         "title": "Urthの事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20261022-d6cff1/"
       }
     ],
-    "official": false
+    "official": true
   },
   {
     "id": "auto-20261022-d7570b",
@@ -112756,7 +113308,9 @@
     "service": "山梨県",
     "sector": "公共",
     "match": {
-      "domains": [],
+      "domains": [
+        "pref.yamanashi.jp"
+      ],
       "names": [
         "山梨県"
       ]
@@ -112777,11 +113331,15 @@
     "auto": true,
     "sources": [
       {
+        "title": "山梨県 公式発表",
+        "url": "https://www.pref.yamanashi.jp/documents/128178/cuusystem.pdf"
+      },
+      {
         "title": "山梨県の事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20261021-b7e27f/"
       }
     ],
-    "official": false
+    "official": true
   },
   {
     "id": "auto-20261021-ff9e4f",
@@ -112789,7 +113347,9 @@
     "service": "デジタルアーツ株式会社",
     "sector": "IT・ソフトウェア",
     "match": {
-      "domains": [],
+      "domains": [
+        "daj.jp"
+      ],
       "names": [
         "デジタルアーツ株式会社",
         "デジタルアーツ"
@@ -112807,6 +113367,10 @@
     "ai_link": "unconfirmed",
     "auto": true,
     "sources": [
+      {
+        "title": "デジタルアーツ株式会社 公式発表",
+        "url": "https://www.daj.jp/webtopics/1367/"
+      },
       {
         "title": "デジタルアーツの事案（情報源の記録）",
         "url": "https://incidents.seory.co.jp/incidents/20261021-ff9e4f/"

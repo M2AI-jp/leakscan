@@ -1,7 +1,73 @@
 [
   {
+    "url": "https://www.virtualex.co.jp/news/2026/12/unauthorized-access-data-breach.html",
+    "organization": "バーチャレクス・コンサルティング株式会社",
+    "disclosed": "2026-12-29",
+    "reason": "新しい公表資料の内容を確認してください"
+  },
+  {
+    "url": "https://www.shogakukan.co.jp/storage/files/article/2026/security_incident_261225.pdf",
+    "organization": "株式会社小学館",
+    "disclosed": "2026-12-29",
+    "reason": "新しい公表資料の内容を確認してください"
+  },
+  {
+    "url": "https://www.release.tdnet.info/inbs/140120261229504936.pdf",
+    "organization": "株式会社トレジャー・ファクトリー",
+    "disclosed": "2026-12-29",
+    "reason": "新しい公表資料の内容を確認してください"
+  },
+  {
+    "url": "https://www.nttpc.co.jp/press/info/2026/12/202612291000.html",
+    "organization": "NTTPCコミュニケーションズ",
+    "disclosed": "2026-12-29",
+    "reason": "新しい公表資料の内容を確認してください"
+  },
+  {
+    "url": "https://www.holdings.toppan.com/ja/info/toppan_info20261229.pdf",
+    "organization": "TOPPANホールディングス株式会社",
+    "disclosed": "2026-12-29",
+    "reason": "新しい公表資料の内容を確認してください"
+  },
+  {
+    "url": "https://www.aioinissaydowa.co.jp/corporate/about/news/pdf/2026/news_2026122901543.pdf",
+    "organization": "あいおいニッセイ同和損害保険",
+    "disclosed": "2026-12-29",
+    "reason": "新しい公表資料の内容を確認してください"
+  },
+  {
+    "url": "https://nix-japan.co.jp/news/20261229",
+    "organization": "NiX JAPAN株式会社",
+    "disclosed": "2026-12-29",
+    "reason": "新しい公表資料の内容を確認してください"
+  },
+  {
+    "url": "https://nhn-techorus.com/support/detail/2026_1229_1",
+    "organization": "NHN テコラス株式会社",
+    "disclosed": "2026-12-29",
+    "reason": "新しい公表資料の内容を確認してください"
+  },
+  {
+    "url": "https://corp.teamspirit.com/news/information/2026/12/2026_1218_02/",
+    "organization": "株式会社チームスピリット",
+    "disclosed": "2026-12-29",
+    "reason": "新しい公表資料の内容を確認してください"
+  },
+  {
     "url": "https://www.tepco.co.jp/pg/consignment/workshop/information/info_workshop/pdf/261228_notice.pdf",
     "organization": "東京電力パワーグリッド株式会社",
+    "disclosed": "2026-12-28",
+    "reason": "新しい公表資料の内容を確認してください"
+  },
+  {
+    "url": "https://www.release.tdnet.info/inbs/140120261228504603.pdf",
+    "organization": "株式会社ミンカブ・ジ・インフォノイド",
+    "disclosed": "2026-12-28",
+    "reason": "新しい公表資料の内容を確認してください"
+  },
+  {
+    "url": "https://www.release.tdnet.info/inbs/140120261228504583.pdf",
+    "organization": "株式会社インテリックスホールディングス",
     "disclosed": "2026-12-28",
     "reason": "新しい公表資料の内容を確認してください"
   },
@@ -44,6 +110,12 @@
   {
     "url": "https://www.nichiigakkan.co.jp/topics/assets/4c44ff3f37033628e0847faf463b171e942ed480.pdf",
     "organization": "ニチイホールディングス（ニチイグループ）",
+    "disclosed": "2026-12-28",
+    "reason": "新しい公表資料の内容を確認してください"
+  },
+  {
+    "url": "https://www.nichii-carepalace.co.jp/news/20261228-48229.html",
+    "organization": "株式会社ニチイケアパレス",
     "disclosed": "2026-12-28",
     "reason": "新しい公表資料の内容を確認してください"
   },
@@ -108,6 +180,24 @@
     "reason": "新しい公表資料の内容を確認してください"
   },
   {
+    "url": "https://www.city.fukuoka.lg.jp/shisei/kouhou-hodo/hodo-happyo/2026/documents/261228rousuirirekizyouhoutounorouei.pdf",
+    "organization": "福岡市",
+    "disclosed": "2026-12-28",
+    "reason": "新しい公表資料の内容を確認してください"
+  },
+  {
+    "url": "https://www.city.fukuoka.lg.jp/shisei/kouhou-hodo/hodo-happyo/2026/documents/261226haisoujigyoushahenohuseiakusesukojinnjouhourouei.pdf",
+    "organization": "福岡市",
+    "disclosed": "2026-12-28",
+    "reason": "新しい公表資料の内容を確認してください"
+  },
+  {
+    "url": "https://www.city.fukagawa.lg.jp/cms/section/shokoro/ju279l0000000fpu.html",
+    "organization": "深川市",
+    "disclosed": "2026-12-28",
+    "reason": "確認後に一覧の公表日が変更されました"
+  },
+  {
     "url": "https://www.aeonretail.jp/pdf/261228R_0.pdf",
     "organization": "イオンリテール株式会社",
     "disclosed": "2026-12-28",
@@ -140,6 +230,12 @@
   {
     "url": "https://polimill.jp/261222-3/",
     "organization": "Polimill株式会社",
+    "disclosed": "2026-12-27",
+    "reason": "新しい公表資料の内容を確認してください"
+  },
+  {
+    "url": "https://nix-japan.co.jp/news/20261227",
+    "organization": "NiX JAPAN株式会社",
     "disclosed": "2026-12-27",
     "reason": "新しい公表資料の内容を確認してください"
   },
@@ -264,6 +360,12 @@
     "reason": "新しい公表資料の内容を確認してください"
   },
   {
+    "url": "https://nix-japan.co.jp/news/20261225",
+    "organization": "NiX JAPAN株式会社",
+    "disclosed": "2026-12-25",
+    "reason": "新しい公表資料の内容を確認してください"
+  },
+  {
     "url": "https://jpn-gym.or.jp/news/news-11664/",
     "organization": "日本体操協会",
     "disclosed": "2026-12-25",
@@ -306,12 +408,6 @@
     "reason": "新しい公表資料の内容を確認してください"
   },
   {
-    "url": "https://corp.teamspirit.com/news/information/2026/12/2026_1218_02/",
-    "organization": "株式会社チームスピリット",
-    "disclosed": "2026-12-25",
-    "reason": "新しい公表資料の内容を確認してください"
-  },
-  {
     "url": "https://www.tottoribank.co.jp/oshirase/pdf/2026-12-24.pdf",
     "organization": "株式会社鳥取銀行",
     "disclosed": "2026-12-24",
@@ -350,6 +446,12 @@
   {
     "url": "https://www.irisohyama.co.jp/news/2026/?date=1224",
     "organization": "株式会社アイリスプラザ",
+    "disclosed": "2026-12-24",
+    "reason": "新しい公表資料の内容を確認してください"
+  },
+  {
+    "url": "https://www.holdings.toppan.com/ja/info/toppan_info20261224.pdf",
+    "organization": "TOPPANホールディングス株式会社",
     "disclosed": "2026-12-24",
     "reason": "新しい公表資料の内容を確認してください"
   },
@@ -510,6 +612,12 @@
     "reason": "新しい公表資料の内容を確認してください"
   },
   {
+    "url": "https://www.holdings.toppan.com/ja/info/toppan_info20261221.pdf",
+    "organization": "TOPPANホールディングス株式会社",
+    "disclosed": "2026-12-21",
+    "reason": "新しい公表資料の内容を確認してください"
+  },
+  {
     "url": "https://www.hmry.jp/news/news-5295/",
     "organization": "株式会社ヒマラヤ",
     "disclosed": "2026-12-21",
@@ -519,6 +627,18 @@
     "url": "https://www.fancl.jp/news/pdf/20261221_1.pdf",
     "organization": "ファンケル",
     "disclosed": "2026-12-21",
+    "reason": "新しい公表資料の内容を確認してください"
+  },
+  {
+    "url": "https://www.holdings.toppan.com/ja/info/toppan_info20261219.pdf",
+    "organization": "TOPPANホールディングス株式会社",
+    "disclosed": "2026-12-19",
+    "reason": "新しい公表資料の内容を確認してください"
+  },
+  {
+    "url": "https://www.holdings.toppan.com/ja/info/toppan_info20261218.pdf",
+    "organization": "TOPPANホールディングス株式会社",
+    "disclosed": "2026-12-18",
     "reason": "新しい公表資料の内容を確認してください"
   },
   {

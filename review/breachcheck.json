@@ -664,5 +664,16 @@
     ],
     "url": "https://breachcheckjp.com/incidents/fukuoka-buzen-shorui-2026-11-30/",
     "fingerprint": "fccccccfae2216398e4d6dfca93d6011451d3c184cc525a62b9e6d1199585d9d"
+  },
+  {
+    "id": "treasure-factory-ec-2026-12-29",
+    "organization": "株式会社トレジャー・ファクトリー",
+    "reason": "同じ組織または発表の既存事案を確認してください",
+    "matches": [
+      "auto-20261229-c2fcd8",
+      "treasure-factory-2026-10"
+    ],
+    "url": "https://breachcheckjp.com/incidents/treasure-factory-ec-2026-12-29/",
+    "fingerprint": "9eaead3f3ff532b6b3ba2d11c3bb81913ec2e66ca216bb5cf6e39dfc48a0e4cf"
   }
 ]

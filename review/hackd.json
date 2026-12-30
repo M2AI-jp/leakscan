@@ -1,5 +1,12 @@
 [
   {
+    "id": "hackd-e80f32a5fcb9d695c1ad",
+    "organization": "小学館",
+    "url": "https://hackd.jp/ja/incidents/shogakukan-unauthorized-access-2026/",
+    "reason": "既存組織の事案との同一性を要確認",
+    "fingerprint": "d27d44694f69662949ae9612b35d46781f60870d685ad7111e4ddca64578af92"
+  },
+  {
     "id": "hackd-b5cfba4496e930928976",
     "organization": "イオンリテール株式会社",
     "url": "https://hackd.jp/ja/incidents/aeon-retail-unauthorized-access-2026/",
@@ -19,6 +26,13 @@
     "url": "https://hackd.jp/ja/incidents/mitsui-fudosan-realty-unauthorized-access-2026/",
     "reason": "既存組織の事案との同一性を要確認",
     "fingerprint": "843e6f0fc257b33368b8cc2c610e985729e48b6a4c9d3d3f46ee5ce66b734ecd"
+  },
+  {
+    "id": "hackd-24fbc01f60cb10c40438",
+    "organization": "リョーサン菱洋ホールディングス",
+    "url": "https://hackd.jp/ja/incidents/ryosan-ryoyo-ransomware-2026/",
+    "reason": "個人情報の項目を要確認",
+    "fingerprint": "e07876dfa25579285fead29e0919493317d5fa7174800b8db80874f66d4ca67f"
   },
   {
     "id": "hackd-c45ed7ac0e1f051d1997",
@@ -70,18 +84,18 @@
     "fingerprint": "5bab3cce0e09afb3137648dd8cf1b737c9c28c40e426c1d1d1bde0eebab81162"
   },
   {
-    "id": "hackd-47bb59893770e4fc6d31",
-    "organization": "チューリッヒ生命保険株式会社",
-    "url": "https://hackd.jp/ja/incidents/zurich-life-insurance-japan-unauthorized-access-2026/",
-    "reason": "既存組織の事案との同一性を要確認",
-    "fingerprint": "98862bf61d0ce5414f336a9300ca79db6a575f33b9ebbbc3f6d06b044754f638"
-  },
-  {
     "id": "hackd-987c5ae25844a5d85246",
     "organization": "株式会社ベネッセコーポレーション",
     "url": "https://hackd.jp/ja/incidents/benesse-unauthorized-access-2026/",
     "reason": "個人情報の項目を要確認",
     "fingerprint": "d39cb89143ae10776ef216d7bf1ec3d9da467f15f43e3a824820025a3c4a6a87"
+  },
+  {
+    "id": "hackd-3f7659baa11c4ba7a05d",
+    "organization": "静岡市",
+    "url": "https://hackd.jp/ja/incidents/shizuoka-city-unauthorized-access-2026/",
+    "reason": "個人情報の項目を要確認",
+    "fingerprint": "124d4bf1ffa237676ac3a90b8d04f80cf7998239e54b7784b3d6c502d1c38ad8"
   },
   {
     "id": "hackd-53d4def9f4ba27540124",
@@ -126,6 +140,20 @@
     "fingerprint": "e64d6d933d01fde441dee8de20dc3310d09a16cd45d69a46036489f85e532c16"
   },
   {
+    "id": "hackd-195a99cd58775815e9af",
+    "organization": "一般社団法人日本専門医機構",
+    "url": "https://hackd.jp/ja/incidents/japanese-medical-specialty-board-unauthorized-access-2026/",
+    "reason": "確認後に配信内容が変更されました",
+    "fingerprint": "4e6621768f6a71e6fb085ce46b24dd980721474edd92bf2fe70098c6df0d7a42"
+  },
+  {
+    "id": "hackd-c1e1bc80d4b817fab771",
+    "organization": "昭島ガス株式会社",
+    "url": "https://hackd.jp/ja/incidents/akishima-gas-unauthorized-access-2026/",
+    "reason": "個人情報の項目を要確認",
+    "fingerprint": "400d75eb00d1d60e5a78d88446e655874be5f8b2adbb7aec070cc76a50451469"
+  },
+  {
     "id": "hackd-a678fee9767568717d15",
     "organization": "エン・ジャパン株式会社",
     "url": "https://hackd.jp/ja/incidents/en-japan-unauthorized-access-2026/",
@@ -159,6 +187,13 @@
     "url": "https://hackd.jp/ja/incidents/cross-plus-unauthorized-access-2026/",
     "reason": "個人情報の項目を要確認",
     "fingerprint": "b808e2f6f09c2d68e31ec0da94a7112a69aa9918525455e381057cf01e52edef"
+  },
+  {
+    "id": "hackd-d17fad2783dc574df26e",
+    "organization": "株式会社電算システム",
+    "url": "https://hackd.jp/ja/incidents/densan-system-unauthorized-access-2026/",
+    "reason": "既存組織の事案との同一性を要確認",
+    "fingerprint": "ab5d5cb65a4dd3af485df956fa43e74ac838693742e468aa39f8d3fc28e48d66"
   },
   {
     "id": "hackd-ad4d4351fa28650ce638",
@@ -229,6 +264,13 @@
     "url": "https://hackd.jp/ja/incidents/gmo-globalsign-k-k-unauthorized-access-2026/",
     "reason": "確認後に配信内容が変更されました",
     "fingerprint": "372cdd8389759fc92927b1a5c0c27c491b32e4921711201dd9ff62800e3a36d8"
+  },
+  {
+    "id": "hackd-2c88e24efae15b603cef",
+    "organization": "独立行政法人日本貿易振興機構",
+    "url": "https://hackd.jp/ja/incidents/japan-external-trade-organization-jetro-unauthorized-access-2026-3/",
+    "reason": "確認後に配信内容が変更されました",
+    "fingerprint": "f36863f835e7da35a1918ef0d5df6d98c99414b3739c366af9a8ab22bea2c776"
   },
   {
     "id": "hackd-10ce8bbb4d097d4e7028",
