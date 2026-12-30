@@ -1,5 +1,55 @@
 [
   {
+    "id": "20261229-cf34ba",
+    "reason": "重複の可能性",
+    "organization": "株式会社八十二長野銀行",
+    "url": "https://incidents.seory.co.jp/incidents/20261229-cf34ba/",
+    "matches": [
+      "hackd-59f945a0a06bdd2cfb15"
+    ]
+  },
+  {
+    "id": "20261229-95066b",
+    "reason": "個人情報の項目を要確認",
+    "organization": "一般社団法人日本神経科学学会",
+    "url": "https://incidents.seory.co.jp/incidents/20261229-95066b/",
+    "matches": []
+  },
+  {
+    "id": "20261229-9229b5",
+    "reason": "重複の可能性",
+    "organization": "あいおいニッセイ同和損害保険株式会社",
+    "url": "https://incidents.seory.co.jp/incidents/20261229-9229b5/",
+    "matches": [
+      "bc-aioinissaydowa-fleekdrive-arara-2026-11-13"
+    ]
+  },
+  {
+    "id": "20261229-7224cd",
+    "reason": "個人情報の項目を要確認",
+    "organization": "株式会社IRIAM",
+    "url": "https://incidents.seory.co.jp/incidents/20261229-7224cd/",
+    "matches": []
+  },
+  {
+    "id": "20261229-1803f1",
+    "reason": "重複の可能性",
+    "organization": "株式会社ソフマップ",
+    "url": "https://incidents.seory.co.jp/incidents/20261229-1803f1/",
+    "matches": [
+      "biccamera-2026-11"
+    ]
+  },
+  {
+    "id": "20261229-03a400",
+    "reason": "重複の可能性",
+    "organization": "シャープ",
+    "url": "https://incidents.seory.co.jp/incidents/20261229-03a400/",
+    "matches": [
+      "bc-sharp-sagawa-2026-12-25"
+    ]
+  },
+  {
     "id": "20261228-fe76b1",
     "reason": "重複の可能性",
     "organization": "愛媛県",
@@ -51,6 +101,16 @@
     "organization": "株式会社インテリックスホールディングス",
     "url": "https://incidents.seory.co.jp/incidents/20261228-b00108/",
     "matches": []
+  },
+  {
+    "id": "20261228-ab2ef1",
+    "reason": "重複の可能性",
+    "organization": "LINEヤフー株式会社",
+    "url": "https://incidents.seory.co.jp/incidents/20261228-ab2ef1/",
+    "matches": [
+      "disclosure-1781",
+      "bc-lycorp-extsend-2026-12-04"
+    ]
   },
   {
     "id": "20261228-a6a225",
@@ -114,6 +174,16 @@
     "url": "https://incidents.seory.co.jp/incidents/20261228-44fbcd/",
     "matches": [
       "bc-kohnanshoji-ebase-2026-12-21"
+    ]
+  },
+  {
+    "id": "20261228-290f85",
+    "reason": "重複の可能性",
+    "organization": "コスモ石油マーケティング株式会社",
+    "url": "https://incidents.seory.co.jp/incidents/20261228-290f85/",
+    "matches": [
+      "public-b7ff449ee0aa6eeb26",
+      "public-e0df0094ccb1fb6fc3"
     ]
   },
   {
@@ -198,6 +268,15 @@
     "matches": [
       "bc-hakuho-entrance-2026-12-25",
       "edu3-yamato-20261225"
+    ]
+  },
+  {
+    "id": "20261225-d91f35",
+    "reason": "重複の可能性",
+    "organization": "株式会社USAEL",
+    "url": "https://incidents.seory.co.jp/incidents/20261225-d91f35/",
+    "matches": [
+      "bc-usael-triphoo-2026-12-25"
     ]
   },
   {
@@ -337,6 +416,16 @@
     "url": "https://incidents.seory.co.jp/incidents/20261225-355521/",
     "matches": [
       "bc-dcm-sagawa-2026-12-22"
+    ]
+  },
+  {
+    "id": "20261225-10144e",
+    "reason": "重複の可能性",
+    "organization": "株式会社ワールドフィット",
+    "url": "https://incidents.seory.co.jp/incidents/20261225-10144e/",
+    "matches": [
+      "bc-worldfit-web-2026-12-25",
+      "hackd-798151ab7eb1f138bd6a"
     ]
   },
   {
@@ -489,12 +578,30 @@
     ]
   },
   {
+    "id": "20261221-4fa0c5",
+    "reason": "個人情報の項目を要確認",
+    "organization": "株式会社筑波銀行",
+    "url": "https://incidents.seory.co.jp/incidents/20261221-4fa0c5/",
+    "matches": [
+      "bc-tsukubabank-smbccf-2026-11-05"
+    ]
+  },
+  {
     "id": "20261221-44fbcd",
     "reason": "重複の可能性",
     "organization": "コーナン商事株式会社",
     "url": "https://incidents.seory.co.jp/incidents/20261221-44fbcd/",
     "matches": [
       "bc-kohnanshoji-ebase-2026-12-21"
+    ]
+  },
+  {
+    "id": "20261218-0b9d94",
+    "reason": "確認後に配信内容が変更されました",
+    "organization": "TOPPANホールディングス株式会社",
+    "url": "https://incidents.seory.co.jp/incidents/20261218-0b9d94/",
+    "matches": [
+      "reviewed-20261218-0b9d94"
     ]
   },
   {
@@ -644,6 +751,15 @@
     "url": "https://incidents.seory.co.jp/incidents/20261106-6629c3/",
     "matches": [
       "reviewed-20261106-6629c3"
+    ]
+  },
+  {
+    "id": "20261105-4fa0c5",
+    "reason": "重複の可能性",
+    "organization": "株式会社筑波銀行",
+    "url": "https://incidents.seory.co.jp/incidents/20261105-4fa0c5/",
+    "matches": [
+      "bc-tsukubabank-smbccf-2026-11-05"
     ]
   },
   {
