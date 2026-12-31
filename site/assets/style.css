@@ -899,7 +899,7 @@ section > .wrap > h2 { color: var(--fg-strong); }
 
 /* 手順 */
 .ins-steps { margin: 0; padding: 0; list-style: none; display: grid; gap: 0; }
-.ins-steps > li { padding: 26px 0; border-top: 1px solid var(--hair); }
+.ins-steps > li { min-width: 0; padding: 26px 0; border-top: 1px solid var(--hair); }
 .ins-steps > li:last-child { border-bottom: 1px solid var(--hair); }
 .st-h { display: flex; align-items: center; gap: 13px; margin-bottom: 12px; }
 .st-n {
@@ -967,6 +967,12 @@ section > .wrap > h2 { color: var(--fg-strong); }
 .ui-btn {
   padding: 7px 14px; border-radius: 999px; border: 1px solid var(--border-strong);
   font-size: 12px; font-weight: 700; color: var(--fg-muted); background: var(--bg); white-space: nowrap;
+}
+@media (max-width: 480px) {
+  .ui-bar { flex-wrap: wrap; }
+  .ui-search { display: none; }
+  .ui-dev { margin-left: auto; }
+  .ui-btn { white-space: normal; }
 }
 .ui-body { padding: 26px 16px; text-align: center; }
 .ui-ghost { font-size: 12px; color: var(--fg-dim); }
