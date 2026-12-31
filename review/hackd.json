@@ -1,5 +1,12 @@
 [
   {
+    "id": "hackd-d9aa3bbb3b2f95f33cc7",
+    "organization": "シャープ株式会社",
+    "url": "https://hackd.jp/ja/incidents/sharp-unauthorized-access-2026/",
+    "reason": "既存組織の事案との同一性を要確認",
+    "fingerprint": "e6fe5bdce286f77546380b2d4e3c64e5f559e51578c2a91eea22560257e9d20c"
+  },
+  {
     "id": "hackd-e80f32a5fcb9d695c1ad",
     "organization": "小学館",
     "url": "https://hackd.jp/ja/incidents/shogakukan-unauthorized-access-2026/",
@@ -39,14 +46,14 @@
     "organization": "株式会社クレディセゾン",
     "url": "https://hackd.jp/ja/incidents/credit-saison-unauthorized-access-2026/",
     "reason": "既存組織の事案との同一性を要確認",
-    "fingerprint": "486ea260b7ac273f1474da537d6cf794b472cf919c98d76beefc408c7fbc8ca5"
+    "fingerprint": "aef0076bb52ed913b5ecaacb665261238b4bb44bf8d455d33424ca8c7f3e7502"
   },
   {
     "id": "hackd-8dbc014afb9ee2f6d48d",
     "organization": "ユーシーカード株式会社",
     "url": "https://hackd.jp/ja/incidents/credit-saison-unauthorized-access-2026/",
     "reason": "組織別の公表日を要確認",
-    "fingerprint": "e08433a2aa3a6c6b56e3d74502a332e693cf740f64fd7f5b81fdf0726625d345"
+    "fingerprint": "eafd7495a9eb7aebdc4598ab8f5d815a3b0dcc1a136d533717e9fefa6670e5a8"
   },
   {
     "id": "hackd-70cbd5814cdaa3a0f99b",
@@ -257,6 +264,13 @@
     "url": "https://hackd.jp/ja/incidents/bravesoft-supply-chain-2026/",
     "reason": "確認後に配信内容が変更されました",
     "fingerprint": "04615d65787e2fedd76a88aaf732f4ef06c90821711d82e20d62a6245face77a"
+  },
+  {
+    "id": "hackd-b4d4e8cb659046b5318d",
+    "organization": "総務省",
+    "url": "https://hackd.jp/ja/incidents/ministry-of-internal-affairs-and-communications-unauthorized-access-2026/",
+    "reason": "既存組織の事案との同一性を要確認",
+    "fingerprint": "e173e78d46545287cb44840f527db8f71364218edbfae37e94c90638eb2d644e"
   },
   {
     "id": "hackd-b9a37a97d1afa9570b9d",
@@ -971,6 +985,20 @@
     "url": "https://hackd.jp/ja/incidents/goqsystem-unauthorized-access-2026/",
     "reason": "確認後に配信内容が変更されました",
     "fingerprint": "c1a2637323c3c3b64bf2b4618f9dfab42008755cb4cabfb008ab6ce36fd4fe3d"
+  },
+  {
+    "id": "hackd-52963544215a2f0a0b5e",
+    "organization": "良品計画",
+    "url": "https://hackd.jp/ja/incidents/ryohin-keikaku-unauthorized-access-2026/",
+    "reason": "確認後に配信内容が変更されました",
+    "fingerprint": "44134caf1c40478d9b1df55763a0a9ca62f60cb5995e4d0894c136c6ec4f96a3"
+  },
+  {
+    "id": "hackd-12e94ba58de1d140f286",
+    "organization": "株式会社クレディセゾン",
+    "url": "https://hackd.jp/ja/incidents/ryohin-keikaku-unauthorized-access-2026/",
+    "reason": "組織別の公表日を要確認",
+    "fingerprint": "8a7a01d3ddb000057a3b5f19ae9d19a2e08ed28696d1304c1a16487ea74d3788"
   },
   {
     "id": "hackd-2bb3494eee5178e5baeb",

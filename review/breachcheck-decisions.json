@@ -12621,5 +12621,29 @@
     "action": "add",
     "target": "bc-nanairolife-2026-12-28",
     "fingerprint": "eba7e97e22ca065c94e63a323a9b769bf6a3aa992b9160111d160fab50d58c16"
+  },
+  {
+    "id": "accelfacter-2026-10-01",
+    "action": "add",
+    "target": "bc-accelfacter-2026-10-01",
+    "fingerprint": "741149f5b9eb971ee992ee046528e01e87ea4ffa0f37dc43d31c18659dd2664a"
+  },
+  {
+    "id": "members-talentx-2026-12-25",
+    "action": "add",
+    "target": "bc-members-talentx-2026-12-25",
+    "fingerprint": "0c8b013c1312c985d62fb51e3d07227d0261c125db7d73e90e403afc3f51b96b"
+  },
+  {
+    "id": "tse-kengaku-2026-12-29",
+    "action": "add",
+    "target": "bc-tse-kengaku-2026-12-29",
+    "fingerprint": "d69d4788ff5ad15a898873ab3242c103f8ac5758312f5e274cc69b79daf85a2a"
+  },
+  {
+    "id": "manda-sagawa-2026-12-28",
+    "action": "add",
+    "target": "bc-manda-sagawa-2026-12-28",
+    "fingerprint": "185187d79ab4487467326a61e5ae40ca31f0759e13eac52866a94ccfbdaac14a"
   }
 ]

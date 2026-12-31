@@ -1,5 +1,23 @@
 [
   {
+    "id": "20261230-ed8564",
+    "reason": "重複の可能性",
+    "organization": "株式会社バリューブックス",
+    "url": "https://incidents.seory.co.jp/incidents/20261230-ed8564/",
+    "matches": [
+      "hackd-a936f2f810883bea8680"
+    ]
+  },
+  {
+    "id": "20261230-7b8dc6",
+    "reason": "重複の可能性",
+    "organization": "マツダ株式会社",
+    "url": "https://incidents.seory.co.jp/incidents/20261230-7b8dc6/",
+    "matches": [
+      "reviewed-20261204-7b8dc6"
+    ]
+  },
+  {
     "id": "20261229-cf34ba",
     "reason": "重複の可能性",
     "organization": "株式会社八十二長野銀行",
@@ -32,12 +50,30 @@
     "matches": []
   },
   {
+    "id": "20261229-663fc4",
+    "reason": "重複の可能性",
+    "organization": "株式会社小学館",
+    "url": "https://incidents.seory.co.jp/incidents/20261229-663fc4/",
+    "matches": [
+      "bc-shogakukan-2026-11-09"
+    ]
+  },
+  {
     "id": "20261229-1803f1",
     "reason": "重複の可能性",
     "organization": "株式会社ソフマップ",
     "url": "https://incidents.seory.co.jp/incidents/20261229-1803f1/",
     "matches": [
       "biccamera-2026-11"
+    ]
+  },
+  {
+    "id": "20261229-06f39d",
+    "reason": "個人情報の項目を要確認",
+    "organization": "株式会社村田製作所",
+    "url": "https://incidents.seory.co.jp/incidents/20261229-06f39d/",
+    "matches": [
+      "disclosure-285"
     ]
   },
   {
@@ -716,6 +752,15 @@
     "url": "https://incidents.seory.co.jp/incidents/20261120-ff66b7/",
     "matches": [
       "reviewed-20261120-ff66b7"
+    ]
+  },
+  {
+    "id": "20261116-ed8564",
+    "reason": "重複の可能性",
+    "organization": "株式会社バリューブックス",
+    "url": "https://incidents.seory.co.jp/incidents/20261116-ed8564/",
+    "matches": [
+      "hackd-a936f2f810883bea8680"
     ]
   },
   {
