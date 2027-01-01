@@ -12645,5 +12645,35 @@
     "action": "add",
     "target": "bc-manda-sagawa-2026-12-28",
     "fingerprint": "185187d79ab4487467326a61e5ae40ca31f0759e13eac52866a94ccfbdaac14a"
+  },
+  {
+    "id": "spaceshower-mmds-2026-12-25",
+    "action": "add",
+    "target": "bc-spaceshower-mmds-2026-12-25",
+    "fingerprint": "4f7bf9a9743bf9546796c461659980790c3e3dc4000e2c90cc0ac05e2fafac46"
+  },
+  {
+    "id": "morimachi-sagawa-2026-12-28",
+    "action": "add",
+    "target": "bc-morimachi-sagawa-2026-12-28",
+    "fingerprint": "30334739a0dbb0692ac37c2818272e6b7e359494cb4f38cd0e23fddc97116c04"
+  },
+  {
+    "id": "hanno-suido-tenchijin-2026-12-28",
+    "action": "add",
+    "target": "bc-hanno-suido-tenchijin-2026-12-28",
+    "fingerprint": "501c5d1e6a2ea9cdfda1eccfbcbe324b0678f01433c379a713198a4b7cdf0c83"
+  },
+  {
+    "id": "kansaifoodmarket-alpha-2026-12-29",
+    "action": "add",
+    "target": "bc-kansaifoodmarket-alpha-2026-12-29",
+    "fingerprint": "5b03907b8985c981d0f474ff857f2408e45d4bcb99acfa98cb21f335e58ccd10"
+  },
+  {
+    "id": "fukuoka-suido-tenchijin-2026-12-28",
+    "action": "add",
+    "target": "bc-fukuoka-suido-tenchijin-2026-12-28",
+    "fingerprint": "c1597e0942c5461cb5cda2c8850bda45c89f52e672d0292c888c6e8d75b4de11"
   }
 ]

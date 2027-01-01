@@ -14,6 +14,41 @@
     "fingerprint": "d27d44694f69662949ae9612b35d46781f60870d685ad7111e4ddca64578af92"
   },
   {
+    "id": "hackd-cc8da01c7ef5a7d72470",
+    "organization": "TalentX",
+    "url": "https://hackd.jp/ja/incidents/talentx-unauthorized-access-2026/",
+    "reason": "既存組織の事案との同一性を要確認",
+    "fingerprint": "1440d8e4ad2b754b64eb04f4d5056f0edf7edc4469c4cbc9d03b470ee821c0ea"
+  },
+  {
+    "id": "hackd-19eb1f0c17dd27781a09",
+    "organization": "三井住友海上火災保険",
+    "url": "https://hackd.jp/ja/incidents/talentx-unauthorized-access-2026/",
+    "reason": "組織別の公表日を要確認",
+    "fingerprint": "78f829e7769b78dbc35383cb81664d516c66b9272eb29eff11163af6b254b5ed"
+  },
+  {
+    "id": "hackd-dab5021ab5d6a93a292c",
+    "organization": "あいおいニッセイ同和損害保険",
+    "url": "https://hackd.jp/ja/incidents/talentx-unauthorized-access-2026/",
+    "reason": "組織別の公表日を要確認",
+    "fingerprint": "3b16ea72234bbbdde193e6692a34d6c10f2e430fba81068d5aee5d354030aa1f"
+  },
+  {
+    "id": "hackd-6686b324909abc46ad71",
+    "organization": "パーソルキャリア株式会社",
+    "url": "https://hackd.jp/ja/incidents/talentx-unauthorized-access-2026/",
+    "reason": "組織別の公表日を要確認",
+    "fingerprint": "655d1ee1536d22a802e612f4cccd05efe1eeeb6cd53e4a2dd32569fd1fb9bb3a"
+  },
+  {
+    "id": "hackd-a8273a4977bc5091b6cb",
+    "organization": "メンバーズ",
+    "url": "https://hackd.jp/ja/incidents/talentx-unauthorized-access-2026/",
+    "reason": "組織別の公表日を要確認",
+    "fingerprint": "5095db5e229b80758ce0f6cc607b12384ddcd62fe5164b23db26b0638c0b221a"
+  },
+  {
     "id": "hackd-b5cfba4496e930928976",
     "organization": "イオンリテール株式会社",
     "url": "https://hackd.jp/ja/incidents/aeon-retail-unauthorized-access-2026/",
@@ -40,6 +75,27 @@
     "url": "https://hackd.jp/ja/incidents/ryosan-ryoyo-ransomware-2026/",
     "reason": "個人情報の項目を要確認",
     "fingerprint": "e07876dfa25579285fead29e0919493317d5fa7174800b8db80874f66d4ca67f"
+  },
+  {
+    "id": "hackd-9f8ce3895adbb20b3105",
+    "organization": "株式会社天地人",
+    "url": "https://hackd.jp/ja/incidents/tenchijin-unauthorized-access-2026/",
+    "reason": "当該組織の出典を要確認",
+    "fingerprint": "1cf0b122cf06cb4219182e3bb3a2f01981e76e225c9be392a2ac7a779e33c98f"
+  },
+  {
+    "id": "hackd-f3bc1d41b74e7d89e5d5",
+    "organization": "福島市上下水道局",
+    "url": "https://hackd.jp/ja/incidents/tenchijin-unauthorized-access-2026/",
+    "reason": "組織別の公表日を要確認",
+    "fingerprint": "528a1bb68627d39f8feafcc9151fd60558ca06c5378948df90e085822ec0bb90"
+  },
+  {
+    "id": "hackd-d5b7f854fe9cb8dae1f7",
+    "organization": "大分県",
+    "url": "https://hackd.jp/ja/incidents/tenchijin-unauthorized-access-2026/",
+    "reason": "組織別の公表日を要確認",
+    "fingerprint": "e69b1c7ee5e14e7a5ea4725dce3e767fb040cc81d30487cf1443f92bd621bd57"
   },
   {
     "id": "hackd-c45ed7ac0e1f051d1997",

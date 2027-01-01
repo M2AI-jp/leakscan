@@ -1159,5 +1159,123 @@
     ],
     "url": "https://breachcheckjp.com/incidents/shift-contactform-2026-12-25/",
     "fingerprint": "ca3166e1b3a92196cb833a1668ca172044d65d56a13ebeacdc4674bc406c6b23"
+  },
+  {
+    "id": "anicom-mypage-2026-12-29",
+    "organization": "アニコム損害保険株式会社",
+    "reason": "同じ組織または発表の既存事案を確認してください",
+    "matches": [
+      "auto-20261229-55f03e"
+    ],
+    "url": "https://breachcheckjp.com/incidents/anicom-mypage-2026-12-29/",
+    "fingerprint": "a508904a71d724d16b85c053c61b16182817b6cb376f0f916e4cc660ebc012cd"
+  },
+  {
+    "id": "yurikamome-hp-2026-12-29",
+    "organization": "株式会社ゆりかもめ",
+    "reason": "同じ組織または発表の既存事案を確認してください",
+    "matches": [
+      "auto-20261229-c0a210"
+    ],
+    "url": "https://breachcheckjp.com/incidents/yurikamome-hp-2026-12-29/",
+    "fingerprint": "c77c8da0281f03ee163b7439b2a78ca02505eef3641ed4f8adbee1b114efd631"
+  },
+  {
+    "id": "comeeting-calsket-2026-12-29",
+    "organization": "株式会社co-meeting",
+    "reason": "同じ組織または発表の既存事案を確認してください",
+    "matches": [
+      "auto-20261229-b5c6f4",
+      "auto-20261013-b5c6f4"
+    ],
+    "url": "https://breachcheckjp.com/incidents/comeeting-calsket-2026-12-29/",
+    "fingerprint": "4e6475f93ce647785a40e550fe0b26212f902d10556cbb93e97002fe2e31d94d"
+  },
+  {
+    "id": "sakuasama-sakutto-2026-12-29",
+    "organization": "佐久浅間農業協同組合",
+    "reason": "同じ組織または発表の既存事案を確認してください",
+    "matches": [
+      "auto-20261229-4f2aa9",
+      "auto-20261229-9863f7"
+    ],
+    "url": "https://breachcheckjp.com/incidents/sakuasama-sakutto-2026-12-29/",
+    "fingerprint": "45c07db6f2b78638b3a530dddd3bd2128c63f13c132291e2adb513965a69e9d3"
+  },
+  {
+    "id": "jaf-talentx-2026-12-25",
+    "organization": "一般社団法人日本自動車連盟",
+    "reason": "同じ組織または発表の既存事案を確認してください",
+    "matches": [
+      "auto-20261225-311bf4"
+    ],
+    "url": "https://breachcheckjp.com/incidents/jaf-talentx-2026-12-25/",
+    "fingerprint": "6614c8808992e1447a9d9eaa1552f39ec07b3fa61a5d54b77c01af538bb2d3cb"
+  },
+  {
+    "id": "hankyuhanshin-daiichiinn-2026-12-29",
+    "organization": "株式会社阪急阪神ホテルズ",
+    "reason": "同じ組織または発表の既存事案を確認してください",
+    "matches": [
+      "auto-20261222-aefcf4",
+      "auto-20261116-aefcf4"
+    ],
+    "url": "https://breachcheckjp.com/incidents/hankyuhanshin-daiichiinn-2026-12-29/",
+    "fingerprint": "7e4b3cafe577d4c5d0f039a559e94f441f93c1f0871b4c41306c9ba889478c36"
+  },
+  {
+    "id": "honshi-share-2026-12-30",
+    "organization": "本州四国連絡高速道路株式会社",
+    "reason": "同じ組織または発表の既存事案を確認してください",
+    "matches": [
+      "auto-20261230-2296de"
+    ],
+    "url": "https://breachcheckjp.com/incidents/honshi-share-2026-12-30/",
+    "fingerprint": "d87b2c85bfbb905afcffb43155207abf8e5261bbdd1bd0872e29da22c5a6ed6e"
+  },
+  {
+    "id": "osaka-geidai-2026-12-25",
+    "organization": "大阪芸術大学",
+    "reason": "個人情報の種類または発表資料を確認してください",
+    "matches": [],
+    "url": "https://breachcheckjp.com/incidents/osaka-geidai-2026-12-25/",
+    "fingerprint": "780a1b0bf61609f73745801202a9aa836ec15739561eea2ffbfeff9cb64e98c9"
+  },
+  {
+    "id": "wealthpark-2026-12-28",
+    "organization": "WealthPark株式会社",
+    "reason": "個人情報の種類または発表資料を確認してください",
+    "matches": [],
+    "url": "https://breachcheckjp.com/incidents/wealthpark-2026-12-28/",
+    "fingerprint": "361e87dc1a78c13bd49f87007fe27ded6fc4f8e382715d2733235fd2937d7678"
+  },
+  {
+    "id": "wjuken-wealthpark-2026-12-29",
+    "organization": "株式会社渡辺住研",
+    "reason": "個人情報の種類または発表資料を確認してください",
+    "matches": [],
+    "url": "https://breachcheckjp.com/incidents/wjuken-wealthpark-2026-12-29/",
+    "fingerprint": "6ba807055d4dc9bae765073aed182d38812c1a24ac4abf51fc57447b42e5ac60"
+  },
+  {
+    "id": "kimoto-webmeisai-2026-12-30",
+    "organization": "株式会社きもと",
+    "reason": "同じ組織または発表の既存事案を確認してください",
+    "matches": [
+      "auto-20261230-23ea50"
+    ],
+    "url": "https://breachcheckjp.com/incidents/kimoto-webmeisai-2026-12-30/",
+    "fingerprint": "de453fecf1e62619b04d026f82b5be74852c3c37b875ecc22f2090e5085f53cc"
+  },
+  {
+    "id": "nssol-talentx-2026-12-31",
+    "organization": "日鉄ソリューションズ株式会社",
+    "reason": "同じ組織または発表の既存事案を確認してください",
+    "matches": [
+      "auto-20261231-08520f",
+      "auto-20261127-08520f"
+    ],
+    "url": "https://breachcheckjp.com/incidents/nssol-talentx-2026-12-31/",
+    "fingerprint": "ddb17348fcf29ffa7ecf75a8ffe2e1073a83006e8c3212e8c0da513e4e029fb4"
   }
 ]

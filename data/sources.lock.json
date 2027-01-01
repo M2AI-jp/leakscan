@@ -3,7 +3,7 @@
     "name": "個人情報保護委員会 漏えい等の報告",
     "weight": "high",
     "fingerprint": "f99ef49e3fa04ab6f4f17a99c38aad8b",
-    "checked": "2026-12-31T03:16:07.293Z"
+    "checked": "2027-01-01T03:25:44.731Z"
   },
   "https://rocket-boys.co.jp/security-measures-lab/": {
     "name": "セキュリティ対策Lab（ロケットボーイズ）",
@@ -14,19 +14,19 @@
   "https://cvejp.com/blog": {
     "name": "CVE Registry ブログ",
     "weight": "high",
-    "fingerprint": "6aeba58344d3189249b8d94577599a31",
-    "checked": "2026-12-31T03:16:08.036Z"
+    "fingerprint": "2f9df034dce19144346ade272fd2168d",
+    "checked": "2027-01-01T03:25:45.998Z"
   },
   "https://cacco.co.jp/frauddetection/media/news/3522/": {
     "name": "Cacco 個人情報漏洩事件まとめ",
     "weight": "medium",
-    "fingerprint": "d31921d40346ad4958a141180ec85b1d",
-    "checked": "2026-12-31T03:16:10.637Z"
+    "fingerprint": "13d4092b6aef1856043e78b766e679c3",
+    "checked": "2027-01-01T03:25:47.884Z"
   },
   "https://www.gate02.ne.jp/lab/": {
     "name": "サイバーセキュリティラボ（gate02）",
     "weight": "medium",
-    "fingerprint": "5ae0ed073de67b7667bce0d2cc56e820",
-    "checked": "2026-12-31T03:16:11.860Z"
+    "fingerprint": "abee1493c5dd391a8bf0b36a524f4eb0",
+    "checked": "2027-01-01T03:25:50.068Z"
   }
 }

@@ -1,15 +1,9 @@
 [
   {
-    "name": "熊本市",
-    "url": "https://www.city.kumamoto.jp/list04254.html",
+    "name": "新潟市",
+    "url": "https://www.city.niigata.lg.jp/shisei/koho/houdou/202701.html",
     "format": "html",
-    "error": "HTTP Error 500: Internal Server Error"
-  },
-  {
-    "name": "熊本市",
-    "url": "https://www.city.kumamoto.jp/list04859.html",
-    "format": "html",
-    "error": "HTTP Error 500: Internal Server Error"
+    "error": "HTTP Error 404: Not Found"
   },
   {
     "name": "熊本市",
@@ -20,6 +14,24 @@
   {
     "name": "熊本市",
     "url": "https://www.city.kumamoto.jp/list04851.html",
+    "format": "html",
+    "error": "HTTP Error 500: Internal Server Error"
+  },
+  {
+    "name": "熊本市",
+    "url": "https://www.city.kumamoto.jp/list04835.html",
+    "format": "html",
+    "error": "HTTP Error 500: Internal Server Error"
+  },
+  {
+    "name": "熊本市",
+    "url": "https://www.city.kumamoto.jp/list04830.html",
+    "format": "html",
+    "error": "HTTP Error 500: Internal Server Error"
+  },
+  {
+    "name": "熊本市",
+    "url": "https://www.city.kumamoto.jp/list04824.html",
     "format": "html",
     "error": "HTTP Error 500: Internal Server Error"
   },
@@ -75,6 +87,12 @@
     "name": "愛知県",
     "url": "https://www.pref.aichi.jp/rss/10/list7.xml",
     "format": "rss",
-    "error": "HTTP Error 403: Forbidden"
+    "error": "HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nFound"
+  },
+  {
+    "name": "三重大学",
+    "url": "https://www.mie-u.ac.jp/news/topics/2027/01/",
+    "format": "html",
+    "error": "HTTP Error 404: Not Found"
   }
 ]

@@ -1,5 +1,14 @@
 [
   {
+    "id": "20261231-c92a34",
+    "reason": "重複の可能性",
+    "organization": "山形県",
+    "url": "https://incidents.seory.co.jp/incidents/20261231-c92a34/",
+    "matches": [
+      "notice-110-126"
+    ]
+  },
+  {
     "id": "20261230-ed8564",
     "reason": "重複の可能性",
     "organization": "株式会社バリューブックス",
@@ -43,6 +52,15 @@
     ]
   },
   {
+    "id": "20261229-72d281",
+    "reason": "重複の可能性",
+    "organization": "三谷商事株式会社",
+    "url": "https://incidents.seory.co.jp/incidents/20261229-72d281/",
+    "matches": [
+      "bc-mitani-goq-2026-11-20"
+    ]
+  },
+  {
     "id": "20261229-7224cd",
     "reason": "個人情報の項目を要確認",
     "organization": "株式会社IRIAM",
@@ -56,6 +74,15 @@
     "url": "https://incidents.seory.co.jp/incidents/20261229-663fc4/",
     "matches": [
       "bc-shogakukan-2026-11-09"
+    ]
+  },
+  {
+    "id": "20261229-416da3",
+    "reason": "重複の可能性",
+    "organization": "株式会社東京証券取引所",
+    "url": "https://incidents.seory.co.jp/incidents/20261229-416da3/",
+    "matches": [
+      "bc-tse-kengaku-2026-12-29"
     ]
   },
   {
@@ -95,6 +122,15 @@
       "disclosure-1047",
       "bc-tobe-arara-2026-11-04",
       "notice-74-89"
+    ]
+  },
+  {
+    "id": "20261228-f000c5",
+    "reason": "重複の可能性",
+    "organization": "株式会社アイオンライン",
+    "url": "https://incidents.seory.co.jp/incidents/20261228-f000c5/",
+    "matches": [
+      "bc-aionline-gastro-2026-12-28"
     ]
   },
   {
@@ -155,6 +191,15 @@
     "url": "https://incidents.seory.co.jp/incidents/20261228-a6a225/",
     "matches": [
       "hackd-08de01e2e3647baf8f92"
+    ]
+  },
+  {
+    "id": "20261228-a42f54",
+    "reason": "重複の可能性",
+    "organization": "公益財団法人札幌市公園緑化協会",
+    "url": "https://incidents.seory.co.jp/incidents/20261228-a42f54/",
+    "matches": [
+      "bc-sapporo-park-ransom-2026-12-28"
     ]
   },
   {
@@ -406,6 +451,26 @@
     "url": "https://incidents.seory.co.jp/incidents/20261225-903f9e/",
     "matches": [
       "beluna-notice-2026-11"
+    ]
+  },
+  {
+    "id": "20261225-832a0c",
+    "reason": "重複の可能性",
+    "organization": "株式会社メンバーズ",
+    "url": "https://incidents.seory.co.jp/incidents/20261225-832a0c/",
+    "matches": [
+      "bc-members-talentx-2026-12-25",
+      "bc-diskunion-mmds-2026-12-08",
+      "public-282faa2c5aae8d47d2"
+    ]
+  },
+  {
+    "id": "20261225-8302c9",
+    "reason": "重複の可能性",
+    "organization": "国立大学法人東京大学",
+    "url": "https://incidents.seory.co.jp/incidents/20261225-8302c9/",
+    "matches": [
+      "edu-ntt-tokyo-20261218"
     ]
   },
   {
@@ -752,6 +817,15 @@
     "url": "https://incidents.seory.co.jp/incidents/20261120-ff66b7/",
     "matches": [
       "reviewed-20261120-ff66b7"
+    ]
+  },
+  {
+    "id": "20261120-72d281",
+    "reason": "重複の可能性",
+    "organization": "三谷商事株式会社",
+    "url": "https://incidents.seory.co.jp/incidents/20261120-72d281/",
+    "matches": [
+      "bc-mitani-goq-2026-11-20"
     ]
   },
   {
